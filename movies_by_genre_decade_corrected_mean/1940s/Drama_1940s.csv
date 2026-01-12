@@ -1,0 +1,619 @@
+id,title,vote_average,vote_count,status,release_date,revenue,runtime,budget,original_language,popularity,genres,production_companies,production_countries,spoken_languages,year,decade,decade_label
+3170,Bambi,7.0,5236,Released,1942-08-14,267447150.0,70,858000.0,en,43.491,"Animation, Drama, Family",Walt Disney Productions,United States of America,English,1942.0,1940.0,1940s
+15,Citizen Kane,8.015,5034,Released,1941-04-17,23218000.0,119,839727.0,en,28.218,"Mystery, Drama","Mercury Productions, RKO Radio Pictures",United States of America,English,1941.0,1940.0,1940s
+289,Casablanca,8.171,4928,Released,1943-01-15,10462500.0,102,878000.0,en,25.177,"Drama, Romance",Warner Bros. Pictures,United States of America,"German, French, Italian, English",1943.0,1940.0,1940s
+1585,It's a Wonderful Life,8.26,3861,Released,1946-12-20,9644124.0,130,3180000.0,en,26.492,"Drama, Family, Fantasy",Liberty Films,United States of America,English,1946.0,1940.0,1940s
+1580,Rope,7.967,2389,Released,1948-03-11,2200000.0,81,1500000.0,en,21.24,"Thriller, Crime, Drama","Transatlantic Pictures, Warner Bros. Pictures",United States of America,English,1948.0,1940.0,1940s
+5156,Bicycle Thieves,8.213,2146,Released,1948-11-24,436655.0,89,133000.0,it,15.639,Drama,Produzioni De Sica,Italy,Italian,1948.0,1940.0,1940s
+223,Rebecca,7.914,1573,Released,1940-03-23,7592465.0,130,1288000.0,en,14.81,"Mystery, Romance, Thriller, Drama","Selznick International Pictures, United Artists",United States of America,"English, French",1940.0,1940.0,1940s
+3090,The Treasure of the Sierra Madre,7.976,1066,Released,1948-01-15,4307000.0,126,3800000.0,en,17.341,"Adventure, Drama, Western",Warner Bros. Pictures,United States of America,English,1948.0,1940.0,1940s
+596,The Grapes of Wrath,7.825,869,Released,1940-03-15,1591000.0,129,800000.0,en,13.497,Drama,20th Century Fox,United States of America,English,1940.0,1940.0,1940s
+4174,Spellbound,7.4,791,Released,1945-11-08,7000000.0,111,1500000.0,en,12.156,"Thriller, Mystery, Romance, Drama","Vanguard Films, United Artists, Selznick International Pictures",United States of America,English,1945.0,1940.0,1940s
+307,"Rome, Open City",8.017,782,Released,1945-10-08,1000000.0,103,20000.0,it,15.311,"Drama, History, War","Minerva Film, Excelsa Film",Italy,"Italian, German",1945.0,1940.0,1940s
+1939,Laura,7.653,704,Released,1944-10-11,2000000.0,88,1020000.0,en,14.557,"Drama, Mystery",20th Century Fox,United States of America,English,1944.0,1940.0,1940s
+11881,Miracle on 34th Street,7.336,643,Released,1947-06-04,2700000.0,96,630000.0,en,22.994,"Comedy, Drama, Family",20th Century Fox,United States of America,English,1947.0,1940.0,1940s
+20334,The Shop Around the Corner,8.273,631,Released,1940-01-12,8980970.675675675,99,1622561.0574712644,en,13.488,"Comedy, Drama, Romance",Metro-Goldwyn-Mayer,United States of America,English,1940.0,1940.0,1940s
+3766,The Lady from Shanghai,7.4,572,Released,1947-12-24,1564609.0,87,2300000.0,en,10.06,"Mystery, Crime, Drama, Thriller","Mercury Productions, Columbia Pictures",United States of America,"Cantonese, English",1947.0,1940.0,1940s
+887,The Best Years of Our Lives,7.813,571,Released,1946-12-25,23650000.0,171,2100000.0,en,15.903,"Drama, Romance, War","Samuel Goldwyn Productions, RKO Radio Pictures",United States of America,English,1946.0,1940.0,1940s
+19542,The Red Shoes,7.974,567,Released,1948-09-06,8980970.675675675,133,500000.0,en,14.24,"Drama, Romance","Independent Producers, The Archers, J. Arthur Rank Organisation",United Kingdom,"Russian, English, French",1948.0,1940.0,1940s
+648,Beauty and the Beast,7.477,535,Released,1946-10-29,8980970.675675675,96,1622561.0574712644,fr,24.169,"Drama, Fantasy, Romance",Andre Paulve Film,France,French,1946.0,1940.0,1940s
+851,Brief Encounter,7.705,534,Released,1945-11-24,8980970.675675675,86,1622561.0574712644,en,18.449,"Drama, Romance","Cineguild, J. Arthur Rank Organisation",United Kingdom,English,1945.0,1940.0,1940s
+28580,The Lost Weekend,7.652,517,Released,1945-11-29,11000000.0,101,1250000.0,en,15.112,Drama,Paramount,United States of America,English,1945.0,1940.0,1940s
+3767,Gilda,7.557,513,Released,1946-04-25,6000000.0,110,2000000.0,en,12.578,"Romance, Drama, Thriller",Columbia Pictures,United States of America,"English, French, German, Spanish",1946.0,1940.0,1940s
+678,Out of the Past,7.603,513,Released,1947-11-25,8980970.675675675,97,1622561.0574712644,en,13.395,"Crime, Drama, Romance, Thriller",RKO Radio Pictures,United States of America,English,1947.0,1940.0,1940s
+25508,Cat People,6.893,511,Released,1942-12-05,4000000.0,73,134000.0,en,12.933,"Horror, Drama, Mystery",RKO Radio Pictures,United States of America,"English, Serbian",1942.0,1940.0,1940s
+13666,The Wolf Man,7.059,506,Released,1941-12-12,8980970.675675675,70,180000.0,en,13.263,"Horror, Drama",Universal Pictures,United States of America,English,1941.0,1940.0,1940s
+11898,Kind Hearts and Coronets,7.691,474,Released,1949-06-21,8980970.675675675,104,1622561.0574712644,en,11.523,"Comedy, Drama, Crime",Ealing Studios,United Kingdom,English,1949.0,1940.0,1940s
+13528,Gaslight,7.493,420,Released,1944-05-04,8980970.675675675,114,2068000.0,en,13.116,"Thriller, Drama, Mystery, Crime",Metro-Goldwyn-Mayer,United States of America,English,1944.0,1940.0,1940s
+15794,White Heat,7.663,420,Released,1949-09-02,3483000.0,114,1300000.0,en,12.246,"Crime, Drama, Thriller",Warner Bros. Pictures,United States of America,English,1949.0,1940.0,1940s
+16391,Black Narcissus,7.5,415,Released,1947-05-26,8980970.675675675,100,424000.0,en,15.985,Drama,"The Archers, J. Arthur Rank Organisation",United Kingdom,"English, Hindi",1947.0,1940.0,1940s
+13321,Lifeboat,7.349,388,Released,1944-01-28,1000000.0,96,1590000.0,en,9.216,"War, Drama",20th Century Fox,United States of America,"English, French, German",1944.0,1940.0,1940s
+30588,Monsieur Verdoux,7.785,375,Released,1947-09-26,8980970.675675675,124,2000000.0,en,11.783,"Comedy, Crime, Drama","Charles Chaplin Productions, United Artists",United States of America,"French, English",1947.0,1940.0,1940s
+965,The Magnificent Ambersons,7.295,371,Released,1942-07-10,8980970.675675675,88,1622561.0574712644,en,11.632,"Drama, Romance, History","Mercury Productions, RKO Radio Pictures",United States of America,English,1942.0,1940.0,1940s
+3088,My Darling Clementine,7.425,368,Released,1946-10-17,2750000.0,97,2000000.0,en,13.206,"Western, Romance, Drama",20th Century Fox,United States of America,English,1946.0,1940.0,1940s
+2457,Children of Paradise,8.126,358,Released,1945-03-15,1457.0,191,1622561.0574712644,fr,17.278,"Drama, Romance",Société Nouvelle Pathé Cinéma,France,French,1945.0,1940.0,1940s
+43266,How Green Was My Valley,7.229,349,Released,1941-10-28,6000000.0,118,1250000.0,en,15.108,Drama,20th Century Fox,United States of America,"English, Welsh",1941.0,1940.0,1940s
+3309,Mildred Pierce,7.597,349,Released,1945-10-20,5638000.0,111,1453000.0,en,11.618,"Crime, Drama",Warner Bros. Pictures,United States of America,English,1945.0,1940.0,1940s
+28162,A Matter of Life and Death,7.716,344,Released,1946-12-15,8980970.675675675,104,1622561.0574712644,en,10.23,"Comedy, Fantasy, Romance, Drama","The Archers, J. Arthur Rank Organisation",United Kingdom,"English, French, Russian",1946.0,1940.0,1940s
+20530,Late Spring,8.0,342,Released,1949-09-13,8980970.675675675,110,1622561.0574712644,ja,13.697,Drama,Shochiku,Japan,Japanese,1949.0,1940.0,1940s
+980,The Ox-Bow Incident,7.7,328,Released,1943-03-11,8980970.675675675,76,565000.0,en,12.217,"Western, Drama",20th Century Fox,United States of America,"Spanish, English",1943.0,1940.0,1940s
+4886,And Then There Were None,6.988,326,Released,1945-10-31,1000000.0,98,1622561.0574712644,en,10.13,"Crime, Drama, Mystery","Rene Clair Productions, 20th Century Fox",United States of America,English,1945.0,1940.0,1940s
+909,Meet Me in St. Louis,7.005,323,Released,1944-11-28,7566000.0,113,1707561.0,en,11.171,"Comedy, Drama, Romance, Family","Metro-Goldwyn-Mayer, Loew's Incorporated",United States of America,English,1944.0,1940.0,1940s
+17058,Scarlet Street,7.612,322,Released,1945-12-25,2948500.0,103,1202000.0,en,12.26,"Drama, Crime","Diana Productions, Inc., Fritz Lang Productions, Universal Pictures",United States of America,English,1945.0,1940.0,1940s
+8016,"Germany, Year Zero",7.713,320,Released,1948-12-01,8980970.675675675,72,1622561.0574712644,it,19.903,Drama,"Produzione Salvo D'Angelo, Tevere Film, DEFA, SAFDI, Union Générale Cinématographique (UGC)","France, Germany, Italy","German, English",1948.0,1940.0,1940s
+20367,Detour,7.262,315,Released,1945-11-30,8980970.675675675,66,30000.0,en,10.968,"Drama, Thriller",PRC,United States of America,English,1945.0,1940.0,1940s
+17136,The Woman in the Window,7.4,298,Released,1944-10-25,8980970.675675675,99,1622561.0574712644,en,11.537,"Thriller, Crime, Drama","International Pictures, Christie Corporation, RKO Radio Pictures",United States of America,English,1944.0,1940.0,1940s
+25736,The Postman Always Rings Twice,7.025,296,Released,1946-05-02,5086000.0,113,1683000.0,en,15.079,"Crime, Drama, Romance, Thriller",Metro-Goldwyn-Mayer,United States of America,English,1946.0,1940.0,1940s
+14320,Great Expectations,7.226,287,Released,1946-12-26,8980970.675675675,118,1622561.0574712644,en,16.708,"Romance, Drama, History","Cineguild, J. Arthur Rank Organisation",United Kingdom,English,1946.0,1940.0,1940s
+27725,High Sierra,7.0,284,Released,1941-01-23,8980970.675675675,100,455000.0,en,9.589,"Crime, Drama",Warner Bros. Pictures,United States of America,English,1941.0,1940.0,1940s
+8429,Paisan,7.596,272,Released,1946-12-10,8980970.675675675,125,1622561.0574712644,it,13.242,"Drama, War","Organizzazione Film Internazionali (OFI), Foreign Film Productions",Italy,"German, English, Italian",1946.0,1940.0,1940s
+25431,Adam's Rib,7.119,270,Released,1949-11-18,9470000.0,100,1728000.0,en,10.633,"Comedy, Drama, Romance",Metro-Goldwyn-Mayer,United States of America,English,1949.0,1940.0,1940s
+946,Letter from an Unknown Woman,7.793,266,Released,1948-04-28,8980970.675675675,87,1622561.0574712644,en,9.336,"Drama, Romance","Universal Pictures, Rampart Productions",United States of America,English,1948.0,1940.0,1940s
+22292,The Ghost and Mrs. Muir,7.6,264,Released,1947-05-25,8980970.675675675,105,1622561.0574712644,en,14.722,"Fantasy, Romance, Drama",20th Century Fox,United States of America,English,1947.0,1940.0,1940s
+30368,Stray Dog,7.5,262,Released,1949-10-17,8980970.675675675,122,1622561.0574712644,ja,13.262,"Crime, Drama, Thriller","Film Art Association, TOHO, Shintoho Company",Japan,Japanese,1949.0,1940.0,1940s
+29084,Le Corbeau,7.516,248,Released,1943-09-28,8980970.675675675,92,1622561.0574712644,fr,12.709,"Drama, Thriller, Crime, Mystery",Continental Films,France,French,1943.0,1940.0,1940s
+27130,I Walked with a Zombie,6.772,240,Released,1943-04-21,8980970.675675675,69,1622561.0574712644,en,8.564,"Drama, Horror, Fantasy, Mystery",RKO Radio Pictures,United States of America,English,1943.0,1940.0,1940s
+16559,The Picture of Dorian Gray,7.05,230,Released,1945-03-03,8980970.675675675,111,1622561.0574712644,en,11.842,"Drama, Fantasy, Thriller, Horror",Metro-Goldwyn-Mayer,United States of America,English,1945.0,1940.0,1940s
+25858,Drunken Angel,7.675,226,Released,1948-04-27,8980970.675675675,98,1622561.0574712644,ja,10.954,Drama,TOHO,Japan,Japanese,1948.0,1940.0,1940s
+27367,Mrs. Miniver,7.055,226,Released,1942-07-03,13500000.0,134,1344000.0,en,11.36,"Drama, Romance, War",Metro-Goldwyn-Mayer,United States of America,"German, English",1942.0,1940.0,1940s
+23383,Hamlet,7.493,222,Released,1948-12-10,8980970.675675675,153,750000.0,en,13.349,Drama,"Two Cities Films, J. Arthur Rank Organisation",United Kingdom,English,1948.0,1940.0,1940s
+32574,Meet John Doe,7.3,220,Released,1941-03-14,2000000.0,122,1622561.0574712644,en,8.905,"Comedy, Drama","Frank Capra Productions, Warner Bros. Pictures",United States of America,English,1941.0,1940.0,1940s
+43469,Shoeshine,7.861,219,Released,1946-04-27,8980970.675675675,87,1622561.0574712644,it,7.052,Drama,Societa Cooperativa Alfa Cinematografica,Italy,"English, Italian",1946.0,1940.0,1940s
+28571,The Heiress,7.703,219,Released,1949-10-06,2300000.0,115,2600000.0,en,8.615,"Drama, Romance, History",Paramount,United States of America,English,1949.0,1940.0,1940s
+33667,Gentleman's Agreement,6.979,216,Released,1947-11-11,7800000.0,118,2000000.0,en,9.551,"Drama, Romance",20th Century Fox,United States of America,English,1947.0,1940.0,1940s
+31667,The Paradine Case,6.194,214,Released,1947-12-31,2100000.0,114,4258000.0,en,8.536,"Mystery, Romance, Drama","Vanguard Films, Selznick International Pictures",United States of America,English,1947.0,1940.0,1940s
+5155,Ossessione,7.507,213,Released,1944-04-08,8980970.675675675,140,1622561.0574712644,it,12.414,"Crime, Drama, Romance",Industrie Cinematografiche Italiane (ICI),Italy,Italian,1944.0,1940.0,1940s
+25037,The Life and Death of Colonel Blimp,7.498,212,Released,1943-07-26,8980970.675675675,163,1622561.0574712644,en,12.406,"Drama, Romance, War, Comedy","The Rank Organisation, Independent Producers, The Archers, J. Arthur Rank Organisation",United Kingdom,"English, French, German",1943.0,1940.0,1940s
+17645,Leave Her to Heaven,7.4,210,Released,1945-12-25,8980970.675675675,110,1622561.0574712644,en,11.473,"Drama, Romance, Thriller",20th Century Fox,United States of America,English,1945.0,1940.0,1940s
+19490,The Bishop's Wife,7.114,207,Released,1947-12-25,8980970.675675675,109,1622561.0574712644,en,11.223,"Comedy, Drama, Fantasy, Romance",Samuel Goldwyn Company,United States of America,"English, French",1947.0,1940.0,1940s
+1834,"Murder, My Sweet",7.243,202,Released,1944-12-14,8980970.675675675,95,1622561.0574712644,en,12.873,"Mystery, Drama",RKO Radio Pictures,United States of America,English,1944.0,1940.0,1940s
+10949,Oliver Twist,7.468,201,Released,1948-06-28,8980970.675675675,116,1622561.0574712644,en,14.211,"Adventure, Drama, Family","Cineguild, J. Arthur Rank Organisation",United Kingdom,English,1948.0,1940.0,1940s
+18727,Heaven Can Wait,6.884,198,Released,1943-08-05,8980970.675675675,112,1622561.0574712644,en,10.961,"Fantasy, Drama, Comedy, Romance",20th Century Fox,United States of America,"English, French",1943.0,1940.0,1940s
+43436,Little Women,7.4,198,Released,1949-03-10,8980970.675675675,121,1622561.0574712644,en,11.446,"Romance, Drama, Family",Metro-Goldwyn-Mayer,United States of America,English,1949.0,1940.0,1940s
+41391,Day of Wrath,8.026,196,Released,1943-11-13,8980970.675675675,97,1622561.0574712644,da,6.648,"Drama, History",Palladium,Denmark,Danish,1943.0,1940.0,1940s
+25430,All the King's Men,6.94,192,Released,1949-11-16,8980970.675675675,109,1622561.0574712644,en,12.192,Drama,Columbia Pictures,United States of America,English,1949.0,1940.0,1940s
+17801,The Letter,7.278,189,Released,1940-11-21,8980970.675675675,95,1622561.0574712644,en,12.99,"Crime, Drama",Warner Bros. Pictures,United States of America,English,1940.0,1940.0,1940s
+29993,Samson and Delilah,6.559,188,Released,1949-12-21,11500000.0,134,3000000.0,en,16.023,"Drama, Romance, Adventure",Paramount,United States of America,English,1949.0,1940.0,1940s
+3087,Yankee Doodle Dandy,7.043,187,Released,1942-05-29,8980970.675675675,126,1622561.0574712644,en,9.659,"Drama, Music",Warner Bros. Pictures,United States of America,English,1942.0,1940.0,1940s
+19169,Nightmare Alley,7.1,184,Released,1947-10-09,8980970.675675675,111,1622561.0574712644,en,9.262,"Drama, Crime, Thriller",20th Century Fox,United States of America,English,1947.0,1940.0,1940s
+32093,The Mark of Zorro,7.025,183,Released,1940-11-08,8980970.675675675,94,1622561.0574712644,en,9.562,"Action, Adventure, Drama, Romance",20th Century Fox,United States of America,"English, Spanish",1940.0,1940.0,1940s
+31058,Bitter Rice,7.462,183,Released,1949-09-30,8980970.675675675,102,1622561.0574712644,it,9.442,"Drama, Crime",Lux Film,Italy,Italian,1949.0,1940.0,1940s
+16442,Sergeant York,7.205,183,Released,1941-09-27,16361885.0,134,1400000.0,en,14.817,"History, War, Drama",Warner Bros. Pictures,United States of America,"German, French, English",1941.0,1940.0,1940s
+32847,"Now, Voyager",7.4,176,Released,1942-10-22,8980970.675675675,117,1622561.0574712644,en,12.491,"Romance, Drama",Warner Bros. Pictures,United States of America,"English, Portuguese",1942.0,1940.0,1940s
+13485,Holiday Inn,7.017,173,Released,1942-07-10,8980970.675675675,101,1622561.0574712644,en,10.716,"Comedy, Drama, Romance",Paramount,United States of America,English,1942.0,1940.0,1940s
+9797,"Ivan the Terrible, Part I",7.376,170,Released,1944-11-11,8980970.675675675,99,1622561.0574712644,ru,11.037,"Drama, History","Mosfilm, Alma-Ata Studio, Tsentralnuyu Obedinyonnuyu Kinostudiyu",Soviet Union,Russian,1944.0,1940.0,1940s
+43878,A Day in the Country,7.346,169,Released,1946-09-21,8980970.675675675,41,1622561.0574712644,fr,5.284,"Drama, Romance, Comedy",Panthéon Productions,France,French,1946.0,1940.0,1940s
+27854,For Whom the Bell Tolls,6.6,169,Released,1943-07-12,17800000.0,170,3000000.0,en,10.558,"Drama, History, Romance, Thriller, Adventure, War",Paramount,United States of America,"Spanish, English",1943.0,1940.0,1940s
+15855,Phantom of the Opera,6.2,168,Released,1943-08-12,8980970.675675675,92,1500000.0,en,8.915,"Horror, Romance, Drama, Music",Universal Pictures,United States of America,English,1943.0,1940.0,1940s
+43461,Odd Man Out,7.33,168,Released,1947-01-30,8980970.675675675,116,1622561.0574712644,en,6.678,"Crime, Drama, Thriller","Two Cities Films, J. Arthur Rank Organisation",United Kingdom,English,1947.0,1940.0,1940s
+28297,Brute Force,7.284,167,Released,1947-07-16,8980970.675675675,98,1622561.0574712644,en,10.495,"Crime, Drama, Thriller",Mark Hellinger Productions,United States of America,English,1947.0,1940.0,1940s
+286439,For frihed og ret,6.2,161,Released,1949-10-28,8980970.675675675,106,1622561.0574712644,da,3.805,"History, Drama",Nordisk Film Denmark,Denmark,Danish,1949.0,1940.0,1940s
+18995,D.O.A.,6.9,153,Released,1949-12-23,8980970.675675675,83,1622561.0574712644,en,4.604,"Crime, Drama, Mystery","Cardinal Pictures, Harry Popkin Productions, United Artists",United States of America,English,1949.0,1940.0,1940s
+43802,The Little Foxes,7.454,153,Released,1941-08-29,8980970.675675675,115,1622561.0574712644,en,10.34,"Drama, Romance, History","RKO Radio Pictures, Samuel Goldwyn Productions",United States of America,English,1941.0,1940.0,1940s
+21635,"Sorry, Wrong Number",6.646,153,Released,1948-09-24,8980970.675675675,89,1622561.0574712644,en,9.123,"Drama, Thriller","Hal Wallis Productions, Paramount",United States of America,English,1948.0,1940.0,1940s
+21631,The Fallen Idol,7.2,153,Released,1948-09-30,8980970.675675675,96,1622561.0574712644,en,8.528,"Drama, Thriller",London Films Productions,United Kingdom,"French, English",1948.0,1940.0,1940s
+17661,Going My Way,6.785,149,Released,1944-05-15,16300000.0,126,1622561.0574712644,en,9.2,"Comedy, Drama, Music",Paramount,United States of America,English,1944.0,1940.0,1940s
+49842,Jenny Lamour,7.5,149,Released,1947-10-04,152961.0,108,1622561.0574712644,fr,6.033,"Drama, Mystery, Thriller",Majestic Films,France,French,1947.0,1940.0,1940s
+3022,Dr. Jekyll and Mr. Hyde,6.4,148,Released,1941-08-12,8980970.675675675,113,1622561.0574712644,en,10.72,"Drama, Horror, Science Fiction",Metro-Goldwyn-Mayer,United States of America,English,1941.0,1940.0,1940s
+27883,Macbeth,7.295,146,Released,1948-10-01,8980970.675675675,107,1622561.0574712644,en,14.625,Drama,Republic Pictures,United States of America,English,1948.0,1940.0,1940s
+44190,They Live by Night,6.805,146,Released,1949-11-01,8980970.675675675,96,1622561.0574712644,en,8.8,"Drama, Crime, Romance",RKO Radio Pictures,United States of America,English,1949.0,1940.0,1940s
+4175,Under Capricorn,5.986,146,Released,1949-10-08,1500000.0,118,2500000.0,en,10.146,"Drama, History, Romance",Transatlantic Pictures,United Kingdom,English,1949.0,1940.0,1940s
+27033,The Strange Love of Martha Ivers,7.124,145,Released,1946-08-19,3250000.0,115,1622561.0574712644,en,9.137,"Drama, Thriller",Paramount,United States of America,English,1946.0,1940.0,1940s
+32275,Duel in the Sun,6.404,141,Released,1946-12-31,20400000.0,144,6000000.0,en,8.974,"Western, Romance, Drama","The Selznick Studio, Vanguard Films, United Artists",United States of America,English,1946.0,1940.0,1940s
+43445,La Terra Trema,7.818,137,Released,1948-12-03,8980970.675675675,162,1622561.0574712644,it,7.761,Drama,"Universalia Film, Compagnia Edizioni Internazionali Artistiche Distribuzione (CEIAD)",Italy,Italian,1948.0,1940.0,1940s
+45578,A Letter to Three Wives,7.2,134,Released,1949-01-20,8980970.675675675,103,1622561.0574712644,en,9.488,"Drama, Romance, Mystery",20th Century Fox,United States of America,English,1949.0,1940.0,1940s
+33600,Der Fuehrer's Face,6.918,134,Released,1943-01-01,8980970.675675675,8,1622561.0574712644,en,9.963,"Animation, Comedy, Drama, Family, War",Walt Disney Productions,United States of America,"English, German",1943.0,1940.0,1940s
+26038,Call Northside 777,6.594,133,Released,1948-02-13,8980970.675675675,111,1622561.0574712644,en,6.833,"Crime, Drama",20th Century Fox,United States of America,"German, English, Polish",1948.0,1940.0,1940s
+43818,Pride and Prejudice,6.9,131,Released,1940-07-26,8980970.675675675,118,1622561.0574712644,en,9.616,"Drama, Romance","Metro-Goldwyn-Mayer, Loew's Incorporated",United States of America,English,1940.0,1940.0,1940s
+43824,Waterloo Bridge,7.5,130,Released,1940-05-17,2500000.0,109,1200000.0,en,15.357,"Drama, Romance, War",Metro-Goldwyn-Mayer,United States of America,English,1940.0,1940.0,1940s
+17218,The Set-Up,7.271,129,Released,1949-03-29,8980970.675675675,73,1622561.0574712644,en,7.065,"Crime, Drama",RKO Radio Pictures,United States of America,English,1949.0,1940.0,1940s
+20640,Woman of the Year,6.913,127,Released,1942-02-05,8980970.675675675,114,3000000.0,en,9.421,"Comedy, Drama, Romance",Metro-Goldwyn-Mayer,United States of America,English,1942.0,1940.0,1940s
+24650,The Fountainhead,6.925,127,Released,1949-06-25,8980970.675675675,112,1622561.0574712644,en,10.372,Drama,Warner Bros. Pictures,United States of America,English,1949.0,1940.0,1940s
+41609,The Three Musketeers,6.7,126,Released,1948-10-19,8980970.675675675,125,4474000.0,en,12.923,"Action, Adventure, Drama, Romance","Loew's Incorporated, Metro-Goldwyn-Mayer",United States of America,English,1948.0,1940.0,1940s
+56137,I Know Where I'm Going!,7.045,123,Released,1945-11-16,8980970.675675675,91,1622561.0574712644,en,5.86,"Drama, Romance","The Rank Organisation, The Archers, J. Arthur Rank Organisation",United Kingdom,"English, Gaelic",1945.0,1940.0,1940s
+15497,Twelve O'Clock High,7.1,120,Released,1949-12-21,3225000.0,132,1622561.0574712644,en,11.697,"War, Action, Drama",20th Century Fox,United States of America,English,1949.0,1940.0,1940s
+28436,The Curse of the Cat People,6.214,119,Released,1944-04-01,8980970.675675675,70,1622561.0574712644,en,7.517,"Horror, Drama, Mystery",RKO Radio Pictures,United States of America,English,1944.0,1940.0,1940s
+32430,The Bells of St. Mary's,6.9,118,Released,1945-12-27,21300000.0,126,1622561.0574712644,en,10.068,"Comedy, Drama","Republic Pictures, RKO Radio Pictures, Rainbow Productions",United States of America,English,1945.0,1940.0,1940s
+20663,Dead Reckoning,6.6,118,Released,1947-01-16,8980970.675675675,100,1622561.0574712644,en,13.194,"Crime, Drama, Mystery",Columbia Pictures,United States of America,English,1947.0,1940.0,1940s
+22744,Jane Eyre,6.795,117,Released,1943-12-24,8980970.675675675,97,1622561.0574712644,en,8.025,"Drama, Romance",20th Century Fox,United States of America,English,1943.0,1940.0,1940s
+40650,The Silence of the Sea,7.474,116,Released,1949-04-22,8980970.675675675,87,1622561.0574712644,fr,7.443,"Drama, War",Melville Productions,France,"German, French, English",1949.0,1940.0,1940s
+2202,Lassie Come Home,6.691,115,Released,1943-12-01,8980970.675675675,88,1622561.0574712644,en,13.687,"Adventure, Drama, Family",Metro-Goldwyn-Mayer,United States of America,English,1943.0,1940.0,1940s
+560,Secret Beyond the Door...,6.455,112,Released,1947-12-24,8980970.675675675,99,1622561.0574712644,en,10.038,"Mystery, Thriller, Romance, Drama","Diana Productions, Inc., Universal Pictures, Melange Pictures",United States of America,English,1947.0,1940.0,1940s
+28007,The Reckless Moment,6.78,109,Released,1949-12-09,8980970.675675675,82,1622561.0574712644,en,7.13,"Crime, Drama, Thriller",Walter Wanger Productions,United States of America,English,1949.0,1940.0,1940s
+28120,Crossfire,6.541,109,Released,1947-08-15,1300000.0,86,250000.0,en,9.594,"Crime, Drama, Mystery, Thriller",RKO Radio Pictures,United States of America,English,1947.0,1940.0,1940s
+35022,Sanshiro Sugata,6.509,106,Released,1943-03-25,8980970.675675675,80,1622561.0574712644,ja,8.655,Drama,"Toho Film (Eiga) Co. Ltd., TOHO",Japan,Japanese,1943.0,1940.0,1940s
+22178,Hangmen Also Die!,6.952,104,Released,1943-04-15,8980970.675675675,134,1622561.0574712644,en,8.484,"Drama, Thriller, War","United Artists, Arnold Pressburger Films",United States of America,"English, German",1943.0,1940.0,1940s
+26744,Force of Evil,6.534,103,Released,1948-12-25,8980970.675675675,79,1622561.0574712644,en,9.679,"Crime, Drama","Roberts Pictures Inc., Enterprise Productions, Metro-Goldwyn-Mayer",United States of America,English,1948.0,1940.0,1940s
+18771,They Were Expendable,6.553,103,Released,1945-12-07,8980970.675675675,135,1622561.0574712644,en,9.285,"Drama, War",Metro-Goldwyn-Mayer,United States of America,English,1945.0,1940.0,1940s
+19140,The Pride of the Yankees,7.338,102,Released,1942-07-14,8980970.675675675,128,1622561.0574712644,en,9.789,"Drama, Family",Samuel Goldwyn Productions,United States of America,English,1942.0,1940.0,1940s
+17382,They Died with Their Boots On,6.554,101,Released,1941-11-20,8980970.675675675,140,1622561.0574712644,en,13.214,"Drama, Romance, War, Western",Warner Bros. Pictures,United States of America,"English, Italian",1941.0,1940.0,1940s
+13385,Brighton Rock,6.876,101,Released,1948-01-09,8980970.675675675,92,1622561.0574712644,en,7.222,"Crime, Drama, Thriller","Charter Film Productions, Associated British Picture Corporation",United Kingdom,English,1948.0,1940.0,1940s
+43516,The Song of Bernadette,7.045,100,Released,1943-12-21,8980970.675675675,156,2000000.0,en,10.206,Drama,20th Century Fox,United States of America,"French, English",1943.0,1940.0,1940s
+15696,A Canterbury Tale,6.854,99,Released,1944-08-21,8980970.675675675,124,1622561.0574712644,en,7.745,"Comedy, Drama, Mystery, War","Independent Producers, The Archers, J. Arthur Rank Organisation",United Kingdom,English,1944.0,1940.0,1940s
+22638,Henry V,6.602,98,Released,1944-11-24,8980970.675675675,137,1622561.0574712644,en,9.343,"Drama, History, War","Two Cities Films, J. Arthur Rank Organisation",United Kingdom,"English, French",1944.0,1940.0,1940s
+17641,National Velvet,7.263,97,Released,1945-01-26,5840000.0,123,2770000.0,en,8.865,"Drama, Family",Metro-Goldwyn-Mayer,United States of America,English,1945.0,1940.0,1940s
+16933,They Drive by Night,6.845,97,Released,1940-07-26,1596000.0,95,539000.0,en,8.953,"Drama, Crime",Warner Bros. Pictures,United States of America,English,1940.0,1940.0,1940s
+43795,Penny Serenade,6.5,95,Released,1941-04-24,8980970.675675675,120,1622561.0574712644,en,7.379,"Drama, Romance",Columbia Pictures,United States of America,English,1941.0,1940.0,1940s
+53510,We the Poor,8.026,95,Released,1948-03-25,8980970.675675675,128,1622561.0574712644,es,4.384,Drama,Producciones Rodriguez Hermanos,Mexico,Spanish,1948.0,1940.0,1940s
+39314,Mighty Joe Young,6.394,94,Released,1949-07-27,1950000.0,94,1800000.0,en,10.923,"Adventure, Fantasy, Drama, Action, Science Fiction","Argosy Pictures, RKO Radio Pictures",United States of America,"English, Swahili",1949.0,1940.0,1940s
+26286,Dragonwyck,6.639,90,Released,1946-04-19,3000000.0,103,1622561.0574712644,en,7.236,"Drama, Romance, Thriller",20th Century Fox,United States of America,English,1946.0,1940.0,1940s
+49845,Les Dames du bois de Boulogne,6.854,89,Released,1945-09-21,8980970.675675675,84,1622561.0574712644,fr,8.611,"Drama, Romance",Les Films Raoul Ploquin,France,French,1945.0,1940.0,1940s
+17487,Body and Soul,6.744,88,Released,1947-11-11,8980970.675675675,104,1622561.0574712644,en,8.957,Drama,"Enterprise Productions, United Artists",United States of America,English,1947.0,1940.0,1940s
+32558,Portrait of Jennie,7.1,88,Released,1948-12-25,8980970.675675675,86,1622561.0574712644,en,9.45,"Drama, Fantasy, Romance","Vanguard Films, Selznick International Pictures",United States of America,English,1948.0,1940.0,1940s
+30325,The Three Huastecos,8.222,88,Released,1948-08-05,8980970.675675675,120,1622561.0574712644,es,6.599,"Comedy, Drama",Producciones Rodriguez Hermanos,Mexico,Spanish,1948.0,1940.0,1940s
+22387,Random Harvest,7.253,87,Released,1942-12-17,8980970.675675675,126,1622561.0574712644,en,9.598,"Romance, Drama",Metro-Goldwyn-Mayer,United States of America,English,1942.0,1940.0,1940s
+23159,The Talk of the Town,7.184,87,Released,1942-08-20,8980970.675675675,118,1622561.0574712644,en,7.793,"Comedy, Drama, Romance",Columbia Pictures,United States of America,English,1942.0,1940.0,1940s
+30734,Crisis,6.483,87,Released,1946-02-25,8980970.675675675,93,1622561.0574712644,sv,5.102,"Drama, Romance",SF Studios,Sweden,Swedish,1946.0,1940.0,1940s
+20025,Thieves' Highway,7.27,87,Released,1949-09-20,8980970.675675675,94,1622561.0574712644,en,7.648,"Drama, Thriller, Crime",20th Century Fox,United States of America,"English, Italian",1949.0,1940.0,1940s
+29617,Remember the Night,7.459,86,Released,1940-01-19,8980970.675675675,94,1622561.0574712644,en,6.589,"Comedy, Drama, Romance",Paramount,United States of America,English,1940.0,1940.0,1940s
+62694,The Snake Pit,7.167,85,Released,1948-11-04,8980970.675675675,108,1622561.0574712644,en,7.652,"Drama, Mystery",20th Century Fox,United States of America,English,1948.0,1940.0,1940s
+26167,Raw Deal,6.724,85,Released,1948-05-21,8980970.675675675,79,1622561.0574712644,en,9.49,"Crime, Drama, Thriller",Edward Small Productions,United States of America,English,1948.0,1940.0,1940s
+19049,The Yearling,6.511,83,Released,1946-12-18,8980970.675675675,128,1622561.0574712644,en,9.852,"Drama, Family, Western",Metro-Goldwyn-Mayer,United States of America,English,1946.0,1940.0,1940s
+31556,He Walked by Night,6.651,83,Released,1949-02-06,8980970.675675675,79,1622561.0574712644,en,6.214,"Drama, Thriller, Crime",Bryan Foy Productions,United States of America,English,1949.0,1940.0,1940s
+25918,Champion,6.627,83,Released,1949-04-09,2500000.0,99,600000.0,en,6.591,Drama,"Stanley Kramer Productions, Screen Plays, United Artists",United States of America,English,1949.0,1940.0,1940s
+30177,A Tree Grows in Brooklyn,7.512,81,Released,1945-02-28,8980970.675675675,128,1622561.0574712644,en,7.401,"Drama, Family",20th Century Fox,United States of America,English,1945.0,1940.0,1940s
+19998,The Big Steal,6.531,81,Released,1949-07-01,8980970.675675675,71,1622561.0574712644,en,6.454,"Romance, Drama, Thriller, Crime",RKO Radio Pictures,United States of America,English,1949.0,1940.0,1940s
+21058,Spring in a Small Town,7.128,78,Released,1948-02-01,8980970.675675675,93,1622561.0574712644,zh,4.56,"Drama, Romance",Wenhua Film Company,China,Mandarin,1948.0,1940.0,1940s
+28093,In Which We Serve,6.896,77,Released,1942-09-17,8980970.675675675,115,1622561.0574712644,en,7.614,"Drama, War","Two Cities Films, British Lion Film Corporation, J. Arthur Rank Organisation",United Kingdom,English,1942.0,1940.0,1940s
+43490,"Objective, Burma!",6.9,77,Released,1945-02-17,8980970.675675675,142,1622561.0574712644,en,8.044,"Action, Drama, War",Warner Bros. Pictures,United States of America,"English, Japanese",1945.0,1940.0,1940s
+31623,Battleground,6.669,77,Released,1949-11-09,8980970.675675675,118,1622561.0574712644,en,10.653,"Action, Adventure, Drama, War","Loew's Incorporated, Metro-Goldwyn-Mayer",United States of America,"Czech, French, English, German",1949.0,1940.0,1940s
+43397,Caught,6.52,76,Released,1949-02-17,8980970.675675675,88,1622561.0574712644,en,7.357,"Drama, Thriller, Romance","Metro-Goldwyn-Mayer, Enterprise Productions",United States of America,English,1949.0,1940.0,1940s
+29451,All That Money Can Buy,7.1,75,Released,1941-10-17,8980970.675675675,107,1622561.0574712644,en,8.061,"Drama, Fantasy",RKO Radio Pictures,United States of America,English,1941.0,1940.0,1940s
+45967,One Wonderful Sunday,7.26,75,Released,1947-07-01,8980970.675675675,108,1622561.0574712644,ja,9.522,"Drama, Romance",TOHO,Japan,Japanese,1947.0,1940.0,1940s
+20849,Possessed,6.885,74,Released,1947-05-29,8980970.675675675,108,1622561.0574712644,en,6.836,"Drama, Romance, Thriller",Warner Bros. Pictures,United States of America,English,1947.0,1940.0,1940s
+56135,The Razor's Edge,6.8,74,Released,1946-11-19,8980970.675675675,145,1622561.0574712644,en,8.205,"Drama, Romance, Adventure",20th Century Fox,United States of America,"English, French",1946.0,1940.0,1940s
+61461,The Children Are Watching Us,7.616,73,Released,1944-10-27,8980970.675675675,84,1622561.0574712644,it,6.724,Drama,"Scalera Film, Invicta Films",Italy,Italian,1944.0,1940.0,1940s
+29882,The Black Swan,6.411,73,Released,1942-12-04,5727000.0,87,1493800.0,en,12.6,"Action, Adventure, Drama, Romance",20th Century Fox,United States of America,"Spanish, English",1942.0,1940.0,1940s
+26761,Pursued,6.542,72,Released,1947-03-02,8980970.675675675,101,1622561.0574712644,en,8.138,"Western, Drama, Romance","United States Pictures, Warner Bros. Pictures",United States of America,English,1947.0,1940.0,1940s
+41597,Night Train to Munich,7.2,71,Released,1940-08-31,8980970.675675675,96,1622561.0574712644,en,6.812,"Drama, Thriller, War",Gainsborough Pictures,United Kingdom,"English, German",1940.0,1940.0,1940s
+989,The Mortal Storm,7.136,70,Released,1940-06-20,8980970.675675675,100,1622561.0574712644,en,6.761,Drama,Metro-Goldwyn-Mayer,United States of America,English,1940.0,1940.0,1940s
+18926,Boomerang!,6.906,70,Released,1947-02-28,8980970.675675675,88,1622561.0574712644,en,5.925,"Drama, Mystery",20th Century Fox,United States of America,English,1947.0,1940.0,1940s
+33813,Born to Kill,6.621,70,Released,1947-04-30,8980970.675675675,92,1622561.0574712644,en,6.159,"Crime, Drama, Thriller",RKO Radio Pictures,United States of America,English,1947.0,1940.0,1940s
+24111,Bedlam,6.493,69,Released,1946-05-10,8980970.675675675,76,1622561.0574712644,en,5.318,"Drama, Thriller",RKO Radio Pictures,United States of America,English,1946.0,1940.0,1940s
+52859,The Long Voyage Home,6.5,68,Released,1940-11-16,8980970.675675675,105,1622561.0574712644,en,6.553,"Drama, War","United Artists, Argosy Pictures, Walter Wanger Productions",United States of America,English,1940.0,1940.0,1940s
+24863,Holiday Affair,6.821,67,Released,1949-12-12,8980970.675675675,87,1622561.0574712644,en,7.769,"Comedy, Drama, Romance",RKO Radio Pictures,United States of America,English,1949.0,1940.0,1940s
+43443,Joan of Arc,6.235,66,Released,1948-12-22,8980970.675675675,145,1622561.0574712644,en,7.141,"War, Drama, History","Walter Wanger Productions, RKO Radio Pictures",United States of America,"English, French",1948.0,1940.0,1940s
+43798,That Hamilton Woman,7.076,66,Released,1941-04-03,8980970.675675675,125,1622561.0574712644,en,7.335,"Drama, History, Romance, War","Alexander Korda Films, London Films Productions",United States of America,"English, French, Italian",1941.0,1940.0,1940s
+51144,Torment,7.114,66,Released,1944-10-02,8980970.675675675,101,1622561.0574712644,sv,5.005,Drama,SF Studios,Sweden,Swedish,1944.0,1940.0,1940s
+11021,Titanic,6.174,66,Released,1943-11-10,8980970.675675675,85,1622561.0574712644,de,14.382,"Action, Drama, History",Tobis Filmkunst,Germany,"Russian, German",1943.0,1940.0,1940s
+43487,No Regrets for Our Youth,6.838,65,Released,1946-10-29,8980970.675675675,110,1622561.0574712644,ja,6.368,Drama,TOHO,Japan,Japanese,1946.0,1940.0,1940s
+37513,The Quiet Duel,7.369,65,Released,1949-03-19,8980970.675675675,95,1622561.0574712644,ja,9.307,Drama,Daiei Film,Japan,Japanese,1949.0,1940.0,1940s
+41131,The Search,6.859,64,Released,1948-03-26,8980970.675675675,104,1622561.0574712644,en,5.646,"Drama, War","Praesens-Film AG, Metro-Goldwyn-Mayer","Switzerland, United States of America","German, Czech, French, Hebrew, Hungarian, English, Polish",1948.0,1940.0,1940s
+18790,Across the Pacific,6.444,63,Released,1942-09-04,8980970.675675675,97,1622561.0574712644,en,6.262,"Adventure, Drama, Romance, War",Warner Bros. Pictures,United States of America,"Japanese, English",1942.0,1940.0,1940s
+43462,Panic,7.516,63,Released,1947-01-15,8980970.675675675,91,1622561.0574712644,fr,4.081,"Drama, Crime",Filmsonor,France,French,1947.0,1940.0,1940s
+28392,Moonrise,6.226,62,Released,1948-10-01,8980970.675675675,90,1622561.0574712644,en,4.27,Drama,Republic Pictures,United States of America,English,1948.0,1940.0,1940s
+20003,House of Strangers,6.935,62,Released,1949-07-01,8980970.675675675,101,1622561.0574712644,en,7.153,"Crime, Drama",20th Century Fox,United States of America,"English, Italian",1949.0,1940.0,1940s
+62000,Johnny Belinda,6.877,61,Released,1948-09-14,8980970.675675675,102,1622561.0574712644,en,6.282,Drama,Warner Bros. Pictures,United States of America,English,1948.0,1940.0,1940s
+44480,Education for Death: The Making of the Nazi,6.858,60,Released,1943-01-15,8980970.675675675,10,1622561.0574712644,en,4.736,"Animation, Drama, Documentary","Walt Disney Productions, RKO Radio Pictures",United States of America,"English, German",1943.0,1940.0,1940s
+25688,Pitfall,6.797,59,Released,1948-08-11,8980970.675675675,86,1622561.0574712644,en,6.112,"Thriller, Crime, Drama",Regal Films,United States of America,English,1948.0,1940.0,1940s
+30162,The Red House,6.178,59,Released,1947-02-04,8980970.675675675,100,1622561.0574712644,en,9.267,"Drama, Mystery, Thriller, Horror","Sol Lesser Productions, United Artists",United States of America,English,1947.0,1940.0,1940s
+30322,The Black Sheep,7.864,59,Released,1949-12-24,8980970.675675675,104,1622561.0574712644,es,4.914,Drama,Producciones Rodriguez Hermanos,Mexico,Spanish,1949.0,1940.0,1940s
+45978,The 47 Ronin,7.0,58,Released,1941-12-08,8980970.675675675,223,1622561.0574712644,ja,8.768,"Drama, History",Shochiku,Japan,Japanese,1941.0,1940.0,1940s
+43759,The Boy with Green Hair,6.195,58,Released,1948-11-26,8980970.675675675,82,1622561.0574712644,en,9.579,"Drama, Comedy, Family",RKO Radio Pictures,United States of America,English,1948.0,1940.0,1940s
+27035,I Walk Alone,6.518,57,Released,1947-12-31,8980970.675675675,97,1622561.0574712644,en,7.936,"Drama, Crime","Hal Wallis Productions, Paramount",United States of America,English,1947.0,1940.0,1940s
+45000,The Devil's Envoys,7.07,57,Released,1942-12-05,8980970.675675675,116,1622561.0574712644,fr,8.241,"Drama, Fantasy, Romance",,France,French,1942.0,1940.0,1940s
+28484,Colorado Territory,6.939,57,Released,1949-06-11,8980970.675675675,94,1622561.0574712644,en,3.745,"Crime, Drama, Western, Romance",Warner Bros. Pictures,United States of America,English,1949.0,1940.0,1940s
+42678,The Shanghai Gesture,6.223,56,Released,1941-12-25,8980970.675675675,99,1622561.0574712644,en,4.516,"Drama, Mystery","Arnold Pressburger Films, United Artists",United States of America,"Mandarin, English, French, Russian, Spanish",1941.0,1940.0,1940s
+41206,A Double Life,6.366,56,Released,1947-12-25,8980970.675675675,104,1622561.0574712644,en,4.113,"Crime, Drama, Thriller",Kanin Productions,United States of America,English,1947.0,1940.0,1940s
+27372,There Was a Father,6.991,56,Released,1942-04-01,8980970.675675675,88,1622561.0574712644,ja,5.38,Drama,Shochiku,Japan,Japanese,1942.0,1940.0,1940s
+27622,A Woman's Face,7.063,56,Released,1941-05-09,8980970.675675675,106,1622561.0574712644,en,5.241,"Drama, Thriller",Metro-Goldwyn-Mayer,United States of America,English,1941.0,1940.0,1940s
+18871,Ride the Pink Horse,7.209,55,Released,1947-10-08,8980970.675675675,101,1622561.0574712644,en,4.209,"Drama, Mystery, Thriller",Universal International Pictures,United States of America,"English, Spanish",1947.0,1940.0,1940s
+128679,Begone Dull Care,6.782,55,Released,1949-01-01,8980970.675675675,8,1622561.0574712644,en,2.48,"Animation, Music, Drama",ONF | NFB,Canada,"English, No Language",1949.0,1940.0,1940s
+33792,State of the Union,6.6,54,Released,1948-04-30,8980970.675675675,124,2600000.0,en,7.154,"Comedy, Drama","Liberty Films, Metro-Goldwyn-Mayer",United States of America,English,1948.0,1940.0,1940s
+41214,Knock on Any Door,6.067,53,Released,1949-01-01,8980970.675675675,100,900000.0,en,5.097,"Crime, Drama","Santana Pictures Corporation, Columbia Pictures",United States of America,"Italian, English",1949.0,1940.0,1940s
+45220,This Land Is Mine,7.113,53,Released,1943-05-07,8980970.675675675,103,1622561.0574712644,en,6.779,"Drama, War","Jean-Renoir- Dudly Nichols Productions, RKO Radio Pictures",United States of America,"German, English, Latin",1943.0,1940.0,1940s
+26701,Humoresque,7.212,52,Released,1947-01-25,8980970.675675675,125,1622561.0574712644,en,6.977,"Drama, Music, Romance",Warner Bros. Pictures,United States of America,English,1947.0,1940.0,1940s
+46096,The Small Back Room,6.5,52,Released,1949-02-21,8980970.675675675,106,1622561.0574712644,en,6.635,"War, Drama, Romance","London Films Productions, The Archers",United Kingdom,"Czech, English, French, Norwegian, Polish, Welsh",1949.0,1940.0,1940s
+43444,L'amore,6.894,52,Released,1948-11-02,8980970.675675675,75,1622561.0574712644,it,3.932,Drama,"Tevere Film, Finecine, Compagnia Edizioni Internazionali Artistiche Distribuzione (CEIAD)",Italy,Italian,1948.0,1940.0,1940s
+25413,The Suspect,6.74,52,Released,1945-01-31,8980970.675675675,85,1622561.0574712644,en,4.257,"Drama, Thriller, Crime",Universal Pictures,United States of America,English,1945.0,1940.0,1940s
+32684,The Window,7.02,51,Released,1949-05-10,8980970.675675675,73,1622561.0574712644,en,4.351,"Thriller, Crime, Drama",RKO Radio Pictures,United States of America,English,1949.0,1940.0,1940s
+115301,Enamorada,7.725,51,Released,1946-12-25,8980970.675675675,99,1622561.0574712644,es,2.818,"Drama, Romance, War",Panamerican Films S.A.,Mexico,Spanish,1946.0,1940.0,1940s
+44043,Cloak and Dagger,6.471,51,Released,1946-09-28,8980970.675675675,106,1622561.0574712644,en,7.559,"Drama, Thriller, War","Warner Bros. Pictures, United States Pictures",United States of America,"English, German, Italian",1946.0,1940.0,1940s
+20362,Cry of the City,6.912,51,Released,1948-09-29,8980970.675675675,95,1622561.0574712644,en,5.215,"Crime, Drama",20th Century Fox,United States of America,"English, Italian",1948.0,1940.0,1940s
+19096,Back to Bataan,6.294,51,Released,1945-05-30,8980970.675675675,95,1622561.0574712644,en,7.744,"Drama, Action, War",RKO Radio Pictures,United States of America,English,1945.0,1940.0,1940s
+18770,Thirty Seconds Over Tokyo,6.52,51,Released,1944-11-15,8980970.675675675,138,2900000.0,en,7.387,"Drama, History, War",Metro-Goldwyn-Mayer,United States of America,"English, Mandarin",1944.0,1940.0,1940s
+51143,Thirst,6.5,51,Released,1949-10-17,8980970.675675675,83,1622561.0574712644,sv,4.433,Drama,SF Studios,Sweden,"German, Swedish",1949.0,1940.0,1940s
+43442,I Remember Mama,6.99,50,Released,1948-03-09,8980970.675675675,134,1622561.0574712644,en,4.557,"Family, Drama",RKO Radio Pictures,United States of America,"English, French, Norwegian",1948.0,1940.0,1940s
+43488,A Walk in the Sun,5.776,50,Released,1945-12-25,8980970.675675675,117,1622561.0574712644,en,6.844,"War, Drama","Superior Pictures, Lewis Milestone Productions",United States of America,"English, Italian",1945.0,1940.0,1940s
+43522,Gentleman Jim,7.24,50,Released,1942-11-14,8980970.675675675,104,1622561.0574712644,en,5.017,"Comedy, Drama",Warner Bros. Pictures,United States of America,English,1942.0,1940.0,1940s
+35007,It Always Rains on Sunday,6.39,50,Released,1947-11-28,8980970.675675675,92,1622561.0574712644,en,5.824,"Crime, Drama",Ealing Studios,United Kingdom,English,1947.0,1940.0,1940s
+43307,Mr. Skeffington,6.622,49,Released,1944-05-25,8980970.675675675,145,1622561.0574712644,en,9.077,"Drama, Romance",Warner Bros. Pictures,United States of America,English,1944.0,1940.0,1940s
+31561,Caesar and Cleopatra,6.184,49,Released,1945-12-11,8980970.675675675,138,1622561.0574712644,en,9.878,"Drama, History, Comedy","Gabriel Pascal Productions, Independent Producers, J. Arthur Rank Organisation",United Kingdom,English,1945.0,1940.0,1940s
+27563,Flamingo Road,7.01,49,Released,1949-04-30,2896000.0,94,1528000.0,en,6.918,"Drama, Romance","Warner Bros. Pictures, Michael Curtiz Productions",United States of America,English,1949.0,1940.0,1940s
+33931,The Sea Wolf,7.031,49,Released,1941-03-21,8980970.675675675,100,1622561.0574712644,en,5.88,"Adventure, Drama",Warner Bros. Pictures,United States of America,English,1941.0,1940.0,1940s
+44399,Blood and Sand,6.663,49,Released,1941-05-30,8980970.675675675,125,1622561.0574712644,en,8.255,"Drama, Romance, Action",20th Century Fox,United States of America,English,1941.0,1940.0,1940s
+45219,The Southerner,6.378,49,Released,1945-04-30,8980970.675675675,92,1622561.0574712644,en,4.198,Drama,"Jean Renoir Productions, United Artists, David L. Loew Productions",United States of America,English,1945.0,1940.0,1940s
+42286,Berlin Express,6.122,49,Released,1948-05-01,8980970.675675675,87,1622561.0574712644,en,5.565,"Thriller, Drama",RKO Radio Pictures,United States of America,"German, English, French, Russian",1948.0,1940.0,1940s
+15807,Air Force,6.357,49,Released,1943-03-20,8980970.675675675,124,1622561.0574712644,en,5.989,"Action, Drama, War, Adventure",Warner Bros. Pictures,United States of America,"Japanese, English",1943.0,1940.0,1940s
+35404,The File on Thelma Jordon,6.5,48,Released,1949-11-04,8980970.675675675,100,1622561.0574712644,en,4.135,"Crime, Drama","Paramount, Hal Wallis Productions",United States of America,English,1949.0,1940.0,1940s
+932,The Murderers Are Among Us,7.1,48,Released,1946-10-15,8980970.675675675,91,1622561.0574712644,de,6.906,"Drama, Romance, Thriller, War",DEFA,"Germany, East Germany",German,1946.0,1940.0,1940s
+21336,The Dark Corner,6.469,48,Released,1946-04-09,8980970.675675675,99,1622561.0574712644,en,6.228,"Crime, Drama",20th Century Fox,United States of America,English,1946.0,1940.0,1940s
+32066,Anna Karenina,6.063,48,Released,1948-01-22,8980970.675675675,139,1622561.0574712644,en,4.348,"Drama, Romance",London Films Productions,United Kingdom,"English, Italian",1948.0,1940.0,1940s
+64897,Stormy Waters,7.0,47,Released,1941-11-27,8980970.675675675,91,1622561.0574712644,fr,5.592,"Action, Drama, Romance","Maítrise Artisanale de l'Industrie Cinematographique (MAIC), Sedis",France,French,1941.0,1940.0,1940s
+45965,Sanshiro Sugata Part Two,6.223,47,Released,1945-05-03,8980970.675675675,83,1622561.0574712644,ja,5.032,"Action, Drama, Adventure",TOHO,Japan,Japanese,1945.0,1940.0,1940s
+29237,Shock,6.032,47,Released,1946-02-01,8980970.675675675,70,375000.0,en,5.367,"Drama, Horror, Thriller",20th Century Fox,United States of America,English,1946.0,1940.0,1940s
+55604,Boom Town,7.021,47,Released,1940-08-30,5000000.0,119,1600000.0,en,5.696,"Adventure, Drama, Romance, Western",Metro-Goldwyn-Mayer,United States of America,English,1940.0,1940.0,1940s
+96067,It Rains on Our Love,6.9,47,Released,1946-11-09,8980970.675675675,95,1622561.0574712644,sv,3.416,"Drama, Romance",Sveriges Folkbiografer,Sweden,Swedish,1946.0,1940.0,1940s
+43785,The Spoilers,6.372,47,Released,1942-06-11,8980970.675675675,87,1622561.0574712644,en,4.774,"Drama, Western","Universal Pictures, Frank Lloyd Productions, Charles K. Feldman Group",United States of America,English,1942.0,1940.0,1940s
+50271,Strange Cargo,7.043,47,Released,1940-03-01,8980970.675675675,113,1622561.0574712644,en,5.199,"Drama, Romance, Adventure",Metro-Goldwyn-Mayer,United States of America,English,1940.0,1940.0,1940s
+20298,Black Angel,6.0,46,Released,1946-08-02,8980970.675675675,81,1622561.0574712644,en,5.972,"Mystery, Crime, Thriller, Drama",Universal Pictures,United States of America,English,1946.0,1940.0,1940s
+72241,Unconquered,6.109,46,Released,1947-10-10,8980970.675675675,147,5000000.0,en,7.075,"Drama, Adventure, History",Paramount,United States of America,English,1947.0,1940.0,1940s
+43308,The Shepherd of the Hills,6.745,46,Released,1941-07-18,8980970.675675675,98,1622561.0574712644,en,10.272,"Drama, Romance, Adventure, Western",Paramount,United States of America,English,1941.0,1940.0,1940s
+25503,Impact,6.2,46,Released,1949-03-20,8980970.675675675,111,1622561.0574712644,en,7.198,"Drama, Thriller, Mystery","Cardinal Pictures (II), United Artists",United States of America,English,1949.0,1940.0,1940s
+29117,The Unsuspected,6.589,45,Released,1947-10-11,8980970.675675675,103,1622561.0574712644,en,4.481,"Drama, Mystery, Thriller","Warner Bros. Pictures, Michael Curtiz Productions",United States of America,English,1947.0,1940.0,1940s
+43306,A Guy Named Joe,6.478,45,Released,1943-12-24,5363000.0,120,2627000.0,en,5.726,"Drama, Romance, War, Fantasy",Metro-Goldwyn-Mayer,United States of America,English,1943.0,1940.0,1940s
+63617,Reap the Wild Wind,6.5,45,Released,1942-03-26,8980970.675675675,119,1622561.0574712644,en,9.287,"Adventure, Drama, Romance, Action",Paramount,United States of America,English,1942.0,1940.0,1940s
+51617,This Happy Breed,7.125,44,Released,1944-05-28,8980970.675675675,115,1622561.0574712644,en,7.099,"Comedy, Drama, Family, History","Cineguild, Two Cities Films, J. Arthur Rank Organisation",United Kingdom,English,1944.0,1940.0,1940s
+51141,Port of Call,6.682,44,Released,1948-10-11,8980970.675675675,99,1622561.0574712644,sv,3.58,"Drama, Romance",SF Studios,Sweden,"German, English, Swedish",1948.0,1940.0,1940s
+35896,Beyond the Forest,6.966,44,Released,1949-10-21,1738000.0,97,1589000.0,en,5.673,"Drama, Thriller",Warner Bros. Pictures,United States of America,English,1949.0,1940.0,1940s
+77546,The Queen of Spades,6.557,44,Released,1949-03-16,8980970.675675675,95,1622561.0574712644,en,4.583,"Drama, Fantasy, Horror","Dimitri De Grunwald Production, Associated British Picture Corporation",United Kingdom,English,1949.0,1940.0,1940s
+17988,The Most Beautiful,5.58,44,Released,1944-04-13,8980970.675675675,85,1622561.0574712644,ja,5.277,"Drama, War",TOHO,Japan,Japanese,1944.0,1940.0,1940s
+18539,Tobacco Road,6.645,44,Released,1941-02-20,8980970.675675675,84,1622561.0574712644,en,7.123,"Comedy, Drama",20th Century Fox,United States of America,English,1941.0,1940.0,1940s
+110915,Angelitos negros,8.0,44,Released,1948-11-19,8980970.675675675,100,1622561.0574712644,es,3.943,Drama,Producciones Rodriguez Hermanos,Mexico,Spanish,1948.0,1940.0,1940s
+44098,Undercurrent,5.75,44,Released,1946-11-11,4327000.0,116,1644000.0,en,7.236,"Drama, Thriller",Metro-Goldwyn-Mayer,United States of America,English,1946.0,1940.0,1940s
+49334,They Made Me a Fugitive,6.581,43,Released,1947-06-24,8980970.675675675,99,1622561.0574712644,en,4.416,"Drama, Thriller, Crime",Alliance Films,United Kingdom,English,1947.0,1940.0,1940s
+43807,"All This, and Heaven Too",7.302,43,Released,1940-07-05,8980970.675675675,141,1622561.0574712644,en,6.414,"Drama, Romance",Warner Bros. Pictures,United States of America,"French, English",1940.0,1940.0,1940s
+43269,The Strange Affair of Uncle Harry,6.3,43,Released,1945-08-17,8980970.675675675,80,1622561.0574712644,en,4.572,"Crime, Drama, Thriller",Universal Pictures,United States of America,English,1945.0,1940.0,1940s
+22994,The Fighting Seabees,6.3,43,Released,1944-01-27,8980970.675675675,100,1500000.0,en,5.737,"Drama, Action, War",Republic Pictures,United States of America,English,1944.0,1940.0,1940s
+30327,You the Rich,7.25,42,Released,1948-12-31,8980970.675675675,125,1622561.0574712644,es,4.248,Drama,Producciones Rodriguez Hermanos,Mexico,Spanish,1948.0,1940.0,1940s
+42401,Since You Went Away,6.4,42,Released,1944-06-30,8980970.675675675,177,1622561.0574712644,en,3.583,"Drama, Romance, War","Vanguard Films, Selznick International Pictures",United States of America,English,1944.0,1940.0,1940s
+36814,The Street with No Name,6.262,42,Released,1948-07-14,8980970.675675675,91,1622561.0574712644,en,5.163,"Drama, Action, Thriller, Crime",20th Century Fox,United States of America,English,1948.0,1940.0,1940s
+18050,The Keys of the Kingdom,7.0,42,Released,1944-12-15,8980970.675675675,137,3000000.0,en,5.819,Drama,20th Century Fox,United States of America,"Mandarin, Cantonese, English",1944.0,1940.0,1940s
+29372,Flying Tigers,6.345,42,Released,1942-10-08,8980970.675675675,102,1622561.0574712644,en,6.07,"War, Action, Drama, History",Republic Pictures,"Mexico, United States of America",English,1942.0,1940.0,1940s
+43779,Once Upon a Honeymoon,6.195,41,Released,1942-11-27,8980970.675675675,117,1622561.0574712644,en,5.634,"Comedy, Romance, Drama",RKO Radio Pictures,United States of America,"Norwegian, German, English, French, Hebrew, Spanish, Polish",1942.0,1940.0,1940s
+113653,Prison,7.2,41,Released,1949-03-19,8980970.675675675,80,1622561.0574712644,sv,3.355,Drama,Terrafilm,Sweden,Swedish,1949.0,1940.0,1940s
+184129,Return of the Bad Men,6.317,41,Released,1948-07-17,8980970.675675675,90,1622561.0574712644,en,4.121,"Drama, Western, Action",RKO Radio Pictures,United States of America,English,1948.0,1940.0,1940s
+20301,Daisy Kenyon,6.7,41,Released,1947-12-25,8980970.675675675,99,1622561.0574712644,en,7.351,"Drama, Romance",20th Century Fox,United States of America,English,1947.0,1940.0,1940s
+37041,The Woman on the Beach,6.0,40,Released,1947-06-07,8980970.675675675,71,1622561.0574712644,en,5.06,"Drama, Romance",RKO Radio Pictures,United States of America,English,1947.0,1940.0,1940s
+54028,The Clock,7.225,40,Released,1945-05-25,8980970.675675675,90,1622561.0574712644,en,4.476,"Romance, Drama",Metro-Goldwyn-Mayer,United States of America,"English, Italian",1945.0,1940.0,1940s
+106122,A Ship Bound for India,6.7,40,Released,1947-09-22,8980970.675675675,98,1622561.0574712644,sv,3.542,"Drama, Romance","Sveriges Folkbiografer, Nordisk Tonefilm",Sweden,Swedish,1947.0,1940.0,1940s
+25502,Deception,6.488,40,Released,1946-10-26,2300000.0,110,2882000.0,en,6.651,"Drama, Romance, Thriller, Music",Warner Bros. Pictures,United States of America,English,1946.0,1940.0,1940s
+29682,So Dear to My Heart,6.5,40,Released,1948-11-29,8980970.675675675,79,1622561.0574712644,en,6.517,"Drama, Family, Animation",Walt Disney Productions,United States of America,English,1948.0,1940.0,1940s
+43705,The Great Lie,6.838,40,Released,1941-04-05,689253.0,108,1622561.0574712644,en,4.401,Drama,Warner Bros. Pictures,United States of America,English,1941.0,1940.0,1940s
+43525,In This Our Life,6.7,40,Released,1942-05-08,8980970.675675675,97,1622561.0574712644,en,3.407,"Drama, Romance",Warner Bros. Pictures,United States of America,"Czech, English",1942.0,1940.0,1940s
+45184,Madame Bovary,6.6,40,Released,1949-08-25,2016000.0,115,1622561.0574712644,en,5.154,"Drama, Romance",Metro-Goldwyn-Mayer,United States of America,English,1949.0,1940.0,1940s
+34943,The Face Behind the Mask,6.41,39,Released,1941-01-16,8980970.675675675,69,1622561.0574712644,en,4.823,"Crime, Drama, Horror",Columbia Pictures,United States of America,English,1941.0,1940.0,1940s
+132332,Manon,7.141,39,Released,1949-03-09,8980970.675675675,101,1622561.0574712644,fr,3.641,"Drama, Adventure, Thriller",Alcina,France,"Arabic, English, French, Hebrew",1949.0,1940.0,1940s
+30624,Road House,6.718,39,Released,1948-09-22,8980970.675675675,95,1622561.0574712644,en,4.844,"Drama, Action, Thriller, Romance",20th Century Fox,United States of America,English,1948.0,1940.0,1940s
+40639,Dark Command,6.423,39,Released,1940-04-15,8980970.675675675,94,1622561.0574712644,en,5.299,"Drama, Romance, Western",Republic Pictures,United States of America,English,1940.0,1940.0,1940s
+52362,None But the Lonely Heart,6.167,39,Released,1944-10-17,8980970.675675675,113,1622561.0574712644,en,5.877,"Drama, Romance",RKO Radio Pictures,United States of America,English,1944.0,1940.0,1940s
+43470,A Stolen Life,6.449,39,Released,1946-05-01,8980970.675675675,109,1622561.0574712644,en,7.328,Drama,Warner Bros. Pictures,United States of America,English,1946.0,1940.0,1940s
+37368,The Fugitive,5.962,39,Released,1947-11-11,8980970.675675675,100,1622561.0574712644,en,5.378,Drama,"RKO Radio Pictures, Argosy Pictures, Productora Mex. Desconcida","United States of America, Mexico",English,1947.0,1940.0,1940s
+74126,Record of a Tenement Gentleman,7.141,39,Released,1947-05-20,8980970.675675675,72,1622561.0574712644,ja,5.164,"Comedy, Drama",Shochiku,Japan,Japanese,1947.0,1940.0,1940s
+51618,The Passionate Friends,7.077,39,Released,1949-01-26,8980970.675675675,90,1622561.0574712644,en,4.468,"Drama, Romance","Cineguild, J. Arthur Rank Organisation",United Kingdom,"French, English",1949.0,1940.0,1940s
+62727,Pinky,7.41,39,Released,1949-09-28,8980970.675675675,102,1622561.0574712644,en,6.03,Drama,20th Century Fox,United States of America,English,1949.0,1940.0,1940s
+70447,Louisiana Story,6.615,39,Released,1948-09-28,8980970.675675675,78,258000.0,en,3.766,"Adventure, Drama","Robert Flaherty Productions Inc., Standard Oil",United States of America,"English, French",1948.0,1940.0,1940s
+81210,Aniki-Bóbó,7.513,38,Released,1942-12-18,8980970.675675675,71,1622561.0574712644,pt,1.901,"Drama, Family",Produções António Lopes Ribeiro,Portugal,Portuguese,1942.0,1940.0,1940s
+43459,The Pearl,7.132,38,Released,1947-09-12,8980970.675675675,85,1622561.0574712644,es,4.154,"Adventure, Drama, Romance","Producciones Águila, RKO Radio Pictures",Mexico,"English, Spanish",1947.0,1940.0,1940s
+19335,Johnny O'Clock,6.013,38,Released,1947-01-07,1750000.0,95,1622561.0574712644,en,3.914,"Crime, Drama","J.E.M. Productions, Columbia Pictures",United States of America,English,1947.0,1940.0,1940s
+43805,Northwest Passage,6.382,38,Released,1940-02-23,8980970.675675675,126,1622561.0574712644,en,7.72,"Adventure, Drama, History, War","Loew's Incorporated, Metro-Goldwyn-Mayer",United States of America,"English, Hungarian",1940.0,1940.0,1940s
+77744,Kitty Foyle,6.649,37,Released,1940-12-27,8980970.675675675,108,1622561.0574712644,en,3.589,"Drama, Romance",RKO Radio Pictures,United States of America,English,1940.0,1940.0,1940s
+68291,Music in Darkness,6.108,37,Released,1948-01-17,8980970.675675675,88,1622561.0574712644,sv,1.973,"Drama, Romance",Terrafilm,Sweden,Swedish,1948.0,1940.0,1940s
+35123,The Verdict,6.581,37,Released,1946-11-23,8980970.675675675,86,1622561.0574712644,en,3.602,"Drama, Crime, Mystery",Warner Bros. Pictures,United States of America,"English, French",1946.0,1940.0,1940s
+38042,The Locket,6.405,37,Released,1946-12-20,8980970.675675675,85,1622561.0574712644,en,4.488,"Drama, Crime",RKO Radio Pictures,United States of America,English,1946.0,1940.0,1940s
+41495,Johnny Eager,5.931,36,Released,1941-12-09,8980970.675675675,107,1622561.0574712644,en,6.048,"Crime, Drama","Loew's Incorporated, Metro-Goldwyn-Mayer",United States of America,"English, Spanish",1941.0,1940.0,1940s
+25915,Shockproof,6.4,36,Released,1949-01-25,8980970.675675675,79,1622561.0574712644,en,4.449,"Romance, Crime, Drama",Columbia Pictures,United States of America,English,1949.0,1940.0,1940s
+84656,Fires Were Started,6.236,36,Released,1943-04-12,8980970.675675675,70,1622561.0574712644,en,1.684,"Drama, War",Crown Film Unit,United Kingdom,English,1943.0,1940.0,1940s
+51395,Hold Back the Dawn,6.554,36,Released,1941-09-26,8980970.675675675,116,1622561.0574712644,en,3.378,"Drama, Romance",Paramount,United States of America,"English, Spanish",1941.0,1940.0,1940s
+87245,The Damned,6.097,36,Released,1947-09-19,8980970.675675675,105,1622561.0574712644,fr,2.724,"Drama, War, Thriller",Spéva Films,France,"French, German",1947.0,1940.0,1940s
+42295,The House on 92nd Street,6.194,36,Released,1945-09-10,2500000.0,88,1622561.0574712644,en,3.643,"Drama, Action, Thriller, Crime",20th Century Fox,United States of America,English,1945.0,1940.0,1940s
+154629,Doña Bárbara,7.0,35,Released,1943-09-16,8980970.675675675,138,1622561.0574712644,es,3.029,"Drama, Western","Producciónes Grovas, Clasa Films Mundiales",Mexico,Spanish,1943.0,1940.0,1940s
+29113,The Web,6.829,35,Released,1947-06-04,8980970.675675675,87,1622561.0574712644,en,4.45,"Crime, Drama, Thriller",Universal International Pictures,United States of America,English,1947.0,1940.0,1940s
+19463,The Canterville Ghost,6.614,35,Released,1944-07-20,8980970.675675675,95,1622561.0574712644,en,3.724,"Comedy, Drama, Fantasy",Metro-Goldwyn-Mayer,United States of America,English,1944.0,1940.0,1940s
+8417,Jew Süss,3.829,35,Released,1940-09-24,8980970.675675675,98,1622561.0574712644,de,3.486,Drama,Terra-Filmkunst,Germany,German,1940.0,1940.0,1940s
+43495,The Seventh Veil,6.338,34,Released,1945-10-18,8980970.675675675,94,1622561.0574712644,en,3.125,"Music, Drama","Sydney Box Productions, Ortus Films",United Kingdom,English,1945.0,1940.0,1940s
+60225,Maria Candelaria,7.235,34,Released,1944-01-20,8980970.675675675,102,1622561.0574712644,es,5.365,"Drama, Romance",Films Mundiales,Mexico,Spanish,1944.0,1940.0,1940s
+27635,Reign of Terror,6.882,34,Released,1949-10-15,8980970.675675675,87,1622561.0574712644,en,3.442,"Drama, Adventure, History","Walter Wanger Productions, Eagle-Lion Films","United Kingdom, United States of America",English,1949.0,1940.0,1940s
+46984,They Caught the Ferry,6.853,34,Released,1948-05-12,8980970.675675675,11,1622561.0574712644,da,1.597,Drama,Nordisk Film Denmark,Denmark,Danish,1948.0,1940.0,1940s
+33034,Keeper of the Flame,6.7,34,Released,1943-04-01,8980970.675675675,100,1622561.0574712644,en,4.363,"Drama, Mystery","Loew's Incorporated, Metro-Goldwyn-Mayer",United States of America,English,1943.0,1940.0,1940s
+41996,The Man in Grey,6.1,34,Released,1943-08-06,8980970.675675675,116,1622561.0574712644,en,3.895,"Drama, Romance","The Rank Organisation, Gainsborough Pictures",United Kingdom,English,1943.0,1940.0,1940s
+55835,Angels of Sin,7.088,34,Released,1943-06-23,8980970.675675675,96,1622561.0574712644,fr,4.116,Drama,"Synops, Films Roger Richebé",France,French,1943.0,1940.0,1940s
+60646,The Man from Colorado,6.7,34,Released,1948-08-07,8980970.675675675,100,1622561.0574712644,en,5.394,"Action, Drama, Western",Columbia Pictures,United States of America,English,1948.0,1940.0,1940s
+37631,Madame Curie,7.279,34,Released,1943-12-16,8980970.675675675,124,1622561.0574712644,en,6.64,"Drama, Romance","Loew's Incorporated, Metro-Goldwyn-Mayer",United States of America,English,1943.0,1940.0,1940s
+45215,Swamp Water,6.332,34,Released,1941-11-16,8980970.675675675,90,1622561.0574712644,en,3.561,"Crime, Drama, Mystery, Thriller",20th Century Fox,United States of America,English,1941.0,1940.0,1940s
+68440,Watch on the Rhine,6.8,33,Released,1943-08-27,8980970.675675675,114,1622561.0574712644,en,3.535,"Drama, Thriller",Warner Bros. Pictures,United States of America,English,1943.0,1940.0,1940s
+33811,Border Incident,6.97,33,Released,1949-10-28,8980970.675675675,94,1622561.0574712644,en,4.62,"Crime, Drama, Thriller",Metro-Goldwyn-Mayer,United States of America,"English, Spanish",1949.0,1940.0,1940s
+53779,Kings Row,7.136,33,Released,1942-02-02,8980970.675675675,127,1622561.0574712644,en,6.838,"Romance, Drama, Mystery",Warner Bros. Pictures,United States of America,"French, English",1942.0,1940.0,1940s
+85574,The Seventh Cross,6.773,33,Released,1944-07-24,3600000.0,110,1300000.0,en,4.382,"Drama, Thriller, War",Metro-Goldwyn-Mayer,United States of America,"Spanish, English",1944.0,1940.0,1940s
+27203,They Won't Believe Me,6.53,33,Released,1947-07-16,8980970.675675675,95,1622561.0574712644,en,5.632,"Drama, Romance",RKO Radio Pictures,United States of America,English,1947.0,1940.0,1940s
+122479,The Private Life of a Cat,7.1,33,Released,1946-12-22,8980970.675675675,30,1622561.0574712644,en,2.149,"Documentary, Drama",Film Publishers,United States of America,English,1946.0,1940.0,1940s
+29365,Framed,6.364,33,Released,1947-05-25,8980970.675675675,82,1622561.0574712644,en,3.717,"Crime, Drama",Columbia Pictures,United States of America,English,1947.0,1940.0,1940s
+40718,Wake of the Red Witch,5.561,33,Released,1948-12-30,8980970.675675675,106,1622561.0574712644,en,7.195,"Action, Drama",Republic Pictures,United States of America,English,1948.0,1940.0,1940s
+43499,Buffalo Bill,5.9,32,Released,1944-04-02,8980970.675675675,90,1622561.0574712644,en,5.669,"Drama, Action, Western",20th Century Fox,United States of America,English,1944.0,1940.0,1940s
+43471,Anna and the King of Siam,6.109,32,Released,1946-08-11,8980970.675675675,128,1622561.0574712644,en,3.529,"Drama, Romance",20th Century Fox,United States of America,English,1946.0,1940.0,1940s
+26600,Between Two Worlds,7.016,32,Released,1944-05-20,8980970.675675675,112,1622561.0574712644,en,3.807,"Adventure, Drama, Fantasy, Mystery",Warner Bros. Pictures,United States of America,English,1944.0,1940.0,1940s
+23189,The Undercover Man,6.161,31,Released,1949-03-21,8980970.675675675,85,1622561.0574712644,en,4.347,"Crime, Drama",Columbia Pictures,United States of America,"English, Italian",1949.0,1940.0,1940s
+28916,The Way Ahead,6.5,31,Released,1944-06-09,8980970.675675675,115,1622561.0574712644,en,5.526,"Drama, War",Two Cities Films,United Kingdom,"English, French, German",1944.0,1940.0,1940s
+55238,Edge of Darkness,6.177,31,Released,1943-04-09,3669000.0,119,1653000.0,en,2.555,"Drama, War",Warner Bros. Pictures,United States of America,English,1943.0,1940.0,1940s
+31282,I Accuse My Parents,2.726,31,Released,1944-10-27,8980970.675675675,68,1622561.0574712644,en,2.426,Drama,"PRC, Alexander-Stern Productions",United States of America,English,1944.0,1940.0,1940s
+43492,The Corn Is Green,7.145,31,Released,1945-03-29,8980970.675675675,115,1622561.0574712644,en,3.272,Drama,Warner Bros. Pictures,United States of America,"English, French, Welsh, Greek, Latin",1945.0,1940.0,1940s
+60799,Gates of the Night,7.21,31,Released,1946-12-03,8980970.675675675,100,1622561.0574712644,fr,2.733,"Drama, Fantasy, Mystery, Romance",Société Nouvelle Pathé Cinéma,France,French,1946.0,1940.0,1940s
+43780,One of Our Aircraft Is Missing,6.435,31,Released,1942-04-24,8980970.675675675,102,1622561.0574712644,en,3.24,"War, Drama","British National Films, The Archers, J. Arthur Rank Organisation",United Kingdom,"English, Dutch, Latin, French, German",1942.0,1940.0,1940s
+80572,Intruder in the Dust,7.419,31,Released,1949-11-22,8980970.675675675,87,1622561.0574712644,en,4.474,"Crime, Drama",Metro-Goldwyn-Mayer,United States of America,English,1949.0,1940.0,1940s
+43460,Monsieur Vincent,6.613,31,Released,1947-11-05,8980970.675675675,111,1622561.0574712644,fr,4.434,"Drama, History","Edition et Diffusion Cinématographique (E.D.I.C.), Office Familial de Documentaire Artistique (O.F.D.A.), UGC",France,French,1947.0,1940.0,1940s
+44100,Tomorrow Is Forever,6.032,31,Released,1946-02-20,3250000.0,105,1622561.0574712644,en,2.389,"War, Drama, Romance",International Pictures (I),United States of America,"German, English",1946.0,1940.0,1940s
+42062,Moontide,6.4,30,Released,1942-05-29,8980970.675675675,94,1622561.0574712644,en,2.45,"Drama, Thriller, Romance",20th Century Fox,United States of America,English,1942.0,1940.0,1940s
+30719,I'll Be Seeing You,7.0,30,Released,1944-12-31,8980970.675675675,85,1622561.0574712644,en,3.289,"Drama, Romance, Family","United Artists, Selznick International Pictures, Dore Schary Productions, Vanguard Films",United States of America,"English, Spanish",1944.0,1940.0,1940s
+39142,The Battle of the Rails,6.983,30,Released,1946-02-27,8980970.675675675,85,1622561.0574712644,fr,2.694,"Drama, War",Coopérative Générale du Cinéma Français,France,French,1946.0,1940.0,1940s
+83360,North West Mounted Police,6.4,30,Released,1940-10-22,8980970.675675675,126,1622561.0574712644,en,7.315,"Adventure, Drama, Romance, Western",Paramount,United States of America,English,1940.0,1940.0,1940s
+40985,Arch of Triumph,5.9,30,Released,1948-02-17,8980970.675675675,133,1622561.0574712644,en,5.012,"Drama, Romance",Enterprise Productions,United States of America,"German, English",1948.0,1940.0,1940s
+65611,Such a Pretty Little Beach,6.85,30,Released,1949-01-19,8980970.675675675,90,1622561.0574712644,fr,2.991,Drama,"Darbor Films, Dutch European","France, Netherlands",French,1949.0,1940.0,1940s
+32945,The Strange Woman,6.2,30,Released,1946-10-25,8980970.675675675,100,1622561.0574712644,en,4.181,"Drama, Romance, Thriller","Hunt Stromberg Productions, Mars Films",United States of America,English,1946.0,1940.0,1940s
+75888,Blood on the Sun,5.8,29,Released,1945-04-26,8980970.675675675,94,1622561.0574712644,en,5.173,"Action, Drama, War","William Cagney Productions, United Artists",United States of America,"English, Japanese",1945.0,1940.0,1940s
+84875,The Well-Digger's Daughter,6.9,29,Released,1940-12-20,8980970.675675675,142,1622561.0574712644,fr,5.663,"Drama, Romance, Comedy",Les Films Marcel Pagnol,France,French,1940.0,1940.0,1940s
+31148,City for Conquest,6.828,29,Released,1940-09-21,8980970.675675675,104,1622561.0574712644,en,5.067,"Music, Drama, Crime",Warner Bros. Pictures,United States of America,English,1940.0,1940.0,1940s
+92131,It Happened at the Inn,6.81,29,Released,1943-04-14,8980970.675675675,104,1622561.0574712644,fr,3.812,Drama,Les Films Minerva,France,French,1943.0,1940.0,1940s
+32619,Ziegfeld Girl,6.6,29,Released,1941-04-25,8980970.675675675,132,1622561.0574712644,en,3.82,"Drama, Music, Romance",Metro-Goldwyn-Mayer,United States of America,English,1941.0,1940.0,1940s
+43453,The Dark Past,6.0,29,Released,1948-12-22,8980970.675675675,74,1622561.0574712644,en,3.338,"Crime, Drama, Thriller",Columbia Pictures,United States of America,English,1948.0,1940.0,1940s
+43450,Scott of the Antarctic,7.2,29,Released,1948-11-29,8980970.675675675,111,1622561.0574712644,en,6.805,"Adventure, Drama, History",Ealing Studios,United Kingdom,English,1948.0,1940.0,1940s
+84364,A Woman's Secret,5.621,29,Released,1949-01-13,8980970.675675675,84,1622561.0574712644,en,5.126,"Mystery, Drama",RKO Radio Pictures,United States of America,English,1949.0,1940.0,1940s
+30102,Escape in the Fog,5.19,29,Released,1945-04-05,8980970.675675675,63,1622561.0574712644,en,5.12,"Crime, Drama, Thriller",Columbia Pictures,United States of America,English,1945.0,1940.0,1940s
+36376,The Lady Gambles,6.069,29,Released,1949-05-20,8980970.675675675,99,1622561.0574712644,en,2.453,Drama,Universal International Pictures,United States of America,"English, Spanish",1949.0,1940.0,1940s
+43506,Bataan,6.655,29,Released,1943-06-03,8980970.675675675,114,1622561.0574712644,en,5.047,"Action, Drama, War","Loew's Incorporated, Metro-Goldwyn-Mayer",United States of America,English,1943.0,1940.0,1940s
+46614,Story of G.I. Joe,6.4,29,Released,1945-07-13,8980970.675675675,108,1622561.0574712644,en,5.047,"Drama, War","Lester Cowan Productions, United Artists",United States of America,"Italian, English",1945.0,1940.0,1940s
+25509,The Bribe,6.429,28,Released,1949-02-03,8980970.675675675,98,1622561.0574712644,en,3.054,"Crime, Drama, Thriller",Metro-Goldwyn-Mayer,United States of America,"English, Spanish",1949.0,1940.0,1940s
+61856,Courage of Lassie,5.643,28,Released,1946-11-08,8980970.675675675,92,1622561.0574712644,en,4.242,"Family, Adventure, Drama",Metro-Goldwyn-Mayer,United States of America,English,1946.0,1940.0,1940s
+101382,Utamaro and His Five Women,7.179,28,Released,1946-12-17,8980970.675675675,94,1622561.0574712644,ja,4.026,Drama,Shochiku,Japan,Japanese,1946.0,1940.0,1940s
+27034,Desert Fury,6.036,28,Released,1947-08-15,8980970.675675675,96,1622561.0574712644,en,3.982,"Crime, Drama, Romance, Thriller",Hal Wallis Productions,United States of America,English,1947.0,1940.0,1940s
+43440,The Stratton Story,6.9,28,Released,1949-05-12,8980970.675675675,106,1622561.0574712644,en,3.16,"Drama, Romance",Metro-Goldwyn-Mayer,United States of America,English,1949.0,1940.0,1940s
+119806,The Other One,6.9,28,Released,1946-11-20,8980970.675675675,98,1622561.0574712644,es,3.076,"Drama, Thriller",Producciones Mercurio,Mexico,Spanish,1946.0,1940.0,1940s
+42825,Crossroads,6.143,28,Released,1942-07-23,2321000.0,83,846000.0,en,7.357,"Crime, Mystery, Drama",Metro-Goldwyn-Mayer,United States of America,English,1942.0,1940.0,1940s
+70113,Tokyo Joe,5.9,28,Released,1949-10-26,8980970.675675675,88,1622561.0574712644,en,3.303,"Crime, Drama, Thriller",Santana Pictures Corporation,United States of America,"Japanese, English",1949.0,1940.0,1940s
+65477,Four Steps in the Clouds,7.3,28,Released,1942-12-24,8980970.675675675,88,1622561.0574712644,it,3.205,"Drama, Comedy","Società Italiana Cines, ENIC",Italy,Italian,1942.0,1940.0,1940s
+26635,Brother Orchid,6.5,27,Released,1940-06-07,8980970.675675675,88,1622561.0574712644,en,2.623,"Comedy, Crime, Drama, Romance","The Vitaphone Corporation, Warner Bros. Pictures",United States of America,English,1940.0,1940.0,1940s
+43439,The Secret Garden,7.1,27,Released,1949-04-30,8980970.675675675,92,1622561.0574712644,en,7.483,"Drama, Family","Loew's Incorporated, Metro-Goldwyn-Mayer",United States of America,English,1949.0,1940.0,1940s
+88192,Dr. Ehrlich's Magic Bullet,6.4,27,Released,1940-02-23,8980970.675675675,103,1622561.0574712644,en,3.82,Drama,Warner Bros. Pictures,United States of America,English,1940.0,1940.0,1940s
+63764,Devil in the Flesh,6.389,27,Released,1947-09-22,8980970.675675675,110,1622561.0574712644,fr,11.713,"Drama, Romance",Transcontinental Films,France,French,1947.0,1940.0,1940s
+44532,Antoine and Antoinette,6.4,27,Released,1947-09-27,9704.0,88,1622561.0574712644,fr,3.341,"Drama, Comedy, Romance",Gaumont,France,French,1947.0,1940.0,1940s
+26530,Christmas Holiday,6.463,27,Released,1944-07-31,8980970.675675675,93,1622561.0574712644,en,3.206,"Crime, Drama, Mystery, Romance",Universal Pictures,United States of America,English,1944.0,1940.0,1940s
+28115,Dillinger,6.111,27,Released,1945-04-25,8980970.675675675,70,1622561.0574712644,en,4.527,"Drama, Action, Thriller, Crime",King Brothers Productions,United States of America,English,1945.0,1940.0,1940s
+84087,Blossoms in the Dust,6.444,27,Released,1941-08-15,8980970.675675675,99,1622561.0574712644,en,3.582,"Drama, Romance",Metro-Goldwyn-Mayer,United States of America,English,1941.0,1940.0,1940s
+65587,Dive Bomber,6.3,27,Released,1941-08-30,8980970.675675675,132,1622561.0574712644,en,7.371,Drama,Warner Bros. Pictures,United States of America,English,1941.0,1940.0,1940s
+146823,Le Tempestaire,6.981,27,Released,1947-11-12,8980970.675675675,23,1622561.0574712644,fr,1.382,"Drama, Fantasy",France Illustration-Film Magazine,France,French,1947.0,1940.0,1940s
+81741,Wanted for Murder,6.259,27,Released,1946-06-17,8980970.675675675,101,1622561.0574712644,en,4.339,"Crime, Drama",Marcel Hellman Productions,United Kingdom,English,1946.0,1940.0,1940s
+45212,The Diary of a Chambermaid,6.5,26,Released,1946-02-15,8980970.675675675,91,1622561.0574712644,en,4.661,"Drama, Romance, Comedy",Benedict Bogeaus Production,United States of America,English,1946.0,1940.0,1940s
+23283,Our Town,5.75,26,Released,1940-05-24,8980970.675675675,90,1622561.0574712644,en,4.383,"Drama, Romance","United Artists, Sol Lesser Productions",United States of America,English,1940.0,1940.0,1940s
+55086,Old Acquaintance,6.962,26,Released,1943-11-27,8980970.675675675,110,1622561.0574712644,en,3.635,"Drama, Romance",Warner Bros. Pictures,United States of America,English,1943.0,1940.0,1940s
+37482,The Crooked Way,6.3,26,Released,1949-04-22,8980970.675675675,90,1622561.0574712644,en,3.698,"Crime, Drama",Benedict Bogeaus Production,United States of America,English,1949.0,1940.0,1940s
+43485,Night and Day,5.6,26,Released,1946-07-02,8980970.675675675,128,1622561.0574712644,en,5.05,"Drama, Music, Romance",Warner Bros. Pictures,United States of America,English,1946.0,1940.0,1940s
+44626,The Long Night,5.942,26,Released,1947-05-28,8980970.675675675,101,1622561.0574712644,en,3.655,"Drama, Thriller, Crime, Romance",Select Productions (III),United States of America,English,1947.0,1940.0,1940s
+41487,Blonde Ice,5.596,26,Released,1948-07-24,8980970.675675675,73,1622561.0574712644,en,2.414,"Crime, Drama, Romance",Martin Mooney Productions,United States of America,English,1948.0,1940.0,1940s
+151731,The Negro Soldier,6.2,26,Released,1944-04-10,8980970.675675675,43,1622561.0574712644,en,2.482,"Documentary, Drama, War",United States War Department,United States of America,English,1944.0,1940.0,1940s
+28373,The House of the Seven Gables,6.9,25,Released,1940-04-12,8980970.675675675,89,1622561.0574712644,en,3.248,"Thriller, Drama",Universal Pictures,United States of America,English,1940.0,1940.0,1940s
+29116,The Velvet Touch,6.0,25,Released,1948-07-13,8980970.675675675,100,1622561.0574712644,en,2.506,"Drama, Thriller",Independent Artists,United States of America,English,1948.0,1940.0,1940s
+42191,Johnny Angel,5.88,25,Released,1945-10-25,8980970.675675675,79,1622561.0574712644,en,2.014,"Crime, Drama",RKO Radio Pictures,United States of America,English,1945.0,1940.0,1940s
+31167,Follow Me Quietly,6.14,25,Released,1949-07-07,8980970.675675675,60,1622561.0574712644,en,2.384,"Thriller, Crime, Drama, Mystery",RKO Radio Pictures,United States of America,English,1949.0,1940.0,1940s
+85844,Women of the Night,7.26,25,Released,1948-05-26,8980970.675675675,74,1622561.0574712644,ja,3.484,"Romance, Drama, Thriller",Shochiku,Japan,Japanese,1948.0,1940.0,1940s
+43463,Railroaded!,6.7,25,Released,1947-09-25,8980970.675675675,72,500000.0,en,2.393,"Drama, Thriller",PRC,United States of America,English,1947.0,1940.0,1940s
+46832,21 Days,6.08,25,Released,1940-01-07,8980970.675675675,72,1622561.0574712644,en,3.217,"Drama, Romance",London Films Productions,United Kingdom,English,1940.0,1940.0,1940s
+27655,Tales of Manhattan,6.4,25,Released,1942-08-05,8980970.675675675,118,1622561.0574712644,en,3.698,"Comedy, Drama, Romance",20th Century Fox,United States of America,English,1942.0,1940.0,1940s
+17836,Virginia City,5.9,24,Released,1940-03-23,2372567.0,121,1179000.0,en,2.477,"Action, Drama, Romance, Western",Warner Bros. Pictures,United States of America,English,1940.0,1940.0,1940s
+65646,The Eternal Return,6.063,24,Released,1943-12-13,8980970.675675675,107,1622561.0574712644,fr,2.234,"Romance, Drama",Films André Paulvé,France,French,1943.0,1940.0,1940s
+32921,Captains of the Clouds,6.5,24,Released,1942-02-12,8980970.675675675,114,1622561.0574712644,en,2.735,"Action, Drama, War",Warner Bros. Pictures,United States of America,English,1942.0,1940.0,1940s
+42756,Angels Over Broadway,6.021,24,Released,1940-10-02,8980970.675675675,79,1622561.0574712644,en,3.2,"Drama, Comedy, Crime",Columbia Pictures,United States of America,English,1940.0,1940.0,1940s
+42066,Ladies in Retirement,6.271,24,Released,1941-09-09,8980970.675675675,91,1622561.0574712644,en,3.55,"Drama, Thriller",Columbia Pictures,United States of America,English,1941.0,1940.0,1940s
+65718,The Walls of Malapaga,6.167,24,Released,1949-09-19,8980970.675675675,95,1622561.0574712644,fr,3.044,"Drama, Romance","Italia Produzione Film, Francinex","France, Italy","French, Italian",1949.0,1940.0,1940s
+26169,When Strangers Marry,6.063,24,Released,1944-08-21,8980970.675675675,67,1622561.0574712644,en,2.173,"Drama, Mystery, Crime",King Brothers Productions,United States of America,English,1944.0,1940.0,1940s
+30015,Behind Locked Doors,6.167,24,Released,1948-09-13,8980970.675675675,62,1622561.0574712644,en,3.017,"Drama, Crime, Thriller",Aro Productions Inc.,United States of America,English,1948.0,1940.0,1940s
+22925,Kiss the Blood Off My Hands,6.563,24,Released,1948-10-30,8980970.675675675,79,1622561.0574712644,en,3.494,"Drama, Crime, Romance, Thriller",Norma Productions,United States of America,English,1948.0,1940.0,1940s
+94659,Brothers and Sisters of the Toda Family,6.8,24,Released,1941-03-01,8980970.675675675,105,1622561.0574712644,ja,1.931,Drama,Shochiku,Japan,Japanese,1941.0,1940.0,1940s
+28914,Repeat Performance,6.0,24,Released,1947-05-22,8980970.675675675,91,1622561.0574712644,en,4.215,"Crime, Drama, Mystery","Aubrey Schenck Productions, Bryan Foy Productions",United States of America,English,1947.0,1940.0,1940s
+15481,Rope of Sand,5.8,24,Released,1949-08-03,8980970.675675675,104,1622561.0574712644,en,4.582,"Drama, Action, Thriller",Paramount,United States of America,"Afrikaans, English",1949.0,1940.0,1940s
+60116,Teresa Venerdì,6.8,24,Released,1941-11-24,8980970.675675675,87,1622561.0574712644,it,2.217,"Romance, Comedy, Drama","Europa Film, Alleanza Cinematografica Italiana (A.C.I.)",Italy,Italian,1941.0,1940.0,1940s
+40979,Seven Sinners,6.063,24,Released,1940-10-25,8980970.675675675,87,760000.0,en,5.034,"Comedy, Drama, Romance, Adventure",Universal Pictures,United States of America,English,1940.0,1940.0,1940s
+10574,Great Freedom No. 7,7.229,24,Released,1944-12-15,8980970.675675675,109,1622561.0574712644,de,3.491,"Drama, Music, Romance",Terra-Filmkunst,Germany,German,1944.0,1940.0,1940s
+87531,The Sea of Grass,6.2,23,Released,1947-04-25,4689000.0,123,2349000.0,en,3.541,"Drama, Western",Metro-Goldwyn-Mayer,United States of America,"English, Italian",1947.0,1940.0,1940s
+72638,The Fighting 69th,5.3,23,Released,1940-01-27,8980970.675675675,90,1622561.0574712644,en,2.994,"Action, Drama, War",Warner Bros. Pictures,United States of America,English,1940.0,1940.0,1940s
+96366,Days of Glory,5.7,23,Released,1944-06-16,8980970.675675675,86,1622561.0574712644,fr,3.976,"Drama, Romance, War",RKO Radio Pictures,United States of America,"English, German",1944.0,1940.0,1940s
+37504,Ruthless,5.609,23,Released,1948-04-16,8980970.675675675,104,1622561.0574712644,en,4.808,"Drama, Thriller",Arthur S. Lyons Productions,United States of America,English,1948.0,1940.0,1940s
+35401,Fear in the Night,5.5,23,Released,1947-04-10,8980970.675675675,72,1622561.0574712644,en,5.055,"Crime, Drama, Mystery, Thriller",Pine-Thomas Productions,United States of America,English,1947.0,1940.0,1940s
+126219,A Hen in the Wind,7.13,23,Released,1948-09-17,8980970.675675675,84,1622561.0574712644,ja,3.406,Drama,Shochiku,Japan,Japanese,1948.0,1940.0,1940s
+35543,The Great Flamarion,6.2,23,Released,1945-01-13,8980970.675675675,78,1622561.0574712644,en,3.725,"Crime, Drama, Mystery","W. Lee Wilder Productions, Republic Pictures",United States of America,English,1945.0,1940.0,1940s
+32887,Alias Nick Beal,6.75,23,Released,1949-03-04,8980970.675675675,93,1622561.0574712644,en,4.156,"Fantasy, Drama, Crime",Paramount,United States of America,English,1949.0,1940.0,1940s
+38279,Nocturne,5.609,23,Released,1946-10-29,8980970.675675675,87,1622561.0574712644,en,4.585,"Crime, Drama, Mystery",RKO Radio Pictures,United States of America,English,1946.0,1940.0,1940s
+48993,The Human Comedy,6.391,23,Released,1943-03-02,3900000.0,118,1000000.0,en,2.933,"Comedy, Drama, Family",Metro-Goldwyn-Mayer,United States of America,English,1943.0,1940.0,1940s
+48989,None Shall Escape,6.196,23,Released,1944-02-03,8980970.675675675,85,1622561.0574712644,en,2.02,"War, Drama",Columbia Pictures,United States of America,English,1944.0,1940.0,1940s
+54568,To Each His Own,6.9,22,Released,1946-03-12,8980970.675675675,122,1622561.0574712644,en,5.95,Drama,Paramount,United States of America,English,1946.0,1940.0,1940s
+34944,Background to Danger,6.659,22,Released,1943-07-03,8980970.675675675,80,1622561.0574712644,en,5.432,"Drama, History, Thriller, War",Warner Bros. Pictures,"France, Turkey, United States of America","English, French, German, Turkish",1943.0,1940.0,1940s
+97735,The Spanish Main,6.3,22,Released,1945-10-01,8980970.675675675,100,1622561.0574712644,en,4.176,"Adventure, Drama, Romance",RKO Radio Pictures,United States of America,English,1945.0,1940.0,1940s
+55600,Whistle Stop,4.5,22,Released,1946-01-25,8980970.675675675,85,1622561.0574712644,en,3.646,"Crime, Drama",Nero Films,United States of America,"English, Spanish",1946.0,1940.0,1940s
+43533,Two O'Clock Courage,6.227,22,Released,1945-04-13,8980970.675675675,68,1622561.0574712644,en,3.636,"Crime, Drama, Mystery, Comedy",RKO Radio Pictures,United States of America,English,1945.0,1940.0,1940s
+119764,A Song to Remember,6.136,22,Released,1945-01-19,8980970.675675675,113,1622561.0574712644,en,3.732,"Music, Drama",Columbia Pictures,United States of America,English,1945.0,1940.0,1940s
+55236,Desperate Journey,6.1,22,Released,1942-09-26,8980970.675675675,107,1622561.0574712644,en,3.164,"Action, Drama, War, Adventure",Warner Bros. Pictures,United States of America,"German, English",1942.0,1940.0,1940s
+80054,Primrose Path,6.523,22,Released,1940-03-22,8980970.675675675,93,1622561.0574712644,en,4.104,"Drama, Romance",RKO Radio Pictures,United States of America,English,1940.0,1940.0,1940s
+28006,I See a Dark Stranger,6.4,22,Released,1946-07-04,8980970.675675675,112,1622561.0574712644,en,2.376,"Drama, Thriller, War","Individual Pictures, J. Arthur Rank Organisation",United Kingdom,English,1946.0,1940.0,1940s
+31445,Beyond Tomorrow,6.114,22,Released,1940-05-10,8980970.675675675,84,1622561.0574712644,en,3.591,"Drama, Fantasy, Romance","Academy Productions, RKO Radio Pictures",United States of America,English,1940.0,1940.0,1940s
+43786,Wake Island,5.727,22,Released,1942-08-11,8980970.675675675,87,1622561.0574712644,en,3.202,"Action, Drama, War",Paramount,United States of America,"English, Japanese",1942.0,1940.0,1940s
+43788,'Pimpernel' Smith,7.2,22,Released,1941-07-26,8980970.675675675,120,1622561.0574712644,en,2.779,"Adventure, Drama, Thriller",British National Films,United Kingdom,"English, Italian",1941.0,1940.0,1940s
+126759,Address Unknown,6.386,22,Released,1944-06-01,8980970.675675675,75,1622561.0574712644,en,2.383,Drama,Columbia Pictures,United States of America,"German, English",1944.0,1940.0,1940s
+77822,The Winslow Boy,6.955,22,Released,1948-09-24,8980970.675675675,117,1622561.0574712644,en,2.951,Drama,"De Grunwald Productions, London Films Productions, British Lion Film Corporation",United Kingdom,English,1948.0,1940.0,1940s
+77649,The Upturned Glass,6.7,22,Released,1947-06-17,8980970.675675675,86,1622561.0574712644,en,2.747,"Crime, Drama",Sydney Box Productions,United Kingdom,English,1947.0,1940.0,1940s
+29260,Trapped,5.9,22,Released,1949-09-27,8980970.675675675,78,1622561.0574712644,en,4.381,"Crime, Drama, Mystery, Thriller",Eagle-Lion Films,United States of America,English,1949.0,1940.0,1940s
+43810,Down Argentine Way,6.0,22,Released,1940-10-11,8980970.675675675,89,1622561.0574712644,en,2.912,"Comedy, Drama, Music, Romance",20th Century Fox,United States of America,English,1940.0,1940.0,1940s
+43610,The Valley of Decision,7.6,22,Released,1945-05-03,9132000.0,119,2160000.0,en,7.257,Drama,Metro-Goldwyn-Mayer,United States of America,English,1945.0,1940.0,1940s
+121128,Paris Frills,6.409,22,Released,1945-06-20,8980970.675675675,111,1622561.0574712644,fr,3.516,"Drama, Romance",Essor Cinematographique Francais,France,French,1945.0,1940.0,1940s
+45166,All My Sons,5.9,22,Released,1948-05-01,8980970.675675675,94,1622561.0574712644,en,3.036,Drama,Universal International Pictures,United States of America,English,1948.0,1940.0,1940s
+65581,Silver River,6.1,22,Released,1948-05-20,8980970.675675675,110,1622561.0574712644,en,4.069,"Drama, Romance, Western",Warner Bros. Pictures,United States of America,"English, Italian",1948.0,1940.0,1940s
+37039,Among the Living,6.0,21,Released,1941-12-12,8980970.675675675,69,1622561.0574712644,en,1.487,"Drama, Mystery, Thriller",Paramount,United States of America,English,1941.0,1940.0,1940s
+48484,Gran Casino,5.2,21,Released,1947-06-12,8980970.675675675,92,1622561.0574712644,es,1.982,"Music, Drama, Comedy",Películas Anahuac S.A.,Mexico,Spanish,1947.0,1940.0,1940s
+44533,Prince of Foxes,6.095,21,Released,1949-11-11,8980970.675675675,107,1622561.0574712644,en,5.135,"Adventure, Drama, History",20th Century Fox,United States of America,"English, Italian",1949.0,1940.0,1940s
+160660,Confidential Agent,5.714,21,Released,1945-11-02,8980970.675675675,118,1622561.0574712644,en,2.942,Drama,Warner Bros. Pictures,United States of America,"English, German",1945.0,1940.0,1940s
+29846,The Accused,5.881,21,Released,1949-01-12,8980970.675675675,101,1622561.0574712644,en,2.832,"Drama, Romance, Thriller","Paramount, Hal Wallis Productions",United States of America,English,1949.0,1940.0,1940s
+114790,Under the Bridges,7.2,21,Released,1946-08-31,8980970.675675675,99,1622561.0574712644,de,0.98,"Comedy, Drama, Romance","UFA, Terra-Filmkunst",Germany,German,1946.0,1940.0,1940s
+117123,Dick Tracy's Dilemma,5.3,21,Released,1947-05-20,8980970.675675675,60,1622561.0574712644,en,4.938,"Drama, Crime",RKO Radio Pictures,United States of America,English,1947.0,1940.0,1940s
+26838,High Wall,6.19,21,Released,1947-12-17,8980970.675675675,99,1622561.0574712644,en,2.817,"Crime, Drama",Metro-Goldwyn-Mayer,United States of America,English,1947.0,1940.0,1940s
+126265,Not Wanted,7.048,21,Released,1949-06-24,8980970.675675675,91,1622561.0574712644,en,3.449,Drama,Emerald Productions Inc.,United States of America,English,1949.0,1940.0,1940s
+79372,Tortilla Flat,5.5,21,Released,1942-05-21,8980970.675675675,105,1622561.0574712644,en,3.238,"Comedy, Drama, Romance",Metro-Goldwyn-Mayer,United States of America,English,1942.0,1940.0,1940s
+63151,The Storm Within,6.524,21,Released,1948-12-01,8980970.675675675,100,1622561.0574712644,fr,2.293,Drama,Les Films Ariane,France,French,1948.0,1940.0,1940s
+105509,Angelina,6.6,21,Released,1947-11-12,8980970.675675675,90,1622561.0574712644,it,2.868,Drama,"Ora Film, Lux Film",Italy,Italian,1947.0,1940.0,1940s
+104720,Forever Amber,5.7,21,Released,1947-10-10,8980970.675675675,138,1622561.0574712644,en,5.233,"Drama, History, Romance",20th Century Fox,United States of America,English,1947.0,1940.0,1940s
+48127,The North Star,6.286,21,Released,1943-11-04,8980970.675675675,108,1622561.0574712644,en,5.282,"Drama, War",Samuel Goldwyn Productions,United States of America,"English, German, Russian",1943.0,1940.0,1940s
+61436,Behind Green Lights,5.595,21,Released,1946-02-15,8980970.675675675,64,1622561.0574712644,en,2.746,"Crime, Drama",20th Century Fox,United States of America,English,1946.0,1940.0,1940s
+41073,The Wicked Lady,6.2,21,Released,1945-11-15,8980970.675675675,104,1622561.0574712644,en,2.732,"Adventure, Drama","Gainsborough Pictures, J. Arthur Rank Organisation",United Kingdom,"English, Italian",1945.0,1940.0,1940s
+43822,The Stars Look Down,6.3,20,Released,1940-01-22,8980970.675675675,110,1622561.0574712644,en,3.267,Drama,Grafton Films,United Kingdom,English,1940.0,1940.0,1940s
+146783,The Bandit,6.875,20,Released,1946-10-05,8980970.675675675,78,1622561.0574712644,it,1.994,"Drama, Crime","Lux Film, R.D.L.",Italy,Italian,1946.0,1940.0,1940s
+74012,Crash Dive,6.225,20,Released,1943-04-22,8980970.675675675,106,1622561.0574712644,en,3.338,"War, Romance, Drama, Action, Adventure, Thriller",20th Century Fox,United States of America,"German, English",1943.0,1940.0,1940s
+37352,An Act of Murder,6.65,20,Released,1948-12-05,8980970.675675675,91,1622561.0574712644,en,1.893,"Crime, Drama",Universal International Pictures,United States of America,English,1948.0,1940.0,1940s
+195382,In the Name of the Law,7.0,20,Released,1949-03-13,8980970.675675675,100,1622561.0574712644,it,2.173,"Crime, Drama",Lux Film,Italy,Italian,1949.0,1940.0,1940s
+44542,Ivy,7.2,20,Released,1947-06-26,8980970.675675675,99,1622561.0574712644,en,3.2,"Drama, Thriller","Interwood Productions, Universal International Pictures",United States of America,English,1947.0,1940.0,1940s
+29241,Strange Confession,6.825,20,Released,1945-10-05,8980970.675675675,62,1622561.0574712644,en,2.405,"Crime, Mystery, Drama, Horror",Universal Pictures,United States of America,English,1945.0,1940.0,1940s
+56598,The Lady in Question,6.7,20,Released,1940-08-07,8980970.675675675,80,1622561.0574712644,en,2.595,"Romance, Comedy, Drama",Columbia Pictures,United States of America,English,1940.0,1940.0,1940s
+43812,Knute Rockne All American,5.9,20,Released,1940-10-05,8980970.675675675,98,1622561.0574712644,en,3.312,Drama,Warner Bros. Pictures,United States of America,English,1940.0,1940.0,1940s
+72544,The Lost Moment,6.575,20,Released,1947-11-21,8980970.675675675,89,1622561.0574712644,en,3.29,"Drama, Thriller, Romance",Walter Wanger Productions,United States of America,English,1947.0,1940.0,1940s
+94241,Sundown,5.4,20,Released,1941-10-31,8980970.675675675,90,1622561.0574712644,en,3.427,"Drama, War",Walter Wanger Productions,United States of America,English,1941.0,1940.0,1940s
+103863,The Halfway House,6.6,19,Released,1944-02-01,8980970.675675675,95,1622561.0574712644,en,3.323,"Mystery, Drama, Fantasy",Ealing Studios,United Kingdom,"English, Welsh",1944.0,1940.0,1940s
+43811,"Edison, the Man",6.7,19,Released,1940-05-10,8980970.675675675,107,1622561.0574712644,en,4.086,"History, Drama",Metro-Goldwyn-Mayer,United States of America,English,1940.0,1940.0,1940s
+33079,Dishonored Lady,5.7,19,Released,1947-05-16,8980970.675675675,85,1622561.0574712644,en,3.514,"Crime, Drama","Hunt Stromberg Productions, United Artists",United States of America,English,1947.0,1940.0,1940s
+49502,So Evil My Love,6.4,19,Released,1948-08-02,8980970.675675675,109,1622561.0574712644,en,2.125,"Drama, Thriller",Hal Wallis Productions,United States of America,"English, French",1948.0,1940.0,1940s
+23334,Port of New York,4.7,19,Released,1949-11-28,8980970.675675675,82,1622561.0574712644,en,2.33,"Crime, Drama","Samba Films, Aubrey Schenck Productions",United States of America,English,1949.0,1940.0,1940s
+129815,Blanche Fury,6.1,19,Released,1948-02-19,8980970.675675675,90,1500000.0,en,2.057,"Drama, Thriller, History, Romance, Mystery","Independent Producers, Cineguild, J. Arthur Rank Organisation",United Kingdom,English,1948.0,1940.0,1940s
+23861,Command Decision,6.7,19,Released,1948-12-23,8980970.675675675,112,1622561.0574712644,en,4.723,"War, Drama",Metro-Goldwyn-Mayer,United States of America,English,1948.0,1940.0,1940s
+148075,The House I Live In,5.8,19,Released,1945-11-09,8980970.675675675,11,1622561.0574712644,en,2.455,"Drama, Music",Frank Ross Productions,United States of America,English,1945.0,1940.0,1940s
+38683,Cobra Woman,5.2,19,Released,1944-05-12,8980970.675675675,71,1622561.0574712644,en,2.874,"Adventure, Drama",Universal Pictures,United States of America,English,1944.0,1940.0,1940s
+117457,Salon Mexico,6.5,19,Released,1949-02-25,8980970.675675675,91,1622561.0574712644,es,3.25,Drama,Clasa Films Mundiales,Mexico,Spanish,1949.0,1940.0,1940s
+43806,Abe Lincoln in Illinois,6.842,19,Released,1940-02-22,8980970.675675675,110,1622561.0574712644,en,3.687,"Drama, History",RKO Radio Pictures,United States of America,English,1940.0,1940.0,1940s
+78315,The Cross of Lorraine,6.2,19,Released,1943-11-12,8980970.675675675,90,1622561.0574712644,en,3.158,"War, Drama","Loew's Incorporated, Metro-Goldwyn-Mayer",United States of America,"English, German",1943.0,1940.0,1940s
+85346,Undertow,6.026,19,Released,1949-12-03,8980970.675675675,71,1622561.0574712644,en,2.261,"Crime, Drama, Thriller",Universal International Pictures,United States of America,English,1949.0,1940.0,1940s
+116588,Pueblerina,6.711,19,Released,1949-07-06,8980970.675675675,111,1622561.0574712644,es,1.579,"Drama, Romance","Producciones Reforma, Ultramar Films",Mexico,Spanish,1949.0,1940.0,1940s
+26533,The Fallen Sparrow,5.658,19,Released,1943-08-19,8980970.675675675,94,1622561.0574712644,en,2.437,"Drama, Mystery, Thriller",RKO Radio Pictures,United States of America,"German, English, Italian",1943.0,1940.0,1940s
+65777,The October Man,5.974,19,Released,1947-08-28,8980970.675675675,95,1622561.0574712644,en,1.582,"Drama, Mystery, Thriller","Two Cities Films, J. Arthur Rank Organisation",United Kingdom,English,1947.0,1940.0,1940s
+43447,One Touch of Venus,7.0,19,Released,1948-08-01,8980970.675675675,82,1622561.0574712644,en,3.433,"Comedy, Drama, Fantasy, Romance","Universal International Pictures, Artists Alliance",United States of America,English,1948.0,1940.0,1940s
+25862,Blues in the Night,6.474,19,Released,1941-11-15,8980970.675675675,88,1622561.0574712644,en,3.163,"Crime, Drama, Music",Warner Bros. Pictures,United States of America,English,1941.0,1940.0,1940s
+132122,Chains,6.632,19,Released,1949-10-29,8980970.675675675,95,1622561.0574712644,it,2.39,"Crime, Drama","Labor Film, Titanus",Italy,Italian,1949.0,1940.0,1940s
+94770,Difficult Years,7.9,19,Released,1948-12-28,8980970.675675675,110,1622561.0574712644,it,2.736,Drama,Briguglio Film,Italy,Italian,1948.0,1940.0,1940s
+82819,The Captive Heart,6.6,19,Released,1946-04-29,8980970.675675675,104,1622561.0574712644,en,2.928,"Drama, War",Ealing Studios,United Kingdom,"English, German",1946.0,1940.0,1940s
+84084,Wilson,5.7,19,Released,1944-08-01,2000000.0,154,2995000.0,en,2.012,"Drama, History",20th Century Fox,United States of America,English,1944.0,1940.0,1940s
+43494,The Enchanted Cottage,7.526,19,Released,1945-04-28,8980970.675675675,91,1622561.0574712644,en,2.412,"Drama, Fantasy, Romance",RKO Radio Pictures,United States of America,English,1945.0,1940.0,1940s
+48994,Smash-Up: The Story of a Woman,6.053,19,Released,1947-03-01,8980970.675675675,103,1622561.0574712644,en,2.922,Drama,Universal International Pictures,United States of America,English,1947.0,1940.0,1940s
+52440,The White Cliffs of Dover,6.789,19,Released,1944-05-11,8980970.675675675,126,1622561.0574712644,en,3.066,"Drama, Romance, War",Metro-Goldwyn-Mayer,United States of America,"German, English, French",1944.0,1940.0,1940s
+44994,Mr. Orchid,6.4,18,Released,1946-04-30,8980970.675675675,95,1622561.0574712644,fr,2.368,"Drama, War",,France,French,1946.0,1940.0,1940s
+83932,Conspirator,6.3,18,Released,1949-07-28,8980970.675675675,87,1622561.0574712644,en,2.429,Drama,Metro-Goldwyn-Mayer,United Kingdom,English,1949.0,1940.0,1940s
+85677,The Constant Nymph,5.8,18,Released,1943-06-23,8980970.675675675,112,1622561.0574712644,en,2.644,"Drama, Music, Romance",Warner Bros. Pictures,United States of America,English,1943.0,1940.0,1940s
+26663,The Man I Love,6.111,18,Released,1946-12-26,8980970.675675675,96,1622561.0574712644,en,1.675,Drama,Warner Bros. Pictures,United States of America,English,1946.0,1940.0,1940s
+26805,Night Editor,5.389,18,Released,1946-03-29,8980970.675675675,68,1622561.0574712644,en,3.427,"Crime, Drama",Columbia Pictures,United States of America,English,1946.0,1940.0,1940s
+43438,The Rocking Horse Winner,6.194,18,Released,1949-11-30,8980970.675675675,91,1622561.0574712644,en,2.009,Drama,Two Cities Films,United Kingdom,English,1949.0,1940.0,1940s
+25407,Riff-Raff,6.028,18,Released,1947-06-28,8980970.675675675,80,1622561.0574712644,en,2.182,"Drama, Thriller, Adventure, Comedy",RKO Radio Pictures,United States of America,English,1947.0,1940.0,1940s
+150778,So Proudly We Hail,5.25,18,Released,1943-09-09,8980970.675675675,126,1622561.0574712644,en,4.09,"Drama, Romance, War",Paramount,United States of America,English,1943.0,1940.0,1940s
+204711,Candlelight in Algeria,5.667,18,Released,1944-03-19,8980970.675675675,82,1622561.0574712644,en,1.67,"Drama, War",British Aviation Pictures,United Kingdom,English,1944.0,1940.0,1940s
+36497,The Great Moment,6.028,18,Released,1944-07-18,8980970.675675675,83,1622561.0574712644,en,2.307,"Comedy, Drama",Paramount,United States of America,English,1944.0,1940.0,1940s
+120481,Come to the Stable,6.5,18,Released,1949-01-01,8980970.675675675,94,1622561.0574712644,en,3.07,"Comedy, Drama",20th Century Fox,United States of America,"French, English",1949.0,1940.0,1940s
+31324,Rage in Heaven,6.2,18,Released,1941-03-07,8980970.675675675,85,1622561.0574712644,en,3.776,"Drama, Thriller",Metro-Goldwyn-Mayer,United States of America,"French, English",1941.0,1940.0,1940s
+98482,Commandos Strike at Dawn,5.222,18,Released,1942-12-30,8980970.675675675,98,1622561.0574712644,en,4.291,"War, Drama",Columbia Pictures,United States of America,"English, Spanish",1942.0,1940.0,1940s
+42325,Bewitched,5.306,18,Released,1945-07-04,8980970.675675675,65,1622561.0574712644,en,3.614,Drama,Metro-Goldwyn-Mayer,United States of America,English,1945.0,1940.0,1940s
+99627,"East Side, West Side",7.0,18,Released,1949-12-22,8980970.675675675,108,1622561.0574712644,en,5.185,"Drama, Romance",Metro-Goldwyn-Mayer,United States of America,English,1949.0,1940.0,1940s
+55240,Uncertain Glory,6.6,18,Released,1944-04-07,8980970.675675675,102,1622561.0574712644,en,3.156,"Crime, Drama, Romance, Thriller, War",Warner Bros. Pictures,United States of America,English,1944.0,1940.0,1940s
+111470,Billy the Kid,4.639,18,Released,1941-05-30,8980970.675675675,94,1622561.0574712644,en,5.115,"Drama, Western","Loew's Incorporated, Metro-Goldwyn-Mayer",United States of America,English,1941.0,1940.0,1940s
+30614,Strange Impersonation,6.0,18,Released,1946-03-16,8980970.675675675,68,1622561.0574712644,en,2.101,"Drama, Thriller, Romance",W. Lee Wilder Productions,United States of America,English,1946.0,1940.0,1940s
+43177,Son of Lassie,5.944,18,Released,1945-04-20,8980970.675675675,102,1622561.0574712644,en,4.551,"Action, Drama, Family, Adventure",Metro-Goldwyn-Mayer,United States of America,English,1945.0,1940.0,1940s
+118536,The Private Affairs of Bel Ami,6.611,18,Released,1947-04-25,8980970.675675675,112,1622561.0574712644,en,4.0,Drama,"United Artists, David L. Loew Productions",United States of America,English,1947.0,1940.0,1940s
+182756,Perfect Strangers,7.0,18,Released,1945-10-15,8980970.675675675,102,1622561.0574712644,en,3.883,"Drama, Romance","London Films Productions, Metro-Goldwyn-Mayer British Studios",United Kingdom,English,1945.0,1940.0,1940s
+121141,The Last Stage,7.2,18,Released,1948-03-28,8980970.675675675,107,1622561.0574712644,pl,1.821,Drama,Film Polski,Poland,"French, German, Polish, Russian",1948.0,1940.0,1940s
+37300,The Woman in White,5.417,18,Released,1948-05-07,8980970.675675675,109,1622561.0574712644,en,2.185,"Drama, Mystery, Romance, Thriller",Warner Bros. Pictures,United States of America,English,1948.0,1940.0,1940s
+123295,My Reputation,7.1,17,Released,1946-01-25,8980970.675675675,94,1622561.0574712644,en,5.477,"Drama, Romance",Warner Bros. Pictures,United States of America,English,1946.0,1940.0,1940s
+108256,Good Sam,6.118,17,Released,1948-09-01,8980970.675675675,114,1622561.0574712644,en,5.344,"Comedy, Drama, Romance",Rainbow Productions,United States of America,English,1948.0,1940.0,1940s
+18562,Gung Ho!,5.1,17,Released,1943-12-20,8980970.675675675,88,1622561.0574712644,en,4.098,"Action, Adventure, Drama, War","Universal Pictures, Walter Wanger Productions",United States of America,English,1943.0,1940.0,1940s
+147886,The Great Sinner,6.824,17,Released,1949-06-29,8980970.675675675,110,2075000.0,en,2.629,Drama,Metro-Goldwyn-Mayer,United States of America,English,1949.0,1940.0,1940s
+32327,Dreams That Money Can Buy,6.412,17,Released,1947-09-01,8980970.675675675,80,1622561.0574712644,en,2.293,"Drama, Fantasy",,United States of America,English,1947.0,1940.0,1940s
+25807,Red Light,5.647,17,Released,1949-09-30,8980970.675675675,83,1622561.0574712644,en,2.693,"Crime, Drama, Thriller",Roy Del Ruth Productions,United States of America,English,1949.0,1940.0,1940s
+47393,Krakatit,6.471,17,Released,1948-04-09,8980970.675675675,110,1622561.0574712644,cs,3.352,"Science Fiction, Drama",Československá filmová společnost,Czechoslovakia,Czech,1948.0,1940.0,1940s
+18703,My Dear Secretary,5.9,17,Released,1948-11-05,8980970.675675675,94,1622561.0574712644,en,3.967,"Drama, Romance, Comedy",Cardinal Pictures,United States of America,English,1948.0,1940.0,1940s
+48286,The Lady Confesses,4.265,17,Released,1945-05-16,8980970.675675675,64,1622561.0574712644,en,1.751,"Drama, Mystery, Thriller",Alexander-Stern Productions,United States of America,English,1945.0,1940.0,1940s
+77123,A Royal Scandal,6.971,17,Released,1945-03-26,8980970.675675675,94,1622561.0574712644,en,6.295,"Comedy, Drama, History",20th Century Fox,United States of America,English,1945.0,1940.0,1940s
+115596,Ornamental Hairpin,6.471,17,Released,1941-08-26,8980970.675675675,71,1622561.0574712644,ja,2.74,"Romance, Drama",Shochiku,Japan,Japanese,1941.0,1940.0,1940s
+94959,"Edward, My Son",6.8,17,Released,1949-03-01,8980970.675675675,112,1622561.0574712644,en,2.637,Drama,Metro-Goldwyn-Mayer British Studios,United Kingdom,English,1949.0,1940.0,1940s
+181081,The Kneeling Goddess,6.2,17,Released,1947-08-13,8980970.675675675,107,1622561.0574712644,es,1.519,"Crime, Drama",Panamerican Films S.A.,Mexico,Spanish,1947.0,1940.0,1940s
+26385,Walk a Crooked Mile,5.5,17,Released,1948-09-02,8980970.675675675,91,1622561.0574712644,en,2.266,"Crime, Drama","Columbia Pictures, Edward Small Productions",United States of America,English,1948.0,1940.0,1940s
+71984,Cottage to Let,6.4,17,Released,1941-09-06,8980970.675675675,90,1622561.0574712644,en,3.349,"Comedy, Drama, Thriller","Gainsborough Pictures, Gaumont-British Picture Corporation",United Kingdom,English,1941.0,1940.0,1940s
+75315,Texas,6.5,17,Released,1941-10-09,8980970.675675675,93,1622561.0574712644,en,5.888,"Drama, Romance, Western",Columbia Pictures,United States of America,English,1941.0,1940.0,1940s
+29368,A Place of One's Own,5.353,17,Released,1945-03-20,8980970.675675675,92,1622561.0574712644,en,1.66,"Drama, Horror, Mystery, Thriller",Gainsborough Pictures,United Kingdom,English,1945.0,1940.0,1940s
+80890,The Great Gatsby,5.324,17,Released,1949-07-13,8980970.675675675,91,1622561.0574712644,en,3.752,Drama,Paramount,United States of America,English,1949.0,1940.0,1940s
+92796,Black Magic,6.147,17,Released,1949-08-19,8980970.675675675,105,1622561.0574712644,en,4.243,"Drama, Thriller, Romance","Edward Small Productions, United Artists","United States of America, Italy",English,1949.0,1940.0,1940s
+42885,Strangers in the Night,6.1,17,Released,1944-09-12,8980970.675675675,56,1622561.0574712644,en,2.265,"Crime, Drama, Mystery",Republic Pictures,United States of America,English,1944.0,1940.0,1940s
+23022,Jigsaw,4.824,17,Released,1949-03-11,8980970.675675675,70,1622561.0574712644,en,4.323,"Drama, Mystery, Thriller",Tower Pictures Inc.,United States of America,English,1949.0,1940.0,1940s
+92399,The Story of Dr. Wassell,6.147,17,Released,1944-07-04,8980970.675675675,140,1622561.0574712644,en,3.479,"Action, Adventure, Drama, Romance, War",Paramount,United States of America,English,1944.0,1940.0,1940s
+94259,Test Tube Babies,3.618,17,Released,1948-04-09,8980970.675675675,70,1622561.0574712644,en,0.959,Drama,Screen Classics (II),United States of America,English,1948.0,1940.0,1940s
+26657,Nobody Lives Forever,5.971,17,Released,1946-11-01,8980970.675675675,100,1622561.0574712644,en,3.831,"Crime, Drama",Warner Bros. Pictures,United States of America,English,1946.0,1940.0,1940s
+44087,The Way to the Stars,5.4,17,Released,1945-06-16,8980970.675675675,109,1622561.0574712644,en,3.299,"Drama, War, Romance","Two Cities Films, United Artists",United Kingdom,English,1945.0,1940.0,1940s
+72847,The Unfaithful,6.029,17,Released,1947-07-01,8980970.675675675,109,1622561.0574712644,en,3.868,"Crime, Drama, Mystery",Warner Bros. Pictures,United States of America,English,1947.0,1940.0,1940s
+38395,Scene of the Crime,6.529,17,Released,1949-07-28,8980970.675675675,94,1622561.0574712644,en,2.982,"Drama, Crime",Metro-Goldwyn-Mayer,United States of America,English,1949.0,1940.0,1940s
+127112,Snow Trail,7.2,17,Released,1947-08-05,8980970.675675675,89,1622561.0574712644,ja,2.724,"Drama, Crime",TOHO,Japan,Japanese,1947.0,1940.0,1940s
+43518,Thousands Cheer,6.4,17,Released,1943-09-13,8980970.675675675,126,1622561.0574712644,en,3.526,"Comedy, Drama, Romance, Music",Metro-Goldwyn-Mayer,United States of America,English,1943.0,1940.0,1940s
+26592,Nora Prentiss,5.867,16,Released,1947-02-22,8980970.675675675,111,1622561.0574712644,en,1.894,Drama,Warner Bros. Pictures,United States of America,English,1947.0,1940.0,1940s
+26666,Calcutta,6.188,16,Released,1946-12-20,8980970.675675675,83,1622561.0574712644,en,3.3,"Crime, Drama",Paramount,United States of America,English,1946.0,1940.0,1940s
+237065,John Henry and the Inky-Poo,6.0,16,Released,1946-09-06,8980970.675675675,7,1622561.0574712644,en,1.548,"Animation, Drama",George Pal Productions,United States of America,English,1946.0,1940.0,1940s
+108843,Our Vines Have Tender Grapes,6.8,16,Released,1945-09-06,8980970.675675675,105,1622561.0574712644,en,2.494,"Drama, Family",Metro-Goldwyn-Mayer,United States of America,English,1945.0,1940.0,1940s
+55239,Northern Pursuit,5.938,16,Released,1943-11-07,8980970.675675675,93,1622561.0574712644,en,4.334,"Drama, Adventure, War",Warner Bros. Pictures,United States of America,"German, English",1943.0,1940.0,1940s
+27112,Corridor of Mirrors,5.65,16,Released,1948-02-23,8980970.675675675,105,1622561.0574712644,en,4.644,"Drama, Fantasy, Mystery, Romance, Horror","Apollo Films, J. Arthur Rank Organisation",United Kingdom,English,1948.0,1940.0,1940s
+43504,The Fighting Sullivans,6.5,16,Released,1944-02-03,8980970.675675675,112,1622561.0574712644,en,2.375,"Drama, History, War",20th Century Fox,United States of America,English,1944.0,1940.0,1940s
+161512,Mission to Moscow,5.156,16,Released,1943-04-29,8980970.675675675,124,1622561.0574712644,en,3.648,"War, Drama, History",Warner Bros. Pictures,United States of America,"English, Russian",1943.0,1940.0,1940s
+43510,Guadalcanal Diary,5.719,16,Released,1943-10-27,8980970.675675675,93,1622561.0574712644,en,3.617,"Action, War, Drama",20th Century Fox,United States of America,English,1943.0,1940.0,1940s
+31206,The Jolson Story,6.7,16,Released,1946-10-10,8980970.675675675,128,1622561.0574712644,en,3.241,"Drama, Music",Columbia Pictures,United States of America,English,1946.0,1940.0,1940s
+193492,Distant Journey,6.688,16,Released,1949-06-01,8980970.675675675,104,1622561.0574712644,cs,1.554,Drama,Československý státní film,Czechoslovakia,"Czech, German, Hebrew",1949.0,1940.0,1940s
+28286,Reunion in France,6.5,16,Released,1942-12-25,8980970.675675675,104,1622561.0574712644,en,3.427,"Drama, Romance, War",Metro-Goldwyn-Mayer,United States of America,"English, French, German",1942.0,1940.0,1940s
+257050,Beating Heart,6.4,16,Released,1940-02-01,8980970.675675675,97,1622561.0574712644,fr,1.141,Drama,Ciné-Alliance,France,French,1940.0,1940.0,1940s
+73983,Race Street,5.813,16,Released,1948-09-11,8980970.675675675,79,1622561.0574712644,en,1.577,"Crime, Drama",RKO Radio Pictures,United States of America,English,1948.0,1940.0,1940s
+43458,Words and Music,5.5,16,Released,1948-12-31,8980970.675675675,121,1622561.0574712644,en,4.653,"Drama, Music",Metro-Goldwyn-Mayer,United States of America,English,1948.0,1940.0,1940s
+87654,Death Is a Caress,5.8,16,Released,1949-08-29,8980970.675675675,89,1622561.0574712644,no,1.075,"Drama, Romance",Carlmar Film,Norway,Norwegian,1949.0,1940.0,1940s
+23107,Lady Gangster,5.906,16,Released,1942-04-01,8980970.675675675,62,1622561.0574712644,en,3.645,"Crime, Drama",Warner Bros. Pictures,United States of America,English,1942.0,1940.0,1940s
+104083,Tulsa,6.219,16,Released,1949-04-13,8980970.675675675,90,1622561.0574712644,en,3.101,Drama,Eagle-Lion Films,United States of America,English,1949.0,1940.0,1940s
+213615,Piccolo mondo antico,6.7,16,Released,1941-04-10,8980970.675675675,106,1622561.0574712644,it,2.438,"Drama, Romance, History","Industrie Cinematografiche Italiane (ICI), Artisti Tecnici Associati (ATA)",Italy,Italian,1941.0,1940.0,1940s
+84086,One Foot in Heaven,6.594,16,Released,1941-11-01,8980970.675675675,108,1622561.0574712644,en,2.919,Drama,Warner Bros. Pictures,United States of America,English,1941.0,1940.0,1940s
+25409,Suspense,6.6,16,Released,1946-06-15,8980970.675675675,101,1622561.0574712644,en,2.274,"Drama, Romance",King Brothers Productions,United States of America,English,1946.0,1940.0,1940s
+62749,Bombardier,5.4,16,Released,1943-05-14,8980970.675675675,99,1622561.0574712644,en,4.129,"Drama, War",RKO Radio Pictures,United States of America,English,1943.0,1940.0,1940s
+42061,Street of Chance,5.2,16,Released,1942-10-03,8980970.675675675,74,1622561.0574712644,en,2.152,"Drama, Mystery, Thriller",Paramount,United States of America,English,1942.0,1940.0,1940s
+83031,The Life and Adventures of Nicholas Nickleby,6.433,15,Released,1947-03-12,8980970.675675675,108,1622561.0574712644,en,2.947,Drama,Ealing Studios,United Kingdom,English,1947.0,1940.0,1940s
+18992,My Friend Flicka,6.0,15,Released,1943-05-26,8980970.675675675,89,1622561.0574712644,en,2.203,"Action, Adventure, Drama, Family, Western",20th Century Fox,United States of America,English,1943.0,1940.0,1940s
+22750,The Blood of Jesus,4.733,15,Released,1941-04-26,8980970.675675675,57,5000.0,en,0.914,"Music, Drama, Fantasy","Amegro Films, Sack Amusement Enterprises",United States of America,English,1941.0,1940.0,1940s
+92486,Dancing with Crime,6.4,15,Released,1947-06-25,8980970.675675675,83,1622561.0574712644,en,2.064,"Crime, Drama, Mystery","Coronet Films, Alliance Films",United Kingdom,English,1947.0,1940.0,1940s
+88812,The Hucksters,6.9,15,Released,1947-07-17,8980970.675675675,115,1622561.0574712644,en,3.158,"Comedy, Drama, Romance",Metro-Goldwyn-Mayer,United States of America,English,1947.0,1940.0,1940s
+41491,Strange Illusion,5.533,15,Released,1945-03-31,8980970.675675675,87,1622561.0574712644,en,2.714,"Drama, Thriller, Mystery",PRC,United States of America,English,1945.0,1940.0,1940s
+117913,The Testimony,6.467,15,Released,1946-02-15,8980970.675675675,94,1622561.0574712644,it,1.723,"Crime, Drama",Orbis Film,Italy,Italian,1946.0,1940.0,1940s
+118011,Another Dawn,6.5,15,Released,1943-11-18,8980970.675675675,108,1622561.0574712644,es,1.091,"Drama, Romance, Thriller",Films Mundiales,Mexico,Spanish,1943.0,1940.0,1940s
+101772,The Last Chance,6.0,15,Released,1945-11-27,8980970.675675675,113,1622561.0574712644,de,1.644,"Drama, War",Praesens-Film AG,Switzerland,"English, French, Italian, German",1945.0,1940.0,1940s
+23395,The Red Pony,5.6,15,Released,1949-03-08,8980970.675675675,91,1622561.0574712644,en,4.217,"Action, Drama, Western",Republic Pictures,United States of America,English,1949.0,1940.0,1940s
+110628,This Above All,6.6,15,Released,1942-05-12,8980970.675675675,110,1622561.0574712644,en,1.798,"Drama, Romance, War",20th Century Fox,United States of America,English,1942.0,1940.0,1940s
+97088,The Great Sacrifice,6.5,15,Released,1944-12-08,8980970.675675675,98,1622561.0574712644,de,0.671,"Drama, Romance",UFA,Germany,German,1944.0,1940.0,1940s
+19388,The Big Shot,6.233,15,Released,1942-06-13,1783000.0,82,417000.0,en,2.439,"Crime, Drama",Warner Bros. Pictures,United States of America,English,1942.0,1940.0,1940s
+120295,Wild Flower,6.4,15,Released,1943-04-24,8980970.675675675,94,1622561.0574712644,es,1.744,"Drama, Romance, War",Films Mundiales,Mexico,Spanish,1943.0,1940.0,1940s
+43526,Journey for Margaret,6.9,15,Released,1942-12-17,8980970.675675675,81,1622561.0574712644,en,2.431,"Drama, War",Metro-Goldwyn-Mayer,United States of America,English,1942.0,1940.0,1940s
+44001,The Unseen,4.033,15,Released,1945-05-12,8980970.675675675,80,1622561.0574712644,en,1.52,"Drama, Mystery, Thriller",Paramount,United States of America,English,1945.0,1940.0,1940s
+84710,Jungle Woman,4.9,15,Released,1944-06-01,8980970.675675675,61,105612.0,en,1.932,"Drama, Fantasy, Horror, Science Fiction",Universal Pictures,United States of America,English,1944.0,1940.0,1940s
+87060,The Proud Valley,6.167,15,Released,1940-04-06,8980970.675675675,76,1622561.0574712644,en,1.796,Drama,"Ealing Studios, CAPAD",United Kingdom,English,1940.0,1940.0,1940s
+125232,The Ball at the Anjo House,6.667,15,Released,1947-09-27,8980970.675675675,89,1622561.0574712644,ja,1.851,Drama,Shochiku,Japan,Japanese,1947.0,1940.0,1940s
+262454,The Cheat,7.2,15,Released,1949-07-26,8980970.675675675,91,1622561.0574712644,fr,1.207,Drama,"DisCina, Les Films Modernes",France,French,1949.0,1940.0,1940s
+185591,The Eagle with Two Heads,7.1,15,Released,1948-09-22,8980970.675675675,93,1622561.0574712644,fr,1.735,Drama,"La Société des Films Sirius, Les Films Ariane",France,French,1948.0,1940.0,1940s
+82101,Mourning Becomes Electra,6.3,15,Released,1947-11-19,8980970.675675675,173,1622561.0574712644,en,3.742,Drama,RKO Radio Pictures,United States of America,English,1947.0,1940.0,1940s
+128854,Hills of Home,6.7,15,Released,1948-11-25,8980970.675675675,97,1622561.0574712644,en,2.588,"Family, Adventure, Action, Drama","Metro-Goldwyn-Mayer, Loew's Incorporated",United States of America,English,1948.0,1940.0,1940s
+43455,The Loves of Carmen,6.833,15,Released,1948-08-23,8980970.675675675,99,1622561.0574712644,en,2.852,"Drama, Romance","Columbia Pictures, The Beckworth Corporation",United States of America,English,1948.0,1940.0,1940s
+64319,Deep Valley,6.0,15,Released,1947-07-30,8980970.675675675,104,1622561.0574712644,en,2.336,Drama,Warner Bros. Pictures,United States of America,English,1947.0,1940.0,1940s
+63981,Summer Light,7.0,15,Released,1943-03-26,8980970.675675675,112,112.0,fr,1.874,Drama,,France,French,1943.0,1940.0,1940s
+36461,Manhandled,5.1,15,Released,1949-07-21,8980970.675675675,97,1622561.0574712644,en,3.333,"Crime, Drama",Paramount,United States of America,English,1949.0,1940.0,1940s
+65532,Strangers in the House,7.3,15,Released,1942-05-16,8980970.675675675,95,1622561.0574712644,fr,3.134,"Drama, Crime, Mystery",Continental Films,France,French,1942.0,1940.0,1940s
+52940,Uncle Silas,5.8,15,Released,1947-10-08,8980970.675675675,98,1622561.0574712644,en,2.712,"Drama, Horror, Mystery","Two Cities Films, J. Arthur Rank Organisation",United Kingdom,English,1947.0,1940.0,1940s
+131770,"Arise, My Love",6.1,15,Released,1940-11-08,8980970.675675675,110,1622561.0574712644,en,3.0,"Comedy, Drama, Romance",Paramount,United States of America,"German, English, Spanish, French",1940.0,1940.0,1940s
+74759,Mine Own Executioner,7.0,15,Released,1947-11-22,8980970.675675675,108,1622561.0574712644,en,1.569,"Thriller, Drama",London Films Productions,United Kingdom,English,1947.0,1940.0,1940s
+278122,A Garibaldian in the Convent,6.8,15,Released,1942-03-10,8980970.675675675,83,1622561.0574712644,it,1.533,"Drama, Romance, History","Industria Cinematografica Italiana (INCINE), Cristallo Film",Italy,Italian,1942.0,1940.0,1940s
+32849,Abandoned,6.2,15,Released,1949-10-26,8980970.675675675,78,1622561.0574712644,en,2.094,"Crime, Drama, Thriller, Mystery",Universal Pictures,United States of America,English,1949.0,1940.0,1940s
+51467,Shed No Tears,4.9,15,Released,1948-06-09,8980970.675675675,70,1622561.0574712644,en,1.805,"Crime, Drama, Romance",Equity Pictures Corporation,United States of America,English,1948.0,1940.0,1940s
+37085,Bury Me Dead,4.6,15,Released,1947-10-18,8980970.675675675,68,1622561.0574712644,en,2.181,"Crime, Drama, Mystery",PRC,United States of America,English,1947.0,1940.0,1940s
+36612,The Hard Way,7.133,15,Released,1943-01-13,8980970.675675675,109,1622561.0574712644,en,3.158,"Drama, Music, Romance",Warner Bros. Pictures,United States of America,English,1943.0,1940.0,1940s
+50117,We Were Strangers,5.9,15,Released,1949-04-27,8980970.675675675,106,1622561.0574712644,en,2.843,"Adventure, Drama, Romance","Columbia Pictures, Horizon Pictures",United States of America,English,1949.0,1940.0,1940s
+56690,Boys from the Streets,7.214,14,Released,1949-12-26,8980970.675675675,77,1622561.0574712644,no,1.433,Drama,Norsk Film,Norway,Norwegian,1949.0,1940.0,1940s
+140090,The Other Love,6.1,14,Released,1947-05-14,8980970.675675675,95,1622561.0574712644,en,3.167,"Drama, Romance",Enterprise Productions,United States of America,English,1947.0,1940.0,1940s
+90807,Home of the Brave,6.643,14,Released,1949-05-12,8980970.675675675,86,1622561.0574712644,en,2.383,"Drama, War",Stanley Kramer Productions,United States of America,English,1949.0,1940.0,1940s
+108994,Green Dolphin Street,6.1,14,Released,1947-01-15,8980970.675675675,141,1622561.0574712644,en,4.086,"Drama, Adventure, Romance",Metro-Goldwyn-Mayer,United States of America,English,1947.0,1940.0,1940s
+109881,Love Letters,6.1,14,Released,1945-10-26,8980970.675675675,101,1622561.0574712644,en,2.841,"Drama, Mystery, Romance",Paramount,United States of America,English,1945.0,1940.0,1940s
+58035,To the Shores of Tripoli,5.143,14,Released,1942-11-09,8980970.675675675,86,1622561.0574712644,en,4.673,"Drama, War, Romance",20th Century Fox,United States of America,English,1942.0,1940.0,1940s
+276155,The Mill on the Po,5.7,14,Released,1949-09-28,8980970.675675675,98,1622561.0574712644,it,2.038,"History, Drama",Lux Film,Italy,Italian,1949.0,1940.0,1940s
+68250,Yellow Canary,5.1,14,Released,1943-12-13,8980970.675675675,94,1622561.0574712644,en,3.896,"Drama, Thriller, War","Herbert Wilcox Productions, RKO Radio Pictures","United Kingdom, United States of America",English,1943.0,1940.0,1940s
+53834,Mr. Peabody and the Mermaid,6.7,14,Released,1948-08-11,8980970.675675675,89,1622561.0574712644,en,4.679,"Comedy, Drama, Fantasy, Romance",Nunnally Johnson Productions,United States of America,English,1948.0,1940.0,1940s
+79376,Dedee,6.821,14,Released,1948-09-03,8980970.675675675,95,1622561.0574712644,fr,2.278,Drama,Films Sacha Gordine,France,"Dutch, English, French, Italian",1948.0,1940.0,1940s
+123665,Dragon Seed,6.4,14,Released,1944-07-20,4627000.0,145,3070000.0,en,5.475,Drama,Metro-Goldwyn-Mayer,United States of America,English,1944.0,1940.0,1940s
+100526,Thunder Rock,6.429,14,Released,1942-12-04,8980970.675675675,112,1622561.0574712644,en,2.621,"Drama, Fantasy, War",Charter Film Productions,United States of America,English,1942.0,1940.0,1940s
+31144,Fear,4.286,14,Released,1946-03-02,8980970.675675675,68,1622561.0574712644,en,2.874,"Crime, Drama, Mystery",Monogram Pictures,United States of America,English,1946.0,1940.0,1940s
+119429,Flesh Will Surrender,7.3,14,Released,1947-09-27,8980970.675675675,96,1622561.0574712644,it,1.93,Drama,"Pao Film, Lux Film",Italy,Italian,1947.0,1940.0,1940s
+65657,The Charterhouse of Parma,6.8,14,Released,1948-02-21,8980970.675675675,170,1622561.0574712644,fr,3.753,"Drama, Romance","Excelsa Film, Les Films André Paulvé, Scalera Film","France, Italy","French, Italian",1948.0,1940.0,1940s
+65506,Lady from Louisiana,5.2,14,Released,1941-04-22,8980970.675675675,82,1622561.0574712644,en,2.814,Drama,Republic Pictures,United States of America,English,1941.0,1940.0,1940s
+114186,Johnny Come Lately,6.5,14,Released,1943-09-03,8980970.675675675,97,1622561.0574712644,en,2.198,Drama,William Cagney Productions,United States of America,English,1943.0,1940.0,1940s
+66707,Johnny Apollo,6.7,14,Released,1940-04-19,8980970.675675675,94,1622561.0574712644,en,1.513,"Drama, Crime, Romance",20th Century Fox,United States of America,English,1940.0,1940.0,1940s
+44530,Son of Fury: The Story of Benjamin Blake,7.214,14,Released,1942-01-29,8980970.675675675,98,1622561.0574712644,en,3.602,"Action, Drama, Romance",20th Century Fox,United States of America,"English, Italian",1942.0,1940.0,1940s

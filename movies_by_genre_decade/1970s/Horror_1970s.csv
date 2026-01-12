@@ -1,0 +1,678 @@
+id,title,vote_average,vote_count,status,release_date,revenue,runtime,budget,original_language,popularity,genres,production_companies,production_countries,spoken_languages,year,decade,decade_label
+348,Alien,8.147,13206,Released,1979-05-25,104931801,117,11000000,en,72.767,"Horror, Science Fiction","Brandywine Productions, 20th Century Fox","United States of America, United Kingdom","English, Spanish",1979.0,1970.0,1970s
+578,Jaws,7.659,9541,Released,1975-06-20,470653000,124,7000000,en,34.492,"Horror, Thriller, Adventure","Zanuck/Brown Productions, Universal Pictures",United States of America,English,1975.0,1970.0,1970s
+9552,The Exorcist,7.72,7247,Released,1973-12-26,441405644,122,12000000,en,94.668,Horror,"Hoya Productions, Warner Bros. Pictures",United States of America,"German, French, Latin, Arabic, Greek, English",1973.0,1970.0,1970s
+948,Halloween,7.562,4987,Released,1978-10-24,70274000,91,325000,en,56.727,"Horror, Thriller","Compass International Pictures, Falcon International Productions",United States of America,English,1978.0,1970.0,1970s
+7340,Carrie,7.3,3415,Released,1976-11-03,25878153,98,1800000,en,25.558,"Horror, Thriller",United Artists,United States of America,English,1976.0,1970.0,1970s
+30497,The Texas Chain Saw Massacre,7.292,2872,Released,1974-10-01,30900000,83,85000,en,40.426,Horror,Vortex,United States of America,English,1974.0,1970.0,1970s
+11906,Suspiria,7.5,2634,Released,1977-02-01,2884265,99,0,it,31.413,Horror,Seda Spettacoli,Italy,"English, Italian, Latin, German",1977.0,1970.0,1970s
+36685,The Rocky Horror Picture Show,7.477,2575,Released,1975-08-14,112892319,100,1200000,en,30.109,"Comedy, Science Fiction, Fantasy, Horror","Michael White Productions, 20th Century Fox","United Kingdom, United States of America",English,1975.0,1970.0,1970s
+985,Eraserhead,7.403,2187,Released,1977-03-19,7000000,89,100000,en,16.53,Horror,American Film Institute (AFI),United States of America,English,1977.0,1970.0,1970s
+923,Dawn of the Dead,7.485,1865,Released,1978-09-02,55000000,127,650000,en,30.73,Horror,"Dawn Associates, Laurel Entertainment","Italy, United States of America",English,1978.0,1970.0,1970s
+794,The Omen,7.398,1815,Released,1976-06-25,60922980,111,2800000,en,22.227,"Horror, Thriller","Mace Neufeld Productions, 20th Century Fox, Harvey Bernhard Productions, Twentieth Century-Fox Productions",United States of America,"English, Italian, Latin",1976.0,1970.0,1970s
+5336,"Salò, or the 120 Days of Sodom",6.414,1800,Released,1976-01-10,22017,117,0,it,34.518,"Drama, Horror","Les Productions Artistes Associés, PEA","France, Italy","German, French, Italian",1976.0,1970.0,1970s
+579,Jaws 2,5.964,1710,Released,1978-06-16,187884007,116,20000000,en,24.336,"Horror, Thriller",Universal Pictures,United States of America,English,1978.0,1970.0,1970s
+20126,Deep Red,7.768,1314,Released,1975-03-07,2864091,127,0,it,15.459,"Horror, Mystery, Thriller","Seda Spettacoli, Rizzoli Film",Italy,Italian,1975.0,1970.0,1970s
+16307,The Wicker Man,7.367,1183,Released,1973-12-06,0,94,810000,en,25.576,Horror,"British Lion Films, Warner Bros. Pictures",United Kingdom,English,1973.0,1970.0,1970s
+11482,The Tenant,7.661,992,Released,1976-05-26,5100000,126,0,en,13.316,"Thriller, Horror, Mystery","Marianne Productions, Paramount",France,"English, French",1976.0,1970.0,1970s
+11850,Invasion of the Body Snatchers,7.192,937,Released,1978-12-20,24946533,116,3500000,en,24.22,"Science Fiction, Horror",United Artists,United States of America,"English, French",1978.0,1970.0,1970s
+931,Don't Look Now,6.932,904,Released,1973-01-18,0,110,1500000,en,14.484,"Thriller, Drama, Horror","Eldorado Films, Casey Productions","Italy, United Kingdom","Italian, English",1973.0,1970.0,1970s
+573,Frenzy,7.1,803,Released,1972-05-25,12600000,116,3500000,en,12.411,"Crime, Thriller, Horror, Comedy","Universal Pictures, Alfred J. Hitchcock Productions",United Kingdom,"English, French, Italian",1972.0,1970.0,1970s
+11449,The Amityville Horror,6.28,802,Released,1979-07-26,86432000,118,0,en,29.901,Horror,American International Pictures,United States of America,English,1979.0,1970.0,1970s
+12262,The Hills Have Eyes,6.177,782,Released,1977-07-22,25000000,90,230000,en,18.031,Horror,Blood Relations Co.,United States of America,English,1977.0,1970.0,1970s
+6404,Nosferatu the Vampyre,7.318,721,Released,1979-01-17,0,107,1400000,de,10.994,"Drama, Horror","Werner Herzog Filmproduktion, Gaumont, ZDF","Germany, France","English, German",1979.0,1970.0,1970s
+20345,The Bird with the Crystal Plumage,7.2,668,Released,1970-02-27,0,96,500000,it,14.68,"Horror, Mystery, Thriller","Seda Spettacoli, CCC Filmkunst","Germany, Italy",Italian,1970.0,1970.0,1970s
+16938,Black Christmas,6.923,667,Released,1974-10-11,4053000,98,620000,en,16.175,"Horror, Mystery, Thriller","August Films, Film Funding Ltd. of Canada, Vision IV, Canadian Film Development Corporation (CFDC), Famous Players",Canada,English,1974.0,1970.0,1970s
+11586,Exorcist II: The Heretic,4.514,623,Released,1977-06-17,30749142,118,14000000,en,29.943,"Drama, Horror, Thriller",Warner Bros. Pictures,United States of America,English,1977.0,1970.0,1970s
+28942,The Brood,6.727,622,Released,1979-05-25,5000000,92,1355000,en,13.184,"Horror, Science Fiction","Canadian Film Development Corporation (CFDC), Elgin International Films, Victor Solnicki Productions, New World Pictures",Canada,English,1979.0,1970.0,1970s
+10766,Damien: Omen II,6.428,607,Released,1978-06-09,26518355,107,6800000,en,18.538,"Horror, Thriller","Mace Neufeld Productions, 20th Century Fox, Harvey Bernhard Productions",United States of America,English,1978.0,1970.0,1970s
+9638,Phantasm,6.598,605,Released,1979-03-28,11988469,89,300000,en,15.645,"Horror, Science Fiction","AVCO Embassy Pictures, New Breed Productions",United States of America,English,1979.0,1970.0,1970s
+15516,The Last House on the Left,5.94,604,Released,1972-08-30,0,84,90000,en,22.071,"Horror, Thriller","Lobster Enterprises, Sean S. Cunningham Films, The Night Co.",United States of America,English,1972.0,1970.0,1970s
+27327,Phantom of the Paradise,7.466,576,Released,1974-10-31,0,92,0,en,14.05,"Music, Comedy, Horror","Harbor Productions, 20th Century Fox",United States of America,English,1974.0,1970.0,1970s
+24831,Piranha,5.905,576,Released,1978-08-03,16000000,94,660000,en,18.483,"Horror, Comedy, Science Fiction","New World Pictures, Chako Film Company",United States of America,English,1978.0,1970.0,1970s
+27429,Shivers,6.349,572,Released,1975-10-10,1000000,88,179000,en,18.906,"Horror, Science Fiction","DAL Productions, Canadian Film Development Corporation (CFDC), Cinépix Film Properties (CFP)",Canada,English,1975.0,1970.0,1970s
+25623,House,7.373,542,Released,1977-08-26,0,88,0,ja,12.268,"Comedy, Fantasy, Horror","PSC, TOHO",Japan,Japanese,1977.0,1970.0,1970s
+7219,Zombie Flesh Eaters,6.644,532,Released,1979-08-25,0,91,0,it,13.636,Horror,Variety Film Production,Italy,Italian,1979.0,1970.0,1970s
+25239,Day of the Woman,5.914,515,Released,1978-11-02,0,101,650000,en,22.599,"Horror, Thriller",Barquel Creations,United States of America,English,1978.0,1970.0,1970s
+29437,Rabid,6.4,421,Released,1977-04-08,0,91,530000,en,15.876,"Horror, Science Fiction","Famous Players, Canadian Film Development Corporation (CFDC), Cinépix Film Properties (CFP), Cinema Entertainment Enterprises, Dunning/Link/Reitman Productions",Canada,English,1977.0,1970.0,1970s
+27431,The Cat o' Nine Tails,6.7,367,Released,1971-02-12,1204739,112,1000000,it,14.492,"Horror, Mystery, Thriller","Labrador Films, Seda Spettacoli, Terra-Filmkunst, Titanus","Germany, France, Italy",Italian,1971.0,1970.0,1970s
+12707,Orca,6.138,356,Released,1977-07-22,14717854,95,17500000,en,17.71,"Adventure, Horror, Thriller","Dino de Laurentiis Cinematografica, Paramount",United States of America,English,1977.0,1970.0,1970s
+22307,Sisters,6.7,332,Released,1972-11-18,1000000,93,500000,en,12.543,"Thriller, Horror, Mystery","Pressman-Williams, American International Pictures",United States of America,"English, French",1972.0,1970.0,1970s
+30689,Four Flies on Grey Velvet,6.52,329,Released,1971-12-17,0,104,0,it,10.966,"Thriller, Mystery, Horror","Universal Productions France S.A., Seda Spettacoli","France, Italy",Italian,1971.0,1970.0,1970s
+5486,A Bay of Blood,6.656,323,Released,1971-09-08,0,85,0,it,16.543,"Horror, Thriller",Nuova Linea Cinematografica,Italy,Italian,1971.0,1970.0,1970s
+49361,Don't Torture a Duckling,7.37,323,Released,1972-09-29,0,105,0,it,11.294,Horror,Medusa Produzione,Italy,Italian,1972.0,1970.0,1970s
+29425,The Crazies,6.0,320,Released,1973-03-16,0,103,275000,en,12.474,"Thriller, Science Fiction, Action, Horror",Pittsburgh Films,United States of America,English,1973.0,1970.0,1970s
+20850,Ilsa: She Wolf of the SS,6.139,319,Released,1975-10-01,0,96,0,en,16.847,"Thriller, Horror, War","Aeteas Filmproduktions, Cinépix Film Properties (CFP)","Canada, United States of America","German, English",1975.0,1970.0,1970s
+12611,The Fury,6.284,319,Released,1978-03-10,24000000,118,5500000,en,11.252,"Horror, Science Fiction, Thriller","Frank Yablans Presentations, 20th Century Fox",United States of America,English,1978.0,1970.0,1970s
+57447,The House with Laughing Windows,7.232,304,Released,1976-08-20,0,110,0,it,9.047,"Mystery, Thriller, Horror",A.M.A. Film,Italy,Italian,1976.0,1970.0,1970s
+17965,The Abominable Dr. Phibes,6.899,276,Released,1971-05-18,0,94,3000000,en,9.152,"Horror, Comedy","Amicus Productions, American International Pictures",United Kingdom,"English, Hebrew",1971.0,1970.0,1970s
+12223,The Stepford Wives,6.615,273,Released,1975-02-12,0,117,0,en,14.277,"Horror, Mystery, Science Fiction, Thriller","Fadsin Cinema Associates, Palomar Pictures International",United States of America,English,1975.0,1970.0,1970s
+38939,Tales from the Crypt,6.85,266,Released,1972-03-09,0,92,0,en,17.841,Horror,"Amicus Productions, Metromedia Producers Corporation",United Kingdom,English,1972.0,1970.0,1970s
+24655,The Car,6.276,254,Released,1977-05-12,0,96,0,en,13.446,Horror,Universal Pictures,United States of America,English,1977.0,1970.0,1970s
+32613,Horror Express,6.314,253,Released,1972-09-30,0,87,300000,en,13.061,Horror,"Benmar Productions, Granada Films, Sincronía","Spain, United Kingdom",English,1972.0,1970.0,1970s
+2182,Attack of the Killer Tomatoes!,5.004,251,Released,1978-10-01,0,87,90000,en,10.151,"Comedy, Horror, Science Fiction",Four Square Productions,United States of America,English,1978.0,1970.0,1970s
+13570,Tourist Trap,6.089,246,Released,1979-03-16,0,90,800000,en,7.274,Horror,Charles Band Productions,United States of America,English,1979.0,1970.0,1970s
+26517,Martin,6.802,232,Released,1977-10-27,0,96,0,en,9.942,"Horror, Drama",Laurel Entertainment,United States of America,English,1977.0,1970.0,1970s
+34193,Magic,6.83,229,Released,1978-11-08,0,107,7000000,en,12.554,"Drama, Horror, Thriller","Joseph E. Levine Productions, 20th Century Fox",United States of America,English,1978.0,1970.0,1970s
+33521,Dracula,6.3,224,Released,1979-07-20,0,109,0,en,18.989,"Horror, Romance","The Mirisch Company, Universal Pictures","United States of America, United Kingdom","English, Dutch, Romanian",1979.0,1970.0,1970s
+23761,"Alice, Sweet Alice",6.404,224,Released,1976-11-13,0,108,340000,en,12.671,"Horror, Mystery",Harristown Funding,United States of America,"English, Latin",1976.0,1970.0,1970s
+13549,Burnt Offerings,6.5,219,Released,1976-10-18,0,116,0,en,11.439,"Horror, Thriller, Mystery","United Artists, PEA, Dan Curtis Productions","Italy, United States of America",English,1976.0,1970.0,1970s
+16180,The Legend of Hell House,6.703,217,Released,1973-06-15,0,95,0,en,15.697,"Horror, Mystery","Academy Pictures, 20th Century Fox",United Kingdom,English,1973.0,1970.0,1970s
+45964,When a Stranger Calls,6.1,216,Released,1979-10-26,0,97,0,en,11.968,"Horror, Thriller, Drama, Crime, Mystery","Melvin Simon Productions, Columbia Pictures",United States of America,English,1979.0,1970.0,1970s
+18775,Demon Seed,5.9,215,Released,1977-04-07,0,94,0,en,14.424,"Horror, Science Fiction",Metro-Goldwyn-Mayer,United States of America,English,1977.0,1970.0,1970s
+43751,Who Can Kill a Child?,7.075,212,Released,1976-04-26,0,112,0,es,9.606,"Drama, Horror, Thriller",Penta Films,Spain,"German, Spanish, English",1976.0,1970.0,1970s
+59189,Phase IV,6.324,208,Released,1974-09-01,0,86,0,en,9.974,"Horror, Science Fiction","Paramount, Alced Productions","United Kingdom, United States of America",English,1974.0,1970.0,1970s
+28498,Theatre of Blood,6.758,194,Released,1973-03-16,1000000,104,0,en,10.444,"Comedy, Horror","Cineman Productions, Harbour Productions Limited, United Artists",United Kingdom,English,1973.0,1970.0,1970s
+27703,The Psychic,6.948,194,Released,1977-08-10,0,97,0,it,10.934,"Mystery, Thriller, Horror",Cinecompany,Italy,Italian,1977.0,1970.0,1970s
+25627,The Living Dead at Manchester Morgue,6.376,182,Released,1974-11-28,0,95,0,it,9.174,"Science Fiction, Horror","Flaminia Produzioni Cinematografiche, Star Films S.A.","Italy, Spain","Italian, Spanish, English",1974.0,1970.0,1970s
+28153,It's Alive,5.922,180,Released,1974-04-26,0,91,500000,en,10.497,"Horror, Science Fiction","Larco Productions, Warner Bros. Pictures",United States of America,English,1974.0,1970.0,1970s
+29143,Eyes of Laura Mars,5.845,177,Released,1978-08-02,20000000,104,7000000,en,14.496,"Drama, Mystery, Thriller, Horror",Columbia Pictures,United States of America,English,1978.0,1970.0,1970s
+18196,The Sentinel,6.1,172,Released,1977-01-07,3,92,0,en,12.674,"Horror, Mystery",Universal Pictures,United States of America,"English, Latin, Italian",1977.0,1970.0,1970s
+48197,The Town That Dreaded Sundown,5.858,166,Released,1976-12-24,0,86,400000,en,8.723,"Horror, Mystery, Thriller, Crime","American International Pictures, Charles B. Pierce Film Productions",United States of America,English,1976.0,1970.0,1970s
+31952,The Vampire Lovers,6.381,164,Released,1970-10-04,0,91,0,en,13.007,Horror,Hammer Film Productions,United Kingdom,"English, German",1970.0,1970.0,1970s
+31624,Torso,6.5,157,Released,1973-01-04,0,93,0,it,7.649,"Horror, Mystery, Thriller",Compagnia Cinematografica Champion,Italy,Italian,1973.0,1970.0,1970s
+30062,Eaten Alive,5.389,157,Released,1976-12-25,0,91,520000,en,8.803,Horror,Mars Production Corporation,United States of America,English,1976.0,1970.0,1970s
+11623,The Medusa Touch,6.837,156,Released,1978-04-13,0,109,0,en,11.361,"Horror, Thriller, Science Fiction, Mystery","Coatesgold, ITC Entertainment","France, United Kingdom",English,1978.0,1970.0,1970s
+16154,Let's Scare Jessica to Death,6.248,153,Released,1971-08-27,0,89,180000,en,9.922,"Horror, Mystery, Drama","The Jessica Company, Paramount",United States of America,English,1971.0,1970.0,1970s
+39995,Long Weekend,6.1,152,Released,1979-03-29,0,92,0,en,9.835,"Horror, Mystery, Thriller","Victorian Film, Dugong Films, Australian Film Commission",Australia,English,1979.0,1970.0,1970s
+13553,The Driller Killer,5.235,150,Released,1979-06-15,0,96,0,en,6.181,Horror,Navaron Productions,United States of America,English,1979.0,1970.0,1970s
+46175,Daughters of Darkness,6.299,149,Released,1971-10-02,0,100,0,en,13.819,"Drama, Horror, Thriller","Showking Films, Maya Films, Ciné Vog Films, Roxy Film","Belgium, France, Germany",English,1971.0,1970.0,1970s
+33020,Dracula A.D. 1972,5.963,147,Released,1972-06-26,0,96,0,en,11.481,Horror,Hammer Film Productions,United Kingdom,English,1972.0,1970.0,1970s
+44510,The Grandmother,6.656,147,Released,1970-07-01,0,34,7119,en,7.067,"Horror, Animation",American Film Institute (AFI),United States of America,English,1970.0,1970.0,1970s
+38783,Trilogy of Terror,6.247,146,Released,1975-03-04,0,72,0,en,13.848,"Horror, Thriller, TV Movie","Dan Curtis Productions, ABC Circle Films",United States of America,English,1975.0,1970.0,1970s
+12237,Faces of Death,4.219,145,Released,1978-11-10,0,105,0,en,11.062,Horror,F.O.D. Productions,United States of America,"English, German",1978.0,1970.0,1970s
+5425,Beyond the Darkness,6.371,143,Released,1979-11-15,0,94,0,it,8.27,Horror,D.R. Comunicazioni di massa,Italy,"English, Italian",1979.0,1970.0,1970s
+29748,Taste the Blood of Dracula,6.1,143,Released,1970-05-07,0,95,0,en,12.567,Horror,Hammer Film Productions,United Kingdom,English,1970.0,1970.0,1970s
+44132,The Beast,5.5,141,Released,1975-08-20,0,98,0,fr,13.193,"Drama, Fantasy, Horror, Romance",Argos Films,France,"French, English, Italian",1975.0,1970.0,1970s
+34479,Scars of Dracula,6.0,140,Released,1970-11-08,0,96,478375,en,11.591,Horror,Hammer Film Productions,United Kingdom,English,1970.0,1970.0,1970s
+30566,Blacula,5.511,139,Released,1972-08-25,0,93,500000,en,8.038,"Horror, Fantasy","American International Pictures, Power Productions",United States of America,English,1972.0,1970.0,1970s
+25993,Asylum,5.964,139,Released,1972-11-17,0,88,0,en,10.281,"Horror, Mystery",Amicus Productions,United Kingdom,English,1972.0,1970.0,1970s
+39261,The House That Dripped Blood,6.289,135,Released,1971-02-22,0,102,0,en,9.875,"Horror, Mystery",Amicus Productions,United Kingdom,English,1971.0,1970.0,1970s
+30903,The Strange Vice of Mrs Wardh,6.828,134,Released,1971-01-15,0,98,0,it,8.536,"Horror, Crime, Mystery","Copercines, Devon Film, Copercines, Cooperativa Cinematográfica","Austria, Italy, Spain","Spanish, Italian",1971.0,1970.0,1970s
+26932,The Island of Dr. Moreau,5.492,133,Released,1977-07-13,0,99,6000000,en,18.547,"Science Fiction, Horror, Adventure",American International Pictures,United States of America,English,1977.0,1970.0,1970s
+63025,A Lizard in a Woman's Skin,6.639,133,Released,1971-02-18,0,104,0,it,8.816,"Mystery, Thriller, Horror","Les Films Corona, International Apollo Films, Atlántida Films, American International Pictures","France, Italy, Spain, United Kingdom","English, Italian",1971.0,1970.0,1970s
+18250,Dr. Phibes Rises Again,6.267,133,Released,1972-07-01,0,89,75000,en,7.574,"Comedy, Horror",American International Pictures,United Kingdom,English,1972.0,1970.0,1970s
+53868,The Vault of Horror,6.328,131,Released,1973-03-16,0,83,0,en,8.729,Horror,"Amicus Productions, Metromedia Producers Corporation","United Kingdom, United States of America",English,1973.0,1970.0,1970s
+27361,Black Moon,6.058,130,Released,1975-09-24,0,101,0,en,9.833,"Fantasy, Horror, Mystery, Science Fiction","Neue Bioskop Film, Nouvelles Éditions de Films (NEF)","Germany, France","English, French",1975.0,1970.0,1970s
+28801,Twins of Evil,6.707,128,Released,1971-10-03,0,87,0,en,8.211,Horror,"The Rank Organisation, Hammer Film Productions",United Kingdom,English,1971.0,1970.0,1970s
+30885,Vampyres,6.028,127,Released,1974-07-06,0,88,0,en,9.098,Horror,Lurco Films,United Kingdom,English,1974.0,1970.0,1970s
+25944,Blood for Dracula,5.599,126,Released,1974-08-13,0,103,0,en,10.921,Horror,"Compagnia Cinematografica Champion, Andy Warhol Productions","Italy, France",English,1974.0,1970.0,1970s
+48014,From Beyond the Grave,6.593,123,Released,1974-02-21,0,97,0,en,6.458,"Fantasy, Horror","Amicus Productions, Warner Bros. Pictures",United Kingdom,English,1974.0,1970.0,1970s
+55784,Grizzly,5.012,122,Released,1976-05-21,0,91,750000,en,7.577,"Horror, Adventure, Thriller","Joda Productions, Montoro Productions Ltd., Film Ventures International",United States of America,English,1976.0,1970.0,1970s
+35669,The Satanic Rites of Dracula,5.589,122,Released,1973-11-03,544476,88,0,en,11.614,Horror,Hammer Film Productions,United Kingdom,English,1973.0,1970.0,1970s
+26774,The Blood on Satan's Claw,6.083,121,Released,1971-01-28,0,97,140000,en,13.503,Horror,"Tigon British Film Productions, Chilton Films, Cannon Group",United Kingdom,English,1971.0,1970.0,1970s
+37601,Tombs of the Blind Dead,6.178,121,Released,1972-04-10,0,101,0,es,8.01,Horror,"Plata Films S.A., Interfilme","Portugal, Spain",Spanish,1972.0,1970.0,1970s
+35280,The Other,6.479,120,Released,1972-05-24,0,108,0,en,9.33,"Drama, Horror, Mystery","Rem, Benchmark, 20th Century Fox",United States of America,English,1972.0,1970.0,1970s
+31579,God Told Me To,5.775,120,Released,1976-10-22,0,91,0,en,6.505,"Crime, Horror, Mystery, Science Fiction",Larco Productions,United States of America,English,1976.0,1970.0,1970s
+17343,Vampyros Lesbos,5.8,119,Released,1971-07-15,0,89,0,es,12.09,Horror,"Tele-Cine Film- und Fernsehproduktion, C. Fénix Films, CCC Filmkunst","Germany, Spain, Turkey",German,1971.0,1970.0,1970s
+18274,Frogs,4.748,119,Released,1972-03-10,0,90,0,en,8.038,Horror,"Peter Thomas Productions, American International Pictures",United States of America,English,1972.0,1970.0,1970s
+31428,Someone's Watching Me!,6.197,119,Released,1978-11-29,0,97,0,en,7.819,"Thriller, Mystery, Horror, TV Movie",Warner Bros. Television,United States of America,English,1978.0,1970.0,1970s
+6591,What Have You Done to Solange?,6.8,119,Released,1972-03-09,0,107,0,it,8.968,"Mystery, Thriller, Horror","Italian International Film, Clodio Cinematografica, Rialto Film Preben-Philipsen, Rialto Film","Germany, Italy, United Kingdom",Italian,1972.0,1970.0,1970s
+3043,Flesh for Frankenstein,5.737,118,Released,1973-11-30,0,95,450000,en,9.937,Horror,"Braunsberg Productions, Carlo Ponti Cinematografica, Compagnia Cinematografica Champion, Rassam Productions, Yanne et Rassam","France, Italy, United States of America","English, French",1973.0,1970.0,1970s
+30901,All the Colors of the Dark,6.538,118,Released,1972-02-28,0,94,0,it,9.31,"Thriller, Horror, Mystery","Astro C.C., Lea Cinematografica, National Cinematografica","Italy, Spain","Spanish, Italian",1972.0,1970.0,1970s
+18979,Captain Kronos: Vampire Hunter,6.187,115,Released,1974-04-07,0,91,400000,en,4.961,"Adventure, Horror",Hammer Film Productions,United Kingdom,English,1974.0,1970.0,1970s
+49126,Audrey Rose,5.522,114,Released,1977-04-06,0,113,0,en,10.907,"Drama, Horror, Thriller","Sterobcar Productions, United Artists",United States of America,English,1977.0,1970.0,1970s
+52943,The Telephone Box,7.1,113,Released,1972-12-13,0,35,0,es,6.86,"Drama, Horror",TVE,Spain,Spanish,1972.0,1970.0,1970s
+32051,Race with the Devil,6.323,113,Released,1975-06-01,0,88,0,en,12.763,"Action, Horror, Thriller","Saber Productions, 20th Century Fox",United States of America,English,1975.0,1970.0,1970s
+38996,Dead of Night,6.3,113,Released,1974-08-29,0,88,0,en,6.05,Horror,"Impact Films, Quadrant Films","Canada, United States of America",English,1974.0,1970.0,1970s
+5485,Baron Blood,6.104,111,Released,1972-02-25,0,98,0,it,7.534,Horror,"Dieter Geissler Filmproduktion, Euro America Produzioni Cinematografiche, American International Pictures","Germany, Italy",Italian,1972.0,1970.0,1970s
+5483,Lisa and the Devil,6.275,111,Released,1973-05-08,0,95,1000000,it,7.833,"Fantasy, Horror","Leone International, Euro America Produzioni Cinematografiche, Roxy Film","Germany, Italy, Spain",Italian,1973.0,1970.0,1970s
+29449,Images,6.873,110,Released,1972-12-18,0,101,0,en,6.872,"Thriller, Drama, Mystery, Horror","Hemdale Film, Columbia Pictures, Lions Gate Films","United States of America, United Kingdom","French, English",1972.0,1970.0,1970s
+30315,Kingdom of the Spiders,5.472,107,Released,1977-08-24,17000000,97,500000,en,10.135,"Horror, Science Fiction",Arachnid Productions Ltd.,United States of America,English,1977.0,1970.0,1970s
+26480,The Legend of the 7 Golden Vampires,5.887,106,Released,1974-07-11,0,89,0,en,11.015,"Action, Horror","Hammer Film Productions, Shaw Brothers","Hong Kong, United Kingdom","Mandarin, English",1974.0,1970.0,1970s
+28051,Five Dolls for an August Moon,5.618,106,Released,1970-03-14,0,82,0,it,8.576,"Mystery, Thriller, Horror",Produzioni Atlas Consorziate,Italy,Italian,1970.0,1970.0,1970s
+24923,Messiah of Evil,6.31,105,Released,1973-05-02,0,89,0,en,9.109,"Horror, Mystery","International Cine Film Corp., V/M Productions",United States of America,English,1973.0,1970.0,1970s
+3581,Death Line,5.805,105,Released,1972-10-13,0,87,0,en,6.793,Horror,"Harbor Ventures, K-L Productions",United Kingdom,English,1972.0,1970.0,1970s
+5481,Shock,6.276,105,Released,1977-08-12,0,95,0,it,6.17,"Horror, Thriller",Laser Films,Italy,"English, Italian",1977.0,1970.0,1970s
+15360,The Night Stalker,6.8,104,Released,1972-01-11,0,74,0,en,9.895,"Mystery, Horror, Thriller, TV Movie",ABC Circle Films,United States of America,English,1972.0,1970.0,1970s
+40074,Alucarda,6.408,103,Released,1977-12-26,0,78,0,es,10.246,Horror,"Yuma Films, 75 Films",Mexico,English,1977.0,1970.0,1970s
+69872,Your Vice Is a Locked Room and Only I Have the Key,6.403,103,Released,1972-08-04,0,97,0,it,8.51,"Horror, Mystery, Thriller",Lea Film,Italy,Italian,1972.0,1970.0,1970s
+34023,Bloodsucking Freaks,4.966,103,Released,1976-11-03,0,85,0,en,8.757,"Horror, Comedy","Troma Entertainment, Alan C. Margolin - Joel M. Reed Productions",United States of America,English,1976.0,1970.0,1970s
+42218,Empire of the Ants,4.892,102,Released,1977-06-29,0,89,0,en,11.519,"Horror, Science Fiction","Cinema 77, American International Pictures",United States of America,English,1977.0,1970.0,1970s
+25241,Squirm,5.01,101,Released,1976-07-30,0,92,0,en,12.069,Horror,"Squirm Company, American International Pictures",United States of America,English,1976.0,1970.0,1970s
+39043,Countess Dracula,5.777,101,Released,1971-01-30,0,93,0,en,8.547,"Drama, Horror",Hammer Film Productions,United Kingdom,"English, Latin",1971.0,1970.0,1970s
+48131,The Shout,5.91,100,Released,1978-06-16,0,86,0,en,8.886,"Horror, Drama, Thriller, Mystery","The Rank Organisation, Jeremy Thomas Productions, National Film Finance Corporation (NFFC), National Film Trustee Company, Recorded Picture Company",United Kingdom,English,1978.0,1970.0,1970s
+26680,Shock Waves,5.02,99,Released,1977-07-15,0,85,200000,en,8.464,"Horror, Science Fiction, War",Zopix Company,United States of America,English,1977.0,1970.0,1970s
+39859,See No Evil,6.4,99,Released,1971-09-02,0,89,0,en,7.307,"Crime, Thriller, Mystery, Horror","Genesis Productions Ltd., Filmways Pictures, Columbia Pictures",United Kingdom,English,1971.0,1970.0,1970s
+42245,The Food of the Gods,4.934,98,Released,1976-06-18,0,88,0,en,7.64,"Horror, Science Fiction",American International Pictures,United States of America,English,1976.0,1970.0,1970s
+42532,Willard,6.062,97,Released,1971-07-30,0,95,0,en,6.977,"Horror, Science Fiction",Bing Crosby Productions,United States of America,English,1971.0,1970.0,1970s
+39867,Don't Go in the House,5.615,97,Released,1979-11-01,0,82,250000,en,6.457,Horror,Turbine Films Inc.,United States of America,English,1979.0,1970.0,1970s
+40130,The Red Queen Kills Seven Times,6.837,95,Released,1972-08-18,0,100,0,it,11.325,"Horror, Mystery, Thriller","Traian Boeru, Phoenix Cinematografica, Romano Film, Cannon Group","Germany, Italy",Italian,1972.0,1970.0,1970s
+28715,Madhouse,6.126,95,Released,1974-05-22,0,92,0,en,9.669,"Crime, Horror, Mystery, Thriller","Amicus Productions, American International Pictures","United Kingdom, United States of America",English,1974.0,1970.0,1970s
+27495,The Toolbox Murders,5.516,95,Released,1978-03-15,0,93,185000,en,7.628,Horror,"Tony DiDio Productions, Cal-Am Productions",United States of America,English,1978.0,1970.0,1970s
+49096,Empire of Passion,7.0,95,Released,1978-09-06,0,105,0,ja,13.714,"Drama, Romance, Thriller, Horror, Mystery","TOHO-TOWA, Argos Films, Oshima Productions, TOHO","France, Japan",Japanese,1978.0,1970.0,1970s
+40064,To the Devil a Daughter,5.588,94,Released,1976-03-04,0,95,0,en,12.913,Horror,"Hammer Film Productions, Terra-Filmkunst","Germany, United Kingdom","English, Latin",1976.0,1970.0,1970s
+5620,Count Dracula,5.83,94,Released,1970-04-03,0,98,0,en,9.342,Horror,"Towers of London, Corona Filmproduktion, Filmar Compagnia Cinematografica, Towers of London Productions, C. Fénix Films","Germany, Italy, Liechtenstein, Spain","English, German, Spanish, Italian",1970.0,1970.0,1970s
+23506,The Wizard of Gore,5.468,93,Released,1970-10-23,0,95,60000,en,4.738,Horror,Mayflower Pictures,United States of America,English,1970.0,1970.0,1970s
+65891,The Dunwich Horror,5.382,93,Released,1970-01-14,446400,88,0,en,6.354,Horror,American International Pictures,United States of America,English,1970.0,1970.0,1970s
+51992,And Soon the Darkness,6.4,92,Released,1970-09-10,0,99,0,en,7.421,"Horror, Mystery, Thriller",EMI Films,"France, United Kingdom","French, English",1970.0,1970.0,1970s
+29960,Vampire Circus,5.835,91,Released,1972-04-30,0,87,0,en,9.502,Horror,Hammer Film Productions,United Kingdom,English,1972.0,1970.0,1970s
+38761,Night of the Lepus,4.368,91,Released,1972-10-04,0,88,0,en,14.42,"Horror, Science Fiction","A.C. Lyles Productions, Metro-Goldwyn-Mayer",United States of America,English,1972.0,1970.0,1970s
+54013,The Visitor,5.214,91,Released,1979-03-14,0,109,800000,en,7.55,"Horror, Science Fiction","Brouwersgracht Investments, Swan American Film","Italy, United States of America",English,1979.0,1970.0,1970s
+28324,Emanuelle and the Last Cannibals,5.045,89,Released,1977-10-21,0,85,0,it,15.479,"Adventure, Horror","Flora Film, Gico Cinematografica S.r.L.",Italy,"English, Italian",1977.0,1970.0,1970s
+42594,Scream and Scream Again,5.3,87,Released,1970-02-02,0,95,0,en,8.855,"Horror, Science Fiction","American International Pictures, Warner-Pathé Distributors, Amicus Productions",United Kingdom,"English, Italian",1970.0,1970.0,1970s
+20842,Children Shouldn't Play with Dead Things,5.31,87,Released,1972-06-09,0,86,70000,en,7.361,"Horror, Comedy",Geneni Film Distributors,United States of America,English,1972.0,1970.0,1970s
+39931,Mark of the Devil,6.115,87,Released,1970-02-19,0,96,0,de,8.678,"Horror, Drama, History, Thriller","Atlas International Film, Aquila Film Enterprises, HIFI Stereo 70 Kg",Germany,German,1970.0,1970.0,1970s
+17874,Laserblast,2.989,87,Released,1978-03-01,0,85,0,en,7.512,"Science Fiction, Horror","Selected Pictures, Charles Band Productions, The Irwin Yablans Company, Full Moon Features",United States of America,English,1978.0,1970.0,1970s
+78546,The Antichrist,6.151,86,Released,1974-11-22,0,112,0,it,7.634,"Drama, Horror","Capitolina Produzioni Cinematografiche, AVCO Embassy Pictures",Italy,Italian,1974.0,1970.0,1970s
+3117,Frankenstein and the Monster from Hell,6.07,86,Released,1974-04-01,0,93,0,en,9.226,"Horror, Science Fiction",Hammer Film Productions,United Kingdom,English,1974.0,1970.0,1970s
+42469,The Creeping Flesh,5.933,86,Released,1973-02-12,0,92,0,en,6.596,"Horror, Science Fiction","World Film Services, Tigon British Film Productions",United Kingdom,English,1973.0,1970.0,1970s
+42476,Ben,5.919,86,Released,1972-06-23,0,94,0,en,8.871,"Horror, Thriller",Bing Crosby Productions,United States of America,English,1972.0,1970.0,1970s
+39988,Late Night Trains,6.047,85,Released,1975-04-09,0,94,0,it,7.183,"Horror, Thriller","European Incorporation, Rewind Film","Austria, Germany, Italy",Italian,1975.0,1970.0,1970s
+28050,Hatchet for the Honeymoon,6.47,84,Released,1970-06-02,0,83,0,it,5.209,"Horror, Mystery, Thriller","Pan Latina Films, Mercury Films, Películas Ibarra y Cía.","France, Italy, Spain",Italian,1970.0,1970.0,1970s
+40043,Island of Death,4.645,83,Released,1976-04-26,0,106,0,el,6.621,"Horror, Thriller",Omega Pictures,Greece,"English, Greek",1976.0,1970.0,1970s
+49158,Tentacles,4.717,83,Released,1977-02-25,3000000,102,750000,it,12.165,"Horror, Science Fiction, Adventure, Action","American International Pictures, Esse Ci Cinematografica","Italy, United States of America","Italian, English",1977.0,1970.0,1970s
+18966,Love at First Bite,5.873,83,Released,1979-04-26,43885000,96,0,en,7.47,"Romance, Comedy, Horror","Melvin Simon Productions, American International Pictures",United States of America,"English, Italian",1979.0,1970.0,1970s
+39844,Deranged,5.675,83,Released,1974-02-02,0,83,200000,en,9.773,"Crime, Horror, Thriller","American International Pictures, Karr International Pictures","Canada, United States of America",English,1974.0,1970.0,1970s
+39973,Slave of the Cannibal God,5.3,82,Released,1978-08-10,0,100,0,it,22.228,"Adventure, Horror","Dania Film, Medusa Distribuzione",Italy,Italian,1978.0,1970.0,1970s
+65317,The Perfume of the Lady in Black,6.506,81,Released,1974-03-29,0,103,0,it,6.269,"Horror, Mystery, Thriller",Euro International Film,Italy,"English, Italian",1974.0,1970.0,1970s
+29562,Fascination,6.148,81,Released,1979-11-01,0,80,0,fr,18.953,"Horror, Drama","Comex, Films A.B.C., Comex",France,French,1979.0,1970.0,1970s
+62697,Bug,5.5,81,Released,1975-06-06,0,99,0,en,12.014,"Science Fiction, Horror, Mystery",William Castle Productions,United States of America,English,1975.0,1970.0,1970s
+29107,The Grapes of Death,5.938,80,Released,1978-07-05,0,91,0,fr,4.57,Horror,"Films A.B.C., Off Production, Rush Production",France,French,1978.0,1970.0,1970s
+45795,Death Bed: The Bed That Eats,5.763,80,Released,1977-10-26,0,77,30000,en,4.298,"Horror, Comedy, Fantasy",,United States of America,English,1977.0,1970.0,1970s
+70345,Sssssss,5.2,80,Released,1973-07-06,0,99,0,en,12.336,"Horror, Science Fiction","Zanuck/Brown Productions, Universal Pictures",United States of America,English,1973.0,1970.0,1970s
+37938,Stranger in Our House,5.38,79,Released,1979-08-16,0,100,0,en,6.802,"TV Movie, Horror","Finnegan Associates, Interplanetary Pictures Productions",United States of America,English,1979.0,1970.0,1970s
+30855,Dr Jekyll & Sister Hyde,6.146,79,Released,1971-10-17,0,97,0,en,8.548,Horror,Hammer Film Productions,United Kingdom,English,1971.0,1970.0,1970s
+26015,Don't Be Afraid of the Dark,6.13,77,Released,1973-10-10,0,74,0,en,8.219,"Horror, TV Movie",Lorimar Productions,United States of America,English,1973.0,1970.0,1970s
+17212,Patrick,6.217,76,Released,1978-10-01,0,112,0,en,5.541,"Horror, Science Fiction, Thriller","Filmways Australasian, Australian International Film Corp. (AIFC)",Australia,English,1978.0,1970.0,1970s
+57084,Satanic Pandemonium,6.421,76,Released,1975-06-26,0,89,0,es,25.641,"Horror, Mystery, Thriller","Compañía Cinematográfica de Baja California, Hollywood Films, Promoción Turística Mexicana",Mexico,Spanish,1975.0,1970.0,1970s
+30876,Last Cannibal World,5.62,75,Released,1977-02-08,0,92,0,it,8.595,"Adventure, Horror",Erre Cinematograsica S.r.l.,Italy,Italian,1977.0,1970.0,1970s
+39263,Blood from the Mummy's Tomb,5.887,75,Released,1971-06-16,0,94,0,en,10.966,"Horror, Mystery","Hammer Film Productions, EMI Films, American International Pictures",United Kingdom,English,1971.0,1970.0,1970s
+62761,The Cars That Ate Paris,5.4,74,Released,1974-10-10,0,87,0,en,5.407,"Comedy, Horror, Mystery","Royce Smeal Film Productions, Salt-Pan",Australia,English,1974.0,1970.0,1970s
+26504,The Black Belly of the Tarantula,6.096,73,Released,1971-08-12,0,98,0,it,7.525,"Horror, Mystery, Thriller","P.A.C., Da Ma Produzione, Metro-Goldwyn-Mayer","France, Italy",Italian,1971.0,1970.0,1970s
+27313,I Drink Your Blood,6.096,73,Released,1970-12-01,0,86,0,en,5.755,Horror,Jerry Gross Productions,United States of America,English,1970.0,1970.0,1970s
+29130,The Demoniacs,6.104,72,Released,1974-12-05,0,100,0,fr,7.09,Horror,"Nordia Films, Général Films, Les Films ABC","Belgium, France",French,1974.0,1970.0,1970s
+29852,"Silent Night, Bloody Night",5.063,72,Released,1972-11-01,0,85,0,en,6.637,"Thriller, Horror, Mystery","Zora Investments Associates, Armor Films Inc., Jeffrey Konvitz Productions, Cannon Group",United States of America,English,1972.0,1970.0,1970s
+36879,The Beast in Heat,5.118,72,Released,1977-07-19,0,86,0,it,14.44,"Horror, Thriller, War","Eterna Film, Sonora Films",Italy,Italian,1977.0,1970.0,1970s
+40231,The Incredible Melting Man,4.5,71,Released,1977-11-10,0,84,250000,en,7.376,"Horror, Science Fiction","American International Pictures, Dynamite Entertainment, Quartet",United States of America,English,1977.0,1970.0,1970s
+38701,The Devil's Rain,5.1,70,Released,1975-07-01,0,85,0,en,8.573,Horror,"Sandy Howard Productions, Bryanston Distributing",United States of America,English,1975.0,1970.0,1970s
+61683,Don't Deliver Us from Evil,6.9,70,Released,1971-04-05,0,102,0,fr,8.521,"Horror, Drama","Société Générale de Production, Productions Tanit",France,French,1971.0,1970.0,1970s
+28156,The Baby,6.029,69,Released,1973-03-01,0,84,0,en,7.106,"Horror, Thriller",Quintet Productions,United States of America,English,1973.0,1970.0,1970s
+39154,The Giant Spider Invasion,4.022,69,Released,1975-10-01,15000000,84,300000,en,5.926,"Horror, Science Fiction",Cinema Group 75,United States of America,English,1975.0,1970.0,1970s
+39993,Short Night of Glass Dolls,6.7,67,Released,1971-10-28,0,92,0,it,6.193,"Horror, Mystery","Jadran Film, Dieter Geissler Filmproduktion, Doria G. Film, Dunhill Cinematografica, Surf Film, Rewind Film","Czechoslovakia, Germany, Italy, Yugoslavia",Italian,1971.0,1970.0,1970s
+84473,The Iron Rose,6.4,66,Released,1973-04-12,0,80,0,fr,5.499,Horror,Les Films ABC,France,French,1973.0,1970.0,1970s
+68146,Man from Deep River,6.0,66,Released,1972-08-07,0,93,0,it,8.797,"Adventure, Horror",Roas Produzioni,Italy,"Italian, Burmese, Thai",1972.0,1970.0,1970s
+32021,The Night Strangler,6.6,66,Released,1973-01-16,0,90,0,en,5.697,"TV Movie, Horror, Mystery, Crime",ABC Circle Films,United States of America,English,1973.0,1970.0,1970s
+69578,What Have They Done to Your Daughters?,7.235,66,Released,1974-08-10,2468000,96,0,it,5.346,"Action, Crime, Thriller, Horror",Primex Italiana,Italy,Italian,1974.0,1970.0,1970s
+29167,The Case of the Bloody Iris,6.3,66,Released,1972-08-04,0,94,0,it,10.585,"Thriller, Horror","Galassia Cinematografica, Lea Film",Italy,Italian,1972.0,1970.0,1970s
+28155,It Lives Again,5.25,66,Released,1978-05-10,0,91,0,en,7.563,Horror,Larco Productions,United States of America,English,1978.0,1970.0,1970s
+40218,The Beast Must Die,5.431,65,Released,1974-04-01,0,93,0,en,5.929,"Horror, Mystery","Amicus Productions, British Lion Films",United Kingdom,English,1974.0,1970.0,1970s
+56386,SS Experiment Love Camp,5.385,65,Released,1976-11-16,0,94,0,it,57.454,"Horror, War",Società Europea Films Internazionali Cinematografica (SEFI),Italy,Italian,1976.0,1970.0,1970s
+42211,Killer Nun,4.8,65,Released,1979-05-09,0,89,0,it,9.206,"Drama, Horror, Thriller",CineSud,Italy,Italian,1979.0,1970.0,1970s
+71943,House of Dark Shadows,6.289,64,Released,1970-09-09,0,97,750000,en,8.574,"Drama, Horror, Thriller",Metro-Goldwyn-Mayer,United States of America,English,1970.0,1970.0,1970s
+29424,Hungry Wives,5.461,64,Released,1972-05-01,0,104,90000,en,3.625,"Horror, Drama",Latent Image,United States of America,English,1972.0,1970.0,1970s
+64976,Day of the Animals,5.219,64,Released,1977-05-13,0,97,1200000,en,5.728,"Science Fiction, Horror, Thriller","Montoro Productions Ltd., Mid-America Pictures, Film Ventures International",United States of America,English,1977.0,1970.0,1970s
+70349,Beauty and the Beast,7.477,64,Released,1979-03-02,0,91,0,cs,5.295,"Drama, Fantasy, Horror",Filmové studio Barrandov,Czechoslovakia,Czech,1979.0,1970.0,1970s
+28656,"Greta, the Mad Butcher",4.586,64,Released,1977-01-21,0,90,0,de,9.236,"Drama, Horror","Cinépix Film Properties (CFP), Elite Film","Canada, Germany, Switzerland","German, English",1977.0,1970.0,1970s
+46799,The Third Part of the Night,6.889,63,Released,1972-01-04,0,102,0,pl,4.753,"War, Drama, Horror","Zespól Filmowy Wektor, WFDiF",Poland,Polish,1972.0,1970.0,1970s
+48350,Psychomania,5.659,63,Released,1973-01-05,0,90,0,en,4.966,Horror,Benmar Productions,United Kingdom,English,1973.0,1970.0,1970s
+69576,Who Saw Her Die?,6.25,62,Released,1972-05-12,0,94,1000000,it,6.369,"Mystery, Thriller, Horror","Dieter Geissler Filmproduktion, Doria G. Film, Roas Produzioni","Germany, Italy","French, Italian",1972.0,1970.0,1970s
+42499,The Night Evelyn Came Out of the Grave,6.016,62,Released,1971-08-18,0,102,0,it,4.043,"Mystery, Horror, Thriller",Phoenix Cinematografica,Italy,Italian,1971.0,1970.0,1970s
+17200,Helter Skelter,6.918,61,Released,1976-04-01,0,184,0,en,6.838,"Crime, Drama, Thriller, TV Movie, Horror, History",Lorimar Productions,United States of America,"French, English",1976.0,1970.0,1970s
+6976,Whoever Slew Auntie Roo?,6.385,61,Released,1972-02-11,0,91,0,en,5.84,"Horror, Thriller","Hemdale, American International Pictures",United Kingdom,English,1972.0,1970.0,1970s
+40365,The Blood Spattered Bride,5.9,61,Released,1972-09-30,0,96,0,es,5.219,"Drama, Horror, Thriller",Morgana Films,Spain,English,1972.0,1970.0,1970s
+42526,The Nightcomers,5.656,61,Released,1972-02-15,0,96,0,en,8.904,"Drama, Horror, Thriller","Elliott Kastner-Jay Kanter-Alan Ladd Jnr Productions, Scimitar Productions, AVCO Embassy Pictures",United Kingdom,English,1972.0,1970.0,1970s
+95043,The Devil,7.262,61,Released,1972-01-01,0,125,0,pl,3.95,"Horror, Drama, History",Zespol Filmowy,Poland,"German, Polish",1972.0,1970.0,1970s
+53045,Hands of the Ripper,6.197,61,Released,1971-10-17,0,85,0,en,5.216,"Horror, Thriller",Hammer Film Productions,United Kingdom,English,1971.0,1970.0,1970s
+12550,Attack of the Blind Dead,5.7,60,Released,1973-05-17,0,91,0,es,6.449,Horror,Ancla Century Films,Spain,Spanish,1973.0,1970.0,1970s
+27905,Island of the Fishmen,5.557,60,Released,1979-01-18,0,93,0,it,5.86,"Science Fiction, Horror","Medusa Distribuzione, Dania Film",Italy,"English, Italian",1979.0,1970.0,1970s
+104548,Demons,7.767,60,Released,1971-02-13,0,134,0,ja,6.438,"Horror, Drama","Matsumoto Production, Art Theatre Guild",Japan,Japanese,1971.0,1970.0,1970s
+40983,Beware! The Blob,4.864,59,Released,1972-06-21,102433,87,150000,en,7.917,"Comedy, Science Fiction, Horror",Jack H. Harris Enterprises,United States of America,English,1972.0,1970.0,1970s
+29111,Requiem for a Vampire,5.1,59,Released,1971-08-01,0,87,0,fr,5.082,Horror,Les Films ABC,France,French,1971.0,1970.0,1970s
+3145,The Horror of Frankenstein,5.805,59,Released,1970-11-08,0,95,0,en,4.95,"Horror, Science Fiction","Hammer Film Productions, EMI Films",United Kingdom,English,1970.0,1970.0,1970s
+42215,The Legacy,5.288,59,Released,1978-09-01,11364985,102,2500000,en,4.854,Horror,Universal Pictures,"United Kingdom, United States of America",English,1978.0,1970.0,1970s
+55689,Baba Yaga,5.492,59,Released,1973-09-20,0,89,0,it,7.315,"Horror, Mystery, Thriller","Productions Simone Allouche, 14 Luglio Cinematografica, Rewind Film","France, Italy",Italian,1973.0,1970.0,1970s
+2186,Within the Woods,5.78,59,Released,1978-10-30,0,32,1600,en,3.184,Horror,,United States of America,English,1978.0,1970.0,1970s
+7392,Ilsa: Harem Keeper of the Oil Sheiks,4.746,58,Released,1976-02-29,0,94,0,en,8.984,"Action, Horror, War, Thriller",Mount Everest Enterprises Ltd,Canada,English,1976.0,1970.0,1970s
+1842,The Legend of Boggy Creek,4.9,58,Released,1972-08-01,22000000,87,160000,en,6.617,"Mystery, Horror, Drama",P & L,United States of America,English,1972.0,1970.0,1970s
+35862,Wedding Trough,5.629,58,Released,1974-12-26,0,80,0,fr,6.681,"Horror, Romance",Zéno Films,Belgium,No Language,1974.0,1970.0,1970s
+38446,Frightmare,6.298,57,Released,1974-11-05,0,88,0,en,4.05,"Horror, Thriller",Peter Walker (Heritage) Ltd.,United Kingdom,"German, English",1974.0,1970.0,1970s
+67822,Rituals,6.105,57,Released,1977-07-21,0,99,0,en,7.332,"Horror, Adventure, Thriller","Famous Players, Canadian Film Development Corporation (CFDC), Astral Bellevue Pathé, Canart Films","Canada, United States of America",English,1977.0,1970.0,1970s
+40158,The Mephisto Waltz,6.259,57,Released,1971-04-09,0,115,0,en,4.934,Horror,"Quinn Martin Productions (QM), 20th Century Fox",United States of America,English,1971.0,1970.0,1970s
+31472,Lust for a Vampire,5.8,57,Released,1971-01-17,0,91,0,en,6.775,Horror,Hammer Film Productions,United Kingdom,English,1971.0,1970.0,1970s
+24097,Don't Look in the Basement,4.912,57,Released,1973-09-01,0,89,0,en,3.214,"Horror, Thriller","Camera 2 Productions, Century Films",United States of America,English,1973.0,1970.0,1970s
+37618,The Asphyx,6.009,57,Released,1973-02-01,0,99,0,en,5.008,"Fantasy, Horror, Science Fiction",Glendale,United Kingdom,English,1973.0,1970.0,1970s
+42466,Scream Blacula Scream,5.938,56,Released,1973-06-27,0,96,0,en,6.487,Horror,"Power Productions, American International Pictures",United States of America,English,1973.0,1970.0,1970s
+102283,Full Circle,6.098,56,Released,1978-02-09,0,98,840000,en,3.8,"Drama, Horror, Mystery","Canadian Film Development Corporation (CFDC), Classic, Famous Players, Fetter Productions","Canada, United Kingdom",English,1978.0,1970.0,1970s
+11226,Strip Nude for Your Killer,5.429,56,Released,1975-08-24,0,98,0,it,6.689,"Horror, Thriller",Fral Spa,Italy,Italian,1975.0,1970.0,1970s
+3699,Seven Blood-Stained Orchids,6.0,56,Released,1972-02-24,0,92,0,it,5.617,"Mystery, Thriller, Horror","Rialto Film Preben-Philipsen, Flora Film, National Cinematografica","Germany, Italy",Italian,1972.0,1970.0,1970s
+28067,The Ghost Galleon,4.804,56,Released,1974-06-28,0,89,0,es,3.646,Horror,"Belén Films, Ancla Century Films",Spain,Spanish,1974.0,1970.0,1970s
+42768,Lost Soul,6.664,55,Released,1977-01-20,0,98,0,it,5.356,"Horror, Mystery, Drama","Les Productions Fox Europa, Dean Film",Italy,Italian,1977.0,1970.0,1970s
+99306,The Flintstones Meet Rockula and Frankenstone,7.527,55,Released,1979-10-30,0,48,0,en,3.684,"Animation, Family, Comedy, Horror, TV Movie",Hanna-Barbera Productions,United States of America,English,1979.0,1970.0,1970s
+40350,Fright,6.218,55,Released,1971-09-18,0,87,0,en,4.585,"Horror, Thriller",Fantale Films,United Kingdom,English,1971.0,1970.0,1970s
+64538,Flavia the Heretic,6.091,55,Released,1974-06-14,0,102,0,it,6.853,"Drama, Horror","R.O.C., Cinéphonic, Produzioni Atlas Consorziate","France, Italy",English,1974.0,1970.0,1970s
+27439,Slaughter Hotel,4.836,55,Released,1971-08-02,0,97,0,it,8.944,"Horror, Mystery, Thriller",Cineproduzioni Daunia 70,Italy,Italian,1971.0,1970.0,1970s
+40060,The Manitou,5.381,54,Released,1978-04-28,0,104,0,en,8.07,"Horror, Science Fiction","Melvin Simon Productions, Mid-America Pictures, Simon Productions, Manitou Productions Ltd.","Canada, United States of America",English,1978.0,1970.0,1970s
+19095,A Virgin Among the Living Dead,4.8,54,Released,1973-11-15,0,79,0,fr,9.064,Horror,"Comptoir Français du Film Production (CFFP), Prodif Ets., J.K. Films, Brux International Pictures","Spain, France, Liechtenstein",French,1973.0,1970.0,1970s
+22033,Cry of the Banshee,5.315,54,Released,1970-07-22,0,91,500000,en,5.213,Horror,American International Pictures,United Kingdom,English,1970.0,1970.0,1970s
+83096,Ganja & Hess,5.676,54,Released,1973-04-20,0,110,0,en,4.573,"Drama, Fantasy, Horror",Kelly/Jordan Enterprises,United States of America,"English, French",1973.0,1970.0,1970s
+62928,The Mummies of Guanajuato,7.2,53,Released,1972-02-03,0,85,0,es,2.978,"Action, Horror","Películas Latinoamericanas S.A., Películas Rodríguez",Mexico,Spanish,1972.0,1970.0,1970s
+29129,The Shiver of the Vampires,5.1,53,Released,1971-04-21,0,95,0,fr,5.04,Horror,"Les Films Modernes, Les Films ABC",France,"French, Italian",1971.0,1970.0,1970s
+28681,Equinox,5.274,53,Released,1970-10-01,0,80,0,en,5.034,"Adventure, Horror",Tonylyn Productions Inc.,United States of America,English,1970.0,1970.0,1970s
+27084,Invasion of the Bee Girls,4.519,53,Released,1973-06-01,0,85,0,en,9.748,"Horror, Science Fiction, Thriller",Sequoia Pictures,United States of America,English,1973.0,1970.0,1970s
+5434,Death Smiles on a Murderer,5.8,53,Released,1973-07-11,0,88,0,it,7.02,Horror,Dany Film,Italy,Italian,1973.0,1970.0,1970s
+86889,Dracula,6.4,52,Released,1974-06-13,0,98,0,en,7.841,"Drama, Horror, TV Movie",Latglen Ltd.,United Kingdom,English,1974.0,1970.0,1970s
+70412,Blind Woman's Curse,6.2,52,Released,1970-06-20,0,85,0,ja,7.106,"Crime, Horror, Drama, Action","Nikkatsu Corporation, Dainichi-Eihai",Japan,Japanese,1970.0,1970.0,1970s
+42230,The Mighty Peking Man,5.346,52,Released,1977-08-11,0,90,0,zh,7.47,"Action, Fantasy, Adventure, Horror",Shaw Brothers,Hong Kong,Mandarin,1977.0,1970.0,1970s
+54109,The Witch Who Came from the Sea,6.02,52,Released,1976-02-06,0,88,0,en,4.115,"Drama, Horror",MCI,United States of America,English,1976.0,1970.0,1970s
+40474,Eyeball,5.8,52,Released,1975-01-24,0,91,0,it,3.785,"Horror, Mystery, Thriller","Estela Films, National Cinematografica, Pioneer","Italy, Spain","Italian, Spanish",1975.0,1970.0,1970s
+30787,Horror Hospital,5.157,51,Released,1973-05-11,0,90,0,en,4.791,"Comedy, Horror, Science Fiction",Noteworthy Films,United Kingdom,English,1973.0,1970.0,1970s
+68636,Blacker Than the Night,6.912,51,Released,1975-12-25,0,96,0,es,3.825,"Drama, Thriller, Horror","Consejo Nacional para la cultura y las artes, Conacine",Mexico,Spanish,1975.0,1970.0,1970s
+27328,Last House on Dead End Street,5.0,51,Released,1977-05-06,0,78,3000,en,3.234,Horror,"Production Concepts Ltd., Today Productions Inc.",United States of America,English,1977.0,1970.0,1970s
+91255,Death Walks at Midnight,6.225,51,Released,1972-11-17,0,102,0,it,4.092,"Mystery, Thriller, Horror","Cinecompany, C.B. Films S.A.","Spain, Italy",Italian,1972.0,1970.0,1970s
+28802,Female Vampire,4.353,51,Released,1973-04-07,0,105,0,fr,8.283,Horror,"Général Films, Eurociné","Belgium, France","English, French",1973.0,1970.0,1970s
+3122,Lady Frankenstein,5.078,51,Released,1971-10-22,139683000,99,200000,it,5.515,"Horror, Science Fiction","Condor International Productions, New World Pictures",Italy,"English, Italian",1971.0,1970.0,1970s
+16271,Massacre at Central High,5.9,51,Released,1976-09-01,0,87,0,en,10.597,"Horror, Thriller",Evan,United States of America,English,1976.0,1970.0,1970s
+29336,The Week of the Killer,6.3,50,Released,1972-04-13,57696,98,0,es,3.136,"Drama, Horror, Thriller",Atlas International Film,Spain,Spanish,1972.0,1970.0,1970s
+42676,The Fifth Cord,6.56,50,Released,1971-08-17,0,93,0,it,5.233,"Mystery, Thriller, Horror","Dario, B.R.C. Produzione Film",Italy,Italian,1971.0,1970.0,1970s
+29128,Lips of Blood,5.9,50,Released,1975-05-17,0,88,0,fr,6.561,"Horror, Mystery, Romance","Nordia Films, Off Production, Black Scorpion Video",France,French,1975.0,1970.0,1970s
+92233,The Forbidden Photos of a Lady Above Suspicion,6.5,50,Released,1970-11-27,0,93,0,it,4.868,"Mystery, Thriller, Horror","PCM, Trébol Films C.C.","Spain, Italy",Italian,1970.0,1970.0,1970s
+110412,Symptoms,6.214,49,Released,1974-05-10,0,91,0,en,2.737,Horror,Finition Productions,"Belgium, United Kingdom",English,1974.0,1970.0,1970s
+77029,Death Walks on High Heels,6.469,49,Released,1971-11-30,0,108,0,it,5.409,"Mystery, Thriller, Horror","Cinecompany, Atlántida Films","Spain, Italy",Italian,1971.0,1970.0,1970s
+28170,The Gore Gore Girls,5.571,49,Released,1972-12-15,0,81,63500,en,4.191,"Comedy, Horror, Mystery",Lewis Motion Picture Enterprisee,United States of America,English,1972.0,1970.0,1970s
+54123,Schlock,5.837,49,Released,1973-03-01,0,80,60000,en,4.884,"Comedy, Horror, Science Fiction",Gazotskie Productions,United States of America,English,1973.0,1970.0,1970s
+9640,Mission Galactica: The Cylon Attack,7.133,49,Released,1979-01-01,0,108,0,en,6.009,"Horror, Science Fiction","Universal Television, Glen A. Larson Productions",United States of America,English,1979.0,1970.0,1970s
+33801,Beyond the Door,5.235,49,Released,1974-11-21,0,109,350000,it,4.479,Horror,"A Erre Cinematografica, Montoro Productions Ltd., Film Ventures International","Italy, United States of America","English, Italian",1974.0,1970.0,1970s
+44698,The Evil,5.74,48,Released,1978-05-05,0,89,0,en,4.216,"Thriller, Horror",Rangoon Productions,United States of America,English,1978.0,1970.0,1970s
+36275,Killer Fish,4.6,48,Released,1979-12-07,0,100,0,en,9.87,"Horror, Thriller","Fawcett-Majors Productions, Filmar do Brasil, ITC Entertainment","Brazil, Italy, United Kingdom, United States of America","English, Italian, Portuguese",1979.0,1970.0,1970s
+98027,Seven Deaths in the Cat's Eye,5.26,48,Released,1973-04-12,0,95,0,it,2.974,"Crime, Horror, Mystery, Thriller","Starkis-Falcon Films, Capitole Films, Roxy Films","Germany, France, Italy","German, English, Italian, French",1973.0,1970.0,1970s
+28071,Night of the Seagulls,5.809,47,Released,1975-08-11,0,89,0,es,2.984,Horror,"Pérez Pareja, M. Flor, Ancla Century Films, Profilmes",Spain,Spanish,1975.0,1970.0,1970s
+29482,The Bloodstained Butterfly,6.1,47,Released,1971-09-10,0,99,0,it,6.14,"Thriller, Mystery, Horror",Filmes Cinematografica,Italy,Italian,1971.0,1970.0,1970s
+56787,Bad Ronald,6.402,46,Released,1974-10-23,0,74,0,en,4.6,"Drama, Horror, Thriller, TV Movie","Lorimar Productions, American Broadcasting Company (ABC)",United States of America,English,1974.0,1970.0,1970s
+42455,And Now the Screaming Starts!,5.957,46,Released,1973-04-27,0,91,0,en,3.192,"Horror, Thriller",Amicus Productions,United Kingdom,English,1973.0,1970.0,1970s
+48691,Goodbye Uncle Tom,6.402,46,Released,1971-09-30,0,136,0,it,9.372,"Drama, Documentary, Crime, Horror","Euro International Film, Medusa Film","Haiti, Italy, United States of America",Italian,1971.0,1970.0,1970s
+31596,Lemora: A Child's Tale of the Supernatural,6.043,46,Released,1973-05-01,0,85,0,en,3.733,Horror,Blackfern,United States of America,English,1973.0,1970.0,1970s
+31116,Zaat,2.804,46,Released,1971-01-01,0,100,0,en,2.279,"Thriller, Science Fiction, Horror",Barton Films,United States of America,English,1971.0,1970.0,1970s
+75903,The Uncanny,5.75,46,Released,1977-08-24,0,89,0,en,3.437,Horror,"Cinévidéo, The Rank Organisation","Canada, United Kingdom",English,1977.0,1970.0,1970s
+28733,"Count Yorga, Vampire",5.63,46,Released,1970-06-10,7000000,93,64000,en,5.394,Horror,Erica Productions Inc.,United States of America,English,1970.0,1970.0,1970s
+39885,The Transgressor,6.5,45,Released,1974-02-16,0,91,0,ja,13.055,"Drama, Thriller, Horror",Toei Company,Japan,Japanese,1974.0,1970.0,1970s
+80067,The Suspicious Death of a Minor,6.022,45,Released,1975-08-12,0,100,0,it,4.993,"Crime, Action, Comedy, Thriller, Horror",Dania Film,Italy,Italian,1975.0,1970.0,1970s
+72648,Devil Times Five,5.189,45,Released,1974-05-31,0,88,0,en,6.822,Horror,Barrister Productions Inc.,United States of America,English,1974.0,1970.0,1970s
+82362,Footprints on the Moon,6.2,45,Released,1975-02-01,0,96,0,it,3.67,"Mystery, Thriller, Horror",Cinemarte,Italy,Italian,1975.0,1970.0,1970s
+28325,Emanuelle Around the World,5.5,44,Released,1977-09-16,0,102,0,it,17.324,"Adventure, Drama, Horror",Embassy Productions,Italy,Italian,1977.0,1970.0,1970s
+61689,Thirst,6.1,44,Released,1979-09-28,0,95,0,en,7.239,"Horror, Romance, Thriller","F.G. Film Productions, New South Wales Film Corp., Victorian Film",Australia,English,1979.0,1970.0,1970s
+49673,Snuff,3.273,44,Released,1976-01-16,0,80,0,en,4.459,Horror,"Selected Pictures, August Films","Argentina, Canada, United States of America",English,1976.0,1970.0,1970s
+54008,Sugar Hill,5.7,44,Released,1974-02-01,0,91,0,en,2.717,"Crime, Action, Horror",American International Pictures,United States of America,English,1974.0,1970.0,1970s
+46158,Holocaust 2000,5.9,43,Released,1977-11-25,0,106,0,en,5.024,"Science Fiction, Drama, Horror","Embassy Productions, Aston Films","Italy, United Kingdom",English,1977.0,1970.0,1970s
+30833,Drive-In Massacre,4.023,43,Released,1976-12-20,0,74,0,en,3.113,"Mystery, Horror",S.A.M. Productions,United States of America,English,1976.0,1970.0,1970s
+27409,Night of the Devils,6.384,43,Released,1972-04-29,0,91,0,it,3.431,Horror,"Filmes Cinematografica, Due Emme Cinematografica, Copercines, Cooperativa Cinematográfica","Italy, Spain",Italian,1972.0,1970.0,1970s
+22480,The Nude Vampire,4.965,43,Released,1970-05-01,0,85,0,en,4.358,"Horror, Science Fiction","Les Films ABC, Tigon British Film Productions",France,French,1970.0,1970.0,1970s
+28746,"Ilsa, the Tigress of Siberia",4.6,43,Released,1977-09-29,0,88,237000,en,9.074,"Horror, Thriller, War","Mount Everest Enterprises Ltd, Cinépix Film Properties (CFP)",Canada,English,1977.0,1970.0,1970s
+30934,Tower of Evil,5.537,42,Released,1972-05-19,0,89,0,en,3.61,Horror,Grenadier Films,"United Kingdom, United States of America",English,1972.0,1970.0,1970s
+42468,Tales That Witness Madness,5.476,42,Released,1973-10-31,0,90,0,en,4.186,"Horror, Comedy, Science Fiction","Paramount, World Film Services",United Kingdom,English,1973.0,1970.0,1970s
+101422,The Reincarnation of Peter Proud,5.726,42,Released,1975-04-25,0,105,0,en,8.953,"Horror, Mystery","Bing Crosby Productions, Cinerama Productions Corp., Fuqua Industries",United States of America,English,1975.0,1970.0,1970s
+31134,Track of the Moon Beast,2.256,41,Released,1976-06-01,0,90,0,en,3.97,"Horror, Science Fiction","Lizard Productions Inc., Brandon Films, Derio, Cinema Shares International Distribution",United States of America,English,1976.0,1970.0,1970s
+58218,The Devil's Nightmare,6.293,41,Released,1971-11-14,0,95,0,fr,3.768,"Horror, Fantasy","Cetelci S.A., Delfino Film","Belgium, Italy","French, Italian",1971.0,1970.0,1970s
+3125,Dracula vs. Frankenstein,4.629,41,Released,1971-09-20,0,91,0,en,5.673,"Horror, Science Fiction",Independent International Pictures (I-I),United States of America,English,1971.0,1970.0,1970s
+41025,Gargoyles,5.829,41,Released,1972-11-21,0,74,0,en,8.273,"Fantasy, Horror, TV Movie",Tomorrow Entertainment,United States of America,English,1972.0,1970.0,1970s
+35718,Nude for Satan,4.4,40,Released,1974-10-30,0,82,0,it,4.183,Horror,,Italy,Italian,1974.0,1970.0,1970s
+52941,"I, Monster",5.513,40,Released,1971-11-01,0,70,0,en,3.915,"Horror, Science Fiction","Amicus Productions, British Lion Film Corporation",United Kingdom,English,1971.0,1970.0,1970s
+39863,Star of David: Beauty Hunting,6.238,40,Released,1979-10-27,0,100,0,ja,13.926,"Horror, Thriller",Nikkatsu Corporation,Japan,Japanese,1979.0,1970.0,1970s
+163060,Harpy,6.388,40,Released,1979-05-01,0,9,0,nl,2.0,"Animation, Comedy, Fantasy, Horror",Absolon Films,Belgium,No Language,1979.0,1970.0,1970s
+53186,Morgiana,7.2,40,Released,1972-09-15,0,97,0,cs,6.148,"Drama, Horror",Filmové studio Barrandov,Czechoslovakia,Czech,1972.0,1970.0,1970s
+63512,Murders in the Rue Morgue,5.225,40,Released,1971-07-21,0,87,0,en,6.24,"Crime, Horror, Thriller, Mystery, Romance",American International Pictures,"United Kingdom, United States of America",English,1971.0,1970.0,1970s
+38221,Space Amoeba,6.4,39,Released,1970-08-01,0,84,0,ja,9.483,"Science Fiction, Adventure, Horror",TOHO,Japan,Japanese,1970.0,1970.0,1970s
+28403,The Werewolf Versus the Vampire Woman,5.641,39,Released,1971-05-17,0,95,0,es,5.627,Horror,"Plata Films S.A., HIFI Stereo 70 Kg, First Leisure","Germany, Spain",English,1971.0,1970.0,1970s
+115018,The Vampire Doll,7.0,39,Released,1970-07-04,0,71,0,ja,5.618,Horror,TOHO,Japan,Japanese,1970.0,1970.0,1970s
+71945,Night of Dark Shadows,5.91,39,Released,1971-08-04,0,95,900000,en,7.69,"Drama, Horror, Mystery, Thriller","Dan Curtis Productions, Metro-Goldwyn-Mayer",United States of America,English,1971.0,1970.0,1970s
+40955,Blue Sunshine,5.59,39,Released,1977-11-01,0,94,550000,en,5.469,"Horror, Mystery, Thriller, Science Fiction","Ellanby Films, Cinema Shares International Distribution",United States of America,English,1977.0,1970.0,1970s
+28691,Barbed Wire Dolls,4.59,39,Released,1976-04-22,0,90,0,fr,51.975,"Crime, Drama, Horror",Elite Film,Switzerland,French,1976.0,1970.0,1970s
+85483,Something Evil,5.4,39,Released,1972-01-21,0,73,0,en,4.04,"TV Movie, Horror","Belford Productions, CBS Entertainment Productions",United States of America,English,1972.0,1970.0,1970s
+32940,The Terminal Man,5.346,39,Released,1974-06-19,0,107,0,en,4.91,"Horror, Science Fiction, Thriller",Warner Bros. Pictures,United States of America,English,1974.0,1970.0,1970s
+86643,House of Whipcord,6.231,39,Released,1974-04-19,0,102,0,en,2.871,Horror,Peter Walker (Heritage) Ltd.,United Kingdom,English,1974.0,1970.0,1970s
+26703,Dracula's Dog,4.605,38,Released,1977-05-08,0,90,0,en,4.306,Horror,"VIC Productions, EMI Television, Crown International Pictures","Italy, United States of America","English, Spanish",1977.0,1970.0,1970s
+28159,The Bat People,3.461,38,Released,1974-01-15,0,95,0,en,3.913,Horror,American International Pictures,United States of America,English,1974.0,1970.0,1970s
+42591,The Bloody Judge,5.0,38,Released,1970-02-05,0,84,0,it,4.62,"Horror, History","Prodimex Film, Towers of London Productions, Terra-Filmkunst, C. Fénix Films","Liechtenstein, Italy, Spain, Germany","German, Spanish, Italian, English",1970.0,1970.0,1970s
+31382,The Touch of Satan,2.908,38,Released,1971-08-23,0,90,0,en,3.05,Horror,Stupendous Talking Pictures International,United States of America,English,1971.0,1970.0,1970s
+94874,Savage Weekend,4.395,38,Released,1979-03-09,0,87,0,en,3.05,"Horror, Thriller","Upstate Murder Co., Cannon Group",United States of America,English,1979.0,1970.0,1970s
+160816,The Bermuda Triangle,4.092,38,Released,1978-02-10,0,112,0,es,4.368,"Horror, Adventure, Science Fiction","Conacine, Productora Fílmica Real, Nucleo Internazionale","Mexico, Italy",English,1978.0,1970.0,1970s
+56383,"Lisa, Lisa",5.763,38,Released,1974-07-23,0,68,0,en,3.234,"Horror, Thriller",Frederick Productions,United States of America,English,1974.0,1970.0,1970s
+46359,Demons of the Mind,5.224,38,Released,1972-11-05,0,89,0,en,6.545,"Horror, Thriller","Hammer Film Productions, Anglo-EMI, Frank Godwin Productions",United Kingdom,English,1972.0,1970.0,1970s
+83413,Blood Freak,3.474,38,Released,1972-10-12,0,86,0,en,3.247,"Science Fiction, Horror",Sampson Motion Picture Production Company,United States of America,English,1972.0,1970.0,1970s
+66489,Bad,6.731,38,Released,1977-05-04,0,105,1500000,en,9.295,"Horror, Comedy, Crime",New World Pictures,United States of America,English,1977.0,1970.0,1970s
+28380,Silent Scream,5.716,37,Released,1979-11-23,0,87,0,en,4.921,"Horror, Thriller",American Cinema Releasing,United States of America,English,1979.0,1970.0,1970s
+72153,Virgin Witch,4.6,37,Released,1972-06-08,0,88,0,en,5.536,Horror,"Tigon British Film Productions, Univista Productions",United Kingdom,English,1972.0,1970.0,1970s
+64528,Amuck!,5.9,37,Released,1972-03-21,0,98,0,it,4.098,"Mystery, Horror, Thriller",West Films,Italy,Italian,1972.0,1970.0,1970s
+20121,Killdozer,5.5,37,Released,1974-02-02,0,74,0,en,3.257,"TV Movie, Science Fiction, Thriller, Horror",Universal Television,United States of America,English,1974.0,1970.0,1970s
+87503,Eugenie,4.432,37,Released,1970-02-20,0,87,0,de,4.521,"Drama, Horror","Video-Tel International Productions, Hape Film, Balcázar","Germany, Liechtenstein, Spain","German, English, Spanish",1970.0,1970.0,1970s
+27116,Bluebeard,5.3,37,Released,1972-09-01,0,125,0,en,7.427,"Mystery, Thriller, Horror","Barnabe, Gloria Films, Geiselgasteig Film","Germany, France, Italy",English,1972.0,1970.0,1970s
+39987,Gestapo's Last Orgy,4.8,37,Released,1977-01-21,0,81,0,it,12.435,"Horror, War, Drama",Cine Lu.Ce.,Italy,Italian,1977.0,1970.0,1970s
+83834,The Child,4.4,36,Released,1977-06-02,0,82,0,en,3.254,Horror,"Panorama Films, Boxoffice International Pictures (BIP)",United States of America,"English, Italian, German",1977.0,1970.0,1970s
+30788,Satan's Slave,5.1,36,Released,1976-08-01,0,86,0,en,5.741,Horror,"Brent Walker Film Productions, Crown International Pictures",United Kingdom,English,1976.0,1970.0,1970s
+106679,House of Mortal Sin,6.6,36,Released,1976-02-03,0,104,0,en,4.873,Horror,Peter Walker (Heritage) Ltd.,United Kingdom,"English, Latin",1976.0,1970.0,1970s
+112355,What the Peeper Saw,5.778,36,Released,1972-10-14,0,89,0,it,25.797,"Horror, Drama, Thriller","Cemo Film, Corona Filmproduktion, Eguiluz Films","Italy, United Kingdom","English, Italian",1972.0,1970.0,1970s
+28855,The Return of Count Yorga,5.429,35,Released,1971-08-18,0,97,0,en,3.703,Horror,"Peppertree Productions Inc., American International Pictures",United States of America,English,1971.0,1970.0,1970s
+39922,The Sinful Dwarf,5.086,35,Released,1973-12-20,0,95,0,da,2.997,"Crime, Horror",Scandica Film,"Denmark, United States of America","Danish, English",1973.0,1970.0,1970s
+26702,Devil Dog: The Hound of Hell,6.114,35,Released,1978-10-31,0,95,0,en,3.972,"Horror, TV Movie",Zeitman-Landers-Roberts Productions,United States of America,English,1978.0,1970.0,1970s
+38826,Terror,5.143,35,Released,1978-05-01,0,87,0,en,3.05,Horror,"Crystal Film Productions, Bowergange Productions, Crown International Pictures",United Kingdom,English,1978.0,1970.0,1970s
+29496,Cut-Throats Nine,6.714,35,Released,1972-07-10,0,91,0,es,4.401,"Crime, Thriller, Western, Horror","Films Triunfo S.A., American International Pictures","Italy, Spain",Spanish,1972.0,1970.0,1970s
+42530,What's the Matter with Helen?,5.9,35,Released,1971-06-30,0,101,0,en,3.838,"Thriller, Horror","Filmways Pictures, Raymax Productions",United States of America,English,1971.0,1970.0,1970s
+98851,Parts: The Clonus Horror,4.4,35,Released,1979-08-01,0,90,257000,en,2.861,"Horror, Science Fiction",Clonus Associates,United States of America,English,1979.0,1970.0,1970s
+127946,Tenderness of the Wolves,5.729,35,Released,1973-07-12,0,82,0,de,4.311,"Horror, Crime, Drama",Tango Film,Germany,German,1973.0,1970.0,1970s
+86182,The Cat and the Canary,5.5,34,Released,1978-11-01,0,98,0,en,5.207,"Comedy, Horror, Mystery, Thriller",Grenadier Films,United Kingdom,English,1978.0,1970.0,1970s
+39924,Exposé,5.1,34,Released,1976-03-01,0,84,0,en,4.779,"Thriller, Horror",Norfolk International Pictures,United Kingdom,English,1976.0,1970.0,1970s
+28409,Hunchback of the Morgue,5.9,34,Released,1973-07-13,0,82,0,es,4.878,Horror,Eva Film,Spain,Spanish,1973.0,1970.0,1970s
+28294,She Killed in Ecstasy,5.176,34,Released,1971-12-10,0,73,0,de,7.519,Horror,Tele-Cine Film- und Fernsehproduktion,"Germany, Spain",German,1971.0,1970.0,1970s
+64725,The Dead Are Alive,5.941,34,Released,1972-05-25,0,105,0,it,5.743,"Horror, Mystery, Thriller","CCC Filmkunst, Mondial Televisione Film, Inex film","Germany, Italy, Yugoslavia",Italian,1972.0,1970.0,1970s
+42452,The House of Seven Corpses,4.574,34,Released,1974-02-01,0,90,0,en,5.341,Horror,Television Corporation of America,United States of America,English,1974.0,1970.0,1970s
+83172,Spawn of the Slithis,4.721,34,Released,1978-07-21,0,86,100000,en,4.308,"Horror, Science Fiction",Fabtrax Films,United States of America,English,1978.0,1970.0,1970s
+91256,The Sister of Ursula,4.956,34,Released,1978-10-18,0,91,0,it,7.317,"Drama, Thriller, Horror",Supercine,Italy,Italian,1978.0,1970.0,1970s
+49354,Moon of the Wolf,4.6,33,Released,1972-09-26,0,75,0,en,4.909,"Horror, Mystery, Thriller, TV Movie",Filmways Television,United States of America,English,1972.0,1970.0,1970s
+105110,Murder Mansion,6.197,33,Released,1972-08-05,0,83,0,es,3.476,Horror,"Tritone Cinematografica, Mundial Film","Italy, Spain",Spanish,1972.0,1970.0,1970s
+3162,Blackenstein,3.121,33,Released,1973-08-03,0,87,0,en,2.537,"Science Fiction, Action, Horror",Frisco Productions Limited,United States of America,English,1973.0,1970.0,1970s
+40343,Death Weekend,6.136,33,Released,1976-09-17,0,87,500000,en,4.247,"Horror, Thriller","Quadrant Films, Canadian Film Development Corporation (CFDC), DAL Arts, Famous Players, American International Pictures",Canada,English,1976.0,1970.0,1970s
+165282,Wolf Guy,6.045,33,Released,1975-04-04,0,86,0,ja,3.527,"Crime, Horror, Action",Toei Company,Japan,Japanese,1975.0,1970.0,1970s
+3216,Assignment Terror,5.152,33,Released,1970-02-24,0,87,0,es,4.923,"Horror, Science Fiction","Eichberg-Film, International Jaguar Cinematografica, Producciones Jaime Prades","Germany, Spain, Italy",Spanish,1970.0,1970.0,1970s
+62108,"Mumsy, Nanny, Sonny & Girly",6.091,33,Released,1970-02-12,0,102,0,en,3.66,"Crime, Comedy, Horror","Ronald J. Kahn Productions, Brigitte, Fitzroy Films Ltd.",United Kingdom,English,1970.0,1970.0,1970s
+42519,The Brotherhood of Satan,6.045,33,Released,1971-08-06,0,92,0,en,4.563,Horror,"LQ/JAF, Four Star Excelsior, Columbia Pictures",United States of America,"Spanish, English",1971.0,1970.0,1970s
+46439,Daughters of Satan,4.439,33,Released,1972-11-17,0,90,0,en,4.193,Horror,"A & S Productions, United Artists","Philippines, United States of America",English,1972.0,1970.0,1970s
+33543,Satan's School for Girls,5.4,33,Released,1973-09-19,0,78,0,en,4.681,"Mystery, Horror, TV Movie","Spelling-Goldberg Productions, American Broadcasting Company (ABC)",United States of America,English,1973.0,1970.0,1970s
+34792,Petey Wheatstraw,5.455,33,Released,1977-11-01,0,99,0,en,3.029,"Fantasy, Action, Comedy, Horror",Comedian Intl Enterprise Productions (C.I.E.),United States of America,English,1977.0,1970.0,1970s
+29342,The Bees,4.773,33,Released,1978-11-01,0,92,0,en,3.567,"Thriller, Horror, Science Fiction","Panorama Films, A Bee One Productions, New World Pictures","Mexico, United States of America",English,1978.0,1970.0,1970s
+86332,The Redeemer: Son of Satan!,4.667,33,Released,1978-04-07,0,84,0,en,3.281,Horror,Dimension Pictures,United States of America,English,1978.0,1970.0,1970s
+128971,The Night of a Thousand Cats,5.4,33,Released,1972-11-01,0,63,0,en,2.96,Horror,Avant Films S.A.,Mexico,English,1972.0,1970.0,1970s
+28485,Satan's Blood,6.3,32,Released,1978-08-12,594947,82,175000,es,2.526,"Horror, Thriller","Cinevisión, Almena Films",Spain,Spanish,1978.0,1970.0,1970s
+27401,Horror Rises from the Tomb,5.703,32,Released,1973-04-27,0,88,0,es,4.593,Horror,Profilmes,Spain,Spanish,1973.0,1970.0,1970s
+67302,Ants,4.625,32,Released,1977-12-02,0,95,0,en,4.719,"Drama, Horror, Thriller, TV Movie",Alan Landsburg Productions,United States of America,"Portuguese, English",1977.0,1970.0,1970s
+107275,The Signalman,7.0,32,Released,1976-12-22,0,38,0,en,4.863,"TV Movie, Horror",BBC,United Kingdom,English,1976.0,1970.0,1970s
+99438,The Killer Reserved Nine Seats,5.234,32,Released,1974-05-21,0,99,0,it,6.153,"Mystery, Thriller, Horror",Cinenove,Italy,Italian,1974.0,1970.0,1970s
+136611,Penda's Fen,7.641,32,Released,1974-03-21,0,90,0,en,2.763,"Fantasy, Drama, TV Movie, Horror",BBC,United Kingdom,English,1974.0,1970.0,1970s
+91736,Octaman,3.7,32,Released,1971-11-03,0,76,250000,en,5.601,"Horror, Science Fiction","Heritage Enterprises Inc., Filmers Guild","Mexico, United States of America",English,1971.0,1970.0,1970s
+49353,Snowbeast,4.241,32,Released,1977-04-28,0,86,0,en,8.918,Horror,Douglas Cramer Productions,United States of America,English,1977.0,1970.0,1970s
+52849,Bell from Hell,5.766,32,Released,1974-07-19,0,94,0,es,3.131,"Drama, Horror, Thriller","Hesperia Films, Les Films La Boétie","Spain, France",English,1974.0,1970.0,1970s
+123044,Chabelo and Pepito vs. the Monsters,7.391,32,Released,1973-08-02,0,90,0,es,2.479,"Horror, Comedy, Family","Alameda Films, Estudios Churubusco Azteca",Mexico,Spanish,1973.0,1970.0,1970s
+47459,Dorian Gray,5.3,32,Released,1970-04-24,0,97,0,de,5.138,"Drama, Horror, Thriller","Sargon Film, Towers of London, Terra-Filmkunst","Italy, Germany, United Kingdom","Italian, English",1970.0,1970.0,1970s
+99261,The Bloodstained Shadow,6.161,31,Released,1978-06-02,0,109,0,it,5.379,"Horror, Mystery, Thriller",Produzioni Atlas Consorziate,Italy,Italian,1978.0,1970.0,1970s
+86193,The Incredible 2-Headed Transplant,3.306,31,Released,1971-04-28,0,87,0,en,3.871,"Horror, Science Fiction","Mutual General Corp., Harlequin Pictures, American International Pictures",United States of America,English,1971.0,1970.0,1970s
+84898,Dead of Night,6.323,31,Released,1977-03-29,0,76,0,en,3.15,"Horror, Thriller, Science Fiction, Mystery, TV Movie",Dan Curtis Productions,United States of America,English,1977.0,1970.0,1970s
+40528,Giallo in Venice,5.532,31,Released,1979-12-31,0,91,0,it,11.197,"Crime, Thriller, Mystery, Horror","Elea Cinematografica, Stefano Film",Italy,Italian,1979.0,1970.0,1970s
+92751,Werewolf Woman,4.419,31,Released,1976-03-18,0,98,0,it,3.606,Horror,Dialchi Film,Italy,Italian,1976.0,1970.0,1970s
+27706,The Night Child,5.823,31,Released,1975-04-22,0,90,0,it,3.598,Horror,"Magdalena Produzione, Italian International Film","Italy, United Kingdom","English, Italian",1975.0,1970.0,1970s
+67219,The Great Alligator,4.2,31,Released,1979-11-03,0,88,0,it,3.582,Horror,Dania Film,Italy,Italian,1979.0,1970.0,1970s
+44000,Trog,4.516,31,Released,1970-10-24,0,91,0,en,4.81,"Horror, Science Fiction","Herman Cohen Productions, Warner Bros. Pictures",United Kingdom,English,1970.0,1970.0,1970s
+191531,Legend of the Mountain,7.3,31,Released,1979-10-04,7639,192,0,zh,3.366,"Horror, Fantasy, Mystery",Feng Nian,"Hong Kong, South Korea, Taiwan",Mandarin,1979.0,1970.0,1970s
+24777,Private Parts,5.79,31,Released,1972-09-01,0,87,0,en,4.128,"Comedy, Horror, Mystery, Thriller","Penelope Productions Inc., Metro-Goldwyn-Mayer",United States of America,English,1972.0,1970.0,1970s
+52854,Black Magic,5.3,31,Released,1975-10-02,0,95,0,zh,4.814,"Horror, Fantasy",Shaw Brothers,Hong Kong,Mandarin,1975.0,1970.0,1970s
+27392,Blue Eyes of the Broken Doll,5.5,31,Released,1974-08-05,0,89,0,es,3.34,"Horror, Mystery, Thriller",Profilmes,Spain,Spanish,1974.0,1970.0,1970s
+27395,Count Dracula's Great Love,4.645,31,Released,1973-05-12,0,85,0,es,3.944,Horror,Janus Films (Spain),Spain,Spanish,1973.0,1970.0,1970s
+116445,Wonder Women,4.383,30,Released,1973-04-25,0,82,110000,en,2.919,"Action, Horror, Science Fiction, Thriller","American National Enterprises, General Film Corporation","Philippines, United States of America","English, Tagalog",1973.0,1970.0,1970s
+81471,Tintorera: Killer Shark,3.931,30,Released,1977-04-07,0,85,0,es,3.464,"Drama, Thriller, Horror","Productora Fílmica Real, Conacite Uno, Hemdale","Mexico, United Kingdom","English, Spanish",1977.0,1970.0,1970s
+108737,Lake of Dracula,6.6,30,Released,1971-06-11,0,82,0,ja,3.346,Horror,TOHO,Japan,Japanese,1971.0,1970.0,1970s
+40339,Private House of the SS,5.0,30,Released,1977-01-20,0,95,0,it,7.118,"Drama, War, History, Horror",Distribuzione Associate Regionali (DAR),Italy,"German, Italian, Russian",1977.0,1970.0,1970s
+64729,Malabimba: The Malicious Whore,6.5,30,Released,1979-09-22,0,98,0,it,7.385,"Drama, Horror",Filmarte,Italy,Italian,1979.0,1970.0,1970s
+234815,Las Poquianchis,6.9,30,Released,1976-11-17,0,108,0,es,2.568,"Crime, Drama, History, Horror",Conacine,Mexico,Spanish,1976.0,1970.0,1970s
+41032,The Stone Tape,5.8,30,Released,1972-01-31,0,90,0,en,3.516,"Science Fiction, Horror, TV Movie",BBC,United Kingdom,,1972.0,1970.0,1970s
+81189,Love Letters of a Portuguese Nun,5.81,29,Released,1977-03-10,0,85,0,de,12.634,"Drama, Horror","Ascot Film, Elite Film, Cinemec Zweite Produktions KG","Germany, Switzerland",German,1977.0,1970.0,1970s
+30929,The Mutations,5.172,29,Released,1974-05-22,0,92,0,en,3.879,"Horror, Science Fiction","Cyclone, Getty Pictures Corp.","United Kingdom, United States of America","English, German",1974.0,1970.0,1970s
+27832,The Corpse Grinders,4.034,29,Released,1971-05-19,0,72,47000,en,3.406,Horror,"CG Productions, T.V. Mikels Film Corporation",United States of America,English,1971.0,1970.0,1970s
+106774,Cathy's Curse,4.879,29,Released,1977-07-29,0,82,0,en,5.549,Horror,"Maki FIlms, Les Productions Agora","Canada, France",English,1977.0,1970.0,1970s
+96167,Autopsy,5.9,29,Released,1975-01-18,0,100,0,it,4.89,"Horror, Thriller, Mystery",Clodio Cinematografica,Italy,"Italian, German",1975.0,1970.0,1970s
+139349,The Premonition,5.241,29,Released,1976-05-19,0,94,0,en,4.582,"Thriller, Science Fiction, Horror",,United States of America,English,1976.0,1970.0,1970s
+29957,Barracuda,4.121,29,Released,1978-10-16,0,98,0,en,4.231,"Horror, Thriller","American General Pictures, Marketing Film, Republic Pictures (II)",United States of America,English,1978.0,1970.0,1970s
+69579,My Dear Killer,6.5,29,Released,1972-02-03,0,96,0,it,4.928,"Drama, Thriller, Horror",B.R.C. Produzione Film,"Italy, Spain",Italian,1972.0,1970.0,1970s
+29416,Horror of the Blood Monsters,3.1,29,Released,1970-02-01,0,85,0,en,3.793,"Action, Horror, Science Fiction","Independent International Pictures (I-I), Tal Productions",United States of America,English,1970.0,1970.0,1970s
+29491,The Possession of Joel Delaney,5.7,29,Released,1972-05-24,0,105,1300000,en,4.119,Horror,"Paramount, Haworth Productions, ITC Entertainment",United States of America,English,1972.0,1970.0,1970s
+47678,The Killing Kind,5.982,28,Released,1974-03-20,0,95,0,en,2.438,"Horror, Thriller",,United States of America,English,1974.0,1970.0,1970s
+100788,A Cold Night's Death,5.8,28,Released,1973-01-30,0,74,0,en,3.299,"Horror, Science Fiction, Thriller, TV Movie","Spelling-Goldberg Productions, ABC Circle Films, 20th Century Fox Television, American Broadcasting Company (ABC)",United States of America,English,1973.0,1970.0,1970s
+37904,The Devil's Men,4.107,28,Released,1976-08-11,0,90,0,en,4.716,"Drama, Horror","Getty Pictures Corp., Poseidon Productions, Crown International Pictures","Greece, United Kingdom, United States of America","English, Greek",1976.0,1970.0,1970s
+107596,Halloween with the New Addams Family,6.054,28,Released,1977-10-30,0,74,0,en,4.811,"Comedy, Horror, TV Movie",Charles Fries Productions,United States of America,English,1977.0,1970.0,1970s
+113525,Embryo,4.5,28,Released,1976-05-21,0,104,0,en,3.414,"Horror, Science Fiction","Sandy Howard Productions, Plura Service Company",United States of America,English,1976.0,1970.0,1970s
+87125,The Legend of Blood Castle,5.2,28,Released,1973-09-10,0,90,0,es,6.646,Horror,"Luis Film, X Films","Italy, Spain","English, Spanish",1973.0,1970.0,1970s
+40261,Watch Me When I Kill,5.6,28,Released,1977-08-06,0,95,0,it,3.745,"Horror, Mystery, Thriller",Elis Cinematografica,Italy,Italian,1977.0,1970.0,1970s
+73696,Fear Doesn't Ride a Donkey,7.321,28,Released,1976-11-25,0,88,0,es,3.005,"Horror, Comedy, Family","Diana Films, S.A.",Mexico,Spanish,1976.0,1970.0,1970s
+88922,The Oily Maniac,5.393,28,Released,1976-09-18,0,84,0,zh,4.927,Horror,Shaw Brothers,Hong Kong,Mandarin,1976.0,1970.0,1970s
+87706,The Dark,4.554,28,Released,1979-04-27,0,92,0,en,2.821,"Horror, Science Fiction",Film Ventures International,United States of America,English,1979.0,1970.0,1970s
+74381,Vengeance of the Zombies,4.2,28,Released,1973-06-27,0,89,0,es,3.724,Horror,Profilmes,Spain,Spanish,1973.0,1970.0,1970s
+29596,Nothing But the Night,6.043,28,Released,1973-02-16,0,90,0,en,4.762,"Crime, Horror, Mystery, Thriller",Charlemagne Productions,United Kingdom,English,1973.0,1970.0,1970s
+36600,The Flesh and Blood Show,5.5,28,Released,1972-10-01,0,93,0,en,3.019,"Horror, Thriller",Peter Walker (Heritage) Ltd.,"United Kingdom, United States of America",English,1972.0,1970.0,1970s
+65603,Nightwing,4.661,28,Released,1979-06-22,0,105,0,en,2.372,Horror,"Polyc International BV, Columbia Pictures",United States of America,English,1979.0,1970.0,1970s
+95551,The Mansion of Madness,4.7,27,Released,1973-08-10,0,99,0,es,2.744,"Horror, Comedy",Producciones Prisma,Mexico,"English, Spanish",1973.0,1970.0,1970s
+37901,The Crater Lake Monster,3.815,27,Released,1977-03-01,0,85,0,en,3.752,"Horror, Science Fiction",Crown International Pictures,United States of America,English,1977.0,1970.0,1970s
+63026,The Killer Must Kill Again,6.352,27,Released,1975-03-07,0,90,0,it,3.717,"Horror, Thriller, Crime","Albione Cinematografica, Git International Film, Paris-Cannes Productions","Italy, France",Italian,1975.0,1970.0,1970s
+109157,A Warning to the Curious,6.923,27,Released,1972-12-24,0,50,0,en,2.773,"TV Movie, Horror, Drama",BBC,United Kingdom,English,1972.0,1970.0,1970s
+79181,Scream Bloody Murder,4.889,27,Released,1973-02-20,0,90,0,en,5.254,Horror,"University Film Company, Alan Roberts Productions, First American Films",United States of America,English,1973.0,1970.0,1970s
+103578,Prey,5.259,27,Released,1977-10-05,0,85,0,en,3.184,"Horror, Science Fiction",Tymar Film Productions,United Kingdom,English,1977.0,1970.0,1970s
+143369,The House in Nightmare Park,6.7,27,Released,1973-03-23,0,92,0,en,2.966,"Comedy, Horror",Associated London Films,United Kingdom,English,1973.0,1970.0,1970s
+28160,Grave of the Vampire,6.056,27,Released,1972-08-23,0,91,50000,en,2.672,Horror,Millenium Productions,United States of America,English,1972.0,1970.0,1970s
+29114,Satan's Cheerleaders,4.241,27,Released,1977-03-18,0,92,0,en,3.49,"Horror, Comedy",,United States of America,English,1977.0,1970.0,1970s
+108545,Evil of Dracula,6.4,27,Released,1974-07-20,0,83,0,ja,3.37,"Drama, Horror","Toho Eizo Co., TOHO",Japan,Japanese,1974.0,1970.0,1970s
+66765,Act of Vengeance,6.204,27,Released,1974-01-02,0,90,0,en,3.49,"Crime, Drama, Horror",American International Pictures,United States of America,English,1974.0,1970.0,1970s
+74325,Eye in the Labyrinth,5.611,27,Released,1972-03-24,0,93,0,it,2.692,"Horror, Thriller","Transeuropa Film, TV13","Monaco, Italy","Italian, Spanish",1972.0,1970.0,1970s
+108808,Under the Blossoming Cherry Trees,6.87,27,Released,1975-05-31,0,95,0,ja,3.219,"Drama, Horror, Fantasy, Romance","Geiensha Co., Ltd., TOHO",Japan,Japanese,1975.0,1970.0,1970s
+58411,Cannibal Girls,4.315,27,Released,1973-04-01,0,84,0,en,4.847,"Comedy, Horror","Scary Pictures Productions, American International Pictures",Canada,English,1973.0,1970.0,1970s
+340315,Godzilla,6.296,27,Released,1977-01-01,0,96,0,it,3.605,"Science Fiction, Horror","AVCO Embassy Pictures, Cozzilla, TOHO, BBC di Renato Barbieri, Documento Film","Italy, Japan, United States of America","Italian, Japanese",1977.0,1970.0,1970s
+70810,The Ghoul,5.0,26,Released,1975-07-11,0,90,0,de,3.881,"Horror, Thriller",Tyburn Film Productions Limited,United Kingdom,English,1975.0,1970.0,1970s
+99449,The Iguana with the Tongue of Fire,5.0,26,Released,1971-08-24,0,92,0,it,2.214,"Mystery, Thriller, Horror","Les Films Corona, Oceania Film, Terra-Filmkunst","France, Germany, Ireland, Italy, Switzerland","English, Italian",1971.0,1970.0,1970s
+89351,Daddy's Deadly Darling,5.192,26,Released,1973-05-25,0,80,0,en,4.853,Horror,D&R,United States of America,English,1973.0,1970.0,1970s
+49800,The Beast in the Cellar,4.8,26,Released,1970-08-01,0,101,0,en,4.601,"Thriller, Horror","Tigon British Film Productions, Leander Films, Cannon Group",United Kingdom,English,1970.0,1970.0,1970s
+89659,Criminally Insane,5.808,26,Released,1975-01-01,0,61,30000,en,2.703,"Horror, Comedy",I.R.M.I. Films Corporation,United States of America,English,1975.0,1970.0,1970s
+44914,The Butterfly Murders,6.538,26,Released,1979-07-20,0,88,0,cn,1.962,"Mystery, Fantasy, Thriller, Horror, Action",Seasonal Film Corporation,Hong Kong,Cantonese,1979.0,1970.0,1970s
+50688,Isle of the Snake People,3.25,26,Released,1971-03-01,0,90,0,es,4.499,"Horror, Mystery","Azteca Films, Columbia Pictures","Mexico, United States of America","English, Spanish",1971.0,1970.0,1970s
+220638,Leptirica,6.5,26,Released,1973-04-15,0,63,0,sh,2.774,"Horror, Drama",Radiotelevizija Beograd,Yugoslavia,Serbo-Croatian,1973.0,1970.0,1970s
+28068,The Loreley's Grasp,4.8,26,Released,1973-06-15,0,85,0,es,3.815,Horror,"Astro C.C., Profilmes",Spain,Spanish,1973.0,1970.0,1970s
+56259,Werewolves on Wheels,4.885,26,Released,1971-08-11,0,85,265000,en,3.998,"Action, Horror",South Street Films,United States of America,English,1971.0,1970.0,1970s
+86645,The Demons,5.4,26,Released,1973-02-05,0,118,0,fr,5.507,Horror,"Interfilme, Comptoir Français du Film Production (CFFP)","France, Portugal",French,1973.0,1970.0,1970s
+85496,Blood and Lace,5.923,26,Released,1971-03-17,0,87,0,en,3.173,Horror,American International Pictures,United States of America,English,1971.0,1970.0,1970s
+99194,The Evictors,6.519,26,Released,1979-04-17,0,92,0,en,5.412,"Drama, Horror, Thriller, Crime",,United States of America,English,1979.0,1970.0,1970s
+87495,A Candle for the Devil,5.846,26,Released,1973-01-01,0,87,0,es,2.827,Horror,"Azor Films, Mercofilms, Vega Films",Spain,"German, Spanish",1973.0,1970.0,1970s
+106682,The Comeback,5.5,26,Released,1978-06-16,0,100,0,en,5.528,"Horror, Mystery",Peter Walker (Heritage) Ltd.,United Kingdom,English,1978.0,1970.0,1970s
+3105,Frankenstein: The True Story,7.673,26,Released,1974-09-19,0,123,0,en,2.898,"Drama, Horror, Science Fiction",Universal Pictures,United States of America,English,1974.0,1970.0,1970s
+52949,An Evening of Edgar Allan Poe,7.423,26,Released,1970-01-01,0,53,0,en,1.65,"Horror, Mystery, TV Movie","American-International Television (AIP-TV), Ken Johnson Productions",United States of America,English,1970.0,1970.0,1970s
+42487,Necromancy,4.5,25,Released,1972-09-22,0,83,0,en,2.923,Horror,Compass/Zenith International,United States of America,English,1972.0,1970.0,1970s
+91880,Exorcism,4.6,25,Released,1975-08-25,0,97,0,fr,5.34,Horror,"Gold Internacional Films, Cetelci S.A., Eurociné","Belgium, France, Spain","English, French, Latin",1975.0,1970.0,1970s
+63317,Poor Pretty Eddie,4.82,25,Released,1975-06-01,0,85,0,en,3.134,"Horror, Drama","Michael Thevis Enterprises Production, Artaxerxes Productions",United States of America,English,1975.0,1970.0,1970s
+29854,Seizure,5.0,25,Released,1974-11-15,0,94,250000,en,4.334,Horror,"Cinerama Productions Corp., Cine Films Inc.","Canada, United States of America",English,1974.0,1970.0,1970s
+46362,Malpertuis,6.4,25,Released,1971-01-01,0,125,0,nl,5.448,"Drama, Horror, Fantasy","Artémis Productions, Les Productions Artistes Associés, SOFLDOC, Société d'Expansion du Spectacle","Belgium, France",Dutch,1971.0,1970.0,1970s
+91378,Awakening of the Beast,4.98,25,Released,1970-01-01,0,93,0,pt,1.619,"Horror, Drama","Ovni Indústria Cinematográfica, Fotocena Filmes, Something Weird Video, Anchor Bay Entertainment, Fantoma Films, Umbrella Entertainment, Screen Media Ventures",Brazil,Portuguese,1970.0,1970.0,1970s
+74831,The Devil's Wedding Night,5.3,25,Released,1973-03-14,0,83,0,it,3.196,Horror,Virginia Cinematografica,Italy,Italian,1973.0,1970.0,1970s
+3159,Frankenstein's Castle of Freaks,3.84,25,Released,1974-02-19,0,90,0,it,3.681,Horror,Classic Films International,Italy,Italian,1974.0,1970.0,1970s
+47681,Thundercrack!,6.6,25,Released,1975-12-29,0,160,0,en,1.512,"Comedy, Horror",Thomas Brothers Film Studio,United States of America,English,1975.0,1970.0,1970s
+55729,Santo and Blue Demon vs. Dracula and the Wolf Man,5.66,25,Released,1973-07-26,0,90,0,es,2.757,"Action, Adventure, Horror",Cinematográfica Calderón S.A.,Mexico,Spanish,1973.0,1970.0,1970s
+40347,Curse of the Devil,5.34,25,Released,1973-10-30,0,84,0,es,3.677,Horror,"Lotus Films, Producciones Escorpión","Spain, Mexico",Spanish,1973.0,1970.0,1970s
+33018,Schizo,5.62,25,Released,1976-11-11,0,109,0,en,3.829,"Drama, Horror, Mystery, Thriller","Heritage Films, Pete Walker Film Productions",United Kingdom,English,1976.0,1970.0,1970s
+105114,"So Sweet, So Dead",6.2,25,Released,1972-07-18,0,89,0,it,4.171,"Crime, Drama, Horror, Mystery, Romance, Thriller",Produzioni Cinematografiche Romane (P.C.R.),Italy,"English, German, Italian",1972.0,1970.0,1970s
+30891,Whirlpool,6.0,24,Released,1970-03-28,0,92,0,en,2.539,"Drama, Mystery, Horror",Athena Film A/S,"Denmark, United Kingdom",English,1970.0,1970.0,1970s
+113905,Malatesta’s Carnival of Blood,5.458,24,Released,1973-01-01,0,74,0,en,2.37,Horror,,United States of America,English,1973.0,1970.0,1970s
+185512,Aunt Alejandra,7.1,24,Released,1979-08-09,0,98,0,es,1.198,"Mystery, Horror, Drama",Estudios Churubusco Azteca,Mexico,Spanish,1979.0,1970.0,1970s
+120632,Dark Places,5.896,24,Released,1973-05-01,0,91,0,en,4.064,Horror,"Glenbergh, Sedgled",United Kingdom,English,1973.0,1970.0,1970s
+74071,In the Folds of the Flesh,5.396,24,Released,1970-05-02,0,92,0,it,3.73,"Drama, Horror, Thriller","Talía Films, MGB Cinematografica","Spain, Italy",Italian,1970.0,1970.0,1970s
+114542,Nurse Sherri,4.7,24,Released,1978-08-01,0,88,0,en,4.189,Horror,Independent International Pictures (I-I),United States of America,English,1978.0,1970.0,1970s
+106402,The Severed Arm,4.958,24,Released,1973-11-02,0,89,0,en,3.848,Horror,Media Trend,United States of America,English,1973.0,1970.0,1970s
+174838,Atman,6.6,24,Released,1975-07-01,0,12,0,ja,2.269,"Horror, Animation",Matsumoto Production,Japan,No Language,1975.0,1970.0,1970s
+50438,Emanuelle and Françoise,4.646,24,Released,1975-05-17,0,96,0,it,11.54,"Drama, Horror, Thriller",Matra Cinematografica,Italy,Italian,1975.0,1970.0,1970s
+72826,Legend of Dinosaurs and Monster Birds,4.104,24,Released,1977-04-29,0,92,0,ja,2.511,"Science Fiction, Horror",Toei Company,Japan,Japanese,1977.0,1970.0,1970s
+117258,Look What's Happened to Rosemary's Baby,3.604,24,Released,1976-10-29,0,100,0,en,7.988,"Horror, TV Movie","The Culzean Corporation, Paramount Television Studios",United States of America,English,1976.0,1970.0,1970s
+42477,Brain of Blood,2.688,24,Released,1971-08-01,0,87,0,en,2.154,"Horror, Science Fiction","Phil-Am Enterprises Ltd., Independent International Pictures (I-I)","Philippines, United States of America",English,1971.0,1970.0,1970s
+86499,Effects,5.146,24,Released,1979-04-01,0,84,55000,en,2.398,"Thriller, Horror","Image Works, International Harmony",United States of America,English,1979.0,1970.0,1970s
+86633,The Alien Factor,3.7,24,Released,1978-05-12,0,80,3500,en,2.214,"Horror, Science Fiction",Cinemagic Inc.,United States of America,English,1978.0,1970.0,1970s
+86743,Death Game,5.646,24,Released,1977-05-01,0,91,0,en,3.404,"Thriller, Horror",First American Films,United States of America,English,1977.0,1970.0,1970s
+42202,Cyclone,5.087,23,Released,1978-07-21,0,100,0,en,4.687,Horror,"Productora Fílmica Real, Conacine","Italy, Mexico, United States of America",English,1978.0,1970.0,1970s
+85695,Ruby,4.0,23,Released,1977-06-23,0,85,0,en,3.648,Horror,Dimension Pictures,United States of America,English,1977.0,1970.0,1970s
+112170,Satan,5.326,23,Released,1974-01-01,0,100,0,tr,1.915,Horror,Saner Film,Turkey,Turkish,1974.0,1970.0,1970s
+40139,Mansion of the Doomed,6.196,23,Released,1976-10-01,0,86,0,en,3.919,Horror,"Charles Band Productions, Full Moon Features",United States of America,English,1976.0,1970.0,1970s
+69058,Crescendo,5.2,23,Released,1970-06-07,0,96,0,en,4.169,"Horror, Thriller",Hammer Film Productions,United Kingdom,English,1970.0,1970.0,1970s
+93142,Puzzle,5.7,23,Released,1974-08-23,0,92,0,it,2.95,"Drama, Horror, Thriller, Crime",Dania Film,Italy,Italian,1974.0,1970.0,1970s
+94832,Papaya: Love Goddess of the Cannibals,4.478,23,Released,1978-11-15,0,86,0,it,3.906,"Romance, Horror",Mercury Cinematografica,Italy,Italian,1978.0,1970.0,1970s
+85236,Chosen Survivors,5.457,23,Released,1974-05-24,0,99,0,en,3.636,"Horror, Science Fiction","Alpine Productions, Metromedia Producers Corporation","Mexico, United States of America",English,1974.0,1970.0,1970s
+88065,The Werewolf of Washington,3.9,23,Released,1973-10-01,0,90,0,en,4.574,Horror,Diplomat Pictures / Millco,United States of America,English,1973.0,1970.0,1970s
+44690,J.D.'s Revenge,6.1,23,Released,1976-08-25,0,95,0,en,3.103,"Horror, Thriller",American International Pictures,United States of America,English,1976.0,1970.0,1970s
+262871,The House of Exorcism,4.826,23,Released,1975-04-02,0,92,0,en,3.324,Horror,"Roxy Film, Leone International, Euro America Produzioni Cinematografiche, Tecisa Film","Spain, Italy, Germany","German, English",1975.0,1970.0,1970s
+76715,The Inugamis,7.3,23,Released,1976-10-16,10646000,146,1502000,ja,6.466,"Horror, Mystery",KADOKAWA,Japan,Japanese,1976.0,1970.0,1970s
+67744,The Spell,5.3,22,Released,1977-02-20,0,86,0,en,3.558,"Horror, TV Movie","Stonehenge Productions, Charles Fries Productions",United States of America,English,1977.0,1970.0,1970s
+48584,Spermula,4.295,22,Released,1976-07-07,0,103,0,fr,3.902,"Horror, Science Fiction","Film and Co., 5 Continents",France,French,1976.0,1970.0,1970s
+3214,Santo and Blue Demon vs. Dr. Frankenstein,6.114,22,Released,1974-10-31,0,95,0,es,2.013,"Horror, Action",Cinematográfica Calderón S.A.,Mexico,Spanish,1974.0,1970.0,1970s
+371161,Capulina vs. the Vampires,6.7,22,Released,1971-12-16,0,85,0,es,1.657,"Mystery, Comedy, Horror",Producciones Zacarías S.A,Mexico,Spanish,1971.0,1970.0,1970s
+42573,Dr. Jekyll Likes Them Hot,5.1,22,Released,1979-08-31,0,107,0,it,10.063,"Horror, Comedy","Medusa Distribuzione, Dania Film",Italy,Italian,1979.0,1970.0,1970s
+29389,Horror High,5.9,22,Released,1973-09-20,0,85,67000,en,2.408,"Horror, Science Fiction","Jamison Film Company, Crown International Pictures",United States of America,English,1973.0,1970.0,1970s
+91627,Love Me Deadly,5.5,22,Released,1973-01-05,0,95,42500,en,1.798,"Horror, Drama","United Talent Productions Ltd., Cinema National",United States of America,English,1973.0,1970.0,1970s
+40338,Naked Massacre,5.5,22,Released,1976-03-12,0,92,0,en,5.364,"Drama, Thriller, Horror","Studio Film, TIT Filmproduktion","Canada, France, Germany, Italy",English,1976.0,1970.0,1970s
+105085,Cold Eyes of Fear,5.0,22,Released,1971-04-06,0,95,0,it,3.465,"Horror, Thriller","Cinemar, Atlántida Films","Italy, Spain",Italian,1971.0,1970.0,1970s
+29069,The Velvet Vampire,4.5,22,Released,1971-10-13,0,80,0,en,2.166,Horror,New World Pictures,United States of America,English,1971.0,1970.0,1970s
+78075,Abby,5.659,22,Released,1974-12-25,0,89,0,en,1.721,Horror,"American International Pictures, Mid-America Pictures, Hollywood West Entertainment",United States of America,English,1974.0,1970.0,1970s
+115131,"Mary, Mary, Bloody Mary",4.841,22,Released,1975-05-01,0,101,0,en,37.528,"Drama, Horror, Mystery","Translor Films, Cinema Management Inc., Proa","Mexico, United States of America","English, Spanish",1975.0,1970.0,1970s
+28271,I Don't Want to Be Born,5.159,22,Released,1976-02-01,0,95,0,en,3.351,"Thriller, Horror","American International Pictures, The Rank Organisation, Unicapital",United Kingdom,English,1976.0,1970.0,1970s
+85674,The Twilight People,4.364,22,Released,1972-06-01,0,81,0,en,1.981,Horror,Four Associates Ltd,"United States of America, Philippines",English,1972.0,1970.0,1970s
+31126,A*P*E,3.6,22,Released,1976-07-23,0,87,0,en,4.135,"Adventure, Horror, Science Fiction","Lee Ming Film Co., Kukje Movies","South Korea, United States of America",English,1976.0,1970.0,1970s
+36225,Oxen Split Torturing,5.682,22,Released,1976-09-04,0,80,0,ja,14.352,"Horror, Drama",Toei Company,Japan,Japanese,1976.0,1970.0,1970s
+29075,"The Horror at 37,000 Feet",5.1,21,Released,1973-02-13,0,73,0,en,2.823,"TV Movie, Horror, Drama",CBS,United States of America,English,1973.0,1970.0,1970s
+168502,The Ancines Woods,4.8,21,Released,1970-04-19,0,87,0,es,2.516,"Drama, Horror, History",Amboto,Spain,Spanish,1970.0,1970.0,1970s
+3199,"Dracula, Prisoner of Frankenstein",4.833,21,Released,1972-10-17,0,88,0,es,3.515,Horror,"Prodif Ets., Comptoir Français du Film Production (CFFP), C. Fénix Films","France, Spain",Spanish,1972.0,1970.0,1970s
+119586,Vampire Hookers,3.929,21,Released,1978-07-01,0,82,0,en,2.863,"Comedy, Horror",Cosa Nueva,"United States of America, Philippines",English,1978.0,1970.0,1970s
+50448,Count Dracula,7.3,21,Released,1977-12-22,0,150,0,en,2.568,"Horror, Thriller, Drama, TV Movie",BBC,United Kingdom,English,1977.0,1970.0,1970s
+112687,Doomwatch,6.025,21,Released,1972-03-01,0,92,0,en,2.349,"Horror, Science Fiction",Tigon British Film Productions,United Kingdom,English,1972.0,1970.0,1970s
+3030,End of the World,3.4,21,Released,1977-08-01,0,88,0,en,4.019,"Fantasy, Thriller, Science Fiction, Horror","Charles Band Productions, Full Moon Features",United States of America,English,1977.0,1970.0,1970s
+104528,Dogs,5.262,21,Released,1976-11-11,0,91,0,en,3.68,Horror,"Bruce Cohn Productions, Mar Vista Productions",United States of America,"English, French",1976.0,1970.0,1970s
+30792,Crucible of Horror,5.3,21,Released,1971-11-10,0,91,0,en,1.835,"Horror, Thriller","Abacus Productions, London-Cannon Films, Cannon Group","United Kingdom, United States of America",English,1971.0,1970.0,1970s
+83820,Screams of a Winter Night,5.0,21,Released,1979-01-26,0,91,0,en,2.392,"Mystery, Horror",Full Moon Pictures,United States of America,English,1979.0,1970.0,1970s
+86571,Curse of Bigfoot,2.1,21,Released,1975-01-01,0,88,0,en,1.828,"TV Movie, Horror",Etiwanda Productions,United States of America,English,1975.0,1970.0,1970s
+77156,The House of the Dead,4.429,21,Released,1978-11-22,0,80,0,en,3.649,"Horror, Action, Thriller",Myriad Cinema International,United States of America,English,1978.0,1970.0,1970s
+62847,The Hound of the Baskervilles,4.4,20,Released,1978-10-01,0,85,0,en,4.748,"Drama, Horror, Comedy, Thriller, Crime, Mystery",,United Kingdom,English,1978.0,1970.0,1970s
+63959,The Zodiac Killer,5.05,20,Released,1971-04-07,0,87,0,en,6.636,"Crime, Horror, Thriller",,United States of America,English,1971.0,1970.0,1970s
+156068,Mark of the Witch,5.375,20,Released,1970-09-30,0,84,0,en,2.708,Horror,"Presidio, Lone Star Productions, Cinema Epoch, Code Red, Action International Pictures, Retromedia Entertainment",United States of America,English,1970.0,1970.0,1970s
+102443,Creatures the World Forgot,5.0,20,Released,1971-09-01,0,92,0,en,3.577,"Adventure, Horror, Science Fiction",Hammer Film Productions,United Kingdom,English,1971.0,1970.0,1970s
+59072,Doriana Gray,5.5,20,Released,1976-01-01,0,79,0,de,6.463,"Drama, Horror, Fantasy",Elite Film,Switzerland,German,1976.0,1970.0,1970s
+87895,Satan's Triangle,5.7,20,Released,1975-01-14,0,74,0,en,4.7,"TV Movie, Mystery, Horror","Danny Thomas Productions, American Broadcasting Company (ABC)",United States of America,English,1975.0,1970.0,1970s
+3477,The Infernal Trio,5.625,20,Released,1974-05-22,0,107,0,fr,3.887,"Comedy, Crime, Horror","Belstar Productions, Lira Films, Films 66, Oceania Film, TIT Filmproduktion","Germany, France, Italy","German, French, English",1974.0,1970.0,1970s
+49304,Sisters of Death,4.0,20,Released,1976-04-18,0,87,0,en,2.952,"Horror, Mystery, Thriller",,United States of America,English,1976.0,1970.0,1970s
+143877,You'll Like My Mother,6.25,20,Released,1972-10-13,0,93,0,en,3.714,"Drama, Horror, Thriller","Universal Pictures, Bing Crosby Productions",United States of America,English,1972.0,1970.0,1970s
+104360,A White Dress for Marialé,6.2,20,Released,1972-11-30,0,92,0,it,1.687,"Thriller, Horror",KMG Cinema,Italy,Italian,1972.0,1970.0,1970s
+215746,Dracula Sucks,5.5,20,Released,1978-10-13,0,95,0,en,4.515,"Comedy, Horror","Backstreet Productions, M.R. Productions, First International Pictures",United States of America,English,1978.0,1970.0,1970s
+112447,The Perverse Countess,4.4,20,Released,1975-12-10,0,87,0,fr,13.683,"Thriller, Horror",Comptoir Français du Film Production (CFFP),France,French,1975.0,1970.0,1970s
+145444,Scalpel,6.7,20,Released,1977-03-04,0,95,0,en,4.263,"Drama, Thriller, Horror",PJ Productions,United States of America,English,1977.0,1970.0,1970s
+106046,Assault,5.5,19,Released,1971-02-11,0,91,0,en,3.967,"Crime, Drama, Horror, Mystery",George H. Brown Productions,United Kingdom,English,1971.0,1970.0,1970s
+12176,The Corruption of Chris Miller,6.211,19,Released,1973-05-17,0,113,0,es,4.495,"Drama, Horror, Mystery, Thriller",Xavier Armet P.C.,Spain,"Spanish, English",1973.0,1970.0,1970s
+39856,Assault! Jack the Ripper,6.2,19,Released,1976-07-07,0,71,0,ja,9.545,"Horror, Drama, Crime",Nikkatsu Corporation,Japan,Japanese,1976.0,1970.0,1970s
+90315,Beast of Blood,4.6,19,Released,1970-05-06,0,91,125000,en,1.607,"Adventure, Horror","Scepter Industries Production, Hemisphere Pictures","Philippines, United States of America",English,1970.0,1970.0,1970s
+23692,The Initiation of Sarah,6.211,19,Released,1978-02-06,0,96,0,en,2.425,"Horror, TV Movie","Stonehenge Productions, Charles Fries Productions",United States of America,English,1978.0,1970.0,1970s
+166201,Bog,3.211,19,Released,1979-05-01,0,90,0,en,3.849,Horror,"Bog Productions, Nelsen Communications",United States of America,English,1979.0,1970.0,1970s
+174650,The Return of the Exorcist,5.053,19,Released,1975-08-23,0,88,0,it,4.589,Horror,"Manila Cinematografica, Colosseum International",Italy,Italian,1975.0,1970.0,1970s
+107068,The Sinful Nuns of Saint Valentine,4.474,19,Released,1974-03-26,0,93,0,it,3.632,"Drama, Horror",Claudia Cinematografica,Italy,Italian,1974.0,1970.0,1970s
+90944,Tragic Ceremony,5.1,19,Released,1972-12-20,0,82,0,es,3.039,Horror,"Produzioni Internazionali Associate (PIA), Televisión y Cine S.A. (TECISA)","Italy, Spain",Italian,1972.0,1970.0,1970s
+216879,Capulina vs. the Monsters,6.2,19,Released,1974-08-22,0,87,0,es,1.12,"Horror, Family, Fantasy, Comedy, Science Fiction","Estudios América, Panorama Films",Mexico,Spanish,1974.0,1970.0,1970s
+104317,The Woman Who Powders Herself,6.526,19,Released,1972-01-01,0,18,0,fr,1.479,"Fantasy, Horror, Animation",Kira B.M. Films,France,No Language,1972.0,1970.0,1970s
+104272,Black Magic 2,5.237,19,Released,1976-12-09,0,89,0,zh,5.21,Horror,Shaw Brothers,"Hong Kong, Singapore",Mandarin,1976.0,1970.0,1970s
+42333,Legend of the Werewolf,4.974,19,Released,1975-08-06,0,85,0,en,2.959,Horror,Tyburn Film Productions Limited,United Kingdom,English,1975.0,1970.0,1970s
+29876,The People Who Own the Dark,5.105,19,Released,1976-10-27,0,94,0,es,3.694,"Horror, Science Fiction","Trefilms, José Luis Renedo Tamayo, Newcal","United States of America, Spain",Spanish,1976.0,1970.0,1970s
+56429,Up from the Depths,3.947,19,Released,1979-06-01,0,85,0,en,3.414,Horror,New World Pictures,United States of America,English,1979.0,1970.0,1970s
+68982,Psychic Killer,5.2,19,Released,1975-12-01,0,89,0,en,3.967,"Horror, Thriller","Syn-Frank Enterprises, Lexington Productions",United States of America,English,1975.0,1970.0,1970s
+40029,The Bamboo House of Dolls,5.105,19,Released,1973-12-21,0,110,0,zh,9.479,"Action, Drama, Horror, War",Shaw Brothers,"Hong Kong, South Korea","Cantonese, Mandarin, Danish, Japanese",1973.0,1970.0,1970s
+74087,Death Carries a Cane,5.4,19,Released,1973-01-05,0,84,0,it,2.729,"Horror, Mystery, Thriller","Società Europea Films Internazionali Cinematografica (SEFI), Balcázar","Italy, Spain","German, Italian",1973.0,1970.0,1970s
+85682,The Beast of the Yellow Night,3.474,19,Released,1971-04-07,0,87,0,en,2.583,Horror,"Four Associates Productions, Cinema Projects International","Philippines, United States of America",English,1971.0,1970.0,1970s
+43402,Blood Orgy of the She-Devils,3.763,19,Released,1973-01-01,0,73,0,en,2.412,Horror,Occult Films,United States of America,English,1973.0,1970.0,1970s
+86748,"Hannah, Queen of the Vampires",4.3,18,Released,1973-03-01,0,85,0,es,3.264,Horror,"Coast Industries Inc., Órbita Films","United States of America, Spain","English, Spanish",1973.0,1970.0,1970s
+28760,Crowhaven Farm,6.2,18,Released,1970-11-24,0,74,0,en,3.466,"Horror, TV Movie",Aaron Spelling Productions,United States of America,English,1970.0,1970.0,1970s
+85557,The Body Beneath,5.2,18,Released,1970-09-29,0,82,0,en,2.726,Horror,Cinemedia Films Inc.,United Kingdom,English,1970.0,1970.0,1970s
+216134,The Traveller,5.9,18,Released,1979-11-10,0,89,0,es,1.651,"Horror, Drama",Horus Films,Spain,Spanish,1979.0,1970.0,1970s
+67974,Blood Mania,3.889,18,Released,1970-10-28,0,88,0,en,1.607,Horror,Crown International Pictures,United States of America,English,1970.0,1970.0,1970s
+68133,The Norliss Tapes,5.861,18,Released,1973-02-21,0,72,0,en,2.841,"Horror, TV Movie, Thriller","Dan Curtis Productions, Metromedia Producers Corporation",United States of America,English,1973.0,1970.0,1970s
+261272,Why Try to Escape from That Which You Know You Can't Escape From? Because You Are a Coward,4.278,18,Released,1970-03-26,0,8,0,da,1.228,"Mystery, Horror",,Denmark,Danish,1970.0,1970.0,1970s
+104644,A Reflection of Fear,6.6,18,Released,1973-02-12,0,89,0,en,2.705,"Horror, Thriller",Columbia Pictures,United States of America,English,1973.0,1970.0,1970s
+113597,Damned in Venice,5.75,18,Released,1978-02-18,0,95,0,it,1.596,"Mystery, Horror",,Italy,Italian,1978.0,1970.0,1970s
+64454,The Hamburg Syndrome,5.833,18,Released,1979-11-22,0,117,0,de,2.637,"Horror, Science Fiction","ZDF, Hallelujah-Film GmbH, Coleidon-Film, SND, Terra-Filmkunst, Neue Bioskop Film","Germany, France",German,1979.0,1970.0,1970s
+101060,The House That Would Not Die,5.583,18,Released,1970-10-27,0,74,0,en,3.592,"Horror, TV Movie","Aaron Spelling Productions, ABC Television Studio, American Broadcasting Company (ABC)",United States of America,English,1970.0,1970.0,1970s
+54112,Night of the Howling Beast,5.2,18,Released,1975-01-09,0,87,0,es,3.358,"Horror, Adventure, Fantasy",Profilmes,Spain,Spanish,1975.0,1970.0,1970s
+112481,Rattlers,3.889,18,Released,1976-04-23,0,82,0,en,1.94,Horror,Boxoffice International Pictures (BIP),United States of America,English,1976.0,1970.0,1970s
+100468,They Have Changed Their Face,6.5,18,Released,1971-07-02,0,90,0,it,2.288,"Mystery, Horror",Film 70,Italy,Italian,1971.0,1970.0,1970s
+42523,Alien Terror,4.083,18,Released,1971-04-01,0,90,0,es,0.987,"Horror, Science Fiction","Azteca Films, Filmica Vergara S.A., Parasol Group, Columbia Pictures","Mexico, United States of America","English, Spanish",1971.0,1970.0,1970s
+63175,Godmonster of Indian Flats,3.139,18,Released,1973-12-31,0,89,135000,en,2.866,"Horror, Science Fiction, Western",Bremson International,United States of America,English,1973.0,1970.0,1970s
+114013,Crash!,5.6,18,Released,1976-12-24,0,89,0,en,3.275,Horror,"Group 1 International Distribution Organization Ltd., BLC Services Inc., Full Moon Features",United States of America,English,1976.0,1970.0,1970s
+206630,"Scream, Pretty Peggy",6.2,18,Released,1973-11-24,0,74,0,en,2.193,"Drama, Horror, Mystery, Thriller, TV Movie",Universal Television,United States of America,English,1973.0,1970.0,1970s
+90887,The Blood Rose,5.9,18,Released,1970-09-25,0,94,0,fr,3.519,Horror,Transatlantic Production,France,French,1970.0,1970.0,1970s
+117215,Demon Pond,6.167,18,Released,1979-10-20,0,124,0,ja,3.087,"Fantasy, Romance, Horror",Shochiku,Japan,Japanese,1979.0,1970.0,1970s
+92804,Bigfoot,3.0,18,Released,1970-10-21,0,84,0,en,4.131,"Horror, Science Fiction, Thriller","Ellman Film Enterprises, Gemini-American Productions",United States of America,English,1970.0,1970.0,1970s
+105913,Hotel Fear,5.8,18,Released,1978-02-16,0,92,0,it,4.396,"Horror, Mystery, Drama","Alexandra Films S.A., Aleph Cinematografica","Spain, Italy",Italian,1978.0,1970.0,1970s
+49130,Web of the Spider,6.0,18,Released,1971-08-26,0,102,0,it,1.983,Horror,"Paris-Cannes Productions, Produzione D.C.7, Terra-Filmkunst","Germany, Italy, France",Italian,1971.0,1970.0,1970s
+58644,Mardi Gras Massacre,4.824,17,Released,1978-08-11,0,97,0,en,2.355,Horror,,United States of America,English,1978.0,1970.0,1970s
+64649,The Watcher in the Attic,5.8,17,Released,1976-06-12,0,76,0,ja,4.028,"Romance, Thriller, Horror",Nikkatsu Corporation,Japan,Japanese,1976.0,1970.0,1970s
+84104,Shriek of the Mutilated,4.265,17,Released,1974-08-02,0,86,0,en,2.598,Horror,Ed Adlum and Mike Findlay Productions,United States of America,English,1974.0,1970.0,1970s
+28224,Blood Sabbath,4.2,17,Released,1972-01-01,0,86,0,en,3.066,"Horror, Fantasy, Romance",Barbet Film Productions,United States of America,English,1972.0,1970.0,1970s
+4443,Shadowman,5.8,17,Released,1974-11-20,0,104,0,fr,1.32,"Horror, Thriller","Terra Films, New Line Cinema, SOAT, TF1",France,French,1974.0,1970.0,1970s
+43753,Creature from Black Lake,5.2,17,Released,1976-03-01,0,95,0,en,2.389,"Mystery, Horror, Drama",Jim McCullough Productions,United States of America,English,1976.0,1970.0,1970s
+105398,Death Steps in the Dark,5.1,17,Released,1977-02-17,0,91,0,it,2.975,"Comedy, Crime, Drama, Horror, Thriller","Salaria Film, Dimitri Dimitriadis Film, R.C.R. Cinematografica","Greece, Italy",Italian,1977.0,1970.0,1970s
+32352,The Howl,4.8,17,Released,1970-05-01,0,93,0,it,17.849,"Comedy, Horror",Lion Film,Italy,Italian,1970.0,1970.0,1970s
+105424,Evil Eye,4.559,17,Released,1975-02-06,0,106,0,it,2.478,"Horror, Crime","Emaus Films S.A., Metheus Cinematografica, Producciones Gonzalo Elvira S.A.","Italy, Spain, Mexico",Italian,1975.0,1970.0,1970s
+105070,Dark August,6.0,17,Released,1976-01-01,0,87,0,en,2.742,"Horror, Mystery",Raffia Productions,United States of America,English,1976.0,1970.0,1970s
+106569,The Demon,6.353,17,Released,1972-05-04,0,8,0,ja,0.882,"Animation, Drama, Fantasy, Horror, History","Kawamoto Productions Ltd., Echo Studio",Japan,No Language,1972.0,1970.0,1970s
+161374,Tarantulas: The Deadly Cargo,5.4,17,Released,1977-12-28,0,100,0,en,3.309,"Adventure, Horror, Thriller, TV Movie, Action",Alan Landsburg Productions,United States of America,English,1977.0,1970.0,1970s
+92782,Blood Legacy,3.706,17,Released,1971-03-17,0,82,0,en,1.708,"Horror, Mystery",Studio West Film Distributors,United States of America,English,1971.0,1970.0,1970s
+93890,I Eat Your Skin,3.4,17,Released,1971-10-29,0,84,0,en,1.478,Horror,Iselin-Tenney Productions Inc.,United States of America,English,1971.0,1970.0,1970s
+86214,Vampira,5.118,17,Released,1974-10-10,0,88,0,en,5.466,"Comedy, Horror",,,English,1974.0,1970.0,1970s
+184804,A Taste of Evil,6.5,17,Released,1971-10-11,0,73,0,en,2.47,"Thriller, TV Movie, Horror","Aaron Spelling Productions, American Broadcasting Company (ABC)",United States of America,English,1971.0,1970.0,1970s
+3163,The Rites of Frankenstein,5.0,17,Released,1973-05-31,0,94,0,fr,5.133,Horror,"Comptoir Français du Film Production, C. Fénix Films","Spain, France","English, French, Spanish",1973.0,1970.0,1970s
+30933,Home for the Holidays,5.5,17,Released,1974-07-13,0,73,0,en,2.685,"Horror, Thriller, TV Movie","Spelling-Goldberg Productions, ABC Circle Films",United States of America,English,1974.0,1970.0,1970s
+90084,The Devil's Plaything,4.8,17,Released,1973-10-15,0,115,0,de,3.79,"Fantasy, Horror, Mystery","Monarex, Saga Film","Sweden, Switzerland, Germany","English, German, French",1973.0,1970.0,1970s
+66762,Jennifer,6.412,17,Released,1978-05-13,0,90,0,en,2.35,Horror,American International Pictures,United States of America,English,1978.0,1970.0,1970s
+83311,The Burning Hell,4.188,16,Released,1974-01-01,0,58,0,en,1.516,"Drama, Horror",The Ormond Organization,United States of America,English,1974.0,1970.0,1970s
+53806,The Other Side of the Underneath,7.1,16,Released,1972-11-21,0,111,0,en,2.953,"Drama, Horror",Jack Bond Productions,United Kingdom,English,1972.0,1970.0,1970s
+56364,The Pyx,5.1,16,Released,1973-09-08,0,108,0,en,1.904,"Crime, Drama, Horror, Thriller",,Canada,"English, French",1973.0,1970.0,1970s
+50962,Evil Come Evil Go,4.067,16,Released,1972-02-18,0,66,0,en,3.14,Horror,Chinn-Adrian Productions,United States of America,English,1972.0,1970.0,1970s
+56132,The Mafu Cage,6.8,16,Released,1978-03-19,0,102,0,en,2.14,"Thriller, Horror",,United States of America,English,1978.0,1970.0,1970s
+28406,The Fury of the Wolf Man,4.6,16,Released,1972-02-07,0,85,0,es,1.816,Horror,Maxper Producciones Cinematográficas (Maximiliano Pérez Flórez),Spain,"English, Spanish",1972.0,1970.0,1970s
+97527,The Girl in Room 2A,5.4,16,Released,1974-07-01,0,90,0,it,1.635,"Horror, Thriller",Euro Italian Film Production,Italy,Italian,1974.0,1970.0,1970s
+97559,Mako: The Jaws of Death,4.094,16,Released,1976-07-01,0,86,0,en,3.302,"Horror, Thriller","Universal Majestic Inc., Mako Associates, Cannon Group",United States of America,English,1976.0,1970.0,1970s
+86239,The Pack,6.9,16,Released,1977-11-20,0,98,2000000,en,3.317,Horror,Warner Bros. Pictures,United States of America,English,1977.0,1970.0,1970s
+86742,Beyond Atlantis,3.75,16,Released,1973-09-01,0,91,0,en,2.568,"Fantasy, Science Fiction, Horror",,,English,1973.0,1970.0,1970s
+201292,Clockwork,5.1,16,Released,1978-01-01,0,7,0,en,1.116,Horror,,United States of America,No Language,1978.0,1970.0,1970s
+133980,Dog Lay Afternoon,4.8,16,Released,1976-11-15,0,75,0,it,5.983,"Drama, Horror, Thriller","I.P.R.A., Valenti",Italy,Italian,1976.0,1970.0,1970s
+71538,Tropic of Cancer,5.031,16,Released,1972-09-30,0,90,0,it,2.601,"Thriller, Horror","Plata Cinematografica, 14 Luglio Cinematografica",Italy,Italian,1972.0,1970.0,1970s
+74072,"Simon, King of the Witches",5.4,16,Released,1971-04-02,0,99,0,en,2.636,"Drama, Horror, Comedy",Fanfare Films,,English,1971.0,1970.0,1970s
+72221,Lost Hearts,5.8,16,Released,1973-12-25,0,35,0,en,2.824,"Mystery, TV Movie, Horror",BBC,United Kingdom,"Italian, English",1973.0,1970.0,1970s
+29338,No One Heard the Scream,6.3,16,Released,1973-03-23,0,90,0,es,3.128,"Horror, Thriller, Crime","P.I.C.A.S.A., Producciones Benito Perojo",Spain,Spanish,1973.0,1970.0,1970s
+94542,The Boy Who Cried Werewolf,5.5,16,Released,1973-08-01,0,93,0,en,2.71,Horror,"Pacific Bay Entertainment, RKF",United States of America,English,1973.0,1970.0,1970s
+185495,Terror in the Wax Museum,5.344,16,Released,1973-05-02,0,93,0,en,3.479,"Horror, Mystery","Andrew J. Fenady Productions, Bing Crosby Productions",United States of America,English,1973.0,1970.0,1970s
+133167,The Victim,5.875,16,Released,1972-11-14,0,74,0,en,2.99,"Crime, Drama, Horror, Mystery, Thriller, TV Movie","Universal Television, American Broadcasting Company (ABC)",United States of America,English,1972.0,1970.0,1970s
+104498,Leonor,5.7,16,Released,1975-09-01,0,101,0,fr,2.882,"Horror, Fantasy, Drama","Goya Producciones Cinematográficas S.A., Arcadie Productions, Films 66","France, Italy, Spain",French,1975.0,1970.0,1970s
+105111,Naked Girl Killed in the Park,5.9,16,Released,1972-05-29,0,92,0,it,4.54,"Horror, Mystery, Thriller","Luis Film, Dauro Films","Italy, Spain",Italian,1972.0,1970.0,1970s
+157085,Sex of the Witch,5.1,16,Released,1973-01-01,0,80,0,it,5.62,"Thriller, Horror","Produzione Cinematografica Universalia, Produzione Cinematografica Universalia",Italy,Italian,1973.0,1970.0,1970s
+84423,The House That Cried Murder,5.8,16,Released,1973-12-01,0,85,0,en,2.764,"Horror, Thriller",Golden Gate Productions,"Canada, United States of America",English,1973.0,1970.0,1970s
+62925,Santo and Blue Demon Against the Monsters,6.2,16,Released,1970-05-14,0,85,0,es,3.242,"Fantasy, Action, Adventure, Science Fiction, Horror",Cinematográfica Sotomayor,Mexico,Spanish,1970.0,1970.0,1970s
+28072,The Possessed,5.125,16,Released,1975-03-03,0,90,0,es,1.914,Horror,"Richard Films P.C., Isaac Hernández Poncela",Spain,Spanish,1975.0,1970.0,1970s
+127424,Nazareno Cruz and the Wolf,6.9,15,Released,1975-06-05,0,92,0,es,2.008,"Fantasy, Drama, Horror",Choila Producciones Cinematográficas,Argentina,"Quechua, Spanish",1975.0,1970.0,1970s
+92319,Dream No Evil,5.9,15,Released,1970-01-01,0,84,0,en,2.121,"Horror, Drama, Mystery","Clover Films, VCI Home Video",United States of America,English,1970.0,1970.0,1970s
+106990,The Possessed,5.1,15,Released,1977-05-01,0,76,0,en,2.262,"Horror, TV Movie",Warner Bros. Television,United States of America,"English, Spanish",1977.0,1970.0,1970s
+85681,Encounter with the Unknown,4.0,15,Released,1972-11-15,0,90,0,en,2.819,"Horror, Mystery",Centronics International,United States of America,English,1972.0,1970.0,1970s
+90391,When Michael Calls,5.533,15,Released,1972-02-05,0,73,0,en,4.597,"Horror, Thriller, TV Movie","20th Century Fox Television, Palomar Pictures International",United States of America,English,1972.0,1970.0,1970s
+227603,A Knife for the Ladies,5.3,15,Released,1974-05-02,0,86,0,en,1.409,"Horror, Western","Spangler / Jolley Productions, Warner Bros. Pictures, Bryanston Distributing",United States of America,English,1974.0,1970.0,1970s
+86271,Three on a Meathook,3.667,15,Released,1972-10-07,0,77,0,en,1.817,Horror,Studio 1 Productions,United States of America,English,1972.0,1970.0,1970s
+105663,Nine Guests for a Crime,5.4,15,Released,1977-01-12,0,91,0,it,3.184,"Mystery, Thriller, Crime, Horror","International Movies, Rewind Film",Italy,Italian,1977.0,1970.0,1970s
+87246,"Lorna, the Exorcist",5.0,15,Released,1974-12-18,0,99,0,fr,4.705,Horror,Comptoir Français du Film Production,France,French,1974.0,1970.0,1970s
+105099,Something Creeping in the Dark,4.867,15,Released,1971-04-15,0,95,0,it,1.831,"Horror, Thriller","Akla Productions, SWV",Italy,Italian,1971.0,1970.0,1970s
+78325,Killer's Moon,5.133,15,Released,1978-07-06,0,92,0,en,1.221,"Horror, Crime",,United Kingdom,English,1978.0,1970.0,1970s
+29547,Massage Parlor Murders,4.2,15,Released,1973-08-31,0,80,0,en,2.667,"Mystery, Crime, Thriller, Horror",Ambassador Film Distributors,United States of America,English,1973.0,1970.0,1970s
+77257,Exorcismo,4.7,15,Released,1975-03-10,0,90,0,es,3.129,Horror,Profilmes,Spain,Spanish,1975.0,1970.0,1970s
+277005,Baby Rosemary,6.433,15,Released,1976-07-01,0,79,0,en,6.735,"Drama, Fantasy, Horror",Essex Productions,United States of America,English,1976.0,1970.0,1970s
+137103,The Obscene Mirror,5.357,15,Released,1973-09-24,0,87,0,es,2.686,"Mystery, Horror, Drama","Comptoir Français du Film Production (CFFP), Producciones Cinematográficas Orfeo","Spain, France",Spanish,1973.0,1970.0,1970s
+191740,The Fiend,5.1,15,Released,1972-04-30,0,92,0,en,2.568,Horror,World Arts Media,United Kingdom,English,1972.0,1970.0,1970s
+60095,Burke & Hare,5.7,15,Released,1972-02-03,0,91,0,en,2.332,"Horror, Comedy, History","Kenneth Shipman Productions, Armitage",United Kingdom,English,1972.0,1970.0,1970s
+59912,Black Magic Rites,4.3,15,Released,1973-01-17,0,98,0,it,5.082,Horror,G.R.P. Cinematografica,Italy,Italian,1973.0,1970.0,1970s
+63112,Plot of Fear,5.4,15,Released,1976-09-17,0,98,0,it,3.118,"Crime, Mystery, Thriller, Horror","Centro Produzioni Cinematografiche Città di Milano, G.P.E. Enterprises",Italy,Italian,1976.0,1970.0,1970s
+37644,All the Kind Strangers,6.1,15,Released,1974-11-12,0,73,0,en,3.315,"Horror, Thriller, TV Movie",Cinemation Industries,United States of America,English,1974.0,1970.0,1970s
+29399,Shanks,4.967,15,Released,1974-10-09,0,93,0,en,1.706,"Fantasy, Horror",Paramount,United States of America,English,1974.0,1970.0,1970s
+30422,The Killer Is One of Thirteen,6.1,15,Released,1973-01-01,53074,93,0,es,1.302,"Mystery, Horror, Thriller","Producciones Internacionales Cinematográficas Asociadas (PICASA), Belén Films",Spain,Spanish,1973.0,1970.0,1970s
+49222,The Thirsty Dead,3.567,15,Released,1974-09-06,0,88,0,en,1.525,Horror,de & be Productions,"United States of America, Philippines",English,1974.0,1970.0,1970s
+30568,The Hanging Woman,5.333,15,Released,1973-09-03,0,98,0,es,1.676,Horror,"Petruka Films, Prodimex Film","Spain, Italy",Spanish,1973.0,1970.0,1970s
+80655,Macabre Serenade,4.6,15,Released,1972-01-01,0,89,0,es,2.531,"Horror, Mystery",Filmica Vergara S.A.,Mexico,"Spanish, English",1972.0,1970.0,1970s
+62950,Neither the Sea Nor the Sand,5.1,14,Released,1972-11-01,0,91,0,en,2.374,"Fantasy, Horror, Science Fiction, Romance",Tigon British Film Productions,United Kingdom,"English, Italian",1972.0,1970.0,1970s
+91624,The Last House on the Beach,5.536,14,Released,1978-04-20,0,86,0,it,2.916,"Drama, Horror, Thriller, Crime",Magirus Film,Italy,Italian,1978.0,1970.0,1970s
+128174,Blood Thirst,4.6,14,Released,1971-05-14,0,74,0,en,2.075,Horror,"Nemours Productions, Journey Productions","Philippines, United States of America",English,1971.0,1970.0,1970s
+11786,Dracula and Son,6.5,14,Released,1976-09-14,0,96,0,fr,3.03,"Fantasy, Comedy, Horror",,France,French,1976.0,1970.0,1970s
+87552,Carnival of Blood,3.929,14,Released,1972-06-16,0,87,0,en,1.943,Horror,Kirt Films,United States of America,English,1972.0,1970.0,1970s
+89115,The Headless Eyes,4.714,14,Released,1971-01-08,0,78,0,en,1.501,Horror,Laviniaque Films,United States of America,English,1971.0,1970.0,1970s
+105659,Crazy Desires of a Murderer,4.571,14,Released,1977-04-01,0,85,0,it,2.627,Horror,Gi.Ba.Si. Cinematografic,Italy,Italian,1977.0,1970.0,1970s
+88374,Bloodthirsty Butchers,3.214,14,Released,1970-01-23,0,79,18000,en,2.653,Horror,Constitution Films,"United Kingdom, United States of America",English,1970.0,1970.0,1970s
+105429,The Police Are Blundering in the Dark,4.429,14,Released,1975-01-01,0,87,0,it,1.667,"Crime, Mystery, Science Fiction, Thriller, Horror",O.I.S. Cinematografica,"Italy, Turkey",Italian,1975.0,1970.0,1970s
+270366,Bijou,7.4,14,Released,1972-10-01,0,77,22000,en,0.838,"Fantasy, Drama, Horror",Poolemar Productions,United States of America,English,1972.0,1970.0,1970s
+104304,Sometimes Aunt Martha Does Dreadful Things,5.179,14,Released,1971-01-01,0,96,0,en,2.121,Horror,,United States of America,English,1971.0,1970.0,1970s
+104264,Calling All Police Cars,6.25,14,Released,1975-08-28,0,100,0,it,1.209,"Crime, Horror, Thriller","Jarama Film, PAC - CAPITOL INTERNATIONAL VIDEO",Italy,Italian,1975.0,1970.0,1970s
+28552,Forced Entry,5.4,14,Released,1973-03-16,0,83,0,en,1.351,"Horror, Crime",Boojum Productions,United States of America,English,1973.0,1970.0,1970s
+5657,The Worm Eaters,4.679,14,Released,1977-04-12,0,90,0,en,2.212,"Comedy, Horror",Cinema Features,United States of America,English,1977.0,1970.0,1970s
+145451,Enter the Devil,5.2,14,Released,1974-11-06,0,92,0,it,3.085,Horror,Tiberia Film Internacionale,Italy,"English, Italian",1974.0,1970.0,1970s
+29210,Savage Intruder,5.571,14,Released,1970-01-01,0,100,0,en,1.445,"Thriller, Horror","Congdon Productions, Full Moon Pictures, Vinegar Syndrome",United States of America,English,1970.0,1970.0,1970s
+119170,Meatcleaver Massacre,3.929,14,Released,1977-03-01,0,85,0,en,2.777,Horror,Sanrio,United States of America,English,1977.0,1970.0,1970s
+68714,The House on Skull Mountain,5.071,14,Released,1974-10-04,0,89,0,en,2.126,"Horror, Thriller","Chocolate Chip, Pinto, 20th Century Fox",United States of America,English,1974.0,1970.0,1970s
+78250,Blood Shack,2.464,14,Released,1971-01-01,0,70,500,en,2.347,Horror,Nevada International Pictures,United States of America,English,1971.0,1970.0,1970s
+210599,Killer Bees,4.2,14,Released,1974-02-26,0,74,0,en,3.117,"Horror, TV Movie",Robert Stigwood Organization,United States of America,English,1974.0,1970.0,1970s
+134800,The Screaming Woman,6.679,14,Released,1972-01-29,0,74,0,en,1.968,"Drama, Horror, Thriller, TV Movie",Universal Television,United States of America,English,1972.0,1970.0,1970s
+83842,Curse of the Black Widow,5.0,14,Released,1977-09-16,0,100,0,en,2.868,"Horror, TV Movie, Mystery","ABC Circle Films, Dan Curtis Productions",United States of America,English,1977.0,1970.0,1970s
+29869,The Mummy's Revenge,5.4,14,Released,1975-10-27,0,91,0,es,3.781,Horror,"Lotus Films, Sara Films",Spain,Spanish,1975.0,1970.0,1970s
+92320,Garden of the Dead,3.214,14,Released,1972-09-13,0,58,0,en,1.848,"Horror, Science Fiction",Millenium Productions,United States of America,English,1972.0,1970.0,1970s

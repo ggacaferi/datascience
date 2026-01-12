@@ -1,0 +1,59 @@
+id,title,vote_average,vote_count,status,release_date,revenue,runtime,budget,original_language,popularity,genres,production_companies,production_countries,spoken_languages,year,decade,decade_label
+10907,The Adventures of Robin Hood,7.447,665,Released,1938-05-13,3981000,102,2033000,en,17.934,"Adventure, Romance, History",Warner Bros. Pictures,United States of America,English,1938.0,1930.0,1930s
+777,Grand Illusion,7.857,607,Released,1937-06-04,2610000,114,1192000,fr,11.167,"Drama, History, War",Réalisation d'Art Cinématographique,France,"Russian, German, French, English",1937.0,1930.0,1930s
+12311,Mutiny on the Bounty,7.336,299,Released,1935-11-22,4460000,132,1950000,en,12.133,"Adventure, Drama, History",Metro-Goldwyn-Mayer,United States of America,"English, Tahitian",1935.0,1930.0,1930s
+16905,Captain Blood,7.248,204,Released,1935-12-26,2610000,119,1200000,en,9.352,"Adventure, Action, History, Romance","First National Pictures, Cosmopolitan Productions, Warner Bros. Pictures",United States of America,"English, Spanish, French",1935.0,1930.0,1930s
+31995,Jamaica Inn,6.0,186,Released,1939-05-11,2610000,108,1192000,en,9.103,"Crime, History, Adventure, Thriller",Mayflower Pictures,United Kingdom,English,1939.0,1930.0,1930s
+10235,Alexander Nevsky,7.16,181,Released,1938-11-24,2610000,109,1192000,ru,7.4,"Drama, History, War",Mosfilm,Soviet Union,Russian,1938.0,1930.0,1930s
+43838,Young Mr. Lincoln,7.207,150,Released,1939-06-09,2610000,100,1192000,en,7.217,"Drama, History","20th Century Fox, Cosmopolitan Productions",United States of America,English,1939.0,1930.0,1930s
+31527,The Scarlet Empress,6.927,110,Released,1934-05-09,2610000,104,900000,en,6.932,"Drama, History, Romance",Paramount,United States of America,English,1934.0,1930.0,1930s
+43278,The Life of Emile Zola,6.591,110,Released,1937-09-09,2610000,116,1192000,en,11.122,"Drama, History",Warner Bros. Pictures,United States of America,English,1937.0,1930.0,1930s
+43874,Camille,7.0,109,Released,1936-12-26,2610000,109,1192000,en,7.394,"Drama, Romance, History",Metro-Goldwyn-Mayer,United States of America,English,1936.0,1930.0,1930s
+31526,Queen Christina,6.901,106,Released,1933-12-26,2610000,99,1114000,en,10.886,"Drama, History, Romance",Metro-Goldwyn-Mayer,United States of America,"English, Spanish",1933.0,1930.0,1930s
+42861,Cimarron,5.5,105,Released,1931-01-26,1383000,123,1433000,en,8.966,"Drama, Western, History",RKO Radio Pictures,United States of America,"English, French",1931.0,1930.0,1930s
+73194,Drums Along the Mohawk,6.489,94,Released,1939-11-10,2610000,100,1192000,en,10.023,"Drama, History, War",20th Century Fox,United States of America,English,1939.0,1930.0,1930s
+10568,The Four Feathers,7.025,79,Released,1939-04-20,2610000,129,1192000,en,8.67,"Adventure, Drama, War, History","London Films Productions, United Artists",United Kingdom,English,1939.0,1930.0,1930s
+16902,The Private Lives of Elizabeth and Essex,6.222,72,Released,1939-11-11,2610000,106,1192000,en,7.348,"Drama, History, Romance",Warner Bros. Pictures,United States of America,"English, Italian",1939.0,1930.0,1930s
+43902,Cleopatra,5.924,66,Released,1934-10-05,2610000,100,1192000,en,6.924,"History, Drama, Romance",Paramount,United States of America,English,1934.0,1930.0,1930s
+43122,The Private Life of Henry VIII,6.317,63,Released,1933-08-17,2610000,90,1192000,en,6.18,"History, Drama","London Films Productions, United Artists",United Kingdom,English,1933.0,1930.0,1930s
+36652,The Good Earth,6.208,60,Released,1937-06-02,2610000,139,2800000,en,6.772,"Drama, History, Romance",Metro-Goldwyn-Mayer,United States of America,English,1937.0,1930.0,1930s
+42943,The Devil Is a Woman,6.375,56,Released,1935-05-03,2610000,80,1192000,en,3.741,"Comedy, Drama, Romance, History",Paramount,United States of America,"English, Spanish",1935.0,1930.0,1930s
+17831,A Tale of Two Cities,6.673,55,Released,1935-12-25,2610000,126,1000000,en,5.405,"History, Romance, Drama",Metro-Goldwyn-Mayer,United States of America,"English, Spanish",1935.0,1930.0,1930s
+43893,Les Misérables,7.2,47,Released,1935-04-20,2610000,108,1192000,en,5.341,"Drama, History, Romance",20th Century Pictures,United States of America,English,1935.0,1930.0,1930s
+77245,The Prisoner of Shark Island,7.078,45,Released,1936-02-28,2610000,93,1192000,en,3.96,"Drama, History",20th Century Fox,United States of America,English,1936.0,1930.0,1930s
+67532,Les Misérables,7.817,41,Released,1934-02-09,2610000,281,1192000,fr,7.375,"Drama, Crime, History",Pathé-Natan,France,French,1934.0,1930.0,1930s
+84237,Humanity and Paper Balloons,7.885,39,Released,1937-08-25,2610000,86,1192000,ja,5.503,"Drama, History","P.C.L. Eiga Seisaku-jo, Zenshinza Theatre Company, TOHO",Japan,Japanese,1937.0,1930.0,1930s
+52907,Waltzes from Vienna,5.211,38,Released,1934-03-15,2610000,81,1192000,en,2.946,"Music, Romance, History, Comedy",Gaumont-British Picture Corporation,United Kingdom,English,1934.0,1930.0,1930s
+32543,Carnival in Flanders,7.355,38,Released,1935-12-03,2610000,110,1192000,fr,4.349,"Comedy, History, Romance",Société des films sonores Tobis,France,French,1935.0,1930.0,1930s
+28365,Tower of London,5.892,37,Released,1939-11-17,2610000,92,1192000,en,6.449,"History, Drama",Universal Pictures,United States of America,English,1939.0,1930.0,1930s
+74469,The Story of Louis Pasteur,6.838,36,Released,1936-02-22,2610000,86,1192000,en,3.328,"Drama, History","Cosmopolitan Productions, Warner Bros. Pictures",United States of America,"English, French, Russian",1936.0,1930.0,1930s
+50070,The Sign of the Cross,6.221,34,Released,1932-11-30,2610000,124,1192000,en,3.5,"Drama, History",Paramount,United States of America,English,1932.0,1930.0,1930s
+23108,The Last of the Mohicans,6.5,31,Released,1936-07-02,2610000,91,1192000,en,7.81,"Western, Adventure, Drama, History, War",Reliance Pictures,United States of America,English,1936.0,1930.0,1930s
+43845,La Marseillaise,7.0,31,Released,1938-02-10,2610000,131,1192000,fr,5.016,"History, Drama","Confédération Générale du Travail (CGT), Societé d'Exploitation et de Distribution de Films (SEDIF), Réalisation d'Art Cinématographique",France,French,1938.0,1930.0,1930s
+130816,Abraham Lincoln,5.267,30,Released,1930-11-08,400000,96,1192000,en,3.71,"History, Drama","Feature Productions, D.W. Griffith Productions, United Artists",United States of America,English,1930.0,1930.0,1930s
+22969,Fire Over England,5.883,30,Released,1937-03-05,2610000,92,1192000,en,3.746,"War, Drama, Adventure, History, Romance",London Films Productions,United Kingdom,English,1937.0,1930.0,1930s
+87911,Sweeney Todd: The Demon Barber of Fleet Street,5.467,30,Released,1936-03-01,2610000,76,1192000,en,4.677,"Horror, History, Drama",George King Productions,United Kingdom,English,1936.0,1930.0,1930s
+43875,Mary of Scotland,6.534,29,Released,1936-07-28,1276000,123,864000,en,4.079,"Drama, History, Romance",RKO Radio Pictures,United States of America,English,1936.0,1930.0,1930s
+121163,Old Glory,5.0,24,Released,1939-07-07,2610000,9,1192000,en,3.079,"Animation, History, Family","Warner Bros. Pictures, Leon Schlesinger Productions",United States of America,English,1939.0,1930.0,1930s
+43847,Marie Antoinette,6.4,23,Released,1938-08-26,2610000,149,1192000,en,5.121,"Drama, History, Romance",Metro-Goldwyn-Mayer,United States of America,"English, Spanish",1938.0,1930.0,1930s
+43836,The Man in the Iron Mask,7.1,22,Released,1939-07-13,2610000,112,1192000,en,9.059,"Adventure, History, Romance",Edward Small Productions,United States of America,"English, Italian",1939.0,1930.0,1930s
+46774,Chapayev,6.227,22,Released,1934-11-07,2610000,93,1192000,ru,1.463,"Drama, History, War",Lenfilm,Soviet Union,Russian,1934.0,1930.0,1930s
+37658,Anthony Adverse,5.932,22,Released,1936-08-26,2750000,141,1192000,en,3.964,"Drama, Romance, Adventure, History",Warner Bros. Pictures,United States of America,"English, Italian",1936.0,1930.0,1930s
+114626,El compadre Mendoza,6.262,21,Released,1934-04-05,2610000,85,1192000,es,1.382,"War, Drama, History",Interamericana Films,Mexico,Spanish,1934.0,1930.0,1930s
+43825,Allegheny Uprising,5.643,21,Released,1939-11-10,2610000,81,1192000,en,3.187,"Western, Action, Adventure, History",RKO Radio Pictures,United States of America,English,1939.0,1930.0,1930s
+39459,The Oklahoma Kid,5.925,20,Released,1939-03-11,2610000,85,1192000,en,3.528,"Western, History",Warner Bros. Pictures,United States of America,English,1939.0,1930.0,1930s
+89086,Stanley and Livingstone,6.3,19,Released,1939-08-18,2610000,101,1192000,en,3.802,"Adventure, History",20th Century Fox,United States of America,English,1939.0,1930.0,1930s
+78318,Juarez,6.5,19,Released,1939-06-10,2610000,125,1192000,en,4.085,"Drama, History, Romance",Warner Bros. Pictures,United States of America,"English, Spanish",1939.0,1930.0,1930s
+158968,Salt for Svanetia,7.053,19,Released,1930-05-24,2610000,62,1192000,ka,1.263,"Drama, Documentary, History",Georgianfilm,Soviet Union,No Language,1930.0,1930.0,1930s
+106266,Let's Go with Pancho Villa!,6.8,18,Released,1936-12-31,2610000,92,1192000,es,1.625,"Drama, War, History",Cinematografica Latino Americana S.A. (C.L.A.S.A.),Mexico,Spanish,1936.0,1930.0,1930s
+81687,Lloyd's of London,7.294,17,Released,1936-11-25,2610000,113,850000,en,2.983,"Drama, History, Romance, War",20th Century Fox,United States of America,"English, French",1936.0,1930.0,1930s
+30630,Conquest,6.5,16,Released,1937-10-22,2610000,113,1192000,en,3.663,"Drama, History, Romance",Metro-Goldwyn-Mayer,United States of America,English,1937.0,1930.0,1930s
+61985,Westward Ho,5.5,16,Released,1935-08-19,2610000,61,1192000,en,3.642,"History, Western",Paul Malvern Productions,United States of America,English,1935.0,1930.0,1930s
+43876,Mayerling,6.688,16,Released,1936-01-31,2610000,96,1192000,fr,2.461,"Drama, History, Romance","Nero-Film AG, Mercury Films",France,French,1936.0,1930.0,1930s
+43687,The Rise of Catherine the Great,6.3,15,Released,1934-02-09,2610000,95,1192000,en,3.011,"Drama, History",London Films Productions,United Kingdom,English,1934.0,1930.0,1930s
+94889,1860,6.4,15,Released,1934-02-21,2610000,75,1192000,it,2.154,"Drama, History",Cinès-Pittaluga,Italy,Italian,1934.0,1930.0,1930s
+95759,The Congress Dances,7.3,15,Released,1931-09-29,2610000,94,1192000,de,1.784,"History, Comedy",UFA,Germany,"English, French, German",1931.0,1930.0,1930s
+70090,The Pearls of the Crown,6.4,15,Released,1937-05-12,2610000,105,1192000,fr,1.378,"Comedy, History",Cinéas,France,"English, Italian, French",1937.0,1930.0,1930s
+57035,The House of Rothschild,6.1,14,Released,1934-04-07,2610000,88,1192000,en,3.25,"Drama, History",20th Century Pictures,United States of America,English,1934.0,1930.0,1930s
+282021,Black Shirt,3.7,14,Released,1933-01-02,2610000,93,1192000,it,0.771,History,Istituto Luce Cinecittà,Italy,Italian,1933.0,1930.0,1930s
+200654,Raffles,6.214,14,Released,1939-11-11,2610000,72,1192000,en,2.163,"Adventure, Comedy, Crime, Drama, History, Romance, Thriller",Howard Productions,United States of America,English,1939.0,1930.0,1930s

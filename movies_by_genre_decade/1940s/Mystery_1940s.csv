@@ -1,0 +1,198 @@
+id,title,vote_average,vote_count,status,release_date,revenue,runtime,budget,original_language,popularity,genres,production_companies,production_countries,spoken_languages,year,decade,decade_label
+15,Citizen Kane,8.015,5034,Released,1941-04-17,23218000,119,839727,en,28.218,"Mystery, Drama","Mercury Productions, RKO Radio Pictures",United States of America,English,1941.0,1940.0,1940s
+1092,The Third Man,7.949,1666,Released,1949-08-31,1226098,104,0,en,16.097,"Thriller, Mystery","London Films Productions, British Lion Films",United Kingdom,"English, Russian, German",1949.0,1940.0,1940s
+223,Rebecca,7.914,1573,Released,1940-03-23,7592465,130,1288000,en,14.81,"Mystery, Romance, Thriller, Drama","Selznick International Pictures, United Artists",United States of America,"English, French",1940.0,1940.0,1940s
+963,The Maltese Falcon,7.728,1497,Released,1941-10-18,1772000,100,375000,en,22.121,"Mystery, Crime, Thriller",Warner Bros. Pictures,United States of America,English,1941.0,1940.0,1940s
+303,Notorious,7.762,1421,Released,1946-08-21,24500000,103,2000000,en,17.03,"Thriller, Romance, Mystery","RKO Radio Pictures, Vanguard Films",United States of America,English,1946.0,1940.0,1940s
+910,The Big Sleep,7.615,919,Released,1946-08-23,4900000,114,1600000,en,22.279,"Crime, Mystery, Romance",Warner Bros. Pictures,United States of America,English,1946.0,1940.0,1940s
+4174,Spellbound,7.4,791,Released,1945-11-08,7000000,111,1500000,en,12.156,"Thriller, Mystery, Romance, Drama","Vanguard Films, United Artists, Selznick International Pictures",United States of America,English,1945.0,1940.0,1940s
+1939,Laura,7.653,704,Released,1944-10-11,2000000,88,1020000,en,14.557,"Drama, Mystery",20th Century Fox,United States of America,English,1944.0,1940.0,1940s
+11462,Suspicion,7.089,699,Released,1941-11-14,4500000,99,1103000,en,13.484,"Mystery, Romance, Thriller",RKO Radio Pictures,United States of America,English,1941.0,1940.0,1940s
+3766,The Lady from Shanghai,7.4,572,Released,1947-12-24,1564609,87,2300000,en,10.06,"Mystery, Crime, Drama, Thriller","Mercury Productions, Columbia Pictures",United States of America,"Cantonese, English",1947.0,1940.0,1940s
+25508,Cat People,6.893,511,Released,1942-12-05,4000000,73,134000,en,12.933,"Horror, Drama, Mystery",RKO Radio Pictures,United States of America,"English, Serbian",1942.0,1940.0,1940s
+31997,Saboteur,6.87,427,Released,1942-04-24,1250000,108,780000,en,16.811,"Thriller, Mystery","Universal Pictures, Frank Lloyd Productions",United States of America,"English, French",1942.0,1940.0,1940s
+13528,Gaslight,7.493,420,Released,1944-05-04,0,114,2068000,en,13.116,"Thriller, Drama, Mystery, Crime",Metro-Goldwyn-Mayer,United States of America,English,1944.0,1940.0,1940s
+14638,The Killers,7.38,343,Released,1946-08-28,0,105,0,en,11.44,"Crime, Mystery, Thriller",Universal Pictures,United States of America,English,1946.0,1940.0,1940s
+25670,Foreign Correspondent,6.967,331,Released,1940-08-16,0,120,0,en,12.212,"Thriller, Mystery, Action, War","Walter Wanger Productions, United Artists",United States of America,"English, French, Latvian, German, Italian",1940.0,1940.0,1940s
+4886,And Then There Were None,6.988,326,Released,1945-10-31,1000000,98,0,en,10.13,"Crime, Drama, Mystery","Rene Clair Productions, 20th Century Fox",United States of America,English,1945.0,1940.0,1940s
+16227,Dark Passage,7.3,294,Released,1947-09-05,3430000,106,1678000,en,14.668,"Romance, Thriller, Mystery",Warner Bros. Pictures,United States of America,"English, Spanish",1947.0,1940.0,1940s
+29084,Le Corbeau,7.516,248,Released,1943-09-28,0,92,0,fr,12.709,"Drama, Thriller, Crime, Mystery",Continental Films,France,French,1943.0,1940.0,1940s
+27130,I Walked with a Zombie,6.772,240,Released,1943-04-21,0,69,0,en,8.564,"Drama, Horror, Fantasy, Mystery",RKO Radio Pictures,United States of America,English,1943.0,1940.0,1940s
+20482,The Naked City,7.213,223,Released,1948-03-04,0,96,0,en,8.691,"Crime, Mystery, Thriller",Universal Pictures,United States of America,English,1948.0,1940.0,1940s
+31667,The Paradine Case,6.194,214,Released,1947-12-31,2100000,114,4258000,en,8.536,"Mystery, Romance, Drama","Vanguard Films, Selznick International Pictures",United States of America,English,1947.0,1940.0,1940s
+27452,The Spiral Staircase,7.0,209,Released,1946-02-06,2800000,83,750000,en,10.462,"Mystery, Thriller, Horror","RKO Radio Pictures, Dore Schary Productions, Vanguard Films",United States of America,English,1946.0,1940.0,1940s
+1834,"Murder, My Sweet",7.243,202,Released,1944-12-14,0,95,0,en,12.873,"Mystery, Drama",RKO Radio Pictures,United States of America,English,1944.0,1940.0,1940s
+16373,The Uninvited,6.892,181,Released,1944-02-24,0,99,0,en,6.295,"Fantasy, Horror, Mystery, Romance",Paramount,United States of America,English,1944.0,1940.0,1940s
+18995,D.O.A.,6.9,153,Released,1949-12-23,0,83,0,en,4.604,"Crime, Drama, Mystery","Cardinal Pictures, Harry Popkin Productions, United Artists",United States of America,English,1949.0,1940.0,1940s
+21451,Ministry of Fear,6.885,152,Released,1944-05-19,0,86,0,en,7.145,"Mystery, Thriller",Paramount,United States of America,English,1944.0,1940.0,1940s
+49842,Jenny Lamour,7.5,149,Released,1947-10-04,152961,108,0,fr,6.033,"Drama, Mystery, Thriller",Majestic Films,France,French,1947.0,1940.0,1940s
+16703,This Gun for Hire,6.951,142,Released,1942-04-24,1000000,81,512423,en,9.326,"Crime, Mystery, Thriller",Paramount,United States of America,English,1942.0,1940.0,1940s
+45578,A Letter to Three Wives,7.2,134,Released,1949-01-20,0,103,0,en,9.488,"Drama, Romance, Mystery",20th Century Fox,United States of America,English,1949.0,1940.0,1940s
+16090,The Blue Dahlia,6.7,133,Released,1946-04-16,2750000,96,0,en,9.969,"Crime, Mystery",Paramount,United States of America,English,1946.0,1940.0,1940s
+74402,The Murderer Lives at Number 21,7.209,122,Released,1942-08-07,0,84,0,fr,7.22,"Thriller, Crime, Mystery, Comedy","Continental Films, Liote, Société des films sonores Tobis",France,French,1942.0,1940.0,1940s
+28436,The Curse of the Cat People,6.214,119,Released,1944-04-01,0,70,0,en,7.517,"Horror, Drama, Mystery",RKO Radio Pictures,United States of America,English,1944.0,1940.0,1940s
+20663,Dead Reckoning,6.6,118,Released,1947-01-16,0,100,0,en,13.194,"Crime, Drama, Mystery",Columbia Pictures,United States of America,English,1947.0,1940.0,1940s
+560,Secret Beyond the Door...,6.455,112,Released,1947-12-24,0,99,0,en,10.038,"Mystery, Thriller, Romance, Drama","Diana Productions, Inc., Universal Pictures, Melange Pictures",United States of America,English,1947.0,1940.0,1940s
+20945,The Seventh Victim,6.353,109,Released,1943-08-21,0,71,0,en,7.158,"Horror, Mystery",RKO Radio Pictures,United States of America,English,1943.0,1940.0,1940s
+28120,Crossfire,6.541,109,Released,1947-08-15,1300000,86,250000,en,9.594,"Crime, Drama, Mystery, Thriller",RKO Radio Pictures,United States of America,English,1947.0,1940.0,1940s
+37992,Phantom Lady,7.037,108,Released,1944-01-28,0,87,0,en,11.062,"Crime, Mystery, Thriller",Universal Pictures,United States of America,"English, Portuguese",1944.0,1940.0,1940s
+34327,The Woman in Green,6.448,106,Released,1945-06-15,0,68,0,en,7.538,"Mystery, Crime, Thriller",Universal Pictures,United States of America,English,1945.0,1940.0,1940s
+20408,Terror by Night,6.621,103,Released,1946-02-01,0,60,0,en,8.045,"Crime, Mystery, Thriller",Universal Pictures,United States of America,English,1946.0,1940.0,1940s
+17131,The Glass Key,6.6,102,Released,1942-09-08,0,85,0,en,6.166,"Crime, Mystery, Thriller",Paramount,United States of America,English,1942.0,1940.0,1940s
+18706,Sherlock Holmes and the Secret Weapon,6.312,101,Released,1942-12-25,0,68,0,en,8.042,"Action, Adventure, Crime, Mystery, Thriller",Universal Pictures,United States of America,English,1942.0,1940.0,1940s
+28421,The Invisible Man Returns,6.215,100,Released,1940-01-12,0,81,281743,en,8.778,"Horror, Mystery, Science Fiction, Thriller",Universal Pictures,United States of America,English,1940.0,1940.0,1940s
+28438,The Leopard Man,6.328,99,Released,1943-05-19,0,66,0,en,7.058,"Horror, Mystery, Thriller",RKO Radio Pictures,United States of America,"English, Spanish",1943.0,1940.0,1940s
+15696,A Canterbury Tale,6.854,99,Released,1944-08-21,0,124,0,en,7.745,"Comedy, Drama, Mystery, War","Independent Producers, The Archers, J. Arthur Rank Organisation",United Kingdom,English,1944.0,1940.0,1940s
+20417,Dressed to Kill,6.495,95,Released,1946-05-24,0,72,0,en,10.574,"Crime, Mystery",Universal Pictures,United States of America,English,1946.0,1940.0,1940s
+26243,Fallen Angel,6.372,94,Released,1945-11-15,1500000,98,0,en,8.875,"Crime, Mystery, Romance",20th Century Fox,United States of America,English,1945.0,1940.0,1940s
+44041,The Dark Mirror,6.872,94,Released,1946-10-17,0,85,0,en,9.046,"Thriller, Mystery","International Pictures (I), Nunnally Johnson Productions",United States of America,"Spanish, English",1946.0,1940.0,1940s
+14590,Shadow of the Thin Man,6.967,90,Released,1941-11-21,2301000,97,821000,en,8.986,"Comedy, Crime, Mystery",Metro-Goldwyn-Mayer,United States of America,English,1941.0,1940.0,1940s
+29481,Stranger on the Third Floor,6.5,87,Released,1940-08-16,0,64,171200,en,7.153,"Mystery, Thriller",RKO Radio Pictures,United States of America,English,1940.0,1940.0,1940s
+44445,At Land,7.213,87,Released,1944-01-01,0,15,0,en,4.18,"Mystery, Fantasy",,United States of America,No Language,1944.0,1940.0,1940s
+1841,Lady in the Lake,5.988,85,Released,1946-12-19,2657000,105,1026000,en,5.614,"Mystery, Thriller, Crime",Metro-Goldwyn-Mayer,United States of America,English,1946.0,1940.0,1940s
+62694,The Snake Pit,7.167,85,Released,1948-11-04,0,108,0,en,7.652,"Drama, Mystery",20th Century Fox,United States of America,English,1948.0,1940.0,1940s
+33419,The House of Fear,6.806,85,Released,1945-03-16,0,69,0,en,5.185,"Crime, Mystery, Thriller",Universal Pictures,United States of America,"English, Italian",1945.0,1940.0,1940s
+29094,The Lodger,6.3,79,Released,1944-01-19,0,84,0,en,6.632,"Thriller, Mystery",20th Century Fox,United States of America,English,1944.0,1940.0,1940s
+14594,The Thin Man Goes Home,7.1,79,Released,1944-12-24,2814000,101,1401000,en,6.006,"Comedy, Mystery",Metro-Goldwyn-Mayer,United States of America,English,1944.0,1940.0,1940s
+55207,Gaslight,7.1,78,Released,1940-08-31,0,84,0,en,6.431,"Thriller, Mystery",British National Films,United Kingdom,English,1940.0,1940.0,1940s
+27117,Sherlock Holmes and the Voice of Terror,6.532,78,Released,1942-09-18,0,65,0,en,6.278,"Crime, Mystery, Thriller",Universal Pictures,United States of America,English,1942.0,1940.0,1940s
+14595,Song of the Thin Man,6.8,77,Released,1947-08-28,2305000,86,1670000,en,6.997,"Comedy, Crime, Mystery",Metro-Goldwyn-Mayer,United States of America,English,1947.0,1940.0,1940s
+29589,Green for Danger,6.818,77,Released,1946-12-07,0,91,0,en,5.413,"Crime, Mystery","Individual Pictures, J. Arthur Rank Organisation",United Kingdom,English,1946.0,1940.0,1940s
+33423,The Scarlet Claw,6.908,76,Released,1944-05-18,0,74,0,en,5.178,"Crime, Mystery, Thriller",Universal Pictures,United States of America,"English, Italian",1944.0,1940.0,1940s
+2443,The Spider Woman,6.923,71,Released,1943-12-24,0,63,0,en,5.516,"Crime, Mystery, Thriller",Universal Pictures,United States of America,English,1943.0,1940.0,1940s
+18926,Boomerang!,6.906,70,Released,1947-02-28,0,88,0,en,5.925,"Drama, Mystery",20th Century Fox,United States of America,English,1947.0,1940.0,1940s
+33421,The Pearl of Death,7.08,69,Released,1944-08-01,0,69,0,en,4.416,"Mystery, Crime, Thriller",Universal Pictures,United States of America,English,1944.0,1940.0,1940s
+30308,Lured,6.4,69,Released,1947-08-28,0,102,0,en,8.044,"Mystery, Crime, Thriller",Hunt Stromberg Productions,United States of America,English,1947.0,1940.0,1940s
+50553,Sherlock Holmes Faces Death,6.856,66,Released,1943-09-17,0,68,0,en,6.531,"Crime, Mystery, Thriller",Universal Pictures,United States of America,English,1943.0,1940.0,1940s
+40765,The Ghost Ship,6.229,59,Released,1943-12-16,0,69,0,en,5.32,"Thriller, Mystery",RKO Radio Pictures,United States of America,English,1943.0,1940.0,1940s
+30162,The Red House,6.178,59,Released,1947-02-04,0,100,0,en,9.267,"Drama, Mystery, Thriller, Horror","Sol Lesser Productions, United Artists",United States of America,English,1947.0,1940.0,1940s
+21600,I Wake Up Screaming,6.7,59,Released,1941-10-31,0,82,0,en,6.759,"Mystery, Crime",20th Century Fox,United States of America,English,1941.0,1940.0,1940s
+42077,My Name Is Julia Ross,6.702,57,Released,1945-11-08,0,65,0,en,7.015,"Mystery, Thriller",Columbia Pictures,United States of America,English,1945.0,1940.0,1940s
+42678,The Shanghai Gesture,6.223,56,Released,1941-12-25,0,99,0,en,4.516,"Drama, Mystery","Arnold Pressburger Films, United Artists",United States of America,"Mandarin, English, French, Russian, Spanish",1941.0,1940.0,1940s
+45322,She-Wolf of London,5.67,56,Released,1946-05-17,0,61,0,en,4.497,"Horror, Mystery",Universal Pictures,United States of America,English,1946.0,1940.0,1940s
+44383,Sherlock Holmes in Washington,6.777,56,Released,1943-03-24,0,71,0,en,5.404,"Action, Crime, Mystery, Thriller, War",Universal Pictures,United States of America,English,1943.0,1940.0,1940s
+14605,The Ghost Breakers,6.4,56,Released,1940-06-21,0,85,0,en,6.29,"Comedy, Horror, Mystery",Paramount,United States of America,English,1940.0,1940.0,1940s
+18871,Ride the Pink Horse,7.209,55,Released,1947-10-08,0,101,0,en,4.209,"Drama, Mystery, Thriller",Universal International Pictures,United States of America,"English, Spanish",1947.0,1940.0,1940s
+105711,Ritual in Transfigured Time,6.8,55,Released,1946-10-22,0,15,0,en,3.218,Mystery,,United States of America,No Language,1946.0,1940.0,1940s
+50401,Pursuit to Algiers,6.778,54,Released,1945-10-26,0,65,0,en,6.481,"Adventure, Crime, Mystery",Universal Pictures,United States of America,English,1945.0,1940.0,1940s
+29239,The Mummy's Tomb,5.887,53,Released,1942-10-23,0,61,0,en,3.261,"Horror, Mystery, Thriller",Universal Pictures,United States of America,English,1942.0,1940.0,1940s
+20000,Somewhere in the Night,6.784,51,Released,1946-06-12,0,110,0,en,5.109,"Thriller, Mystery",20th Century Fox,United States of America,English,1946.0,1940.0,1940s
+33477,"Abbott and Costello Meet the Killer, Boris Karloff",6.74,48,Released,1949-08-22,0,84,686000,en,3.985,"Comedy, Horror, Mystery",Universal International Pictures,United States of America,English,1949.0,1940.0,1940s
+20298,Black Angel,6.0,46,Released,1946-08-02,0,81,0,en,5.972,"Mystery, Crime, Thriller, Drama",Universal Pictures,United States of America,English,1946.0,1940.0,1940s
+25503,Impact,6.2,46,Released,1949-03-20,0,111,0,en,7.198,"Drama, Thriller, Mystery","Cardinal Pictures (II), United Artists",United States of America,English,1949.0,1940.0,1940s
+29117,The Unsuspected,6.589,45,Released,1947-10-11,0,103,0,en,4.481,"Drama, Mystery, Thriller","Warner Bros. Pictures, Michael Curtiz Productions",United States of America,English,1947.0,1940.0,1940s
+18649,My Favorite Brunette,6.761,44,Released,1947-03-19,0,87,0,en,5.76,"Comedy, Thriller, Mystery, Romance","Hope Enterprises, Paramount",United States of America,English,1947.0,1940.0,1940s
+35006,The Mask of Dimitrios,6.9,43,Released,1944-06-23,0,95,0,en,7.245,Mystery,Warner Bros. Pictures,United States of America,English,1944.0,1940.0,1940s
+44875,Topper Returns,6.286,42,Released,1941-03-21,0,88,0,en,7.559,"Comedy, Fantasy, Mystery, Romance",Hal Roach Studios,United States of America,"Italian, English",1941.0,1940.0,1940s
+30022,Lady on a Train,6.646,41,Released,1945-08-03,0,94,0,en,3.803,"Comedy, Crime, Mystery, Romance, Thriller",Universal Pictures,United States of America,English,1945.0,1940.0,1940s
+23014,Invisible Ghost,5.244,39,Released,1941-04-25,0,64,0,en,5.044,"Horror, Mystery, Thriller","Banner Productions, Monogram Pictures",United States of America,English,1941.0,1940.0,1940s
+87234,Who Killed Who?,6.936,38,Released,1943-06-19,0,8,0,en,2.05,"Animation, Comedy, Mystery","MGM Cartoon Studio, Metro-Goldwyn-Mayer",United States of America,English,1943.0,1940.0,1940s
+74525,"Sleep, My Love",6.355,38,Released,1948-02-18,0,97,0,en,6.318,"Thriller, Mystery",Triangle Productions,United States of America,English,1948.0,1940.0,1940s
+42186,Bluebeard,5.763,38,Released,1944-11-11,0,71,0,en,3.046,"Crime, Horror, Mystery, Thriller",PRC,United States of America,English,1944.0,1940.0,1940s
+35123,The Verdict,6.581,37,Released,1946-11-23,0,86,0,en,3.602,"Drama, Crime, Mystery",Warner Bros. Pictures,United States of America,"English, French",1946.0,1940.0,1940s
+33034,Keeper of the Flame,6.7,34,Released,1943-04-01,0,100,0,en,4.363,"Drama, Mystery","Loew's Incorporated, Metro-Goldwyn-Mayer",United States of America,English,1943.0,1940.0,1940s
+45215,Swamp Water,6.332,34,Released,1941-11-16,0,90,0,en,3.561,"Crime, Drama, Mystery, Thriller",20th Century Fox,United States of America,English,1941.0,1940.0,1940s
+53779,Kings Row,7.136,33,Released,1942-02-02,0,127,0,en,6.838,"Romance, Drama, Mystery",Warner Bros. Pictures,United States of America,"French, English",1942.0,1940.0,1940s
+26600,Between Two Worlds,7.016,32,Released,1944-05-20,0,112,0,en,3.807,"Adventure, Drama, Fantasy, Mystery",Warner Bros. Pictures,United States of America,English,1944.0,1940.0,1940s
+49092,Who Done It?,6.969,32,Released,1942-10-30,0,77,0,en,4.497,"Comedy, Mystery",Universal Pictures,United States of America,English,1942.0,1940.0,1940s
+50001,Lady of Burlesque,5.453,32,Released,1943-05-01,0,91,0,en,4.997,"Mystery, Comedy, Music",Hunt Stromberg Productions,United States of America,English,1943.0,1940.0,1940s
+29286,The Black Cat,6.5,32,Released,1941-05-02,0,70,178000,en,4.474,"Adventure, Comedy, Horror, Mystery, Romance",Universal Pictures,United States of America,English,1941.0,1940.0,1940s
+38273,Calling Dr. Death,6.484,31,Released,1943-12-17,0,63,0,en,2.714,"Mystery, Crime",Universal Pictures,United States of America,English,1943.0,1940.0,1940s
+60799,Gates of the Night,7.21,31,Released,1946-12-03,0,100,0,fr,2.733,"Drama, Fantasy, Mystery, Romance",Société Nouvelle Pathé Cinéma,France,French,1946.0,1940.0,1940s
+84419,House of Horrors,6.226,31,Released,1946-03-29,0,65,0,en,2.176,"Horror, Mystery, Thriller",Universal Pictures,United States of America,English,1946.0,1940.0,1940s
+99545,Night Monster,6.2,31,Released,1942-10-20,0,72,0,en,5.482,"Horror, Mystery, Thriller",Universal Pictures,United States of America,English,1942.0,1940.0,1940s
+47425,Witch's Cradle,6.6,30,Released,1944-01-01,0,12,0,en,1.949,"Horror, Mystery, Fantasy",,United States of America,No Language,1944.0,1940.0,1940s
+64076,Weird Woman,6.2,29,Released,1944-03-01,0,64,0,en,3.367,"Horror, Mystery",Universal Pictures,United States of America,English,1944.0,1940.0,1940s
+29609,The Ghost Train,5.931,29,Released,1941-05-05,0,85,0,en,2.582,"Comedy, Horror, Mystery, Thriller",Gainsborough Pictures,United Kingdom,English,1941.0,1940.0,1940s
+84364,A Woman's Secret,5.621,29,Released,1949-01-13,0,84,0,en,5.126,"Mystery, Drama",RKO Radio Pictures,United States of America,English,1949.0,1940.0,1940s
+64078,The Frozen Ghost,6.268,28,Released,1945-06-01,0,61,0,en,3.278,"Mystery, Crime",Universal Pictures,United States of America,English,1945.0,1940.0,1940s
+28558,The Undying Monster,5.643,28,Released,1942-11-27,0,64,0,en,2.714,"Horror, Mystery",20th Century Fox,United States of America,English,1942.0,1940.0,1940s
+42825,Crossroads,6.143,28,Released,1942-07-23,2321000,83,846000,en,7.357,"Crime, Mystery, Drama",Metro-Goldwyn-Mayer,United States of America,English,1942.0,1940.0,1940s
+34650,Deadline at Dawn,6.357,28,Released,1946-03-18,0,83,0,en,3.014,"Mystery, Romance, Thriller",RKO Radio Pictures,United States of America,English,1946.0,1940.0,1940s
+40824,So Dark the Night,5.963,27,Released,1946-10-10,0,71,0,en,1.936,"Crime, Mystery",Columbia Pictures,United States of America,"French, English",1946.0,1940.0,1940s
+110790,"Murder, He Says",6.667,27,Released,1945-06-23,0,91,0,en,2.677,"Comedy, Crime, Mystery",Paramount,United States of America,English,1945.0,1940.0,1940s
+26530,Christmas Holiday,6.463,27,Released,1944-07-31,0,93,0,en,3.206,"Crime, Drama, Mystery, Romance",Universal Pictures,United States of America,English,1944.0,1940.0,1940s
+109109,Horror Island,5.673,26,Released,1941-03-28,0,60,93000,en,4.182,"Mystery, Comedy, Thriller",Universal Pictures,United States of America,English,1941.0,1940.0,1940s
+84506,Eyes in the Night,6.2,26,Released,1942-10-16,0,80,0,en,5.083,"Thriller, Mystery, Crime","Loew's Incorporated, Metro-Goldwyn-Mayer",United States of America,English,1942.0,1940.0,1940s
+70702,Dick Tracy Meets Gruesome,5.308,26,Released,1947-09-26,0,65,0,en,2.233,"Action, Crime, Mystery, Thriller",RKO Radio Pictures,United States of America,English,1947.0,1940.0,1940s
+1840,The Brasher Doubloon,6.096,26,Released,1947-02-06,0,72,0,en,2.689,"Crime, Mystery",20th Century Fox,United States of America,English,1947.0,1940.0,1940s
+31167,Follow Me Quietly,6.14,25,Released,1949-07-07,0,60,0,en,2.384,"Thriller, Crime, Drama, Mystery",RKO Radio Pictures,United States of America,English,1949.0,1940.0,1940s
+62720,Cry Wolf,5.92,25,Released,1947-08-19,2690000,83,1461000,en,3.28,"Mystery, Thriller","Thomson Productions, Warner Bros. Pictures",United States of America,English,1947.0,1940.0,1940s
+23622,Scared to Death,4.188,25,Released,1947-02-01,0,68,0,en,2.255,"Horror, Mystery, Thriller, Comedy",Golden Gate Pictures,United States of America,English,1947.0,1940.0,1940s
+55541,Duck Pimples,5.9,25,Released,1945-08-10,0,8,0,en,1.268,"Animation, Comedy, Mystery, Fantasy","Walt Disney Productions, RKO Radio Pictures",United States of America,English,1945.0,1940.0,1940s
+26166,Crack-Up,5.6,25,Released,1946-09-06,0,96,0,en,3.493,"Thriller, Mystery",RKO Radio Pictures,United States of America,English,1946.0,1940.0,1940s
+47922,Inner Sanctum,4.94,25,Released,1948-10-15,0,62,0,en,4.312,"Mystery, Thriller, Crime",M.R.S. Pictures Inc.,United States of America,English,1948.0,1940.0,1940s
+26747,The Iron Curtain,5.846,24,Released,1948-06-16,0,87,0,en,3.352,"Mystery, Thriller",20th Century Fox,United States of America,English,1948.0,1940.0,1940s
+41309,El Supersabio,7.5,24,Released,1948-09-04,0,103,0,es,2.889,"Comedy, Mystery, Science Fiction",POSA Films,Mexico,Spanish,1948.0,1940.0,1940s
+26169,When Strangers Marry,6.063,24,Released,1944-08-21,0,67,0,en,2.173,"Drama, Mystery, Crime",King Brothers Productions,United States of America,English,1944.0,1940.0,1940s
+44173,The Falcon Takes Over,6.042,24,Released,1942-05-29,0,65,0,en,3.722,"Crime, Mystery",RKO Radio Pictures,United States of America,English,1942.0,1940.0,1940s
+28914,Repeat Performance,6.0,24,Released,1947-05-22,0,91,0,en,4.215,"Crime, Drama, Mystery","Aubrey Schenck Productions, Bryan Foy Productions",United States of America,English,1947.0,1940.0,1940s
+38462,Charlie Chan in the Secret Service,5.8,23,Released,1944-02-14,0,63,0,en,2.363,"Comedy, Crime, Mystery",Monogram Pictures,United States of America,English,1944.0,1940.0,1940s
+35401,Fear in the Night,5.5,23,Released,1947-04-10,0,72,0,en,5.055,"Crime, Drama, Mystery, Thriller",Pine-Thomas Productions,United States of America,English,1947.0,1940.0,1940s
+35543,The Great Flamarion,6.2,23,Released,1945-01-13,0,78,0,en,3.725,"Crime, Drama, Mystery","W. Lee Wilder Productions, Republic Pictures",United States of America,English,1945.0,1940.0,1940s
+38279,Nocturne,5.609,23,Released,1946-10-29,0,87,0,en,4.585,"Crime, Drama, Mystery",RKO Radio Pictures,United States of America,English,1946.0,1940.0,1940s
+43533,Two O'Clock Courage,6.227,22,Released,1945-04-13,0,68,0,en,3.636,"Crime, Drama, Mystery, Comedy",RKO Radio Pictures,United States of America,English,1945.0,1940.0,1940s
+29260,Trapped,5.9,22,Released,1949-09-27,0,78,0,en,4.381,"Crime, Drama, Mystery, Thriller",Eagle-Lion Films,United States of America,English,1949.0,1940.0,1940s
+38470,Dangerous Money,5.7,21,Released,1946-10-12,0,66,0,en,2.782,"Crime, Mystery",Monogram Pictures,United States of America,"English, Italian",1946.0,1940.0,1940s
+37039,Among the Living,6.0,21,Released,1941-12-12,0,69,0,en,1.487,"Drama, Mystery, Thriller",Paramount,United States of America,English,1941.0,1940.0,1940s
+23281,One Body Too Many,5.095,21,Released,1944-11-24,0,75,0,en,2.025,"Comedy, Mystery, Thriller","Paramount, Pine-Thomas Productions",United States of America,English,1944.0,1940.0,1940s
+68143,Dick Tracy vs. Cueball,5.119,21,Released,1946-11-22,0,62,0,en,2.962,"Action, Crime, Mystery",RKO Radio Pictures,United States of America,English,1946.0,1940.0,1940s
+112842,Dick Tracy,5.143,21,Released,1945-12-01,0,61,0,en,3.592,"Mystery, Action, Crime",RKO Radio Pictures,United States of America,English,1945.0,1940.0,1940s
+37615,Cover Up,6.69,21,Released,1949-02-25,0,82,0,en,3.137,Mystery,Strand Productions,United States of America,English,1949.0,1940.0,1940s
+38467,The Scarlet Clue,6.0,20,Released,1945-05-11,0,65,0,en,2.408,"Mystery, Thriller",Monogram Pictures,United States of America,English,1945.0,1940.0,1940s
+29241,Strange Confession,6.825,20,Released,1945-10-05,0,62,0,en,2.405,"Crime, Mystery, Drama, Horror",Universal Pictures,United States of America,English,1945.0,1940.0,1940s
+65546,Grand Central Murder,5.9,20,Released,1942-05-01,515000,73,250000,en,2.524,"Mystery, Crime, Comedy","Loew's Incorporated, Metro-Goldwyn-Mayer",United States of America,English,1942.0,1940.0,1940s
+103863,The Halfway House,6.6,19,Released,1944-02-01,0,95,0,en,3.323,"Mystery, Drama, Fantasy",Ealing Studios,United Kingdom,"English, Welsh",1944.0,1940.0,1940s
+129815,Blanche Fury,6.1,19,Released,1948-02-19,0,90,1500000,en,2.057,"Drama, Thriller, History, Romance, Mystery","Independent Producers, Cineguild, J. Arthur Rank Organisation",United Kingdom,English,1948.0,1940.0,1940s
+37294,Station West,6.0,19,Released,1948-09-01,0,87,0,en,5.941,"Romance, Western, Action, Mystery",RKO Radio Pictures,United States of America,English,1948.0,1940.0,1940s
+26533,The Fallen Sparrow,5.658,19,Released,1943-08-19,0,94,0,en,2.437,"Drama, Mystery, Thriller",RKO Radio Pictures,United States of America,"German, English, Italian",1943.0,1940.0,1940s
+65777,The October Man,5.974,19,Released,1947-08-28,0,95,0,en,1.582,"Drama, Mystery, Thriller","Two Cities Films, J. Arthur Rank Organisation",United Kingdom,English,1947.0,1940.0,1940s
+28668,The Whistler,5.737,19,Released,1944-03-30,0,60,0,en,3.497,"Thriller, Mystery","Larry Darmour Productions, Columbia Pictures",United States of America,English,1944.0,1940.0,1940s
+42298,Dressed to Kill,6.342,19,Released,1941-08-08,0,74,0,en,3.037,"Mystery, Thriller",20th Century Fox,United States of America,English,1941.0,1940.0,1940s
+64077,Pillow of Death,6.579,19,Released,1945-12-14,0,66,0,en,1.662,"Horror, Mystery, Crime",Universal Pictures,United States of America,English,1945.0,1940.0,1940s
+44175,The Gay Falcon,6.263,19,Released,1941-10-24,0,67,0,en,3.97,"Mystery, Comedy",RKO Radio Pictures,United States of America,English,1941.0,1940.0,1940s
+36332,Dark Waters,5.974,19,Released,1944-11-21,0,90,0,en,1.966,"Mystery, Thriller","Benedict Bogeaus Production, United Artists",United States of America,English,1944.0,1940.0,1940s
+64075,Dead Man's Eyes,6.722,18,Released,1944-11-10,0,64,0,en,3.081,"Crime, Mystery",Universal Pictures,United States of America,English,1944.0,1940.0,1940s
+37300,The Woman in White,5.417,18,Released,1948-05-07,0,109,0,en,2.185,"Drama, Mystery, Romance, Thriller",Warner Bros. Pictures,United States of America,English,1948.0,1940.0,1940s
+35546,The Guilty,5.0,17,Released,1947-03-22,0,71,120000,en,3.305,Mystery,Monogram Pictures,United States of America,English,1947.0,1940.0,1940s
+84230,The Strange Case of Doctor Rx,5.029,17,Released,1942-03-27,0,66,0,en,2.658,"Horror, Mystery",Universal Pictures,United States of America,English,1942.0,1940.0,1940s
+48286,The Lady Confesses,4.265,17,Released,1945-05-16,0,64,0,en,1.751,"Drama, Mystery, Thriller",Alexander-Stern Productions,United States of America,English,1945.0,1940.0,1940s
+29368,A Place of One's Own,5.353,17,Released,1945-03-20,0,92,0,en,1.66,"Drama, Horror, Mystery, Thriller",Gainsborough Pictures,United Kingdom,English,1945.0,1940.0,1940s
+42885,Strangers in the Night,6.1,17,Released,1944-09-12,0,56,0,en,2.265,"Crime, Drama, Mystery",Republic Pictures,United States of America,English,1944.0,1940.0,1940s
+23022,Jigsaw,4.824,17,Released,1949-03-11,0,70,0,en,4.323,"Drama, Mystery, Thriller",Tower Pictures Inc.,United States of America,English,1949.0,1940.0,1940s
+22965,Doomed to Die,5.8,17,Released,1940-08-12,0,68,0,en,2.108,"Comedy, Crime, Mystery, Thriller",Monogram Pictures,United States of America,English,1940.0,1940.0,1940s
+38458,Charlie Chan in Panama,6.794,17,Released,1940-03-01,0,66,0,en,1.99,"Crime, Thriller, Mystery, Comedy",20th Century Fox,United States of America,"English, Italian",1940.0,1940.0,1940s
+38471,Dark Alibi,6.1,17,Released,1946-05-25,0,61,0,en,3.511,"Crime, Mystery, Thriller",Monogram Pictures,United States of America,English,1946.0,1940.0,1940s
+48987,Kid Glove Killer,6.2,17,Released,1942-04-17,0,74,0,en,5.0,"Crime, Mystery",Metro-Goldwyn-Mayer,United States of America,English,1942.0,1940.0,1940s
+72847,The Unfaithful,6.029,17,Released,1947-07-01,0,109,0,en,3.868,"Crime, Drama, Mystery",Warner Bros. Pictures,United States of America,English,1947.0,1940.0,1940s
+40951,The Living Ghost,4.471,17,Released,1942-08-11,0,61,0,en,2.735,"Thriller, Horror, Mystery",Monogram Pictures,United States of America,English,1942.0,1940.0,1940s
+44101,Backlash,4.781,16,Released,1947-03-01,0,66,0,en,1.743,"Crime, Mystery",Sol M. Wurtzel Productions,United States of America,English,1947.0,1940.0,1940s
+41033,Fog Island,5.5,16,Released,1945-02-15,0,72,0,en,3.252,"Horror, Mystery, Thriller",PRC,United States of America,English,1945.0,1940.0,1940s
+27112,Corridor of Mirrors,5.65,16,Released,1948-02-23,0,105,0,en,4.644,"Drama, Fantasy, Mystery, Romance, Horror","Apollo Films, J. Arthur Rank Organisation",United Kingdom,English,1948.0,1940.0,1940s
+38472,The Trap,6.8,16,Released,1946-11-30,0,62,0,en,2.984,"Crime, Mystery, Thriller",Monogram Pictures,United States of America,English,1946.0,1940.0,1940s
+47623,I Wouldn't Be in Your Shoes,5.2,16,Released,1948-05-23,0,70,0,en,2.24,"Crime, Mystery","Monogram Pictures, The Mirisch Company",United States of America,English,1948.0,1940.0,1940s
+42061,Street of Chance,5.2,16,Released,1942-10-03,0,74,0,en,2.152,"Drama, Mystery, Thriller",Paramount,United States of America,English,1942.0,1940.0,1940s
+92486,Dancing with Crime,6.4,15,Released,1947-06-25,0,83,0,en,2.064,"Crime, Drama, Mystery","Coronet Films, Alliance Films",United Kingdom,English,1947.0,1940.0,1940s
+41491,Strange Illusion,5.533,15,Released,1945-03-31,0,87,0,en,2.714,"Drama, Thriller, Mystery",PRC,United States of America,English,1945.0,1940.0,1940s
+43551,A Date with the Falcon,6.533,15,Released,1942-01-16,0,63,0,en,2.721,"Crime, Mystery",RKO Radio Pictures,United States of America,English,1942.0,1940.0,1940s
+44001,The Unseen,4.033,15,Released,1945-05-12,0,80,0,en,1.52,"Drama, Mystery, Thriller",Paramount,United States of America,English,1945.0,1940.0,1940s
+84773,Detective Kitty O'Day,4.867,15,Released,1944-05-13,0,61,0,en,1.478,"Comedy, Mystery, Romance",Monogram Pictures,United States of America,English,1944.0,1940.0,1940s
+65532,Strangers in the House,7.3,15,Released,1942-05-16,0,95,0,fr,3.134,"Drama, Crime, Mystery",Continental Films,France,French,1942.0,1940.0,1940s
+52940,Uncle Silas,5.8,15,Released,1947-10-08,0,98,0,en,2.712,"Drama, Horror, Mystery","Two Cities Films, J. Arthur Rank Organisation",United Kingdom,English,1947.0,1940.0,1940s
+38456,Charlie Chan's Murder Cruise,6.8,15,Released,1940-05-02,0,77,0,en,2.167,"Comedy, Crime, Mystery, Thriller",20th Century Fox,United States of America,"English, Italian",1940.0,1940.0,1940s
+38459,Murder Over New York,6.0,15,Released,1940-12-13,0,65,0,en,3.057,"Crime, Mystery, Comedy, Thriller",20th Century Fox,United States of America,"English, Italian",1940.0,1940.0,1940s
+38468,Charlie Chan in The Jade Mask,6.1,15,Released,1945-01-26,0,66,0,en,3.371,"Crime, Horror, Mystery, Science Fiction",Monogram Pictures,United States of America,English,1945.0,1940.0,1940s
+32849,Abandoned,6.2,15,Released,1949-10-26,0,78,0,en,2.094,"Crime, Drama, Thriller, Mystery",Universal Pictures,United States of America,English,1949.0,1940.0,1940s
+59706,The Fatal Hour,6.1,15,Released,1940-01-15,0,68,0,en,1.805,"Mystery, Thriller",Monogram Pictures,United States of America,English,1940.0,1940.0,1940s
+221637,Fragment of Seeking,5.733,15,Released,1946-08-01,0,14,0,en,1.4,Mystery,,United States of America,No Language,1946.0,1940.0,1940s
+29488,The Power of the Whistler,5.733,15,Released,1945-04-19,0,66,0,en,2.119,"Crime, Mystery","Larry Darmour Productions, Columbia Pictures",United States of America,English,1945.0,1940.0,1940s
+37085,Bury Me Dead,4.6,15,Released,1947-10-18,0,68,0,en,2.181,"Crime, Drama, Mystery",PRC,United States of America,English,1947.0,1940.0,1940s
+142977,Le Dernier des six,6.867,15,Released,1941-09-16,0,90,0,fr,1.652,"Thriller, Mystery",Continental Films,France,French,1941.0,1940.0,1940s
+109881,Love Letters,6.1,14,Released,1945-10-26,0,101,0,en,2.841,"Drama, Mystery, Romance",Paramount,United States of America,English,1945.0,1940.0,1940s
+38465,The Shanghai Cobra,5.8,14,Released,1945-09-29,0,64,0,en,2.752,"Mystery, Thriller",Monogram Pictures,United States of America,English,1945.0,1940.0,1940s
+38460,Dead Men Tell,6.3,14,Released,1941-03-28,0,61,0,en,1.753,"Mystery, Thriller, Crime, Comedy",20th Century Fox,United States of America,English,1941.0,1940.0,1940s
+38457,Charlie Chan at the Wax Museum,7.9,14,Released,1940-09-06,0,63,0,en,2.362,"Crime, Mystery, Thriller",20th Century Fox,United States of America,English,1940.0,1940.0,1940s
+29328,Castle in the Desert,6.8,14,Released,1942-02-02,0,62,0,en,1.618,"Crime, Mystery, Thriller",20th Century Fox,United States of America,English,1942.0,1940.0,1940s
+33687,The Return of the Whistler,5.821,14,Released,1948-03-18,0,60,0,en,2.293,"Crime, Mystery","Larry Darmour Productions, Columbia Pictures",United States of America,English,1948.0,1940.0,1940s
+49786,Shadows on the Stairs,5.5,14,Released,1941-03-01,0,64,0,en,3.032,"Mystery, Thriller",Warner Bros. Pictures,United States of America,English,1941.0,1940.0,1940s
+31144,Fear,4.286,14,Released,1946-03-02,0,68,0,en,2.874,"Crime, Drama, Mystery",Monogram Pictures,United States of America,English,1946.0,1940.0,1940s

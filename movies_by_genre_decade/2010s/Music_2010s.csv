@@ -1,0 +1,751 @@
+id,title,vote_average,vote_count,status,release_date,revenue,runtime,budget,original_language,popularity,genres,production_companies,production_countries,spoken_languages,year,decade,decade_label
+354912,Coco,8.222,17742,Released,2017-10-27,800526015,105,175000000,en,166.578,"Family, Animation, Fantasy, Music, Comedy, Adventure","Pixar, Walt Disney Pictures",United States of America,"English, Spanish",2017.0,2010.0,2010s
+424694,Bohemian Rhapsody,7.997,15965,Released,2018-10-24,903992901,135,52000000,en,37.55,"Music, Drama, History","GK Films, Regency Enterprises, Queen Films, Tribeca Productions, New Regency Pictures, 20th Century Fox","United Kingdom, United States of America",English,2018.0,2010.0,2010s
+313369,La La Land,7.897,15625,Released,2016-11-29,447407695,129,30000000,en,32.009,"Comedy, Drama, Romance, Music","Summit Entertainment, Black Label Media, Gilbert Films, Impostor Pictures, Marc Platt Productions, Lionsgate",United States of America,English,2016.0,2010.0,2010s
+244786,Whiplash,8.381,13891,Released,2014-10-10,13092000,107,3300000,en,54.495,"Drama, Music","Bold Films, Blumhouse Productions, Right of Way Films, Sierra/Affinity, Stage 6 Films, Sony Pictures Classics",United States of America,English,2014.0,2010.0,2010s
+332562,A Star Is Born,7.503,11079,Released,2018-10-03,433888866,136,36000000,en,27.891,"Music, Drama, Romance","Thunder Road, 22 & Green, Gerber Pictures, Joint Effort, Malpaso Productions, Warner Bros. Pictures, Live Nation Productions",United States of America,English,2018.0,2010.0,2010s
+335797,Sing,7.114,7458,Released,2016-11-23,634151679,108,75000000,en,45.871,"Animation, Comedy, Family, Music","Illumination, Universal Pictures, Fuji Television Network, dentsu",United States of America,English,2016.0,2010.0,2010s
+114150,Pitch Perfect,7.295,6206,Released,2012-09-28,115400000,112,17000000,en,25.464,"Comedy, Music, Romance","Brownstone Productions, Gold Circle Films, Universal Pictures",United States of America,English,2012.0,2010.0,2010s
+254470,Pitch Perfect 2,6.864,5084,Released,2015-05-07,287506194,115,29000000,en,25.942,"Comedy, Music","Brownstone Productions, Gold Circle Films, Universal Pictures",United States of America,English,2015.0,2010.0,2010s
+504608,Rocketman,7.328,4285,Released,2019-05-17,167323950,121,40000000,en,13.912,"Music, Drama, History","Paramount, New Republic Pictures, Marv Films, Rocket Pictures, Lawrence Bender Productions","United Kingdom, United States of America",English,2019.0,2010.0,2010s
+515195,Yesterday,6.706,3623,Released,2019-06-26,88092097,116,26000000,en,12.82,"Comedy, Fantasy, Music, Romance",Working Title Films,United Kingdom,English,2019.0,2010.0,2010s
+277216,Straight Outta Compton,7.785,3600,Released,2015-08-11,201634991,147,28000000,en,23.209,"Drama, Music, History","Broken Chair Flickz, Universal Pictures, Legendary Pictures, New Line Cinema, Cube Vision, Crucial Films, Circle of Confusion, Will Packer Productions, Xenon Pictures",United States of America,English,2015.0,2010.0,2010s
+198277,Begin Again,7.245,3563,Released,2013-09-07,63464861,104,8000000,en,17.403,"Comedy, Music, Romance, Drama","Likely Story, Exclusive Media, Sycamore Pictures, Apatow Productions, Black Label Media",United States of America,English,2013.0,2010.0,2010s
+136799,Trolls,6.671,3304,Released,2016-10-13,346864462,92,125000000,en,37.18,"Family, Animation, Fantasy, Adventure, Comedy, Music","DreamWorks Animation, 20th Century Fox",United States of America,English,2016.0,2010.0,2010s
+353616,Pitch Perfect 3,6.538,3124,Released,2017-12-20,184724494,93,45000000,en,21.241,"Comedy, Music","Gold Circle Films, Perfect World Pictures, Universal Pictures",United States of America,English,2017.0,2010.0,2010s
+86829,Inside Llewyn Davis,7.203,2482,Released,2013-10-13,32935319,104,11000000,en,18.094,"Drama, Music","CBS Films, StudioCanal, Anton Capital Entertainment","France, United Kingdom, United States of America",English,2013.0,2010.0,2010s
+304410,The Bélier Family,6.926,2258,Released,2014-12-17,0,105,11000000,fr,9.126,"Comedy, Music, Drama","uMedia, Jerico, Mars Films, France 2 Cinéma, Quarante 12 Films, Vendôme Production, Nexus Factory",France,"English, French, Spanish",2014.0,2010.0,2010s
+301351,We Are Your Friends,6.725,2171,Released,2015-08-26,11122090,96,6000000,en,18.768,"Drama, Music, Romance, Comedy","Working Title Films, StudioCanal, Anton Capital Entertainment, RatPac Entertainment, Shadowcast Pictures, Warner Bros. Pictures","France, United Kingdom, United States of America","English, Spanish, Italian",2015.0,2010.0,2010s
+277217,Descendants,7.117,2158,Released,2015-07-31,0,112,0,en,36.406,"Family, Music, Adventure, Comedy, Fantasy, TV Movie","Bad Angels Productions, Ltd., 5678 Productions",United States of America,English,2015.0,2010.0,2010s
+369557,Sing Street,7.88,2111,Released,2016-03-11,13624522,106,4000000,en,15.249,"Comedy, Romance, Drama, Music","Cosmo Film, Filmwave Pictures, Distressed Films, FilmNation Entertainment, Likely Story, PalmStar Media","United States of America, United Kingdom, Ireland",English,2016.0,2010.0,2010s
+55301,Alvin and the Chipmunks: Chipwrecked,5.698,2006,Released,2011-12-14,342695435,87,75000000,en,32.036,"Comedy, Fantasy, Family, Music, Animation","Fox 2000 Pictures, 20th Century Fox, Regency Enterprises, Dune Entertainment, Bagdasarian Productions",United States of America,English,2011.0,2010.0,2010s
+85446,Step Up Revolution,6.919,1937,Released,2012-07-26,140470746,99,33000000,en,27.484,"Music, Drama, Romance","Summit Entertainment, Offspring Entertainment",United States of America,English,2012.0,2010.0,2010s
+243683,Step Up All In,6.834,1844,Released,2014-07-16,86165646,112,45000000,en,26.811,"Romance, Drama, Music","Summit Entertainment, Offspring Entertainment",United States of America,English,2014.0,2010.0,2010s
+32823,Get Him to the Greek,5.962,1617,Released,2010-06-03,90029656,109,40000000,en,18.403,"Adventure, Comedy, Music","Apatow Productions, Universal Pictures, Relativity Media, Spyglass Entertainment",United States of America,English,2010.0,2010.0,2010s
+68817,Footloose,6.597,1557,Released,2011-10-06,63543328,113,24000000,en,17.54,"Drama, Music, Romance","Weston Pictures, Dylan Sellers Productions, Zadan / Meron Productions",United States of America,English,2011.0,2010.0,2010s
+417320,Descendants 2,7.378,1507,Released,2017-07-21,0,111,0,en,30.825,"Family, Music, Fantasy, TV Movie, Adventure, Action, Romance","Bad Angels Productions, Ltd.",United States of America,English,2017.0,2010.0,2010s
+44244,Camp Rock 2: The Final Jam,6.329,1451,Released,2010-09-17,0,98,0,en,18.263,"Comedy, Music, TV Movie","Alan Sacks Productions, Disney Branded Television, Coin Flip Productions",United States of America,English,2010.0,2010.0,2010s
+64328,The Muppets,6.671,1434,Released,2011-11-22,165184237,103,45000000,en,21.842,"Comedy, Music","Walt Disney Pictures, The Muppets Studio",United States of America,English,2011.0,2010.0,2010s
+506574,Descendants 3,7.757,1376,Released,2019-08-02,0,106,15000000,en,40.209,"Family, TV Movie, Music, Adventure, Fantasy",Disney Branded Television,United States of America,English,2019.0,2010.0,2010s
+440298,Cold War,7.477,1370,Released,2018-06-08,18754051,88,4954500,pl,10.183,"Drama, Romance, War, Music","Protagonist Pictures, Opus Film, MK2 Films, Film4 Productions, ARTE, BFI, CNC","France, Poland, United Kingdom","German, Croatian, French, Italian, Polish, Russian",2018.0,2010.0,2010s
+472734,Dumplin',6.802,1326,Released,2018-12-20,0,110,0,en,12.256,"Comedy, Drama, Music","Echo Films, COTA Films",United States of America,"English, Italian",2018.0,2010.0,2010s
+80585,Rock of Ages,6.2,1169,Released,2012-06-13,59418613,123,75000000,en,18.566,"Comedy, Drama, Music, Romance","Offspring Entertainment, New Line Cinema, Corner Store Entertainment, Material Pictures, Warner Bros. Pictures",United States of America,English,2012.0,2010.0,2010s
+341012,Popstar: Never Stop Never Stopping,6.617,1145,Released,2016-06-03,9496130,86,20000000,en,14.168,"Comedy, Music","Universal Pictures, Apatow Productions, Party Over, The Lonely Island, Perfect World Pictures",United States of America,English,2016.0,2010.0,2010s
+35558,Starstruck,7.007,1132,Released,2010-02-14,0,81,0,en,14.229,"Romance, Comedy, TV Movie, Music",,United States of America,English,2010.0,2010.0,2010s
+417261,Forever My Girl,7.593,1128,Released,2018-01-26,16367326,104,3500000,en,20.784,"Romance, Drama, Music",LD Entertainment,United States of America,English,2018.0,2010.0,2010s
+331781,Amy,7.588,1120,Released,2015-07-03,8413144,128,0,en,12.051,"Documentary, Music","On the Corner Films, Universal Music Group, Film4 Productions","United Kingdom, United States of America",English,2015.0,2010.0,2010s
+327331,The Dirt,7.492,1113,Released,2019-03-22,0,108,0,en,14.719,"Drama, Music, History, Comedy","10th Street Entertainment, Estrella Media",United States of America,English,2019.0,2010.0,2010s
+402529,All Eyez on Me,6.71,1108,Released,2017-06-12,44922302,139,40000000,en,16.612,"History, Drama, Music","Morgan Creek, The Program Pictures, Voltage Pictures, Codeblack Films, Summit Entertainment, Lionsgate",United States of America,English,2017.0,2010.0,2010s
+491283,Judy,6.7,1095,Released,2019-09-27,38981322,118,10000000,en,11.491,"Drama, History, Music","BBC Film, Calamity Films, Pathé, LD Entertainment, Roadside Attractions","France, United Kingdom, United States of America",English,2019.0,2010.0,2010s
+164558,One Direction: This Is Us,8.329,988,Released,2013-08-29,68500000,92,10000000,en,9.486,"Documentary, Music","Sony Pictures, TriStar Pictures","United Kingdom, United States of America","Portuguese, English",2013.0,2010.0,2010s
+382399,High Strung,7.1,876,Released,2016-04-08,2093725,96,0,en,9.372,"Music, Romance, Drama","Sforzando Productions, Castel Film, Riviera Films","Romania, United States of America",English,2016.0,2010.0,2010s
+177888,Teen Beach Movie,6.887,870,Released,2013-08-07,0,96,8000000,en,15.891,"Family, Music, TV Movie, Comedy",Rainforest Productions,United States of America,English,2013.0,2010.0,2010s
+84334,Searching for Sugar Man,7.9,833,Released,2012-06-30,3696196,85,1000000,en,12.147,"Music, Documentary","Passion Pictures, Red Box Films, Canfield Pictures","Finland, South Africa, Sweden, United Kingdom, United States of America",English,2012.0,2010.0,2010s
+407655,A Cinderella Story: If the Shoe Fits,7.216,798,Released,2016-08-02,0,92,0,en,59.386,"Comedy, Family, Fantasy, Music","Warner Bros. Pictures, Film Afrika",United States of America,"English, Thai",2016.0,2010.0,2010s
+330947,Song to Song,5.466,797,Released,2017-03-17,1710528,129,10000000,en,15.154,"Romance, Drama, Music","FilmNation Entertainment, Buckeye Pictures, Broad Green Pictures",United States of America,English,2017.0,2010.0,2010s
+537061,Steven Universe: The Movie,8.251,772,Released,2019-09-02,0,82,0,en,16.766,"TV Movie, Animation, Science Fiction, Action, Adventure, Comedy, Drama, Fantasy, Music","Cartoon Network Studios, Cartoon Network Studios",United States of America,English,2019.0,2010.0,2010s
+27586,The Runaways,6.451,732,Released,2010-03-19,2995811,106,10000000,en,12.795,"Music, Drama, History","The Linson Company, River Road Entertainment, Road Rebel",United States of America,English,2010.0,2010.0,2010s
+275601,Ricki and the Flash,5.79,673,Released,2015-07-10,41325328,100,18000000,en,9.179,"Comedy, Drama, Music","LStar Capital, Clinica Estetico, TriStar Pictures",United States of America,English,2015.0,2010.0,2010s
+319075,Cobain: Montage of Heck,7.7,654,Released,2015-03-23,0,132,0,en,13.765,"Documentary, Music","Public Road Productions, HBO Documentary Films",United States of America,English,2015.0,2010.0,2010s
+606117,A Cinderella Story: Christmas Wish,6.363,650,Released,2019-10-15,0,93,0,en,18.296,"Comedy, Music, Romance, Fantasy","Front Street Pictures, Blue Ribbon Content, Warner Bros. Home Entertainment Group","Canada, United States of America","English, French, Spanish",2019.0,2010.0,2010s
+209451,Jersey Boys,6.788,644,Released,2014-06-18,67347013,134,40000000,en,13.329,"Music, Drama",Warner Bros. Pictures,United States of America,English,2014.0,2010.0,2010s
+513574,Battle,6.386,629,Released,2018-09-28,0,95,1158003,no,5.755,"Drama, Romance, Music","Friland, Storm Films, Zentropa International Sweden, Adomeit Film, Phanta Basta!","Denmark, Netherlands, Norway, Sweden","English, Norwegian",2018.0,2010.0,2010s
+483980,Z-O-M-B-I-E-S,7.308,626,Released,2018-02-16,0,94,0,en,17.242,"Music, Fantasy, Comedy, Romance, Horror, TV Movie","Princessa Productions, Disney Branded Television",United States of America,English,2018.0,2010.0,2010s
+271714,Love & Mercy,7.106,615,Released,2015-05-29,28641776,120,10000000,en,17.56,"Drama, Music, History","John Wells Productions, River Road Entertainment, Roadside Attractions, Lionsgate, Stage 6 Films",United States of America,English,2015.0,2010.0,2010s
+352492,XOXO,5.993,576,Released,2016-08-26,0,92,0,en,16.081,"Music, Drama",Prettybird,United States of America,English,2016.0,2010.0,2010s
+472424,Gaga: Five Foot Two,7.463,566,Released,2017-09-08,0,100,0,en,6.857,"Music, Documentary","Live Nation Productions, Permanent Wave",United States of America,English,2017.0,2010.0,2010s
+323373,Deathgasm,6.272,541,Released,2015-08-28,0,86,0,en,7.861,"Comedy, Horror, Music","Timpson Films, MPI Media Group, Metalheads, New Zealand Film Commission",New Zealand,English,2015.0,2010.0,2010s
+118293,The Suicide Shop,6.372,531,Released,2012-09-26,2514478,79,0,fr,13.146,"Comedy, Animation, Music","ARP Sélection, Caramel Films, Diabolo Films, La Petite Reine, France 3 Cinéma, Entre Chien et Loup, RTBF","Belgium, France, Canada",French,2012.0,2010.0,2010s
+60405,Sharpay's Fabulous Adventure,6.031,516,Released,2011-04-19,0,90,0,en,16.278,"Family, Music","Princessa Productions, Borden & Rosenbush Entertainment","Canada, United States of America",English,2011.0,2010.0,2010s
+239566,Get on Up,6.766,476,Released,2014-08-01,33448971,139,30000000,en,12.648,"Drama, Music","Jagged Films, Imagine Entertainment, Universal Pictures",United States of America,English,2014.0,2010.0,2010s
+256924,Danny Collins,6.761,476,Released,2015-03-19,10835752,107,10000000,en,9.479,"Music, Comedy, Drama","ShivHans Pictures, Big Indie Pictures, Handwritten Films",United States of America,"English, Italian",2015.0,2010.0,2010s
+429202,Vox Lux,5.878,436,Released,2018-09-07,1330828,114,0,en,10.641,"Drama, Music","Sierra/Affinity, Bold Films, Andrew Lauren Productions, Killer Films, Three Six Zero",United States of America,English,2018.0,2010.0,2010s
+302429,Strange Magic,7.117,429,Released,2015-01-23,13603453,99,0,en,14.207,"Music, Animation, Family, Fantasy","Touchstone Pictures, Lucasfilm Ltd., Lucasfilm Animation",United States of America,English,2015.0,2010.0,2010s
+568300,BTS World Tour: Love Yourself in Seoul,8.232,420,Released,2019-01-26,0,113,0,ko,8.255,Music,"Big Hit Entertainment, CJ Entertainment, CJ CGV",South Korea,Korean,2019.0,2010.0,2010s
+470878,I Can Only Imagine,7.504,415,Released,2018-02-14,86026201,110,7000000,en,19.42,"Music, Drama","Kevin Downes Productions, Mission Pictures International, City on a Hill Productions, Imagine Rights, LD Entertainment",United States of America,"English, Portuguese",2018.0,2010.0,2010s
+611291,Bring the Soul: The Movie,8.444,410,Released,2019-08-07,0,105,0,ko,10.663,"Music, Documentary","Big Hit Entertainment, The Walt Disney Company Korea",South Korea,Korean,2019.0,2010.0,2010s
+454458,UglyDolls,6.659,406,Released,2019-05-01,32450241,87,45000000,en,13.811,"Family, Animation, Music","STX Films, Original Force Animation, Reel FX Creative Studios, Alibaba Pictures Group, Huaxia Film Distribution","Canada, China, United States of America",English,2019.0,2010.0,2010s
+553512,Burn the Stage: The Movie,8.391,403,Released,2018-11-15,0,85,0,ko,12.676,"Music, Documentary","Big Hit Entertainment, The Walt Disney Company Korea, Camp Entertainment",South Korea,Korean,2018.0,2010.0,2010s
+440596,Kiss and Cry,7.291,401,Released,2017-02-10,0,95,0,en,8.818,"Romance, Drama, Music, TV Movie",Mythic Productions,Canada,English,2017.0,2010.0,2010s
+426249,Lords of Chaos,6.829,398,Released,2018-09-20,365353,118,0,en,10.813,"Drama, Music, Horror, Thriller","ELEVEN ARTS Studios, Chimney Poland, Insurgent Docs, RSA Films, Scott Free Productions, 4 1/2, 20th Century Fox, Vice Studios","Norway, Sweden, United Kingdom",English,2018.0,2010.0,2010s
+41592,StreetDance 3D,6.473,387,Released,2010-05-19,18144030,98,5773100,en,15.192,"Music, Romance, Drama","Vertigo Films, BBC Film, Little Gaddesden Productions",United Kingdom,English,2010.0,2010.0,2010s
+610120,Anima,7.29,386,Released,2019-06-27,0,15,0,en,7.734,Music,PASTEL,"Czech Republic, France, United Kingdom",English,2019.0,2010.0,2010s
+364067,A Very Murray Christmas,5.248,385,Released,2015-12-04,0,56,0,en,14.962,"Comedy, Music, TV Movie","South Beach Productions, American Zoetrope, Departed Productions",United States of America,English,2015.0,2010.0,2010s
+63710,Honey 2,6.287,378,Released,2011-06-23,0,110,0,en,13.512,"Music, Comedy, Drama","MFV Productions, Reel Deal Entertainment, Universal Pictures, Marc Platt Productions",United States of America,English,2011.0,2010.0,2010s
+54518,Justin Bieber: Never Say Never,5.204,375,Released,2011-02-11,98441954,105,13000000,en,10.905,"Music, Documentary, Family","Insurge Pictures, Magical Elves, Scooter Braun Films, Paramount, L.A. Reid Media, AEG Live, MTV Films, The Island Def Jam Music Group",United States of America,English,2011.0,2010.0,2010s
+85373,StreetDance 2,6.163,367,Released,2012-03-30,0,85,0,en,13.058,"Music, Romance, Drama","BBC Film, Vertigo Films, Square One Entertainment, Film 1, StreetDance 2 SPA, Eagle Pictures","Germany, Italy, United Kingdom","English, French",2012.0,2010.0,2010s
+364111,The Anthem of the Heart,7.602,362,Released,2015-09-19,8852989,119,0,ja,15.944,"Animation, Drama, Music, Romance","A-1 Pictures, Graphinica",Japan,Japanese,2015.0,2010.0,2010s
+266639,Jem and the Holograms,5.533,361,Released,2015-10-22,2333684,119,5000000,en,9.172,"Fantasy, Music, Family","Blumhouse Productions, Chu Studios, SB Projects",United States of America,English,2015.0,2010.0,2010s
+360365,Tini: The New Life of Violetta,7.319,359,Released,2016-05-04,17000172,95,19201483,es,11.197,"Comedy, Drama, Music","Gloriamundi Producciones, Lapis Film, Walt Disney Pictures, Buena Vista International","Argentina, Italy, Spain",Spanish,2016.0,2010.0,2010s
+341689,How to Talk to Girls at Parties,6.05,347,Released,2017-10-06,0,103,0,en,11.127,"Comedy, Music, Romance, Science Fiction","See-Saw Films, HanWay Films, Little Punk, Fortissimo Films, Film4 Productions","United Kingdom, United States of America",English,2017.0,2010.0,2010s
+43939,I'm Still Here,6.0,345,Released,2010-09-10,0,107,0,en,12.553,"Music, Comedy, Drama",They Are Going To Kill Us Productions,United States of America,English,2010.0,2010.0,2010s
+400608,Bo Burnham: Make Happy,8.1,342,Released,2016-06-03,0,60,0,en,8.065,"Comedy, Music","Attic Bedroom, 3 Arts Entertainment",United States of America,English,2016.0,2010.0,2010s
+318044,"What Happened, Miss Simone?",7.439,335,Released,2015-01-22,0,101,0,en,7.432,"Music, Documentary",RadicalMedia,United States of America,English,2015.0,2010.0,2010s
+339792,David Brent: Life on the Road,6.081,333,Released,2016-08-19,0,96,0,en,9.619,"Comedy, Music",BBC Comedy,United Kingdom,English,2016.0,2010.0,2010s
+391698,The Beatles: Eight Days a Week - The Touring Years,7.571,331,Released,2016-09-15,12283800,106,0,en,14.601,"Documentary, Music","Imagine Entertainment, Apple Corps","United Kingdom, United States of America",English,2016.0,2010.0,2010s
+479626,Avicii: True Stories,8.0,326,Released,2017-10-26,0,97,0,en,6.296,"Music, Documentary","Opa People, BBC","Sweden, United States of America","German, Swedish, English",2017.0,2010.0,2010s
+499631,Fabrizio De André: Principe libero,7.451,326,Released,2018-01-23,0,188,0,it,5.499,"Music, History",RAI,Italy,Italian,2018.0,2010.0,2010s
+206296,The Last Five Years,5.929,323,Released,2014-11-03,292092,94,3500000,en,7.409,"Comedy, Drama, Music, Romance","RADiUS-TWC, Lucky Monkey Pictures, Sh-K-Boom Records, Grand Peaks Entertainment",United States of America,English,2014.0,2010.0,2010s
+654299,Out of the Clear Blue Sky,8.19,321,Released,2019-12-24,0,112,0,es,11.702,"Comedy, Drama, Music","Esparza Caldera, La Victoria Films","Mexico, United States of America",Spanish,2019.0,2010.0,2010s
+593691,Homecoming: A Film by Beyoncé,8.2,320,Released,2019-04-17,0,137,0,en,9.846,"Documentary, Music","Parkwood Entertainment, Columbia Records, Company 3",United States of America,English,2019.0,2010.0,2010s
+367412,Whiplash,7.807,313,Released,2013-01-18,0,18,0,en,7.167,"Drama, Music","Whiplash Productions, LLC., Right of Way Films, Blumhouse Productions",United States of America,English,2013.0,2010.0,2010s
+532620,Let's Dance,6.506,310,Released,2019-03-27,0,109,0,fr,8.134,"Music, Comedy, Drama","Federation Entertainment, Empreinte Cinéma, Pathé, Vertigo Films, M6 Films","Belgium, France",French,2019.0,2010.0,2010s
+253414,Rock the Kasbah,5.383,308,Released,2015-10-22,3020664,100,15000000,en,8.96,"Comedy, Music, War","Shangri-La Entertainment, QED International, Dune Films, Venture Forth, Open Road Films","Morocco, United States of America",English,2015.0,2010.0,2010s
+109417,Battle of the Year,6.9,308,Released,2013-09-21,16549477,110,20000000,en,17.272,"Music, Drama",Screen Gems,United States of America,English,2013.0,2010.0,2010s
+665399,BTS World Tour: Love Yourself - Japan Edition,9.172,306,Released,2019-10-09,0,231,0,ko,4.892,"Music, Documentary",Big Hit Entertainment,South Korea,Korean,2019.0,2010.0,2010s
+568332,Taylor Swift: Reputation Stadium Tour,8.4,303,Released,2018-12-31,0,125,0,en,12.678,Music,"Den of Thieves, Taylor Swift Productions",United States of America,English,2018.0,2010.0,2010s
+543343,Guava Island,6.731,301,Released,2019-04-13,0,55,0,en,8.521,"Comedy, Thriller, Music",New Regency Pictures,"Cuba, United States of America",English,2019.0,2010.0,2010s
+482981,Wild Rose,6.817,293,Released,2019-04-12,0,101,0,en,20.405,"Music, Comedy, Drama","Creative Scotland, BFI, Entertainment One, Fable Pictures, Film4 Productions, WR Holdings, Sierra/Affinity","Canada, United Kingdom, United States of America",English,2019.0,2010.0,2010s
+440918,Teen Spirit,6.131,291,Released,2019-04-12,0,92,0,en,11.152,"Music, Drama","Automatik Entertainment, Blank Tape, Aperture Media Partners, Head Gear Films, Interscope Films, Metrol Technology","United Kingdom, United States of America","Croatian, Polish, English",2019.0,2010.0,2010s
+114955,Let It Shine,6.9,285,Released,2012-06-15,0,101,0,en,16.013,"Family, Music, TV Movie","GWave Productions, Disney Branded Television",United States of America,English,2012.0,2010.0,2010s
+502897,Leto,7.486,284,Released,2018-06-07,0,126,150000,ru,8.346,"Music, Drama","Hype Film, KinoVista, Charades, Bac Films, CNC","France, Russia",Russian,2018.0,2010.0,2010s
+300666,Bravetown,6.781,281,Released,2015-05-08,0,112,0,en,8.796,"Drama, Music","Strings of Films, 2 Wolves Films",United States of America,English,2015.0,2010.0,2010s
+348089,Grease Live,7.048,280,Released,2016-01-31,0,130,0,en,11.665,"TV Movie, Music","Paramount Television Studios, Marc Platt Productions",United States of America,English,2016.0,2010.0,2010s
+244403,Rudderless,7.222,273,Released,2014-10-17,58293,105,5000000,en,10.071,"Music, Drama, Comedy","Amberdale Productions, Unified Pictures, Tee Rob Pictures, Dog Pond Productions",United States of America,English,2014.0,2010.0,2010s
+355111,Barbie in Rock 'N Royals,6.9,272,Released,2015-08-12,0,84,0,en,13.281,"Animation, Music, Family",Mattel,United States of America,English,2015.0,2010.0,2010s
+333667,Rock Dog,6.185,271,Released,2016-07-08,9420546,90,60000000,en,15.142,"Adventure, Animation, Comedy, Family, Music","Dream Factory Group, Reel FX Creative Studios, Mandoo Pictures, Eracme Entertainment, Summit Entertainment, Huayi Brothers Pictures, Tencent Pictures","China, United States of America",English,2016.0,2010.0,2010s
+101267,Katy Perry: Part of Me,7.1,264,Released,2012-06-28,32726956,93,12000000,en,16.607,"Documentary, Music","Imagine Entertainment, MTV Films, Insurge Pictures, Paramount",United States of America,English,2012.0,2010.0,2010s
+193613,Metallica: Through the Never,6.846,260,Released,2013-09-25,7972967,93,18000000,en,12.297,Music,"Exclusive Media, Picturehouse Entertainment",United States of America,English,2013.0,2010.0,2010s
+616584,K-12,7.7,254,Released,2019-09-05,359377,92,6000000,en,10.235,"Music, Horror, Fantasy","Atlantic Records, Little Ugly, Frame 48, Abramorama","Hungary, United States of America",English,2019.0,2010.0,2010s
+67675,Glee: The Concert Movie,7.302,253,Released,2011-08-11,18663238,84,9000000,en,11.619,"Music, Documentary, Family","Ryan Murphy Productions, 20th Century Fox, 20th Century Fox Television",United States of America,English,2011.0,2010.0,2010s
+209361,One Chance,6.692,252,Released,2013-09-09,10900434,103,0,en,7.906,"Drama, Comedy, Music","Relevant Entertainment, Syco Television, Weston Pictures, The Weinstein Company","United Kingdom, United States of America",English,2013.0,2010.0,2010s
+286519,Boychoir,6.744,252,Released,2014-09-04,0,106,0,en,8.45,"Music, Drama","Informant Media, Informant Films","Netherlands, United States of America",English,2014.0,2010.0,2010s
+468302,Love and Bullets,6.6,246,Released,2017-08-01,0,133,0,it,5.948,"Music, Comedy, Romance, Crime","Madeleine, Mompracem, RAI Cinema, Tam Tam Fotografie, Manetti Bros. Film",Italy,Italian,2017.0,2010.0,2010s
+603519,Beats,6.725,242,Released,2019-06-19,0,109,0,en,7.067,"Drama, Music","Global Road Entertainment, 51 Minds Entertainment",United States of America,English,2019.0,2010.0,2010s
+354279,Charming,6.494,239,Released,2018-03-26,8751856,90,20000000,en,12.7,"Animation, Adventure, Comedy, Family, Fantasy, Music","3QU Media, Storyoscopic Films, Vanguard Animation, WV Enterprises, Cinesite Animation",United States of America,English,2018.0,2010.0,2010s
+382595,Dalida,6.692,239,Released,2017-01-11,3465,124,0,fr,7.401,"Music, Drama","Pathé, TF1 Films Production, Bethsabée Mucho, uMedia, Universal Music Publishing Group",France,"English, French, Italian",2017.0,2010.0,2010s
+45272,Country Strong,6.195,230,Released,2010-12-22,20601987,117,15000000,en,11.793,"Drama, Romance, Music","Maguire Entertainment, Screen Gems, Sony Pictures Home Entertainment, Material Pictures, TVM Studios",United States of America,English,2010.0,2010.0,2010s
+90125,Marley,7.526,228,Released,2012-04-20,0,144,0,en,7.649,"Music, Documentary",Shangri-La Entertainment,"United Kingdom, United States of America",English,2012.0,2010.0,2010s
+470333,Hearts Beat Loud,7.009,228,Released,2018-06-08,2115765,97,2000000,en,7.981,"Music, Drama, Comedy, Family","Burn Later Productions, Houston King Productions, Park Pictures Features, Stage 6 Films",United States of America,English,2018.0,2010.0,2010s
+451751,American Satan,7.325,228,Released,2017-10-13,237708,111,0,en,11.327,"Thriller, Drama, Music","Intrinsic Value Films, Sumerian Films, Jeff Rice Films",United States of America,English,2017.0,2010.0,2010s
+201676,My Little Pony: Equestria Girls,7.328,227,Released,2013-06-16,485232,72,0,en,10.039,"Animation, Comedy, Family, Fantasy, Music","DHX Media, Hasbro Studios",United States of America,English,2013.0,2010.0,2010s
+375742,The Lure,6.231,225,Released,2015-12-25,102986,93,1300000,pl,12.772,"Horror, Fantasy, Music","WFDiF, HBO Polska, TVP, PISF, Platige Image",Poland,Polish,2015.0,2010.0,2010s
+159014,20 Feet from Stardom,7.233,223,Released,2013-06-14,5892466,89,1000000,en,13.659,"Documentary, Music","Tremolo Productions, Gil Friesen Productions",United States of America,"English, Spanish",2013.0,2010.0,2010s
+609797,Wandering Stars,7.461,216,Released,2019-06-06,0,86,0,fr,5.585,"Documentary, Music","Seine Zoo Records, FullDawa Films, Lieurac Productions",France,French,2019.0,2010.0,2010s
+63498,Chico & Rita,7.21,212,Released,2010-11-19,0,94,0,en,7.964,"Animation, Music, Romance","Isle of Man Film, CinemaNX, Estudio Mariscal, Fernando Trueba PC, HanWay Films, ICAA, Magic Light Pictures, Mesfilms, TV3, TVE","Spain, United Kingdom","Spanish, English, French",2010.0,2010.0,2010s
+121879,A Late Quartet,6.7,211,Released,2012-11-02,6303709,105,0,en,8.491,"Music, Drama","Opening Night Productions, RKO Pictures LLC",United States of America,English,2012.0,2010.0,2010s
+540158,High Strung Free Dance,7.288,208,Released,2018-09-13,235066,103,0,en,9.81,"Music, Romance, Drama","Castel Film, Riviera Films","United States of America, Romania",English,2018.0,2010.0,2010s
+412519,Honey 3: Dare to Dance,6.628,207,Released,2016-11-30,0,97,0,en,11.929,"Music, Drama, Family, Romance","Universal Pictures, Capital Arts Entertainment, Universal 1440 Entertainment",United States of America,English,2016.0,2010.0,2010s
+157117,Sound City,7.34,206,Released,2013-01-18,0,106,0,en,14.428,"Documentary, Music","Roswell Films, Therapy Content, Gravitas Ventures",United States of America,English,2013.0,2010.0,2010s
+316000,Miles Ahead,6.5,206,Released,2016-01-22,3460466,100,0,en,6.096,"Drama, Music, History","Bifrost Pictures, Crescendo Productions, Sobini Films, Naked City Films",United States of America,English,2016.0,2010.0,2010s
+245859,God Help the Girl,6.6,201,Released,2014-08-22,0,111,0,en,7.198,"Comedy, Drama, Music","HanWay Films, Barry Mendel Productions, British Film Company",United Kingdom,English,2014.0,2010.0,2010s
+315205,Good Manners,6.543,199,Released,2017-08-04,0,136,0,pt,6.54,"Fantasy, Horror, Music, Drama","Dezenove Som e Imagem, Urban Factory, Good Fortune Films, Globo Filmes","Brazil, France",Portuguese,2017.0,2010.0,2010s
+625561,Travis Scott: Look Mom I Can Fly,6.914,197,Released,2019-08-28,0,85,0,en,11.371,"Documentary, Music",,United States of America,English,2019.0,2010.0,2010s
+538604,The After Party,6.151,195,Released,2018-08-24,0,89,0,en,8.436,"Comedy, Music","Def Pictures, Defiant Love Productions, Electric City Entertainment, Hunting Lane Films, Live Nation Productions, Paramount, Five All in the Fifth Entertainment",United States of America,English,2018.0,2010.0,2010s
+327528,Born to Be Blue,6.571,190,Released,2015-09-13,830129,97,0,en,10.011,"Drama, Music","Lumanity Production, New Real Films, Hideaway Pictures, Productivity Media","Canada, United Kingdom",English,2015.0,2010.0,2010s
+229296,Justin Bieber's Believe,7.201,189,Released,2013-12-19,0,92,0,en,7.146,"Documentary, Music","Open Road Films, Bieber Time Films, Scooter Braun Films",United States of America,English,2013.0,2010.0,2010s
+570480,Trouble,6.657,188,Released,2019-08-08,12127842,88,0,en,15.597,"Animation, Adventure, Family, Comedy, Music","3QU Media, Cinesite Animation, Storyoscopic Films, Vanguard Animation, WV Enterprises",Canada,English,2019.0,2010.0,2010s
+297806,I Saw the Light,6.301,188,Released,2016-02-05,1646788,123,13000000,en,11.897,"Music, Drama","Bron Studios, RatPac Entertainment",United States of America,English,2016.0,2010.0,2010s
+75964,George Harrison: Living in the Material World,7.743,187,Released,2011-10-05,0,208,0,en,8.192,"Music, Documentary","Grove Street Pictures, Spitfire Pictures, Sikelia Productions",,English,2011.0,2010.0,2010s
+426256,Patti Cake$,6.647,187,Released,2017-08-18,0,108,0,en,9.099,"Music, Drama","Stay Gold Features, RT Features, Department of Motion Pictures, Maiden Voyage Pictures, Fox Searchlight Pictures","United Kingdom, United States of America",English,2017.0,2010.0,2010s
+37659,When You're Strange,7.374,186,Released,2010-04-09,0,86,0,en,7.144,"Documentary, Music","Strange Pictures, Wolf Entertainment",United States of America,English,2010.0,2010.0,2010s
+215042,Metalhead,7.331,186,Released,2013-10-11,0,97,0,is,6.886,"Drama, Music","Mystery Island, Hummelfilm",Iceland,"Icelandic, Norwegian, English",2013.0,2010.0,2010s
+412924,Supersonic,7.419,185,Released,2016-10-02,226286,117,0,en,7.64,"Music, Documentary","On the Corner Films, Nemperor, Lorton Entertainment, Mint Pictures",United Kingdom,English,2016.0,2010.0,2010s
+377448,The Rocky Horror Picture Show: Let's Do the Time Warp Again,5.186,183,Released,2016-10-20,0,88,0,en,9.935,"TV Movie, Comedy, Music, Science Fiction","The Jackal Group, Fox 21 Television Studios, Ode Visuals",United States of America,English,2016.0,2010.0,2010s
+74406,Queen: Days of Our Lives,8.133,181,Released,2011-05-29,0,120,0,en,7.454,"Music, Documentary",BBC,United Kingdom,English,2011.0,2010.0,2010s
+335053,My Big Night,5.3,177,Released,2015-10-23,0,98,4434040,es,5.734,"Comedy, Music, Drama","Canal+, Enrique Cerezo, Telefónica Studios, Movistar+, AMC Networks International Iberia, TVE",Spain,Spanish,2015.0,2010.0,2010s
+49852,The Nutcracker: The Untold Story,5.066,174,Released,2010-11-24,17177993,110,90000000,en,15.628,"Music, Fantasy, Action, Family","Vnesheconombank, Nutcracker Holdings, HCC Media Group, Russian Roulette Ltd.","United Kingdom, Hungary",English,2010.0,2010.0,2010s
+507256,Whitney,7.378,172,Released,2018-07-05,1251945,120,0,en,9.527,"Music, Documentary","Lightbox Entertainment, Altitude Film Entertainment, Happy Street Entertainment","United Kingdom, United States of America",English,2018.0,2010.0,2010s
+110490,Rags,7.231,167,Released,2012-05-28,0,88,0,en,11.609,"TV Movie, Comedy, Drama, Music","Nickelodeon Productions, Pacific Bay Entertainment, Pacific Bay Entertainment Canada",Canada,"English, Danish, French",2012.0,2010.0,2010s
+531122,Ana e Vitória,7.168,167,Released,2018-08-02,0,115,0,pt,5.611,"Romance, Comedy, Music",F/SIMAS,Brazil,Portuguese,2018.0,2010.0,2010s
+295595,Soaked in Bleach,7.085,164,Released,2015-06-09,0,100,0,en,6.984,"Music, Drama, Documentary, Crime","Valiant, DareDevil Films",United States of America,English,2015.0,2010.0,2010s
+246400,"20,000 Days on Earth",7.091,164,Released,2014-07-05,0,97,0,en,7.355,"Documentary, Drama, Music","BFI, Corniche Pictures, Film4 Productions",United Kingdom,English,2014.0,2010.0,2010s
+79464,Rockstar,7.206,163,Released,2011-11-11,19660000,159,10920000,hi,11.359,"Drama, Music, Romance","Eros International, Shree Ashtavinayak Cine Vision",India,Hindi,2011.0,2010.0,2010s
+460048,Heavy Trip,6.843,162,Released,2018-03-09,0,92,3369762,fi,8.963,"Comedy, Music","Mutant Koala Pictures, Making Movies, uMedia, FilmCamp","Belgium, Finland, Norway","Norwegian, Finnish, English",2018.0,2010.0,2010s
+283559,One Direction: Where We Are – The Concert Film,8.457,161,Released,2014-10-08,15,106,0,en,6.733,"Music, Documentary","Fulwell 73, Arts Alliance, Syco Entertainment, Sony Music Entertainment",United Kingdom,English,2014.0,2010.0,2010s
+426030,Finding Your Feet,7.109,159,Released,2017-12-26,15500000,111,7154497,en,7.321,"Comedy, Drama, Family, Music, Romance","Powderkeg Pictures, Eclipse Films, Catalyst Global Media, Stage 6 Films, Roadside Attractions, Fabula Pictures","Italy, United Kingdom, United States of America",English,2017.0,2010.0,2010s
+192133,Jimi: All Is by My Side,5.65,157,Released,2013-09-07,340911,118,0,en,11.843,"Drama, Music","Subotica Entertainment, Darko Entertainment, Freeman Film","Ireland, United Kingdom, United States of America",English,2013.0,2010.0,2010s
+491625,Gully Boy,7.401,157,Released,2019-02-14,33974264,156,5782853,hi,5.765,"Drama, Music","Excel Entertainment, Tiger Baby",India,"Hindi, English",2019.0,2010.0,2010s
+569543,Mia Martini - I Am Mia,7.263,156,Released,2019-01-14,0,100,0,it,5.955,"History, Documentary, Music","Eliseo Fiction, RAI",Italy,Italian,2019.0,2010.0,2010s
+191294,We Are the Best!,6.945,155,Released,2013-03-28,180590,102,0,sv,6.389,"Drama, Music","Memfis Film, Film i Väst","Denmark, Sweden",Swedish,2013.0,2010.0,2010s
+94352,Cirque du Soleil: Worlds Away,7.0,153,Released,2012-11-09,34153101,91,0,en,13.685,"Fantasy, Family, Music, Drama",Reel FX Creative Studios,United States of America,English,2012.0,2010.0,2010s
+292177,My Little Pony: Equestria Girls - Rainbow Rocks,8.088,153,Released,2014-09-27,360736,75,0,en,10.222,"Family, Animation, Music","DHX Media, Hasbro Studios","Canada, United States of America",English,2014.0,2010.0,2010s
+253406,"10,000 Saints",6.0,153,Released,2015-08-14,0,113,0,en,12.237,"Comedy, Drama, Music","Archer Gray Productions, Maven Screen Media",United States of America,"English, Italian, French",2015.0,2010.0,2010s
+448449,Whitney: Can I Be Me,6.471,153,Released,2017-04-24,0,105,0,en,7.346,"Music, Documentary","BBC Film, Passion Pictures, Showtime Documentary Films, Dogwoof","United Kingdom, United States of America",English,2017.0,2010.0,2010s
+286256,Tim Maia,7.3,152,Released,2014-10-30,0,140,0,pt,5.422,"Drama, Music, History","RT Features, Globo Filmes",Brazil,"English, Portuguese",2014.0,2010.0,2010s
+321974,Janis: Little Girl Blue,7.351,151,Released,2015-09-09,0,106,0,en,6.323,"Documentary, Music","Jigsaw Productions, Disarming Films, American Masters Pictures, Union Entertainment Group, Sony Music Entertainment, Artemis Rising",United States of America,English,2015.0,2010.0,2010s
+207936,Tumbledown,6.3,151,Released,2015-04-18,135026,105,0,en,12.861,"Music, Romance, Comedy, Drama","Hahnscape, Bron Studios, Echo Films",United States of America,English,2015.0,2010.0,2010s
+360404,"Monster High: Boo York, Boo York",7.68,148,Released,2015-10-19,0,72,0,en,15.413,"Animation, Family, Music",Mattel Playground Productions,United States of America,English,2015.0,2010.0,2010s
+394269,Lemonade,8.497,147,Released,2016-04-23,0,65,0,en,6.576,"Music, TV Movie",Parkwood Entertainment,United States of America,English,2016.0,2010.0,2010s
+63574,Joyful Noise,6.469,146,Released,2012-01-13,0,117,0,en,10.609,"Comedy, Music","O.N.C. Entertainment, Alcon Entertainment, Farrell Paura Productions, Gospel Truth Pictures",United States of America,English,2012.0,2010.0,2010s
+76115,The Phantom of the Opera at the Royal Albert Hall,8.431,145,Released,2011-09-27,0,160,0,en,14.147,"Music, Drama, Romance","Universal Pictures, The Really Useful Group",United Kingdom,English,2011.0,2010.0,2010s
+189204,Lovestruck: The Musical,6.58,144,Released,2013-04-21,0,83,0,en,15.243,"Comedy, Fantasy, Romance, Music, TV Movie",,United States of America,English,2013.0,2010.0,2010s
+111479,CBGB,6.358,144,Released,2013-10-11,40400,101,5000000,en,10.588,"Drama, Music","Rampart Films, Unclaimed Freight Productions",United States of America,English,2013.0,2010.0,2010s
+191034,We're So Young,6.727,143,Released,2013-05-03,0,104,0,pt,4.173,"Drama, Music",Canto Claro Produções Artísticas,Brazil,Portuguese,2013.0,2010.0,2010s
+441889,Secret Superstar,7.352,143,Released,2017-10-19,137416709,150,286284,hi,8.214,"Drama, Music","Zee Studios, Aamir Khan Productions",India,Hindi,2017.0,2010.0,2010s
+127370,Song for Marion,6.873,142,Released,2012-09-15,1697294,93,0,en,9.125,"Music, Comedy, Romance, Drama","Steel Mill Pictures, Coolmore Productions, Egoli Tossell Film, Film House Germany, Entertainment One, Seville International, The Weinstein Company, EM Media, BFI","Canada, Germany, United Kingdom","English, Italian",2012.0,2010.0,2010s
+240566,Tokyo Tribe,6.539,142,Released,2014-08-30,0,116,0,ja,6.242,"Music, Science Fiction, Action, Drama, Crime",Nikkatsu Corporation,Japan,"English, Japanese",2014.0,2010.0,2010s
+714187,BLACKPINK: Arena Tour 2018 'Special Final in Kyocera Dome Osaka',8.652,141,Released,2019-03-22,0,117,0,ko,4.811,"Music, Documentary",YG Entertainment,South Korea,Korean,2019.0,2010.0,2010s
+601169,Chasing Happiness,8.1,141,Released,2019-06-04,0,96,0,en,7.126,"Documentary, Music","Amazon Studios, Philymack, Federal Films",United States of America,English,2019.0,2010.0,2010s
+290382,Roger Waters: The Wall,8.082,140,Released,2014-09-29,0,133,0,en,7.991,"Music, Documentary","Rue 21 Productions, Dolby, Picture House Entertainmet",United Kingdom,"English, French",2014.0,2010.0,2010s
+426230,Band Aid,6.361,140,Released,2017-06-02,248370,91,10000000,en,6.313,"Comedy, Drama, Music","QC Entertainment, Mister Lister Films",United States of America,English,2017.0,2010.0,2010s
+502385,The Festival,5.9,140,Released,2018-08-14,0,98,0,en,7.048,"Comedy, Music","Fudge Park Productions, Film4 Productions",United Kingdom,English,2018.0,2010.0,2010s
+124277,The Maker,7.562,137,Released,2011-06-23,0,6,0,en,4.034,"Animation, Music, Fantasy",Zealous Creative,Australia,,2011.0,2010.0,2010s
+346401,Daft Punk Unchained,7.204,135,Released,2015-06-24,0,85,0,en,7.774,"Music, Documentary",BBC Worldwide France,"France, United States of America","French, English, Japanese",2015.0,2010.0,2010s
+617768,The Song of Names,6.8,133,Released,2019-12-25,1138962,114,0,en,8.921,"Drama, Music","Serendipity Point Films, Lyla Films, Feel Films, Film House Germany, Proton Cinema","Canada, Germany, Hungary, United Kingdom","English, Hebrew, Yiddish",2019.0,2010.0,2010s
+554152,Coldplay: A Head Full of Dreams,7.9,131,Released,2018-11-14,0,104,2300000,en,10.123,"Documentary, Music",Mint Pictures,United Kingdom,English,2018.0,2010.0,2010s
+481850,Demi Lovato: Simply Complicated,7.935,130,Released,2017-10-17,0,78,0,en,5.597,"Music, Documentary","Phillymack Productions, YouTube Red",United States of America,English,2017.0,2010.0,2010s
+236368,Song'e Napule,6.65,130,Released,2013-11-11,0,114,0,it,4.638,"Comedy, Crime, Music","Devon Cinematografica, RAI",Italy,Italian,2013.0,2010.0,2010s
+438373,Quién te cantará,7.1,128,Released,2018-10-24,0,125,0,es,6.598,"Music, Drama, Mystery","Canal Sur, Áralan Films, Les films du Worso, Vodafone, TVE, Apaches Entertainment","Spain, France",Spanish,2018.0,2010.0,2010s
+373558,Taylor Swift: The 1989 World Tour - Live,8.6,127,Released,2015-12-20,0,132,0,en,10.909,"Music, Documentary",Apple,"Australia, United States of America",English,2015.0,2010.0,2010s
+127144,Don't Hug Me I'm Scared,7.6,125,Released,2011-07-25,0,4,0,en,6.849,"Animation, Comedy, Horror, Music","This Is It, Blink Industries",United Kingdom,English,2011.0,2010.0,2010s
+271467,School Dance,7.4,125,Released,2014-07-02,0,85,0,en,9.19,"Comedy, Music, Drama",N' Credible Entertainment,United States of America,"English, Spanish",2014.0,2010.0,2010s
+787561,ME!ME!ME!,7.952,124,Released,2014-11-21,0,7,0,ja,4.601,"Animation, Music",khara,Japan,Japanese,2014.0,2010.0,2010s
+436334,Django,6.319,124,Released,2017-04-26,11722,117,0,fr,6.487,"Drama, History, Music","Fidélité Films, Arches Films, Moana Films, Curiosa Films, Pathé, France 2 Cinéma, La Région Île-de-France, CNC, Canal+, Ciné+, France Télévisions, Auvergne-Rhône-Alpes Cinéma",France,"German, French, English",2017.0,2010.0,2010s
+518668,Guy,6.798,121,Released,2018-08-29,0,101,0,fr,5.156,"Comedy, Drama, Music",Apollo Film,France,French,2018.0,2010.0,2010s
+436120,Lu Over the Wall,7.1,121,Released,2017-05-19,0,117,0,ja,15.258,"Animation, Family, Fantasy, Adventure, Comedy, Music","Science SARU, Sound Box, Fuji Television Network, TOHO, BS Fuji",Japan,Japanese,2017.0,2010.0,2010s
+214100,Sunshine on Leith,6.6,118,Released,2013-10-03,0,100,0,en,7.212,"Music, Romance, Comedy, Drama",DNA Films,United Kingdom,English,2013.0,2010.0,2010s
+283330,Eden,5.809,118,Released,2014-11-19,65460,131,0,en,7.709,"Drama, Music","Ad Vitim Distribution, Blue Film, France 2, CG Cinéma",France,"English, French",2014.0,2010.0,2010s
+574638,Rolling Thunder Revue: A Bob Dylan Story by Martin Scorsese,7.051,117,Released,2019-06-11,0,142,0,en,8.407,"Documentary, Music","Grey Water Park Productions, Sikelia Productions",United States of America,English,2019.0,2010.0,2010s
+392820,Gimme Danger,6.815,116,Released,2016-10-28,0,108,0,en,6.312,"Music, Documentary",,United States of America,English,2016.0,2010.0,2010s
+53344,Lemmy,7.465,113,Released,2010-03-15,0,116,0,en,6.688,"Music, Documentary","Stay Free Films, Damage Case Films & Distribution, Secret Weapon Films",United States of America,English,2010.0,2010.0,2010s
+88036,Sparkle,6.261,111,Released,2012-08-17,24637469,116,14000000,en,12.947,"Music, Drama","Akil Productions, Stage 6 Films, Phoenix Pictures, TriStar Pictures",United States of America,"French, English",2012.0,2010.0,2010s
+519255,Bel Canto,5.4,111,Released,2018-09-13,176746000,100,0,en,7.676,"Drama, Music, Romance, Thriller","A-Line Pictures, Depth of Field, Priority Pictures, Bloom, Screen Media Films","Mexico, United States of America","Spanish, French, English, Japanese",2018.0,2010.0,2010s
+621949,Metallica & San Francisco Symphony: S&M2,8.759,110,Released,2019-10-09,0,150,0,en,6.698,Music,version Digital,United States of America,English,2019.0,2010.0,2010s
+395439,Stars 80 : La Suite,4.568,110,Released,2017-12-06,0,112,0,fr,4.603,"Music, Comedy","Wild Bunch, La Petite Reine, TF1 Films Production",France,French,2017.0,2010.0,2010s
+457308,Heartbeats,6.72,109,Released,2017-06-30,0,110,0,en,7.133,"Music, Romance, Drama","Bowery Hills Entertainment, Das Films, Mediabiz International","India, United Arab Emirates, United States of America",English,2017.0,2010.0,2010s
+349158,My Little Pony: Equestria Girls: Friendship Games,7.353,109,Released,2015-10-24,222840,72,0,en,12.676,"Animation, Music, Family","Hasbro Studios, DHX Media","Canada, United States of America","English, Polish",2015.0,2010.0,2010s
+264401,Gloria,7.358,109,Released,2014-10-20,0,120,0,es,27.667,"Music, Drama","Universal Pictures International (UPI), Rio Negro, Labo",Mexico,Spanish,2014.0,2010.0,2010s
+381696,Shrek the Musical,7.206,107,Released,2013-09-17,0,130,0,en,8.723,"Music, Comedy, Fantasy","DreamWorks Theatricals, RadicalMedia",United States of America,English,2013.0,2010.0,2010s
+426410,Score: A Film Music Documentary,7.108,106,Released,2017-03-16,0,94,0,en,9.121,"Music, Documentary",Epicleff Media,United States of America,English,2017.0,2010.0,2010s
+330544,Bessie,6.321,106,Released,2015-05-16,0,107,0,en,7.243,"Drama, Music, TV Movie","The Zanuck Company, Flavor Unit Entertainment, HBO Films",United States of America,English,2015.0,2010.0,2010s
+517596,Adam Sandler: 100% Fresh,7.171,105,Released,2018-10-23,0,73,0,en,9.532,"Comedy, Music","Irwin Entertainment, Happy Madison Productions",United States of America,English,2018.0,2010.0,2010s
+528372,Muslum,7.1,105,Released,2018-10-26,14701918,136,4400000,tr,5.666,"Drama, Music",Dijital Sanatlar,Turkey,Turkish,2018.0,2010.0,2010s
+520679,Her Smell,5.798,104,Released,2019-04-12,0,136,0,en,9.491,"Drama, Music","Bow + Arrow Entertainment, Faliro House Productions, Gunpowder & Sky",United States of America,English,2019.0,2010.0,2010s
+607087,"Maluma: What I Was, What I Am, What I Will Be",5.774,104,Released,2019-06-05,0,84,0,en,4.505,"Documentary, Music",,,Spanish,2019.0,2010.0,2010s
+431491,Bodied,7.238,103,Released,2018-11-02,0,120,0,en,7.446,"Drama, Comedy, Music",YouTube Originals,United States of America,"Thai, English",2018.0,2010.0,2010s
+225044,"Like Sunday, Like Rain",7.417,103,Released,2014-03-01,28208,104,0,en,8.809,"Drama, Music","FJ Productions, BB Film Productions",United States of America,English,2014.0,2010.0,2010s
+517062,The Most Beautiful Girl in the World,7.436,101,Released,2018-09-06,0,102,0,de,6.362,"Comedy, Romance, Drama, Music","Telepool, Rialto Film, Tobis Film, Sat.1",Germany,German,2018.0,2010.0,2010s
+33473,Stomp the Yard 2: Homecoming,5.455,99,Released,2010-10-10,0,90,0,en,18.424,"Drama, Music","Sony Pictures, Rainforest Entertainment",United States of America,English,2010.0,2010.0,2010s
+366018,A Christmas Melody,5.907,97,Released,2015-12-19,0,83,0,en,5.716,"Comedy, Music, Romance, TV Movie",,United States of America,"English, French",2015.0,2010.0,2010s
+253065,Miss Granny,7.2,97,Released,2014-01-22,0,124,0,ko,7.081,"Drama, Comedy, Music",CJ Entertainment,South Korea,Korean,2014.0,2010.0,2010s
+61488,Foo Fighters: Back and Forth,7.464,96,Released,2011-04-05,0,101,0,en,7.202,"Documentary, Music",,United States of America,English,2011.0,2010.0,2010s
+460492,One Love Manchester,8.468,95,Released,2017-06-04,0,180,0,en,4.434,Music,BBC Music,United Kingdom,English,2017.0,2010.0,2010s
+405314,My Little Pony: Equestria Girls - Legend of Everfree,7.358,95,Released,2016-10-01,0,73,0,en,10.458,"Adventure, Animation, Music, Fantasy, Comedy","DHX Media, Hasbro Studios","Canada, United States of America",English,2016.0,2010.0,2010s
+604196,The Lonely Island Presents: The Unauthorized Bash Brothers Experience,6.153,95,Released,2019-05-23,0,30,0,en,8.422,"Comedy, Music","Lord Danger, The Lonely Island",United States of America,English,2019.0,2010.0,2010s
+456806,Harry Styles: Behind the Album,8.489,94,Released,2017-05-15,0,50,0,en,3.945,"Music, Documentary","Fulwell 73, Apple",United Kingdom,English,2017.0,2010.0,2010s
+299513,Drumline: A New Beat,7.053,94,Released,2014-10-27,0,101,0,en,10.215,"Music, Comedy, Drama","VH1 Television, Fox Television Studios",United States of America,English,2014.0,2010.0,2010s
+504561,Quincy,7.3,94,Released,2018-09-21,0,124,0,en,5.937,"Documentary, Music","Tribeca Productions, Le Train Train",United States of America,English,2018.0,2010.0,2010s
+130593,Good Vibrations,6.769,93,Released,2012-05-31,0,111,0,en,11.637,"Music, Drama",,"Ireland, United Kingdom",English,2012.0,2010.0,2010s
+482150,Liz and the Blue Bird,7.299,92,Released,2018-04-21,0,91,0,ja,12.418,"Animation, Drama, Music","Kyoto Animation, Lantis",Japan,Japanese,2018.0,2010.0,2010s
+451618,Barbara,5.891,92,Released,2017-09-06,0,98,0,fr,7.562,"Drama, Music","Waiting for Cinéma, Gaumont, France 2 Cinéma, Alicéléo",France,"English, French",2017.0,2010.0,2010s
+296370,Dance-Off,5.945,91,Released,2014-09-30,0,95,0,en,5.209,"Romance, Music, Comedy, Drama",Buffalo 8,United States of America,English,2014.0,2010.0,2010s
+63513,Lady Gaga Presents: The Monster Ball Tour at Madison Square Garden,8.511,88,Released,2011-05-07,0,117,0,en,6.564,Music,HBO,United States of America,English,2011.0,2010.0,2010s
+72744,Pearl Jam Twenty,7.79,88,Released,2011-09-20,0,109,0,en,6.719,"Documentary, Music","Tremolo Productions, Vinyl Films",United States of America,English,2011.0,2010.0,2010s
+376658,Love Beats Rhymes,5.682,88,Released,2017-12-01,0,105,0,en,7.288,"Music, Drama",Lionsgate,United States of America,English,2017.0,2010.0,2010s
+515114,Honey: Rise Up and Dance,7.006,85,Released,2018-04-03,0,100,0,en,9.502,"Music, Drama",Universal Pictures,United States of America,"French, Portuguese, Spanish, English",2018.0,2010.0,2010s
+79931,Adele: Live at the Royal Albert Hall,7.9,85,Released,2011-11-27,0,108,0,en,6.31,Music,"Sony Music Entertainment, XL Recordings, Columbia Records",United Kingdom,English,2011.0,2010.0,2010s
+356199,Amazing Grace,7.118,85,Released,2018-12-07,0,87,0,en,6.871,"Documentary, Music","Sundial Pictures, 40 Acres and a Mule Filmworks, Al's Records And Tapes, Rampant, TIME Studios",United States of America,English,2018.0,2010.0,2010s
+404141,One More Time with Feeling,7.861,84,Released,2016-09-02,0,113,0,en,5.407,"Documentary, Music","Pulse Films, Iconoclast, JW Films","France, United Kingdom, United States of America",English,2016.0,2010.0,2010s
+203539,When Inge Is Dancing,6.753,83,Released,2013-07-10,0,98,0,de,4.207,"Music, Comedy",Splendid Film,Germany,German,2013.0,2010.0,2010s
+129705,Gonzaga: From Father to Son,7.145,83,Released,2012-10-26,0,120,0,pt,3.905,"Drama, History, Music","Conspiração Filmes, Downtown Filmes",Brazil,Portuguese,2012.0,2010.0,2010s
+319096,Whitney,5.464,83,Released,2015-01-17,0,90,0,en,9.064,"Romance, Drama, Music","Silver Screen Pictures, Sanitsky Company",United States of America,English,2015.0,2010.0,2010s
+473262,"Nico, 1988",6.982,82,Released,2017-10-12,0,93,0,it,4.562,"Drama, Music","Vivo Film, Tarantula, RAI Cinema, VOO, BeTV, Base Zero","Belgium, Italy","Czech, English, German",2017.0,2010.0,2010s
+551298,Under the Sea: A Descendants Story,7.6,82,Released,2018-09-28,0,10,0,en,10.46,"Music, TV Movie, Fantasy",Disney Branded Television,United States of America,English,2018.0,2010.0,2010s
+672490,EXO PLANET #2 The EXO'luxion in Japan,9.1,81,Released,2016-03-09,0,164,0,fr,4.476,"Music, Documentary",,,,2016.0,2010.0,2010s
+618548,Shakira In Concert: El Dorado World Tour,8.4,81,Released,2019-11-08,0,122,0,en,6.246,Music,Sony Music Entertainment,United States of America,"Spanish, English",2019.0,2010.0,2010s
+62934,Fight for Your Right Revisited,6.519,81,Released,2011-04-22,0,30,0,en,7.525,"Music, Comedy",Oscilloscope,United States of America,English,2011.0,2010.0,2010s
+537170,My Little Pony: Equestria Girls: Rollercoaster of Friendship,8.044,80,Released,2018-07-06,0,44,0,en,8.481,"Animation, Family, Music","Hasbro Studios, DHX Media",United States of America,"English, Polish",2018.0,2010.0,2010s
+566232,Miles Davis: Birth of the Cool,7.158,79,Released,2019-08-23,0,116,0,en,8.267,"Documentary, Music","Firelight Media Inc., BBC Music, Eagle Rock Entertainment, American Masters Pictures",United States of America,English,2019.0,2010.0,2010s
+255384,Don't Hug Me I'm Scared 2,7.696,79,Released,2014-01-08,0,4,0,en,5.022,"Horror, Animation, Fantasy, Music",Blink Industries,United Kingdom,English,2014.0,2010.0,2010s
+360389,Nina,5.316,79,Released,2016-04-22,0,90,0,en,7.436,"Music, Drama","Londinium Films, Ealing Studios",United States of America,English,2016.0,2010.0,2010s
+368051,Don't Hug Me I'm Scared 5,7.333,78,Released,2015-10-14,0,7,0,en,3.763,"Horror, Animation, Fantasy, Music",Blink Industries,United Kingdom,English,2015.0,2010.0,2010s
+229582,Marina,6.9,77,Released,2013-11-06,0,118,0,nl,9.552,"Romance, Drama, Music",Eyeworks,Belgium,"French, Italian, Dutch",2013.0,2010.0,2010s
+75861,To Write Love on Her Arms,6.737,77,Released,2015-03-13,0,118,3400000,en,6.357,"Drama, Music","Noble Pictures, Two Streets Entertainment, Valencia Motion Pictures, Birchwood Pictures",United States of America,English,2015.0,2010.0,2010s
+212769,Make Your Move,5.792,77,Released,2013-08-07,1583687,110,15000000,en,9.972,Music,"Serendipity Productions, CJ Entertainment, SM Entertainment, Robert Cort Productions","South Korea, United States of America",English,2013.0,2010.0,2010s
+94478,You Instead,6.695,77,Released,2011-09-16,0,80,0,en,5.496,"Music, Romance, Comedy",Sigma Films,United Kingdom,"French, English",2011.0,2010.0,2010s
+48373,Listen to Your Heart,7.2,76,Released,2010-08-14,0,102,0,en,6.037,"Drama, Music, Romance","rebel one pictures, Wishing Well Pictures",United States of America,English,2010.0,2010.0,2010s
+462477,Newsies,8.118,76,Released,2017-02-16,0,134,0,en,6.053,"Romance, Music, History, Drama","Steam Motion & Sound, PJM Productions, Disney Theatrical Group",United States of America,English,2017.0,2010.0,2010s
+178290,The Punk Singer,7.14,75,Released,2013-11-29,0,80,0,en,6.638,"Documentary, Music",Film4 Productions,"United Kingdom, United States of America",English,2013.0,2010.0,2010s
+58253,Leila,6.1,75,Released,2011-02-23,0,85,0,fr,4.906,"Music, Romance","Wild Bunch, Fidélité Films",France,French,2011.0,2010.0,2010s
+435011,Hans Zimmer: Live in Prague,8.5,75,Released,2017-10-01,0,138,0,en,8.764,Music,Eagle Rock Film Productions,United Kingdom,English,2017.0,2010.0,2010s
+137563,A Band Called Death,7.142,74,Released,2013-06-27,125,96,0,en,6.39,"Documentary, Music","Picture Machine, Haven Entertainment",United States of America,English,2013.0,2010.0,2010s
+120811,K-On! The Movie,8.02,74,Released,2011-12-03,0,110,0,ja,10.748,"Animation, Family, Adventure, Comedy, Music","Kyoto Animation, Shochiku, TBS",Japan,Japanese,2011.0,2010.0,2010s
+648337,Go! The Unforgettable Party,7.521,73,Released,2019-11-15,0,60,0,es,6.765,"Music, Family",,Argentina,Spanish,2019.0,2010.0,2010s
+624989,Sturgill Simpson Presents Sound & Fury,6.185,73,Released,2019-09-27,0,40,0,en,3.56,"Animation, Music","STU Inc, Kamikaze Douga","Japan, United States of America",English,2019.0,2010.0,2010s
+127853,Artifact,7.458,72,Released,2012-09-14,0,105,0,en,5.17,"Documentary, Music",The Sisyphus Corporation,United States of America,English,2012.0,2010.0,2010s
+333824,Don't Hug Me I'm Scared 4,7.757,72,Released,2015-03-31,0,6,0,en,3.782,"Horror, Fantasy, Animation, Music",Blink Industries,United Kingdom,English,2015.0,2010.0,2010s
+111349,One Direction: Up All Night - The Live Tour,8.049,72,Released,2012-05-16,0,73,0,en,5.754,"Music, Documentary",,United Kingdom,English,2012.0,2010.0,2010s
+564638,My Little Pony: Best Gift Ever,7.542,72,Released,2018-12-05,0,44,0,en,6.409,"Animation, Comedy, Fantasy, Music","Allspark Animation, DHX Media, Hasbro Studios",United States of America,English,2018.0,2010.0,2010s
+649788,Ray Charles - Live in France 1961,7.229,72,Released,2011-10-20,0,111,0,en,12.057,"Music, Documentary","Reelin' in the Years, Eagle Vision, Ina","France, United States of America","English, French",2011.0,2010.0,2010s
+402543,Center Stage: On Pointe,6.604,72,Released,2016-06-25,0,92,0,en,7.348,"Music, TV Movie, Drama",Sodona Films,United States of America,English,2016.0,2010.0,2010s
+553645,ReMastered: Devil at the Crossroads,6.9,72,Released,2019-04-26,0,48,0,en,5.72,"Documentary, Music",,United States of America,English,2019.0,2010.0,2010s
+402362,EMO the Musical,6.042,72,Released,2016-08-12,0,94,0,en,4.715,"Romance, Music, Comedy","Screen Australia, Matthewswood Productions",Australia,English,2016.0,2010.0,2010s
+311764,Opening Night,5.819,72,Released,2016-06-03,0,90,0,en,9.674,"Comedy, Music","Dark Factory Entertainment, Little Luca Films, Globecom International, Itaca Films",United States of America,English,2016.0,2010.0,2010s
+74860,White: Melody of Death,6.359,71,Released,2011-06-09,0,106,0,ko,7.857,"Horror, Music, Mystery",CJ Entertainment,South Korea,Korean,2011.0,2010.0,2010s
+557648,Rent,6.6,71,Released,2019-01-27,0,135,0,en,4.966,"Music, TV Movie, Drama",20th Century Fox Television,United States of America,English,2019.0,2010.0,2010s
+41120,Rush: Beyond The Lighted Stage,7.45,70,Released,2010-06-29,0,107,0,en,6.04,"Documentary, Music",Banger Films,Canada,English,2010.0,2010.0,2010s
+402871,Don't Hug Me I'm Scared 6,8.043,70,Released,2016-06-19,0,8,0,en,4.178,"Animation, Horror, Music, Fantasy",Blink Industries,United Kingdom,English,2016.0,2010.0,2010s
+300790,Don't Hug Me I'm Scared 3,7.217,69,Released,2014-10-31,0,7,0,en,4.823,"Horror, Fantasy, Animation, Music",Blink Industries,United Kingdom,English,2014.0,2010.0,2010s
+593680,Step Up: Year of the Dance,6.1,68,Released,2019-07-25,0,90,0,zh,11.365,"Music, Drama",Lionsgate,"China, United States of America","Mandarin, English",2019.0,2010.0,2010s
+52371,LelleBelle,4.926,68,Released,2010-10-08,0,90,0,nl,6.052,"Music, Romance","Pupkin, CoBo Fonds, BNN",Netherlands,Dutch,2010.0,2010.0,2010s
+373451,Michael Jackson's Journey from Motown to Off the Wall,7.1,67,Released,2016-02-06,0,110,0,en,5.541,"Music, Documentary",40 Acres and a Mule Filmworks,United States of America,English,2016.0,2010.0,2010s
+271164,The Song,5.7,67,Released,2014-09-26,1009620,116,0,en,5.329,"Music, Romance, Drama",City on a Hill Productions,United States of America,"English, Italian, French",2014.0,2010.0,2010s
+446289,Hello Again,5.97,67,Released,2017-11-08,0,105,0,en,5.831,"Music, Drama, Romance","Speak Productions, KAOS Connect, Martian Entertainment",United States of America,English,2017.0,2010.0,2010s
+627394,iParty with Victorious,7.582,67,Released,2011-06-11,0,70,0,en,7.951,"TV Movie, Comedy, Family, Music",,,English,2011.0,2010.0,2010s
+360341,Keith Richards: Under the Influence,6.649,67,Released,2015-09-18,0,82,0,en,4.362,"Documentary, Music",Tremolo Productions,United States of America,English,2015.0,2010.0,2010s
+93188,Beloved,6.311,66,Released,2011-08-17,0,139,8978040,fr,9.014,"Drama, Romance, Music",Why Not Productions,"Czech Republic, France, United Kingdom","French, English, Czech",2011.0,2010.0,2010s
+282268,Monty Python Live (Mostly),6.915,65,Released,2014-07-20,0,138,0,en,4.132,"Comedy, Music","Hipgnosis Ltd., Picturehouse Entertainment",United Kingdom,"English, Spanish",2014.0,2010.0,2010s
+226208,The Liar and His Lover,7.615,65,Released,2013-12-14,0,117,0,ja,8.92,"Music, Romance","TOHO, AMUSE, Fuji Television Network, Robot Communications, Shogakukan",Japan,Japanese,2013.0,2010.0,2010s
+141679,Spike Island,6.469,65,Released,2012-10-11,0,96,0,en,8.035,"Comedy, Drama, Music","Head Gear Films, Bankside Films, Fiesta Productions, Vertigo Films, BBC Film",United Kingdom,English,2012.0,2010.0,2010s
+158675,Les Misérables - 25th Anniversary in Concert,8.305,64,Released,2010-10-03,742004,178,0,en,7.598,"History, Music","Cameron Mackintosh Ltd., Steam Motion & Sound",United Kingdom,English,2010.0,2010.0,2010s
+554386,Evanescence - Synthesis Live,8.5,64,Released,2018-10-12,1000000,88,100000,en,2.905,Music,Eagle Rock Entertainment,United States of America,English,2018.0,2010.0,2010s
+40601,The Big Four: Live in Sofia,8.2,63,Released,2010-10-29,0,317,0,en,3.514,Music,"Splinter Films Ltd., Universal/Music/DVD, Mercury Music Group, Vertigo, Sonisphere Festival",Bulgaria,English,2010.0,2010.0,2010s
+297265,Northern Soul,5.706,63,Released,2014-10-17,0,102,0,en,5.484,"Music, Drama","Baby Cow Productions, Stubborn Heart Films, Splice Post",United Kingdom,English,2014.0,2010.0,2010s
+241287,Tropico,8.0,63,Released,2013-12-04,0,27,0,en,4.263,"Fantasy, Music, Drama",Black Hand Cinema,United States of America,English,2013.0,2010.0,2010s
+127509,Bad 25,7.302,63,Released,2012-11-22,0,131,0,en,7.83,"Documentary, Music",40 Acres and a Mule Filmworks,United States of America,English,2012.0,2010.0,2010s
+298931,Billy Elliot: The Musical Live,8.23,63,Released,2014-09-28,3400000,162,0,en,8.059,"Music, Drama, History","Universal Pictures, Universal Stage Productions, Working Title Films, Tiger Aspect, The Old Vic",United Kingdom,English,2014.0,2010.0,2010s
+135403,Freddie Mercury: The Great Pretender,7.25,62,Released,2012-09-25,0,107,0,en,9.974,"Music, Documentary","Eagle Rock Entertainment, ARTE",United States of America,English,2012.0,2010.0,2010s
+551752,Teddy Pendergrass: If You Don't Know Me,6.3,61,Released,2018-10-26,0,0,0,en,5.051,"Documentary, Music",,United Kingdom,English,2018.0,2010.0,2010s
+123431,Reincarnated,6.115,61,Released,2012-11-11,0,98,0,en,4.81,"Music, Documentary","Snoopadelic Films, Vice Studios",United States of America,English,2012.0,2010.0,2010s
+442896,Cherry Pop,5.25,60,Released,2017-09-22,0,80,0,en,4.794,"Comedy, Music",Wolfe Releasing,United States of America,English,2017.0,2010.0,2010s
+427416,Sing,7.347,59,Released,2016-11-06,0,25,0,hu,2.188,"Drama, Music",Meteor Filmstúdió,Hungary,Hungarian,2016.0,2010.0,2010s
+256503,Nas: Time Is Illmatic,7.034,59,Released,2014-04-04,0,74,0,en,4.611,"Documentary, Music","Illa Films, Tribeca Film",United States of America,English,2014.0,2010.0,2010s
+525814,Steve Martin and Martin Short: An Evening You Will Forget for the Rest of Your Life,6.525,59,Released,2018-05-25,0,74,0,en,5.041,"Comedy, Music, TV Movie",Broadway Video,United States of America,English,2018.0,2010.0,2010s
+355600,Junun,7.259,58,Released,2015-10-08,0,54,0,en,2.644,"Music, Documentary",Ghoulardi Film Company,United States of America,"English, Hebrew, Hindi, Urdu",2015.0,2010.0,2010s
+321030,One More Time,5.06,58,Released,2016-04-08,0,98,0,en,4.545,"Comedy, Drama, Music","Parts and Labor, Maybach Film Productions",United States of America,English,2016.0,2010.0,2010s
+492644,Soy Luna: Live Concert,8.3,56,Released,2017-09-30,0,77,0,es,4.31,Music,,United States of America,Spanish,2017.0,2010.0,2010s
+576281,Lara,6.6,56,Released,2019-11-07,0,98,0,de,3.943,"Drama, Comedy, Music","Schiwago Film, StudioCanal, ARTE, BR, FFA, Leuchtstoff, Medienboard Berlin-Brandenburg, ARD",Germany,German,2019.0,2010.0,2010s
+109288,Iron Maiden: En Vivo!,8.527,56,Released,2012-03-23,0,222,0,en,3.097,Music,"EMI, Parlophone, Universal Music Group",,English,2012.0,2010.0,2010s
+32679,Times Change You,4.3,55,Released,2010-02-04,0,94,0,de,5.831,"Music, Drama","ARD, Constantin Film",Germany,"German, Polish",2010.0,2010.0,2010s
+576762,Forever You,5.473,55,Released,2019-02-14,0,0,0,it,4.243,"Comedy, Romance, Music","Fabula Pictures, Lucky Red",Italy,Italian,2019.0,2010.0,2010s
+206284,Grace Unplugged,6.045,55,Released,2013-10-04,0,102,0,en,8.444,"Drama, Music","Coram Deo Studios, Birchwood Pictures",United States of America,English,2013.0,2010.0,2010s
+159151,Muscle Shoals,7.291,55,Released,2013-08-16,0,111,0,en,5.134,"Documentary, History, Music",,,English,2013.0,2010.0,2010s
+333623,Love Live! The School Idol Movie,7.731,54,Released,2015-06-13,21000000,99,3000000,ja,6.657,"Animation, Music, Comedy","SUNRISE, Bandai Visual, Lantis, Bushiroad, ASCII Media Works, Shochiku, 2015 PROJECT Lovelive! Movie",Japan,"English, Japanese",2015.0,2010.0,2010s
+462469,Been So Long,5.565,54,Released,2018-10-12,0,100,0,en,3.592,"Drama, Music, Romance","BFI, Film4 Productions",United Kingdom,English,2018.0,2010.0,2010s
+412003,Modern Life Is Rubbish,7.3,54,Released,2018-04-27,4000,105,0,en,3.943,"Romance, Music","Serotonin Films, Lipsync Productions, Masnomis, Modern Life Pictures, BFI",United Kingdom,English,2018.0,2010.0,2010s
+254800,Breaking Through,5.472,53,Released,2015-08-19,0,84,0,en,5.725,"Music, Drama","FJ Productions, BB Film Productions, Mad Horse Films, Get Lifted Film Co.",United States of America,English,2015.0,2010.0,2010s
+135161,You Are God,6.4,53,Released,2012-05-07,0,110,1951964,pl,2.652,"Drama, Music","Studio Filmowe Kadr, Kino Świat, PISF, Chimney Sweden, Silesia Film",Poland,Polish,2012.0,2010.0,2010s
+228152,The Violin Teacher,6.604,53,Released,2015-11-14,0,97,0,pt,3.769,"Drama, Music","Gullane Entretenimento, Fox International Productions Brazil, 20th Century Fox Brazil",Brazil,Portuguese,2015.0,2010.0,2010s
+137285,Crossfire Hurricane,7.2,52,Released,2012-10-18,0,111,0,en,4.325,"Documentary, Music","Milkwood, Tremolo Productions","United Kingdom, United States of America",English,2012.0,2010.0,2010s
+244580,Low Down,5.529,52,Released,2014-01-19,0,119,0,en,5.674,"Drama, Music","Heretic Films, Bona Fide Productions, Epoch Films, Oscilloscope",United States of America,English,2014.0,2010.0,2010s
+175541,Black Nativity,5.26,52,Released,2013-11-27,7018189,93,17500000,en,7.229,"Music, Drama","Malvern Pictures, Fox Searchlight Pictures",United States of America,English,2013.0,2010.0,2010s
+524323,Paradise Lost,7.4,52,Released,2018-05-31,0,110,0,pt,4.396,"Drama, Music, Romance","Casé Filmes, Dueto Filmes",Brazil,Portuguese,2018.0,2010.0,2010s
+432484,Peter Pan Goes Wrong,7.358,52,Released,2016-12-31,0,65,0,en,4.359,"Comedy, Family, Music",BBC,United Kingdom,English,2016.0,2010.0,2010s
+649761,Gorillaz: Reject False Icons,7.587,52,Released,2019-12-16,0,95,0,en,4.584,"Documentary, Music","Trafalgar Film Productions Ltd., Gorillaz Productions, Eleven Management, Warner Music Entertainment",United Kingdom,English,2019.0,2010.0,2010s
+493141,Beats,6.6,52,Released,2019-05-17,310827,100,25000,en,5.382,"Drama, Comedy, Music",Rosetta Productions,United Kingdom,English,2019.0,2010.0,2010s
+303616,Aaliyah: The Princess of R&B,6.618,51,Released,2014-11-15,0,85,0,en,5.333,"Drama, Music, TV Movie",Lifetime,United States of America,English,2014.0,2010.0,2010s
+607181,Kinky Boots: The Musical,8.127,51,Released,2019-06-25,0,122,0,en,6.5,"Music, Comedy","BroadwayHD, Steam Motion & Sound, Steel Heel Pictures",United Kingdom,English,2019.0,2010.0,2010s
+328407,Metalocalypse: The Doomstar Requiem,7.804,51,Released,2013-10-27,0,60,0,en,6.709,"Animation, Music, Comedy, Drama","Titmouse, Adult Swim",United States of America,English,2013.0,2010.0,2010s
+416680,I'm Gilda,7.598,51,Released,2016-09-15,0,118,0,es,2.648,"Drama, Music",,"Uruguay, Argentina",Spanish,2016.0,2010.0,2010s
+411012,Chasing Trane,7.39,50,Released,2017-04-14,0,99,0,en,3.824,"Documentary, Music","Crew Neck Productions, Meteor 17",United States of America,"English, Japanese",2017.0,2010.0,2010s
+707013,El violinista del diablo,8.5,50,Released,2013-10-31,0,0,0,es,2.819,"Music, Drama",,Germany,,2013.0,2010.0,2010s
+401146,Your Lie in April,6.95,50,Released,2016-09-10,0,122,0,ja,9.114,"Drama, Music, Romance",C&I entertainment,Japan,Japanese,2016.0,2010.0,2010s
+430780,"Michael Bolton's Big, Sexy Valentine's Day Special",6.3,50,Released,2017-02-07,0,54,0,en,5.672,"Comedy, Music","The Lonely Island, Comedy Bang! Bang! Productions",United States of America,English,2017.0,2010.0,2010s
+115199,The History of Future Folk,6.602,49,Released,2012-06-15,0,86,0,en,4.844,"Comedy, Science Fiction, Music",,United States of America,English,2012.0,2010.0,2010s
+87019,Body Language,5.2,49,Released,2011-10-06,0,0,0,nl,6.148,"Music, Drama, Romance","RTL Entertainment, A-Film Distribution, Flinck Film, Johan Nijenhuis & Co, Launch Works",Netherlands,"English, Dutch",2011.0,2010.0,2010s
+173455,Mistaken for Strangers,7.2,49,Released,2013-09-19,137460,75,0,en,0.6,"Documentary, Music, Comedy","Final Frame, C5",United States of America,English,2013.0,2010.0,2010s
+83342,Bloodbrotherz,5.9,49,Released,2011-12-28,0,87,0,de,2.246,"Drama, Comedy, Music","Corazón International, Constantin Film",Germany,German,2011.0,2010.0,2010s
+97610,Beware of Mr. Baker,7.551,49,Released,2012-11-28,0,100,0,en,3.473,"Documentary, Music","Insurgent Docs, Pugilist at Rest Productions",United States of America,English,2012.0,2010.0,2010s
+300490,Whisper If I Forget,7.2,48,Released,2014-10-29,0,123,0,tr,5.542,"Music, Drama","Mars Dagitim, TAFF Pictures",Turkey,Turkish,2014.0,2010.0,2010s
+88920,Love Never Dies,7.1,48,Released,2012-02-08,0,121,0,en,6.419,"Drama, Music, Romance","Steam Motion & Sound, The Really Useful Group, Universal Pictures","Australia, United Kingdom",English,2012.0,2010.0,2010s
+430156,David Bowie: The Last Five Years,7.156,48,Released,2017-01-07,0,90,0,en,5.336,"Music, Documentary",BBC Film,United Kingdom,English,2017.0,2010.0,2010s
+46504,Guy and Madeline on a Park Bench,5.396,48,Released,2010-03-28,35556,83,60000,en,2.159,"Drama, Music, Romance",Variance Films,United States of America,"English, French",2010.0,2010.0,2010s
+266102,Desert Dancer,6.9,48,Released,2014-07-03,0,98,0,en,4.549,"Drama, Music","May 13 Films, Head Gear Films, Lipsync Productions, Morocco Film Assistance, CrossDay Productions","Morocco, Romania, United Arab Emirates, United Kingdom",English,2014.0,2010.0,2010s
+460437,Something Like Summer,5.809,47,Released,2017-02-25,0,115,0,en,3.09,"Romance, Drama, Music","Blue Seraph Productions, Jade Knight Productions",United States of America,English,2017.0,2010.0,2010s
+461191,A,7.255,47,Released,2017-09-13,0,83,0,en,3.287,"Drama, Music",,Canada,English,2017.0,2010.0,2010s
+66767,Beat the World,5.277,46,Released,2011-06-10,0,91,10000000,en,4.496,"Music, Drama","Inner City Films, OMDC, Téléfilm Canada",Canada,English,2011.0,2010.0,2010s
+473334,My Generation,7.033,46,Released,2017-10-08,0,87,0,en,3.395,"Documentary, Music, History","Sixty Six Pictures, XIX Entertainment",United Kingdom,English,2017.0,2010.0,2010s
+186835,Biting Elbows: Bad Motherfucker,7.587,46,Released,2013-03-18,0,5,0,en,2.725,"Music, Science Fiction, Action",,,,2013.0,2010.0,2010s
+231401,The Sound of Music Live!,6.278,45,Released,2013-12-05,0,180,0,en,4.105,"TV Movie, Drama, Family, Music","NBC Studios, Sony Pictures Television Studios, Storyline Entertainment, Universal Television",United States of America,English,2013.0,2010.0,2010s
+75785,The Other F Word,6.511,45,Released,2011-11-02,0,98,0,en,3.699,"Music, Documentary, Drama, Comedy","Rare Bird Films, Oscilloscope, Elephant Eye Films, Mongrel Media",United States of America,English,2011.0,2010.0,2010s
+361631,Rammstein in Amerika,8.022,45,Released,2015-09-25,0,143,0,de,3.266,"Documentary, Music","Universal Vertrieb, Universal Music Group","United States of America, Germany",German,2015.0,2010.0,2010s
+436791,Rammstein: Paris,7.8,45,Released,2017-03-23,0,98,0,de,3.644,Music,Universal Music Group,Germany,"English, German",2017.0,2010.0,2010s
+588226,Woodstock,7.122,45,Released,2019-05-24,0,106,0,en,4.883,"Music, Documentary",PBS,United States of America,"English, French",2019.0,2010.0,2010s
+137366,Led Zeppelin: Celebration Day,7.943,44,Released,2012-10-17,10000000,124,1000000,en,5.712,Music,Three P Films Limited,United Kingdom,English,2012.0,2010.0,2010s
+617924,Roger Waters: Us + Them,7.8,44,Released,2019-10-02,1294480,135,0,en,5.48,Music,"Us and Them Productions, Grasshopper Films",United Kingdom,English,2019.0,2010.0,2010s
+173301,Good Ol' Freda,7.1,44,Released,2013-09-06,135039,86,0,en,3.252,"Music, Documentary, History",Tripod Media,"United Kingdom, United States of America","German, English, French",2013.0,2010.0,2010s
+433092,Tokyo Idols,6.7,44,Released,2017-07-28,0,88,0,ja,3.433,"Music, Documentary","EyeSteelFilm, Brakeless, WDR/Arte, Super Channel, BBC, IKONdocs, SVT, DR","Canada, Denmark, Germany, Netherlands, Norway, Sweden, United Kingdom","French, Japanese",2017.0,2010.0,2010s
+83589,Shut Up and Play the Hits,7.0,44,Released,2012-01-22,0,105,0,en,3.926,"Music, Documentary","Killer Films, Pulse Films, Oscilloscope",United Kingdom,English,2012.0,2010.0,2010s
+333678,Fan Girl,5.453,43,Released,2015-12-31,0,100,0,en,4.407,"Music, Comedy, Family",Freeform Studios,,English,2015.0,2010.0,2010s
+250578,Leave the World Behind,7.0,43,Released,2014-03-12,0,90,750000,en,3.536,"Documentary, Music","Ridley Scott Associates, Scott Free Productions","United Kingdom, United States of America","English, Swedish",2014.0,2010.0,2010s
+408619,Justin Timberlake + The Tennessee Kids,7.4,43,Released,2016-09-13,0,90,0,en,2.503,"Music, Documentary","Live Nation Productions, Playtone",United States of America,English,2016.0,2010.0,2010s
+80009,Taylor Swift: Speak Now World Tour Live,8.651,43,Released,2011-02-09,0,129,0,en,7.447,"Music, Documentary",Taylor Swift Productions,United States of America,English,2011.0,2010.0,2010s
+118403,"Michael Jackson - Live at Wembley July 16, 1988",8.628,43,Released,2012-09-18,0,118,0,en,4.879,Music,,,English,2012.0,2010.0,2010s
+411020,I Called Him Morgan,7.186,43,Released,2016-09-05,0,91,0,en,2.211,"Music, Documentary, History","Kasper Collin Produktion, SVT, Film i Väst","Sweden, United States of America",English,2016.0,2010.0,2010s
+489928,Blaze,6.186,43,Released,2018-08-17,467306,129,1200000,en,8.62,"Drama, Music, History","Ansgar Media, Cinetic Media, Village Studios, Black Hangar Studios",United States of America,"English, Spanish",2018.0,2010.0,2010s
+517582,Dirty Computer,7.083,42,Released,2018-04-23,0,49,0,en,3.079,"Music, Drama, Romance, Science Fiction",Wondaland,United States of America,English,2018.0,2010.0,2010s
+473372,Slipknot - Day of the Gusano,8.06,42,Released,2017-09-06,0,120,0,en,2.928,Music,Eagle Rock Entertainment,United States of America,English,2017.0,2010.0,2010s
+279914,The Identical,5.31,42,Released,2014-09-05,0,107,12000000,en,4.519,"Music, Drama","Identical Production Company, City of Peace Films",United States of America,English,2014.0,2010.0,2010s
+197393,David Bowie: Five Years,7.381,42,Released,2013-05-25,0,90,0,en,4.343,"Documentary, Music",BBC,United Kingdom,English,2013.0,2010.0,2010s
+79714,Kev Adams - The Young Man Show,6.8,42,Released,2011-11-02,0,0,0,fr,1.553,Music,M6 Vidéo,France,,2011.0,2010.0,2010s
+70342,Beats Rhymes & Life: The Travels of A Tribe Called Quest,7.0,42,Released,2011-07-08,0,97,0,en,6.26,"Music, Documentary",,United States of America,English,2011.0,2010.0,2010s
+463633,Journey from Greece,6.1,41,Released,2017-08-09,0,97,0,fr,3.909,"Drama, Music","Pyramide Productions, Auvergne-Rhône-Alpes Cinéma, Blonde Audiovisual Productions, Guverte Film, Princes Films","France, Greece, Turkey","English, French, Greek, Turkish",2017.0,2010.0,2010s
+460508,Munna Michael,6.085,41,Released,2017-07-20,0,139,0,hi,4.429,"Music, Action","Next Gen Films, Eros International, Next Gen Films",India,Hindi,2017.0,2010.0,2010s
+168806,Waltz for Monica,6.7,41,Released,2013-09-13,0,111,0,sv,3.746,"Music, Drama",StellaNova Film,Sweden,"English, Swedish",2013.0,2010.0,2010s
+301274,20 Once Again,6.7,41,Released,2015-01-15,0,131,0,zh,3.534,"Comedy, Music, Fantasy",CJ Entertainment,"South Korea, China",Mandarin,2015.0,2010.0,2010s
+563708,Springsteen On Broadway,8.0,41,Released,2018-12-16,0,153,0,en,2.568,"Music, Documentary",,United States of America,English,2018.0,2010.0,2010s
+353311,The Wiz Live!,7.2,41,Released,2015-12-03,0,111,0,en,8.875,"TV Movie, Music",NBC,United States of America,English,2015.0,2010.0,2010s
+502315,How the Beatles Changed the World,7.2,41,Released,2017-10-23,0,109,0,en,11.459,"Documentary, Music",Symettrica Entertainment,United Kingdom,English,2017.0,2010.0,2010s
+129414,"Raul: O Início, o Fim e o Meio",7.4,41,Released,2012-03-23,0,120,0,pt,2.065,"Music, Documentary",A.F. Cinema e Vídeo,Brazil,Portuguese,2012.0,2010.0,2010s
+642271,The Little Mermaid Live!,7.146,41,Released,2019-11-05,0,90,0,en,9.111,Music,Done+Dusted,United Kingdom,English,2019.0,2010.0,2010s
+189680,All Stars,5.549,41,Released,2013-05-01,0,106,0,en,5.062,"Family, Comedy, Music",Vertigo Films,United Kingdom,English,2013.0,2010.0,2010s
+493106,Matangi / Maya / M.I.A.,7.6,41,Released,2018-09-21,0,95,0,en,6.3,"Music, Documentary","Cinereach, Doc Society, Hard Working Movies","Sri Lanka, United Kingdom, United States of America","English, Tamil",2018.0,2010.0,2010s
+159032,Pussy Riot: A Punk Prayer,6.8,41,Released,2013-06-10,0,90,25000,en,4.081,"Music, Documentary","Third Party Films, Britdoc Foundation, Roast Beef Productions","United Kingdom, United States of America","English, Russian, German",2013.0,2010.0,2010s
+617773,Western Stars,7.0,40,Released,2019-10-25,0,83,0,en,6.104,"Music, Documentary",Warner Bros. Pictures,United States of America,English,2019.0,2010.0,2010s
+477306,Our Shining Days,7.688,40,Released,2017-07-20,6600,103,103,zh,4.876,"Drama, Comedy, Music, Romance",Edko Films,China,Mandarin,2017.0,2010.0,2010s
+553649,ReMastered: Tricky Dick & The Man in Black,6.6,40,Released,2018-11-02,0,58,0,en,4.539,"Documentary, Music","All Rise Films, Triage Entertainment",United States of America,English,2018.0,2010.0,2010s
+434949,Bowie: The Man Who Changed the World,5.8,40,Released,2016-05-09,0,98,0,en,4.506,"Documentary, Music","A2B Media, Screenbound Productions",United Kingdom,English,2016.0,2010.0,2010s
+60163,BECK,6.475,40,Released,2010-09-04,0,145,0,ja,3.235,"Drama, Music","Shochiku, Nippon Television Network Corporation",Japan,Japanese,2010.0,2010.0,2010s
+586534,Mystify: Michael Hutchence,7.167,40,Released,2019-04-28,0,102,0,en,3.99,"Documentary, Music","BBC Music, Dogwoof, Australian Broadcasting Corporation, Screen Australia",Australia,English,2019.0,2010.0,2010s
+495029,Jesus Christ Superstar Live in Concert,7.0,40,Released,2018-04-01,0,99,0,en,4.578,"Music, Drama","Universal Television, Marc Platt Productions, Storyline Entertainment, Sony Pictures Television Studios, The Really Useful Group, NBC","United Kingdom, United States of America",English,2018.0,2010.0,2010s
+290300,Peter Pan Live!,5.526,39,Released,2014-12-04,0,132,0,en,4.972,"Music, Adventure, Family, Fantasy","Universal Television, NBC, Storyline Entertainment, Sony Pictures Television Studios",United States of America,"English, Portuguese",2014.0,2010.0,2010s
+417820,Miss Saigon : 25th Anniversary Performance,8.205,39,Released,2016-09-22,0,144,0,en,8.018,"Drama, Music, Romance, War","Cameron Mackintosh Ltd., Universal Pictures, Steam Motion & Sound, Serpent Films",United Kingdom,English,2016.0,2010.0,2010s
+324421,We Are Twisted Fucking Sister!,6.4,39,Released,2016-02-19,0,137,0,en,2.728,"Music, Documentary, Comedy",,"Germany, United States of America",English,2016.0,2010.0,2010s
+671643,"Ricardo Arjona, Circo Soledad En Vivo",8.359,39,Released,2019-08-30,0,0,0,es,1.981,Music,,,,2019.0,2010.0,2010s
+140554,Fraktus - Das letzte Kapitel der Musikgeschichte,6.987,38,Released,2012-11-06,0,95,0,de,3.112,"Music, Comedy","Corazón International, ARTE, NDR, Dorje Film, ARD",Germany,"English, German, Spanish",2012.0,2010.0,2010s
+285689,Glen Campbell: I'll Be Me,7.608,37,Released,2014-04-24,365522,116,0,en,4.633,"Documentary, Music",PCH Films,United States of America,English,2014.0,2010.0,2010s
+564295,John & Yoko: Above Us Only Sky,7.2,37,Released,2018-11-24,0,90,0,en,3.019,"Documentary, Music","Eagle Rock Film Productions, Channel 4 Television",United Kingdom,"English, Japanese",2018.0,2010.0,2010s
+356488,Born to Dance,6.2,37,Released,2015-09-24,0,96,0,en,3.318,"Music, Drama",,New Zealand,English,2015.0,2010.0,2010s
+535807,"It's Christmas, Eve",6.3,37,Released,2018-11-10,0,90,0,en,4.134,"Romance, Drama, TV Movie, Music","Stephanie Germain Productions, Front Street Pictures","Canada, United States of America",English,2018.0,2010.0,2010s
+48018,Runaway,7.243,37,Released,2010-10-23,0,34,0,en,3.113,"Music, Fantasy, Romance",The Island Def Jam Music Group,Czech Republic,English,2010.0,2010.0,2010s
+537927,J Balvin Bruuttal,6.2,36,Released,2017-01-01,0,97,0,es,1.882,Music,,,Spanish,2017.0,2010.0,2010s
+512191,Howard,7.028,36,Released,2018-04-22,0,93,0,en,5.828,"Documentary, Music",Stone Circle Pictures,United States of America,English,2018.0,2010.0,2010s
+67195,Slipknot: (sic)nesses,8.3,36,Released,2010-09-28,0,88,0,en,3.416,Music,,United Kingdom,English,2010.0,2010.0,2010s
+75282,Scenes from the Suburbs,6.7,36,Released,2011-03-01,0,28,0,en,2.315,"Drama, Music",MJZ,United States of America,English,2011.0,2010.0,2010s
+187628,Shed No Tears,6.5,36,Released,2013-07-19,0,119,0,sv,2.927,"Drama, Music, Romance","Acne, Film i Väst, Mint, SF Studios, TV4, Nordsvensk Filmunderhållning, Universal Music AB, Svenska Filminstitutet",Sweden,"Danish, Swedish",2013.0,2010.0,2010s
+79708,Pink Floyd: Behind the Wall,8.278,36,Released,2011-05-28,0,80,0,en,4.495,"Documentary, Music",,United Kingdom,English,2011.0,2010.0,2010s
+561461,RuPaul's Drag Race Holi-Slay Spectacular,5.472,36,Released,2018-12-07,0,41,0,en,2.401,Music,World of Wonder,United States of America,English,2018.0,2010.0,2010s
+568083,Mägo de Oz - Diabulus In Opera,8.4,36,Released,2017-10-27,0,0,0,es,2.424,Music,Warner Music Spain,Spain,Spanish,2017.0,2010.0,2010s
+318042,B-Movie: Lust & Sound in West-Berlin 1979-1989,7.7,35,Released,2015-02-05,0,94,0,en,2.863,"Documentary, Music","Scenes From, DEF Media, Interzone Pictures",Germany,"English, French, German",2015.0,2010.0,2010s
+116835,Pink Floyd : The Story of Wish You Were Here,7.271,35,Released,2012-06-26,0,85,15732,en,2.236,"Documentary, Music",Eagle Rock Entertainment,United Kingdom,"English, French",2012.0,2010.0,2010s
+58936,Pure Country 2: The Gift,6.929,35,Released,2010-10-15,133771,112,0,en,3.675,"Drama, Music, Romance",Angry Monkey Entertainment,United States of America,English,2010.0,2010.0,2010s
+549551,Echo in the Canyon,6.676,35,Released,2019-05-24,0,82,0,en,4.803,"Documentary, Music",Mirror Films,United States of America,English,2019.0,2010.0,2010s
+569071,Minha Fama de Mau,6.3,35,Released,2019-02-14,0,120,0,pt,1.555,"Drama, Music, History","Globo Filmes, LCM LaToller, Indiana Produções Cinematográficas, Telecine, Agência Nacional do Cinema - ANCINE",Brazil,Portuguese,2019.0,2010.0,2010s
+494832,Linkin Park and Friends - Celebrate Life in Honor of Chester Bennington,9.8,34,Released,2017-10-27,0,180,0,en,3.225,Music,,United States of America,English,2017.0,2010.0,2010s
+64004,Suck Seed,6.956,34,Released,2011-03-17,0,130,0,th,6.189,"Comedy, Music, Romance",GMM Tai Hub (GTH),Thailand,Thai,2011.0,2010.0,2010s
+75107,Nirvana: Live at the Paramount,8.1,34,Released,2011-09-26,0,71,0,en,4.027,"Music, Documentary",DGC Records,United States of America,English,2011.0,2010.0,2010s
+436340,Félicité,6.6,34,Released,2017-03-29,0,123,0,fr,3.176,"Music, Drama","Granit Films, Cinekap, Andolfi, Need Productions, Katuh Studio, Fixer Congo","Congo, France, Lebanon, Belgium, Senegal, Germany","Lingala, French",2017.0,2010.0,2010s
+473888,Ryuichi Sakamoto: Coda,7.4,34,Released,2017-11-04,960212,100,0,ja,7.472,"Documentary, Music","Borderland Media, Cineric Creative","Japan, United States of America","English, Japanese",2017.0,2010.0,2010s
+627728,Farruko: En letra de otro,7.706,34,Released,2019-08-23,0,47,0,es,1.238,"Documentary, Music",Sony Music Latin,"United States of America, Puerto Rico","Spanish, English",2019.0,2010.0,2010s
+273671,Christmas Crush,4.9,34,Released,2012-11-17,0,88,0,en,4.158,"Comedy, Music, TV Movie, Romance","Johnson Production Group, Lifetime","Canada, United States of America",English,2012.0,2010.0,2010s
+586447,I Am Easy to Find,7.1,34,Released,2019-04-22,0,26,0,en,2.487,Music,MJZ,United States of America,English,2019.0,2010.0,2010s
+555032,Hocus Pocus 25th Anniversary Halloween Bash,7.2,33,Released,2018-10-20,0,90,0,en,6.106,"Music, Documentary, Family",Freeform Studios,United States of America,English,2018.0,2010.0,2010s
+719316,Star,6.333,33,Released,2017-01-23,0,5,0,en,1.827,"Documentary, Music",MIKAL Films,,English,2017.0,2010.0,2010s
+140405,Coldplay: Live 2012,7.864,33,Released,2012-11-13,0,97,0,en,3.235,Music,"EMI Records Ltd., JA Digital",United Kingdom,English,2012.0,2010.0,2010s
+297603,Mr. Dynamite: The Rise of James Brown,6.8,33,Released,2014-04-27,0,115,0,en,4.055,"Music, Documentary","Jigsaw Productions, Jagged Films, Inaudible Films",United States of America,English,2014.0,2010.0,2010s
+143563,Jesus Christ Superstar - Live Arena Tour,7.455,33,Released,2012-11-19,0,105,0,en,7.316,Music,Universal Studios Home Entertainment,United Kingdom,English,2012.0,2010.0,2010s
+116305,Gimme the Power,8.1,33,Released,2012-06-01,0,101,0,en,1.752,"Documentary, Music",,,Spanish,2012.0,2010.0,2010s
+261857,Ballet 422,6.2,32,Released,2014-04-19,0,75,0,en,1.983,"Documentary, Music",,United States of America,English,2014.0,2010.0,2010s
+573921,Miranda Sings Live... Your Welcome,5.6,32,Released,2019-06-04,0,61,0,en,2.614,"Comedy, Music",The Gersh Agency,United States of America,English,2019.0,2010.0,2010s
+253332,"Pulp: a Film About Life, Death & Supermarkets",7.2,32,Released,2014-03-09,0,90,0,en,3.52,"Music, Documentary","Oscilloscope, Pistachio Pictures",United Kingdom,English,2014.0,2010.0,2010s
+390782,I'll Sleep When I'm Dead,6.4,32,Released,2016-04-15,0,82,0,en,2.511,"Documentary, Music","City Room Creative, Hyperion Media Group, MediaWeaver Entertainment",United States of America,"English, Japanese",2016.0,2010.0,2010s
+723085,TWICE 2ND TOUR -TWICELAND ZONE 2: Fantasy Park,8.2,32,Released,2019-06-17,0,250,0,ko,2.042,"Music, Documentary",JYP Entertainment,South Korea,Korean,2019.0,2010.0,2010s
+386128,Hired Gun,6.9,32,Released,2017-06-29,0,99,0,en,2.46,"Music, Documentary","Drama Kills, City Drive Entertainment Group, Diverse Digital Productions",United States of America,English,2017.0,2010.0,2010s
+53079,Who Is Harry Nilsson (And Why Is Everybody Talkin' About Him?),7.2,32,Released,2010-10-26,28200,116,0,en,4.892,"Documentary, Music","LSL Productions, Authorized Pictures",United States of America,English,2010.0,2010.0,2010s
+590978,Liam Gallagher: As It Was,6.726,31,Released,2019-06-07,0,85,0,en,3.94,"Documentary, Music","Lorton Entertainment, Altitude Film Entertainment",United Kingdom,English,2019.0,2010.0,2010s
+73700,Janie Jones,6.3,31,Released,2010-09-17,0,114,0,en,4.989,"Drama, Music",,,English,2010.0,2010.0,2010s
+86274,Hunky Dory,6.452,31,Released,2011-10-25,0,110,0,en,3.809,"Music, Comedy",,United Kingdom,English,2011.0,2010.0,2010s
+297621,There's Always Woodstock,5.177,31,Released,2014-11-14,0,90,0,en,6.185,"Romance, Comedy, Music",Sunrise Pictures,United States of America,English,2014.0,2010.0,2010s
+417628,Juan Gabriel: Mis 40 en Bellas Artes,8.0,31,Released,2014-05-06,0,0,0,es,1.384,Music,Fonovisa,Mexico,Spanish,2014.0,2010.0,2010s
+485517,A Christmas Story Live!,4.9,31,Released,2017-12-17,0,131,0,en,6.745,"TV Movie, Music","Warner Horizon Television, Marc Platt Productions",United States of America,English,2017.0,2010.0,2010s
+445065,Eric Clapton: Life in 12 Bars,7.565,31,Released,2018-03-30,0,135,0,en,4.428,"Documentary, Music",Passion Pictures,United Kingdom,English,2018.0,2010.0,2010s
+280467,Miley Cyrus: Bangerz Tour,8.0,31,Released,2015-03-24,0,85,0,en,2.023,Music,"RCA, NBC, HopeTown Entertainment",United States of America,English,2015.0,2010.0,2010s
+202807,Madonna: MDNA World Tour,7.7,31,Released,2013-06-22,0,120,0,en,2.542,Music,,United States of America,English,2013.0,2010.0,2010s
+328483,London Road,6.0,31,Released,2015-06-12,0,91,0,en,3.147,"Music, Thriller","Cuba Pictures, BBC Film",United Kingdom,English,2015.0,2010.0,2010s
+333122,Katy Perry: The Prismatic World Tour Live,8.1,31,Released,2015-03-12,0,116,0,en,3.472,Music,"Eyeboogie, Direct Management Group, Done+Dusted",United States of America,English,2015.0,2010.0,2010s
+110430,For Love's Sake,7.117,30,Released,2012-06-16,0,133,0,ja,6.964,"Drama, Romance, Music, Comedy","Excellent Film, KADOKAWA",Japan,Japanese,2012.0,2010.0,2010s
+493092,Bad Reputation,6.85,30,Released,2018-09-28,0,95,0,en,12.597,"Documentary, Music","BMG, Inaudible Films, Submarine Entertainment, Magnolia Pictures",United States of America,English,2018.0,2010.0,2010s
+346443,Disco Polo,5.4,30,Released,2015-02-27,0,107,0,pl,2.482,"Music, Comedy","Alvernia Studios, Agora Films",Poland,Polish,2015.0,2010.0,2010s
+50715,SoulBoy,5.95,30,Released,2010-06-04,0,80,0,en,4.077,"Comedy, Drama, Music",,,English,2010.0,2010.0,2010s
+315291,Jennifer Lopez: Dance Again,7.7,30,Released,2014-12-31,0,86,0,en,4.166,"Music, Documentary","Nuyorican Productions, The Weinstein Company, HBO","United Kingdom, United States of America",English,2014.0,2010.0,2010s
+54639,Yamla Pagla Deewana,5.6,30,Released,2011-01-14,0,160,0,hi,2.226,"Music, Action, Comedy, Drama, Romance",NH Studioz,India,Hindi,2011.0,2010.0,2010s
+180691,David Bowie & The Story of Ziggy Stardust,7.2,30,Released,2012-06-22,0,57,150000,en,2.289,"Documentary, Music","BBC, BBC Music",United Kingdom,English,2012.0,2010.0,2010s
+271715,Basmati Blues,4.317,30,Released,2017-11-06,0,106,0,en,4.681,"Comedy, Music, Romance",,United States of America,English,2017.0,2010.0,2010s
+394822,London Town,6.1,30,Released,2017-08-03,1126,92,0,en,3.93,"Drama, Music","Killer Films, Culmination Productions, Dutch Tilt Film","Germany, United Kingdom, United States of America",English,2017.0,2010.0,2010s
+468201,Pure Country: Pure Heart,7.3,30,Released,2017-08-01,0,84,0,en,3.566,"Music, Drama","WWE Studios, Warner Bros. Pictures",United States of America,English,2017.0,2010.0,2010s
+49333,Ultravox - Return To Eden - Live At The Roundhouse,6.733,30,Released,2010-07-12,0,101,0,en,3.001,Music,,,,2010.0,2010.0,2010s
+315081,Backstreet Boys: Show 'Em What You're Made Of,7.417,30,Released,2015-01-30,0,101,0,en,2.804,"Documentary, Music","Nineteen Fifteen Productions, Pulse Films",,English,2015.0,2010.0,2010s
+79201,God Bless Ozzy Osbourne,7.414,29,Released,2011-04-24,0,94,0,en,5.67,"Documentary, Music",Next Entertainment,United States of America,English,2011.0,2010.0,2010s
+297477,Volare - La grande storia di Domenico Modugno,7.1,29,Released,2013-02-18,0,206,0,it,4.219,"Drama, Music, History, TV Movie","Rai Fiction, Cosmo Productions",Italy,"English, French, Italian",2013.0,2010.0,2010s
+22125,Madonna: Sticky & Sweet Tour,8.052,29,Released,2010-04-06,0,125,0,en,2.99,Music,Warner Music Group,"Argentina, United States of America",English,2010.0,2010.0,2010s
+658092,Dolly Parton: Here I Am,7.569,29,Released,2019-12-25,0,89,0,en,3.672,"Documentary, Music",Man Alive Productions,United Kingdom,English,2019.0,2010.0,2010s
+284215,Duran Duran: Unstaged,7.4,29,Released,2014-03-09,0,112,0,en,2.063,Music,American Express Unstaged,United States of America,English,2014.0,2010.0,2010s
+596445,Dance with Me,7.0,29,Released,2019-08-16,0,103,0,ja,3.287,"Comedy, Music","Warner Bros. Pictures, Aeon Entertainment, Altamira Pictures, Warner Bros. Japan",Japan,Japanese,2019.0,2010.0,2010s
+59017,A Very Potter Sequel,8.3,29,Released,2010-07-22,0,213,0,en,2.842,"Music, Comedy",Starkid Productions,United States of America,English,2010.0,2010.0,2010s
+240237,Muse: Live At Rome Olympic Stadium,8.5,29,Released,2013-11-11,0,95,0,en,2.437,"Music, Documentary",Warner Music Group,Italy,English,2013.0,2010.0,2010s
+479869,Stuck,7.0,29,Released,2019-04-19,0,85,0,en,3.931,"Music, Drama",,,English,2019.0,2010.0,2010s
+221510,Dear Dumb Diary,6.5,29,Released,2013-09-06,0,84,0,en,9.647,"Family, TV Movie, Music","Triple D Productions, Zucker Productions, Walden Media",United States of America,English,2013.0,2010.0,2010s
+502616,Fred Armisen: Standup for Drummers,6.2,28,Released,2018-02-06,0,65,0,en,3.655,"Music, Comedy",,United States of America,English,2018.0,2010.0,2010s
+529459,Variações: Guardian Angel,7.138,28,Released,2019-08-22,0,109,0,pt,3.76,"Music, History, Drama",David & Golias,Portugal,Portuguese,2019.0,2010.0,2010s
+324277,Jaco,7.5,28,Released,2015-03-17,0,111,0,en,2.239,"Documentary, Music",Passion Pictures,,English,2015.0,2010.0,2010s
+550416,Flight of the Conchords: Live in London,7.569,28,Released,2018-10-06,0,88,0,en,3.955,"Comedy, Music",HBO,United States of America,English,2018.0,2010.0,2010s
+462360,David Gilmour - Live at Pompeii,8.393,28,Released,2017-09-13,0,152,0,en,2.681,"Music, Documentary",,,English,2017.0,2010.0,2010s
+293187,On the Run Tour: Beyoncé and Jay-Z,8.0,28,Released,2014-09-20,0,155,0,en,2.964,Music,,United States of America,English,2014.0,2010.0,2010s
+434380,Cirque du Soleil: Toruk - The First Flight,7.296,27,Released,2016-12-27,0,83,0,en,3.444,"Music, Family",,,French,2016.0,2010.0,2010s
+63371,a-ha: Ending on a High Note - The Final Concert,8.0,27,Released,2011-04-01,0,110,0,en,1.479,Music,"Universal Music Group, We Love Music",Norway,English,2011.0,2010.0,2010s
+276729,Heaven Adores You,6.852,27,Released,2014-05-14,0,104,0,en,2.675,"Documentary, Music","ZAP Zoetrope Aubry Productions, Blowback Pictures",United States of America,English,2014.0,2010.0,2010s
+459591,It Was Fifty Years Ago Today! The Beatles: Sgt. Pepper & Beyond,5.778,27,Released,2017-05-26,0,113,0,en,2.185,"Documentary, Music",A Geezer & A Blonde Productions London,United Kingdom,English,2017.0,2010.0,2010s
+344862,BEYONCÉ,9.1,27,Released,2013-12-13,0,87,0,en,1.682,Music,Parkwood Entertainment,United States of America,English,2013.0,2010.0,2010s
+261814,Super Duper Alice Cooper,7.0,27,Released,2014-04-17,0,86,0,en,2.26,"Documentary, Music",Banger Films,Canada,English,2014.0,2010.0,2010s
+397914,KISS - Rocks Vegas,8.2,27,Released,2016-05-25,0,105,0,en,2.49,Music,,United States of America,English,2016.0,2010.0,2010s
+606215,The Black Godfather,6.685,27,Released,2019-06-07,0,118,0,en,3.293,"Documentary, Music",Boardwalk Pictures,United States of America,English,2019.0,2010.0,2010s
+610596,ZZ Top - That Little Ol' Band from Texas,7.426,27,Released,2019-06-01,0,91,0,en,4.846,"Documentary, Music","Banger Films, Eagle Rock Entertainment",United Kingdom,English,2019.0,2010.0,2010s
+30695,Chance Pe Dance,5.2,27,Released,2010-01-15,0,121,0,hi,4.923,"Music, Romance, Drama",UTV Motion Pictures,India,Hindi,2010.0,2010.0,2010s
+545577,After the Screaming Stops,6.6,27,Released,2018-11-09,0,98,0,en,5.991,"Documentary, Music",,"United Kingdom, United States of America",English,2018.0,2010.0,2010s
+405224,Coldplay: Live at Glastonbury 2016,8.519,27,Released,2016-06-26,0,109,0,en,2.896,Music,BBC,United Kingdom,English,2016.0,2010.0,2010s
+180048,Amen,7.7,27,Released,2013-03-21,270000,165,110000,ml,5.302,"Fantasy, Music, Romance",Whitesands Media House,India,"English, Malayalam",2013.0,2010.0,2010s
+345727,Pentatonix: On My Way Home,7.0,27,Released,2015-06-18,0,90,0,en,2.276,"Music, Documentary",Scheme Engine,United States of America,English,2015.0,2010.0,2010s
+450494,Joe Cocker - Mad Dog with Soul,7.2,27,Released,2017-03-17,0,90,335000,en,3.345,"Documentary, Music","Otmoor Productions Limited, Eagle Rock Film Productions",United Kingdom,English,2017.0,2010.0,2010s
+147040,Linkin Park - Rock in Rio 2012,8.852,27,Released,2012-06-01,0,0,0,en,2.365,Music,,,,2012.0,2010.0,2010s
+199782,Bruce Springsteen - Springsteen & I,7.3,27,Released,2013-07-22,0,77,0,en,3.135,"Documentary, Music","Scott Free Productions, Black Dog Films, RSA Films",United Kingdom,"English, Italian",2013.0,2010.0,2010s
+238416,1789 : Les Amants de la Bastille,7.8,26,Released,2014-09-18,0,129,0,fr,1.815,"Romance, Music, History","NTCA Productions, 9ers Entertainment, Universal Pictures","France, South Korea",French,2014.0,2010.0,2010s
+461118,What We Started,7.2,26,Released,2018-03-23,0,70,0,en,1.94,"Music, Documentary",Bert Marcus Productions,United States of America,English,2018.0,2010.0,2010s
+470831,Grace Jones: Bloodlight and Bami,6.1,26,Released,2017-10-25,0,115,0,en,4.147,"Music, Documentary",Blinder Films,Ireland,"French, English",2017.0,2010.0,2010s
+763762,Shelter,7.231,26,Released,2016-10-18,0,6,0,ja,2.928,"Animation, Fantasy, Music",A-1 Pictures,Japan,Japanese,2016.0,2010.0,2010s
+133248,Padak,7.7,26,Released,2012-07-25,0,78,0,ko,4.262,"Animation, Drama, Thriller, Horror, Music","E-dehi Animation Studio, CJ Entertainment",South Korea,Korean,2012.0,2010.0,2010s
+61542,Funkytown,5.365,26,Released,2011-03-04,0,132,7300000,en,4.245,"Drama, Music","Caramel Films, Corsimar Films Inc",Canada,"English, French",2011.0,2010.0,2010s
+566230,Marianne & Leonard: Words of Love,6.5,26,Released,2019-07-05,0,98,0,en,3.291,"Documentary, Music",Lafayette Films,United States of America,"English, Norwegian",2019.0,2010.0,2010s
+402123,Lennon or McCartney,5.212,26,Released,2014-12-12,0,35,0,en,3.046,"Documentary, Music",Scared Goose Productions,Canada,English,2014.0,2010.0,2010s
+552722,David Bowie: Finding Fame,6.8,26,Released,2019-02-09,0,94,0,en,4.601,"Documentary, Music","BBC Studios, BBC Music",United Kingdom,English,2019.0,2010.0,2010s
+502145,Unlovable,6.019,26,Released,2018-11-01,0,80,0,en,1.723,"Comedy, Drama, Music",Duplass Brothers Productions,United States of America,English,2018.0,2010.0,2010s
+346354,At Your Doorstep,5.2,26,Released,2016-09-09,0,93,0,es,2.393,"Drama, Music",Bausan Films,Spain,Spanish,2016.0,2010.0,2010s
+269057,Bang Bang Baby,6.115,26,Released,2014-09-08,0,90,1000000,en,4.234,"Science Fiction, Drama, Music","Scythia Films, JoBro Productions",Canada,English,2014.0,2010.0,2010s
+525424,I've Never Been to New York,6.308,26,Released,2019-10-17,0,128,0,de,2.059,"Music, Comedy, Romance","UFA Fiction, Mythos Film, Graf Film, Ziegler Film",Germany,"English, German",2019.0,2010.0,2010s
+376391,We Are X,7.212,26,Released,2016-03-12,0,92,0,en,5.279,"Music, Documentary","Prettybird, Passion Pictures","United Kingdom, Japan","Japanese, English",2016.0,2010.0,2010s
+40167,Harmony,7.7,26,Released,2010-01-28,0,115,0,ko,4.443,"Drama, Music","CJ Entertainment, JK Film",South Korea,Korean,2010.0,2010.0,2010s
+319071,Fresh Dressed,6.4,26,Released,2015-06-26,0,90,0,en,2.992,"Documentary, History, Music",Mass Appeal,United States of America,English,2015.0,2010.0,2010s
+261039,"The Other One: The Long, Strange Trip of Bob Weir",7.0,25,Released,2014-04-20,0,85,0,en,1.79,"Documentary, Music",,,English,2014.0,2010.0,2010s
+62489,Bedways,4.54,25,Released,2010-10-07,0,76,0,de,6.986,"Music, Drama, Romance",Independent Partners,Germany,German,2010.0,2010.0,2010s
+70425,Hit Man Returns - David Foster & Friends,6.86,25,Released,2011-03-11,0,120,0,en,3.003,Music,Warner Music Group,United States of America,English,2011.0,2010.0,2010s
+90873,Last Days Here,7.4,25,Released,2011-04-29,0,91,0,en,2.901,"Documentary, Music",9.14 Pictures,United States of America,English,2011.0,2010.0,2010s
+122492,The Punk Syndrome,7.1,25,Released,2012-05-04,0,85,0,fi,1.191,"Documentary, Music","Mouka Filmi Oy, Auto Images, Film i Skåne, Indie Film as","Finland, Norway, Sweden",Finnish,2012.0,2010.0,2010s
+634571,Spirits in the Forest,7.1,25,Released,2019-11-21,2480326,83,0,en,3.956,"Documentary, Music","Whitelist, BBH entertainment, Columbia Records, Sony Music Entertainment, Trafalgar Releasing",United States of America,"German, Spanish, English",2019.0,2010.0,2010s
+343140,Office,5.96,25,Released,2015-09-24,0,120,0,zh,2.696,"Music, Comedy, Drama","Edko Films, Hairun Pictures Company, Milkyway Image","Hong Kong, China","Cantonese, Mandarin, English",2015.0,2010.0,2010s
+502183,If I Leave Here Tomorrow: A Film About Lynyrd Skynyrd,7.8,25,Released,2018-03-13,0,94,0,en,5.023,"Documentary, Music","Country Music Television (CMT), Passion Pictures",United States of America,English,2018.0,2010.0,2010s
+38877,Not the Messiah (He's a Very Naughty Boy),6.92,25,Released,2010-03-25,0,92,0,en,5.212,"Comedy, Music, History","Python (Monty) Pictures Limited, Stage 6 Films, Picture Production Company",United Kingdom,English,2010.0,2010.0,2010s
+239895,Twisted: The Untold Story of a Royal Vizier,8.38,25,Released,2013-11-28,0,133,140000,en,3.896,"Comedy, Music",Starkid Productions,United States of America,English,2013.0,2010.0,2010s
+553307,This Is Måneskin,7.6,25,Released,2018-10-24,0,65,0,it,2.003,"Music, Documentary","Vision Distribution, LaTarma, Noura Produzioni, Sony Music Italy",Italy,Italian,2018.0,2010.0,2010s
+423046,The Legend of King Arthur,7.94,25,Released,2016-11-09,0,127,0,fr,1.538,"Music, Romance","FABULOUS, Décibels Productions","South Korea, France",French,2016.0,2010.0,2010s
+565357,We Are Little Zombies,6.44,25,Released,2019-03-24,0,120,0,ja,4.997,"Drama, Music","Nikkatsu Corporation, Robot Communications, dentsu, Sony Music Entertainment (Japan), PARCO, Oscilloscope",Japan,Japanese,2019.0,2010.0,2010s
+229580,Crazy Sexy Cool: The TLC Story,8.22,25,Released,2013-10-21,0,104,0,en,2.742,"TV Movie, Drama, Music","Pop Films, VH1 Productions",,"English, French",2013.0,2010.0,2010s
+482121,Kids on the Slope,7.3,25,Released,2018-03-10,0,120,0,ja,4.423,"Drama, Music, Romance","Asmik Ace, TOHO, C&I entertainment, Shogakukan, Shogakukan-Shueisha Productions, J Storm, KDDI, Tokyu Agency, GYAO, Nippan Group Holdings",Japan,Japanese,2018.0,2010.0,2010s
+408623,The Rolling Stones: Olé Olé Olé! – A Trip Across Latin America,7.2,25,Released,2016-10-21,0,105,0,en,1.553,"Documentary, Music",JA Digital,United Kingdom,"English, Portuguese, Spanish",2016.0,2010.0,2010s
+79010,Britney Spears Live - The Femme Fatale Tour,6.7,25,Released,2011-11-12,0,86,0,en,5.808,Music,"3ality Digital Entertainment, Media Blasters, Zomba Video, Epix","Canada, United States of America",English,2011.0,2010.0,2010s
+58891,PressPausePlay,7.146,24,Released,2011-03-01,0,88,0,en,2.18,"Documentary, Music",House of Radon,"Australia, France, Germany, Iceland, Japan, Norway, Spain, Sweden, United Kingdom, United States of America",English,2011.0,2010.0,2010s
+376582,Country Crush,7.125,24,Released,2017-01-01,0,96,0,en,3.667,"Drama, Music, Romance","First Beacon Entertainment, Good Soldier Films",Canada,English,2017.0,2010.0,2010s
+109976,Sade: Bring Me Home - Live 2011,8.083,24,Released,2011-05-21,0,122,0,en,4.876,Music,"Epic Records, Sony Music Entertainment",United States of America,English,2011.0,2010.0,2010s
+234094,Dream Theater - Live at Luna Park,8.3,24,Released,2013-11-05,0,189,0,en,1.241,Music,Eagle Rock Entertainment,"Argentina, United States of America",English,2013.0,2010.0,2010s
+102855,Don’t Stop Believin’: Everyman’s Journey,6.75,24,Released,2013-03-16,0,105,0,en,2.539,"Documentary, Music","Game 7 Films, Arcady Bay Entertainment, CineDiaz, Defining Entertainment",United States of America,English,2013.0,2010.0,2010s
+80442,Ligabue Campovolo - Il film,6.958,24,Released,2011-12-07,0,108,0,it,1.48,"Documentary, Music",,,,2011.0,2010.0,2010s
+494086,Anonymous Noise,7.771,24,Released,2017-11-25,0,116,0,ja,2.577,"Romance, Comedy, Drama, Music",Shochiku,Japan,Japanese,2017.0,2010.0,2010s
+101664,Love Strikes!,7.625,24,Released,2011-09-23,0,118,0,ja,8.461,"Music, Comedy, Romance, Drama",TOHO,Japan,Japanese,2011.0,2010.0,2010s
+91950,Flamenco Flamenco,7.125,24,Released,2010-11-19,0,97,0,es,3.273,"Music, Documentary",,Spain,Spanish,2010.0,2010.0,2010s
+609261,Falsettos,8.271,24,Released,2017-07-12,0,143,0,en,2.297,"Music, Drama, Comedy, Romance","Lincoln Center for the Performing Arts, Jujamcyn Theaters, PBS",United States of America,"English, Hebrew, Spanish",2017.0,2010.0,2010s
+57211,Magic Trip,6.8,24,Released,2011-08-05,0,107,0,en,2.309,"Documentary, Music","A&E IndieFilms, Phoenix Wiley",United States of America,English,2011.0,2010.0,2010s
+50021,Cornelis,6.125,24,Released,2010-11-12,0,101,0,sv,1.885,"History, Drama, Music","Chamdin & Stöhr Filmproduktion, Film i Väst",Sweden,Swedish,2010.0,2010.0,2010s
+122278,808,7.083,24,Released,2015-03-30,0,94,0,en,2.969,"Music, Documentary","You Know Ltd., You Know Films, Atlantic Films","Belgium, United Kingdom, United States of America, Japan, Finland",English,2015.0,2010.0,2010s
+103156,Wunderkinder,6.5,24,Released,2011-07-07,0,100,0,de,4.183,"Drama, War, Music","ARD Degeto, CCC Filmkunst",Germany,German,2011.0,2010.0,2010s
+288980,Freedom,5.792,24,Released,2014-08-21,0,98,14500000,en,5.185,"Drama, Music",Production One,United States of America,English,2014.0,2010.0,2010s
+561930,Ant Head,5.333,24,Released,2018-11-14,0,13,0,en,0.913,"Horror, Music",,United States of America,,2018.0,2010.0,2010s
+514729,Bathtubs Over Broadway,8.1,23,Released,2018-04-21,0,87,0,en,3.444,"Documentary, Comedy, Music","Impact Partners, Blumhouse Productions, Chicago Media Project",,English,2018.0,2010.0,2010s
+504800,Locos de Amor 2,6.87,23,Released,2018-02-14,0,104,800000,es,2.44,Music,Tondero,Peru,Spanish,2018.0,2010.0,2010s
+187299,A Very Potter Senior Year,8.1,23,Released,2013-03-15,0,207,0,en,2.078,"Comedy, Music",Starkid Productions,United States of America,English,2013.0,2010.0,2010s
+39081,U2: 360° at the Rose Bowl,7.87,23,Released,2010-06-04,0,131,0,en,3.854,Music,"Interscope, Mercury",United States of America,English,2010.0,2010.0,2010s
+589452,Suzi Q,5.9,23,Released,2019-09-25,0,104,0,en,2.854,"Documentary, Music","The Acme Film Company, Screen Australia, La Rosa Productions, Palstar Entertainment",Australia,English,2019.0,2010.0,2010s
+97055,The New Snow White,5.0,23,Released,2011-12-30,0,85,0,fr,2.048,"Comedy, Music, TV Movie",Gazelle & Cie,France,French,2011.0,2010.0,2010s
+285749,Rob Zombie: The Zombie Horror Picture Show,8.3,23,Released,2014-05-16,0,81,0,en,1.38,"Music, Documentary",,,English,2014.0,2010.0,2010s
+587910,Parchís: the Documentary,6.7,23,Released,2019-03-12,0,105,0,es,1.876,"Documentary, Music",Inedit Producciones SL,Spain,Spanish,2019.0,2010.0,2010s
+532402,Summer Night,6.0,22,Released,2019-07-12,0,98,0,en,4.22,"Comedy, Drama, Music, Romance",,United States of America,English,2019.0,2010.0,2010s
+225792,Rihanna 777 Documentary... 7Countries7Days7Shows,4.8,22,Released,2013-05-06,0,77,0,en,2.19,"Documentary, Music",The Island Def Jam Music Group,United States of America,English,2013.0,2010.0,2010s
+321187,High School Musical: The Challenge,4.524,22,Released,2010-02-05,1149000,90,50000,pt,2.488,"Music, Romance","Total Entertainment, Walt Disney Pictures","Argentina, Brazil",Portuguese,2010.0,2010.0,2010s
+361850,Ed Sheeran: Jumpers for Goalposts,7.6,22,Released,2015-10-22,0,134,0,en,2.782,"Music, Documentary",JA Digital,United Kingdom,English,2015.0,2010.0,2010s
+51499,Beyoncé: I Am... World Tour,8.2,22,Released,2010-11-30,0,99,0,en,5.935,"Music, Documentary",,United States of America,English,2010.0,2010.0,2010s
+553648,ReMastered: Who Killed Jam Master Jay?,6.3,22,Released,2018-10-12,0,58,0,en,1.617,"Documentary, Music",All Rise Films,United States of America,English,2018.0,2010.0,2010s
+552180,El Potro: lo mejor del amor,4.8,22,Released,2018-10-04,1830556,122,0,es,2.462,"Drama, Music","FAM Contenidos, Corinthian, CT Films, Telefe, MyS Producciones, INCAA",Argentina,Spanish,2018.0,2010.0,2010s
+416499,The Rolling Stones: Havana Moon,7.409,22,Released,2016-09-23,0,116,0,en,3.16,Music,"Eagle Vision USA, Eagle Rock Film Productions, Eagle Rock Entertainment, JA Digital",Germany,English,2016.0,2010.0,2010s
+368835,Murder Rap: Inside the Biggie and Tupac Murders,7.0,22,Released,2015-08-08,0,113,0,en,3.367,"Music, Documentary",Marauder Works,,English,2015.0,2010.0,2010s
+257614,As the Palaces Burn,7.159,22,Released,2014-01-27,0,121,0,en,1.43,"Documentary, Music","9.14 Pictures, Epic Records",United States of America,"Czech, English",2014.0,2010.0,2010s
+354380,Too Young To Die!,6.5,22,Released,2016-06-25,0,125,0,ja,3.929,"Romance, Fantasy, Music, Horror, Comedy","TOHO, Asmik Ace, J Storm, KDDI, PARCO, AMUSE, GYAO, Otona Keikaku",Japan,Japanese,2016.0,2010.0,2010s
+390996,Shot! The Psycho-Spiritual Mantra of Rock,6.9,22,Released,2017-07-21,0,95,0,en,2.107,"Documentary, Music","Straight Up Films, RockEye Productions, VICE Media",United States of America,"English, French",2017.0,2010.0,2010s
+240000,Lady Gaga and the Muppets Holiday Spectacular,5.8,22,Released,2013-11-29,0,58,0,en,2.069,"Music, Comedy","Lincoln Square Productions, The Muppets Studio",United States of America,,2013.0,2010.0,2010s
+590712,O Barato de Iacanga,7.8,22,Released,2019-06-10,0,93,0,pt,1.946,"Documentary, Music","Canal Curta!, Big Bonsai",Brazil,Portuguese,2019.0,2010.0,2010s
+74608,Weekender,6.0,22,Released,2011-09-01,0,90,0,en,5.435,"Drama, Music",,United Kingdom,English,2011.0,2010.0,2010s
+428144,Madonna: Rebel Heart Tour,7.2,22,Released,2016-12-09,0,120,0,en,1.913,"Documentary, Music","Boy Toy, Live Nation Productions, Maverick Films, Semtex Films, York Studios",Australia,English,2016.0,2010.0,2010s
+565955,Mussum: Um Filme do Cacildis,7.0,21,Released,2019-04-04,0,72,0,pt,1.718,"Documentary, Music","Canal Brasil, Globo Filmes, Modo Operante, GloboNews",Brazil,Portuguese,2019.0,2010.0,2010s
+302329,Robin des bois - Le spectacle musical,6.7,21,Released,2014-11-03,0,0,30137905,fr,1.868,"Family, Music",,France,French,2014.0,2010.0,2010s
+118913,First Time,7.7,21,Released,2012-06-08,0,102,0,zh,3.584,"Romance, Drama, Music",Edko Films,"China, Hong Kong",Mandarin,2012.0,2010.0,2010s
+426243,Eagles of Death Metal - Nos Amis (Our Friends),7.5,21,Released,2017-01-14,0,84,0,en,2.178,"Music, Documentary",Live Nation Productions,United States of America,"French, English",2017.0,2010.0,2010s
+457198,The Burden,7.3,21,Released,2017-01-27,0,15,0,sv,1.596,"Music, Animation","Film i Väst, Svenska Filminstitutet",Sweden,Swedish,2017.0,2010.0,2010s
+370213,Sonita,7.0,21,Released,2015-11-20,0,91,0,fa,2.012,"Documentary, Music","NDR, Real Fiction, Septième Factory, United People, NHK BS1, Women Make Movies, YLE, good movies!, TAG/TRAUM Filmproduktion, Intermezzo Films","Germany, Switzerland","English, Persian",2015.0,2010.0,2010s
+42863,Blur: No Distance Left to Run,7.262,21,Released,2010-01-14,0,104,0,en,2.808,"Documentary, Music",Parlophone,United Kingdom,English,2010.0,2010.0,2010s
+333278,Orion: The Man Who Would Be King,7.0,21,Released,2015-04-17,0,86,0,en,1.142,"Music, Documentary","Met Film Production, BBC","United Kingdom, United States of America",English,2015.0,2010.0,2010s
+658938,High School Musical: The Musical: The Series: The Special,8.5,21,Released,2019-12-16,0,23,0,en,4.101,"Documentary, Music","Salty Pictures, Chorus Boy, Disney Branded Television",United States of America,English,2019.0,2010.0,2010s
+415283,Pop in Q,5.3,21,Released,2016-12-23,0,95,0,ja,10.642,"Animation, Fantasy, Music, Drama, Adventure","Toei Animation, Sammy, SEGA Networks",Japan,Japanese,2016.0,2010.0,2010s
+396386,Barracuda,6.286,21,Released,2017-06-10,0,100,0,en,3.152,"Music, Thriller, Drama","Orka, Small Drama, Blue Suitcase Productions","Poland, United States of America",English,2017.0,2010.0,2010s
+177622,I Dream of Wires,6.81,21,Released,2014-11-10,0,96,0,en,1.706,"Music, Documentary",Waveshaper Media,"Canada, United Kingdom, United States of America",English,2014.0,2010.0,2010s
+221321,Pop Star,6.238,21,Released,2013-05-28,0,90,0,en,3.76,"Music, Romance",,United States of America,English,2013.0,2010.0,2010s
+136296,B.B. King: The Life of Riley,7.023,21,Released,2012-10-15,0,123,0,en,3.756,"Documentary, Music",Emperor Media Ltd,United States of America,English,2012.0,2010.0,2010s
+432605,Buena Vista Social Club: Adios,7.476,21,Released,2017-05-26,0,110,0,en,2.882,"Documentary, Music","Blink TV, Broad Green Pictures, Convergent Media","Cuba, United States of America","English, Spanish",2017.0,2010.0,2010s
+139325,Made in Mexico,6.1,21,Released,2012-09-21,0,98,2000000,es,2.914,"History, Music, Documentary",El Mall,Mexico,Spanish,2012.0,2010.0,2010s
+328246,"Salad Days: A Decade of Punk in Washington, DC (1980-90)",7.0,21,Released,2015-04-11,0,103,0,en,2.182,"Music, Documentary",New Rose Films,United States of America,English,2015.0,2010.0,2010s
+458987,Becks,5.476,21,Released,2018-02-09,0,91,0,en,3.096,"Drama, Music, Romance",Irony Point,United States of America,English,2018.0,2010.0,2010s
+478038,Pearl Jam : Let's Play Two,7.9,20,Released,2017-09-29,0,120,0,en,2.154,"Music, Documentary","PolyGram Filmed Entertainment, Abramorama, Monkeywrench Productions, Tourgigs Productions, MILKT Films",United States of America,English,2017.0,2010.0,2010s
+261830,Björk: Biophilia Live,7.55,20,Released,2014-10-10,0,97,0,en,1.137,Music,,,,2014.0,2010.0,2010s
+601516,ReMastered: The Lion's Share,6.8,20,Released,2019-05-17,0,84,0,en,2.464,"Documentary, Music","All Rise Films, Triage Entertainment",United States of America,English,2019.0,2010.0,2010s
+93087,Paul Williams Still Alive,6.775,20,Released,2011-09-11,38691,87,0,en,4.315,"Music, Documentary","Abramorama, Roco Films, Virgil Films",United States of America,English,2011.0,2010.0,2010s
+40690,Classic Albums: Black Sabbath - Paranoid,6.975,20,Released,2010-06-28,0,55,0,en,2.459,"Documentary, Music","Isis Productions, BBC",United Kingdom,English,2010.0,2010.0,2010s
+430840,Os Saltimbancos Trapalhões: Rumo a Hollywood,7.0,20,Released,2017-01-19,0,99,0,pt,1.083,"Comedy, Music, Family","Globo Filmes, Brazil Production Services, Mixer Films",Brazil,Portuguese,2017.0,2010.0,2010s
+131220,Jason Becker: Not Dead Yet,7.525,20,Released,2012-03-03,0,87,0,en,1.364,"Music, Documentary",,United States of America,English,2012.0,2010.0,2010s
+285743,Alleluia! The Devil's Carnival,6.225,20,Released,2016-03-29,0,97,0,en,3.081,"Horror, Music","Limb from Limb Pictures, Execution Style Entertainment",United States of America,English,2016.0,2010.0,2010s
+45580,Solanin,7.3,20,Released,2010-04-03,0,126,0,ja,5.314,"Drama, Music, Romance","Yahoo! Japan, IMJ Entertainment, PARCO, Shogakukan, TV Asahi, Sony Music Entertainment, Asahi Broadcasting Corporation, WOWOW, Asmik Ace Entertainment",Japan,Japanese,2010.0,2010.0,2010s
+61035,Here Comes Lola!,5.4,20,Released,2010-03-04,0,96,0,de,2.893,"Family, Comedy, Drama, Music","Kiddinx Filmproduktion, Bavaria Filmverleih- und Produktions GmbH, Constantin Film",Germany,German,2010.0,2010.0,2010s
+445925,Across Grace Alley,5.4,20,Released,2013-09-05,0,25,0,en,1.283,"Music, Drama",,,,2013.0,2010.0,2010s
+616815,Hitsville: The Making of Motown,7.579,20,Released,2019-08-24,0,113,0,en,3.24,"Documentary, Music",Fulwell 73,,English,2019.0,2010.0,2010s
+651985,The SpongeBob Musical: Live on Stage!,7.711,19,Released,2019-12-07,0,114,0,en,2.992,"Family, Music, Comedy, TV Movie","Krabby Patty Pictures Limited, Nickelodeon Productions",United States of America,"French, English",2019.0,2010.0,2010s
+374211,Mariah Carey's Merriest Christmas,5.8,19,Released,2015-12-19,0,38,0,en,2.206,Music,Hallmark Entertainment,United States of America,English,2015.0,2010.0,2010s
+102631,Battlefield America,4.3,19,Released,2012-06-01,0,105,0,en,4.65,"Music, Drama",Brian Barrett Pictures,United States of America,English,2012.0,2010.0,2010s
+288436,Necropolis Symphony,5.7,19,Released,2016-04-14,0,85,0,pt,2.444,"Comedy, Music, Romance","Avoa Filmes, Filmes do Caixote",Brazil,Portuguese,2016.0,2010.0,2010s
+78056,U2: From the Sky Down,7.474,19,Released,2011-10-29,0,86,0,en,2.181,"Documentary, Music",,"Germany, Ireland",English,2011.0,2010.0,2010s
+525020,Christmas Harmony,6.526,19,Released,2018-11-24,0,85,0,en,4.236,"Comedy, Drama, Music, TV Movie",Lifetime,,English,2018.0,2010.0,2010s
+221123,Lady Gaga: iTunes Festival 2013,7.789,19,Released,2013-09-01,0,71,0,en,1.774,Music,"Apple, Interscope Records",United Kingdom,English,2013.0,2010.0,2010s
+62941,The Doors: Live at the Bowl '68,7.1,19,Released,2012-10-22,0,71,600000,en,5.637,"Music, Documentary","Eagle Rock Entertainment, Doors Video Company",United States of America,English,2012.0,2010.0,2010s
+81021,Spork,6.1,19,Released,2010-04-24,0,86,0,en,3.66,"Comedy, Music",,United States of America,English,2010.0,2010.0,2010s
+379297,Toni Braxton: Unbreak My Heart,5.9,19,Released,2016-01-23,0,85,0,en,6.488,"Drama, Music, TV Movie","Lighthouse Pictures, LINK Entertainment, Lifetime",United States of America,English,2016.0,2010.0,2010s
+450248,Larco Ave.: The Movie,6.0,19,Released,2017-03-30,0,113,10000000,es,2.146,"History, Music, Drama",Tondero,Peru,Spanish,2017.0,2010.0,2010s
+612554,King of the Hill: A 70th Anniversary Retrospective of Cincinnati’s King Records,4.6,19,Released,2014-08-08,0,10,0,en,1.393,"Music, Documentary, History",WCPO,United States of America,English,2014.0,2010.0,2010s
+392878,This Was Tomorrow,6.8,19,Released,2015-11-26,0,77,0,en,2.392,"Documentary, Music",ID&T BVBA,Brazil,English,2015.0,2010.0,2010s
+210274,Filmage: The Story of Descendents/All,7.9,19,Released,2013-10-01,0,90,0,en,3.026,"Music, Documentary",,United States of America,English,2013.0,2010.0,2010s
+371234,The Beatles 1+,8.5,19,Released,2015-11-06,0,165,0,en,2.645,Music,Apple Corps,United Kingdom,English,2015.0,2010.0,2010s
+325758,I Am Thor,7.0,19,Released,2015-11-20,0,82,0,en,2.183,"Documentary, Music",Blue Lame 61 Productions,United States of America,English,2015.0,2010.0,2010s
+585443,The Orphanage,7.0,19,Released,2019-09-01,0,90,0,ps,1.595,"Music, Drama","Adomeit Film, Adomeit Film UG","Afghanistan, Denmark, France, Germany, Luxembourg","Persian, Pushto, Russian, Urdu",2019.0,2010.0,2010s
+371818,Ouzeri Tsitsanis,6.158,19,Released,2015-12-03,0,112,0,el,2.1,"Drama, Music, War",,,"German, Greek, Spanish",2015.0,2010.0,2010s
+253333,Soul Boys of the Western World,5.9,19,Released,2014-09-30,0,102,0,en,1.959,"Documentary, Music",Wellingmax,United Kingdom,English,2014.0,2010.0,2010s
+324264,Danny Says,6.9,19,Released,2015-03-18,0,104,0,en,3.201,"Documentary, Music",,United States of America,English,2015.0,2010.0,2010s
+51900,Nodame Cantabile: The Movie II,7.211,19,Released,2010-04-17,0,123,0,ja,5.417,"Romance, Comedy, Music","TOHO, Fuji Television Network, Cine Bazar",Japan,Japanese,2010.0,2010.0,2010s
+80682,Slash: Made in Stoke 24/7/11,6.8,19,Released,2011-11-15,0,126,0,en,1.337,Music,Eagle Rock Entertainment,United Kingdom,English,2011.0,2010.0,2010s
+84197,Filly Brown,6.211,19,Released,2013-04-19,0,100,0,en,3.373,"Drama, Music","Cima Productions, Olmos Productions, Silent Giant Entertainment",United States of America,English,2013.0,2010.0,2010s
+390675,On Air - Storia di un successo,4.737,19,Released,2016-03-31,0,0,0,it,2.203,"Music, Comedy",,Italy,Italian,2016.0,2010.0,2010s
+64848,Linkin Park: Live From Madison Square Garden,8.7,19,Released,2011-02-04,0,85,0,en,0.674,Music,,,,2011.0,2010.0,2010s
+177703,Broadway Idiot,6.9,19,Released,2013-10-18,0,81,0,en,3.874,"Documentary, Music",,,English,2013.0,2010.0,2010s
+603158,The Shock of the Future,5.5,18,Released,2019-06-19,0,84,0,fr,2.149,"Drama, Music","Nebo Production, The Perfect Kiss Films, Sogni Vera Films",France,French,2019.0,2010.0,2010s
+455202,Kiss and Cry,6.8,18,Released,2017-09-20,0,76,0,fr,1.349,"Drama, Music, Romance",Ecce Films,France,French,2017.0,2010.0,2010s
+375186,Minions Jingle Bells,5.861,18,Released,2014-12-11,0,2,0,en,2.069,"Animation, Family, Music",Illumination,United States of America,,2014.0,2010.0,2010s
+373479,Eat That Question: Frank Zappa in His Own Words,7.763,18,Released,2016-05-03,0,93,0,en,4.039,"Music, Documentary","Les Films du Poisson, UFA Fiction, SWR, ARTE","Germany, France",English,2016.0,2010.0,2010s
+185321,Aya,6.737,18,Released,2012-09-01,0,40,0,he,1.833,"Drama, Music",,"France, Israel",English,2012.0,2010.0,2010s
+80263,Shakira: Live from Paris,7.4,18,Released,2011-12-06,0,100,0,en,3.333,"Documentary, Music",Sony Music Entertainment,United States of America,"English, French, Spanish",2011.0,2010.0,2010s
+242294,"Nightwish: Showtime, Storytime",7.889,18,Released,2013-11-28,0,98,0,en,1.028,"Music, Documentary",Nuclear Blast,Finland,"Finnish, English",2013.0,2010.0,2010s
+364873,Rocky Horror Show Live,7.0,18,Released,2015-11-17,0,106,0,en,3.454,"Comedy, Horror, Music","Illuminations, Picturehouse Entertainment",United Kingdom,English,2015.0,2010.0,2010s
+358923,The Music of Strangers: Yo-Yo Ma and the Silk Road Ensemble,6.9,18,Released,2016-06-10,0,96,0,en,2.088,"Music, Documentary","Participant, Tremolo Productions, The Orchard, HBO Documentary Films, JustFilms / Ford Foundation",United States of America,"Arabic, Spanish, Persian, English, Mandarin",2016.0,2010.0,2010s
+137423,Beautiful,6.9,18,Released,2011-12-02,0,105,0,ml,1.525,"Drama, Music",,,Malayalam,2011.0,2010.0,2010s
+465594,Black Sabbath: The End of The End,7.7,18,Released,2017-09-20,0,97,0,en,2.978,Music,Eagle Rock Film Productions,United Kingdom,"French, English",2017.0,2010.0,2010s
+465651,Fanney Khan,5.4,18,Released,2018-06-15,0,129,0,hi,2.178,"Comedy, Drama, Music","Anil Kapoor Film Company, KriArj Entertainment, Rakeysh Omprakash Mehra Pictures, T-Series",India,Hindi,2018.0,2010.0,2010s
+503761,Being Frank: The Chris Sievey Story,6.722,18,Released,2019-03-29,0,100,61944,en,2.416,"Documentary, Music, Comedy","Piece of Cardboard Productions, Altitude Film Entertainment, Freeway CAM B.V.",United Kingdom,English,2019.0,2010.0,2010s
+453205,Clive Davis: The Soundtrack of Our Lives,6.5,18,Released,2017-04-19,0,123,0,en,3.285,"Documentary, Music","Scott Free Productions, IM Global, Apple",United States of America,English,2017.0,2010.0,2010s
+366622,U2: iNNOCENCE + eXPERIENCE Live in Paris,8.472,18,Released,2015-12-07,0,242,0,en,2.714,"Documentary, Music","Done+Dusted, HBO",France,English,2015.0,2010.0,2010s
+469922,Pup Star: Better 2Gether,6.3,18,Released,2017-08-29,0,90,0,en,2.204,"Family, Music",Air Bud Entertainment,United States of America,"German, English",2017.0,2010.0,2010s
+565718,David Crosby: Remember My Name,7.0,18,Released,2019-07-19,0,95,0,en,2.639,"Documentary, Music","Vinyl Films, BMG, PCH Films",,English,2019.0,2010.0,2010s
+358329,Back to the 90s,7.176,17,Released,2015-03-19,0,111,0,th,1.893,"Comedy, Romance, Music",Mono Pictures,Thailand,Thai,2015.0,2010.0,2010s
+55003,Benda Bilili!,6.3,17,Released,2010-05-13,0,86,0,fr,2.41,"Documentary, Music",Studio 37,"Congo, France","French, Lingala",2010.0,2010.0,2010s
+570556,Buttons,6.882,17,Released,2018-12-08,0,87,0,en,3.223,"Family, Drama, Music",Paramount,United States of America,English,2018.0,2010.0,2010s
+552011,Jingle Belle,6.1,17,Released,2018-11-25,0,88,0,en,1.823,"Romance, Drama, Family, Music, TV Movie",,,English,2018.0,2010.0,2010s
+684527,2019 GFRIEND ASIA TOUR 'GO GO GFRIEND!',8.265,17,Released,2019-05-19,0,170,0,ko,2.239,Music,,,Korean,2019.0,2010.0,2010s
+468200,Riccardo va all'inferno,8.0,17,Released,2017-11-30,0,0,0,it,2.08,Music,"Agidi, Regione Lazio, Roma Lazio Film Commission, Rosebud Entertainment Pictures, MiC",Italy,Italian,2017.0,2010.0,2010s
+147936,Metallica: Quebec Magnetic,8.206,17,Released,2012-12-10,0,135,0,en,2.978,"Music, Documentary","Vertigo, Mercury, Universal Music Group",United States of America,English,2012.0,2010.0,2010s
+201777,Our Vinyl Weighs a Ton: This Is Stones Throw Records,6.9,17,Released,2013-06-21,0,90,0,en,1.281,"Documentary, Music",,,English,2013.0,2010.0,2010s
+639733,BTS World Tour 'Love Yourself - Speak Yourself' (The Final) Seoul Live Viewing,5.059,17,Released,2019-10-27,1226552,210,0,ko,1.94,Music,Big Hit Entertainment,South Korea,Korean,2019.0,2010.0,2010s
+288841,The Kate Bush Story: Running Up That Hill,6.794,17,Released,2014-08-22,0,59,0,en,0.603,"TV Movie, Documentary, Music",BBC,United Kingdom,English,2014.0,2010.0,2010s
+640940,The Cure - CURÆTION-25: From There to Here | From Here to There,8.2,17,Released,2019-06-24,0,144,0,en,2.166,Music,Eagle Rock Entertainment,United Kingdom,English,2019.0,2010.0,2010s
+504437,Sarvam Thaala Mayam,7.2,17,Released,2019-02-01,0,133,0,ta,2.46,"Family, Music, Drama",Mindscreen Cinemas,India,"Malayalam, Tamil",2019.0,2010.0,2010s
+239773,Black Sabbath: Live... Gathered In Their Masses,8.118,17,Released,2013-11-23,0,106,0,en,1.474,Music,,,English,2013.0,2010.0,2010s
+580637,Iris: A Space Opera by Justice,7.8,17,Released,2019-08-28,0,62,0,en,1.28,Music,"Iconoclast, Corida, Genesis, Because Music, Ed Banger Records",,English,2019.0,2010.0,2010s
+103977,Daffy's Rhapsody,6.2,17,Released,2012-02-10,0,4,0,en,1.598,"Comedy, Animation, Music","Warner Bros. Animation, Reel FX Creative Studios, Warner Bros. Pictures",United States of America,English,2012.0,2010.0,2010s
+298852,Hello Quo,5.529,17,Released,2012-10-22,0,152,0,en,1.535,"Documentary, Music",,,English,2012.0,2010.0,2010s
+288286,The History of Eternity,7.8,17,Released,2014-07-26,0,121,0,pt,0.984,"Drama, Music, Romance",,Brazil,Portuguese,2014.0,2010.0,2010s
+392001,A Fat Wreck,7.2,17,Released,2016-04-15,0,88,0,en,1.306,"Documentary, Music",Open Ended Films,United States of America,"English, Japanese",2016.0,2010.0,2010s
+315053,Bon Jovi Greatest Hits: The Ultimate Video Collection,8.2,17,Released,2010-11-01,0,178,0,en,1.493,Music,,,,2010.0,2010.0,2010s
+250705,Finding Fela,6.9,17,Released,2014-08-01,0,120,0,en,0.664,"Documentary, Music",,,"English, Italian",2014.0,2010.0,2010s
+256971,Jaatishwar,7.6,17,Released,2014-02-28,0,150,0,bn,2.21,Music,,India,Bengali,2014.0,2010.0,2010s
+294622,Paulette's Chair,6.8,17,Released,2014-03-21,0,3,0,ja,1.996,"Animation, Comedy, Family, Music","Studio Colorido, Fuji Television Network",Japan,Japanese,2014.0,2010.0,2010s
+525937,Kanarie,6.2,17,Released,2018-05-29,0,123,0,af,3.013,"Music, Drama",Marche Media,South Africa,Afrikaans,2018.0,2010.0,2010s
+625948,Lukas Storyteller,5.9,17,Released,2019-11-09,0,95,0,en,1.758,"Animation, Family, Music","CCC of America, Bridgestone Multimedia Group","United States of America, Mexico",English,2019.0,2010.0,2010s
+605829,The Swan Princess: Kingdom of Music,6.735,17,Released,2019-08-05,0,82,0,en,7.904,"Family, Animation, Fantasy, Music","Sony Wonder, Streetlight Animation, NEST Family Entertainment",United States of America,English,2019.0,2010.0,2010s
+360592,The Dust Storm,5.5,17,Released,2016-12-13,0,96,0,en,1.406,"Romance, Drama, Music","Circa 1888, Normal Productions",United States of America,English,2016.0,2010.0,2010s
+371627,Adele: Live in New York City,8.3,17,Released,2015-12-14,0,60,0,en,3.752,"Music, TV Movie",NBC,United States of America,English,2015.0,2010.0,2010s
+413788,"Stockholm, My Love",6.5,17,Released,2016-11-16,0,88,0,en,1.45,"Drama, Music","BofA Productions, Migma Film","United Kingdom, Sweden","Swedish, English",2016.0,2010.0,2010s
+211722,A Spell to Ward Off the Darkness,6.4,16,Released,2013-08-09,0,99,0,en,1.203,"Documentary, Music","Rouge International, Must Käsi","Germany, France, Estonia",English,2013.0,2010.0,2010s
+213478,The Way We Dance,5.4,16,Released,2013-08-08,0,110,0,cn,2.549,"Drama, Music",Eyes Front Pictures,Hong Kong,"Cantonese, English",2013.0,2010.0,2010s
+164120,Tropicália,6.9,16,Released,2012-09-14,0,87,0,pt,0.949,"Music, Documentary","Americas Film Conservancy, Bossa Nova Films, Mojo Pictures",Brazil,Portuguese,2012.0,2010.0,2010s
+485157,Barbra: The Music ... The Mem'ries ... The Magic!,7.0,16,Released,2017-11-22,0,108,0,en,1.718,"Music, Documentary",,United States of America,English,2017.0,2010.0,2010s
+569486,A Dog Called Money,5.7,16,Released,2019-11-08,0,94,0,en,2.343,"Documentary, Music","Pulse Films, Blinder Films, JW Films, ATC Management, Artangel Media, Great Point Media, Fís Éireann/Screen Ireland, Somerset House","United States of America, Ireland, United Kingdom",English,2019.0,2010.0,2010s
+381080,The Art of Organized Noize,7.2,16,Released,2016-03-15,0,99,0,en,0.944,"Music, Documentary",,,English,2016.0,2010.0,2010s
+761061,Elvis Presley: The Searcher,7.2,16,Released,2018-11-19,0,205,0,fr,1.178,"Documentary, Music",,,English,2018.0,2010.0,2010s
+376575,48 Hours to Live,4.8,16,Released,2016-11-09,0,100,101,en,3.159,"Crime, Music, Thriller","True Vision Media Group, Tri Destined Studios, Horsin' Around Productions, Initiate Productions, RAE Pictures, Tri Destined Films",United States of America,English,2016.0,2010.0,2010s
+242093,Under the Electric Sky,6.5,16,Released,2014-05-29,0,85,0,en,1.982,"Documentary, Music",,,English,2014.0,2010.0,2010s
+310534,Cássia,7.8,16,Released,2015-01-29,0,120,0,pt,1.178,"Documentary, Music",Migdal Filmes,Brazil,Portuguese,2015.0,2010.0,2010s
+44436,ODDSAC,5.8,16,Released,2010-08-04,0,54,0,en,1.107,"Music, Horror",,,English,2010.0,2010.0,2010s
+179340,Goddess,5.625,16,Released,2013-03-12,0,105,114,en,2.528,"Comedy, Music",Wildheart Films,Australia,English,2013.0,2010.0,2010s
+96534,My Last Day Without You,5.824,16,Released,2011-06-11,0,93,1000000,de,2.913,"Music, Romance",,United States of America,English,2011.0,2010.0,2010s
+96313,Glee Encore,8.031,16,Released,2011-04-19,0,142,0,en,1.72,Music,,United States of America,English,2011.0,2010.0,2010s
+544914,Dantza,7.8,16,Released,2018-12-21,0,90,0,eu,0.917,"Music, Drama","Txintxua Films, EiTB",Spain,Basque,2018.0,2010.0,2010s
+123460,I più grandi di tutti,5.7,16,Released,2012-04-04,0,0,0,it,0.69,"Comedy, Music","Motorino Amaranto, Eagle Pictures, RAI Cinema, Sky Cinema, MiC, Indiana Production",Italy,Italian,2012.0,2010.0,2010s
+37925,Celine: Through the Eyes of the World,7.3,16,Released,2010-02-17,0,120,0,en,2.272,"Documentary, Music",,Canada,"French, English",2010.0,2010.0,2010s
+359807,Chico: Brazilian Artist,8.1,16,Released,2015-11-26,0,115,0,pt,1.236,"Documentary, Music","1001 Filmes, Globo Filmes",Brazil,"English, French, German, Italian, Portuguese",2015.0,2010.0,2010s
+236768,Rush - Clockwork Angels Tour,7.6,16,Released,2013-11-19,0,242,0,en,0.95,Music,,,English,2013.0,2010.0,2010s
+420390,Liberation Day,7.8,16,Released,2016-10-09,0,100,0,en,0.974,"Documentary, Music","Norsk Fjernsyn, Traavik, VFS Films","Latvia, Slovenia, Norway","Slovenian, English, Korean",2016.0,2010.0,2010s
+70937,Bifo & CMYLMZ,7.2,16,Released,2011-07-01,0,123,0,tr,1.157,"Music, Comedy",,Turkey,Turkish,2011.0,2010.0,2010s
+70833,Michael Flatley Returns as Lord of the Dance,7.9,16,Released,2011-03-11,0,0,0,en,2.589,Music,"ITN Factual Productions, Nineteen Fifteen Productions",United Kingdom,English,2011.0,2010.0,2010s
+529859,Sunset in My Hometown,7.4,16,Released,2018-07-04,0,123,0,ko,5.592,"Drama, Music",Plus M Entertainment,South Korea,Korean,2018.0,2010.0,2010s
+93897,A Very Gaga Thanksgiving,7.8,16,Released,2011-11-24,0,62,0,en,1.493,"Music, Documentary","Lincoln Square Productions, Factory Films",United States of America,English,2011.0,2010.0,2010s
+364877,Hello I Am David!,7.7,16,Released,2015-12-24,0,105,0,en,1.328,"Music, Documentary",,Germany,"German, English",2015.0,2010.0,2010s
+620629,Transparent: Musicale Finale,6.2,16,Released,2019-09-27,0,102,0,en,2.819,"Drama, Comedy, Music, TV Movie","Amazon Studios, Picrow",United States of America,"English, Hebrew",2019.0,2010.0,2010s
+457193,The Nothing Factory,6.1,16,Released,2017-09-21,0,177,0,pt,2.506,"Music, Drama",Terratreme,Portugal,"Portuguese, French",2017.0,2010.0,2010s
+494061,Hello!,6.875,16,Released,2017-12-22,0,131,0,te,2.908,"Action, Family, Music, Romance","manam enterprises, Annapurna Studios",India,Telugu,2017.0,2010.0,2010s
+61408,Green Day: Awesome as Fuck,8.1,16,Released,2011-03-22,0,80,0,en,1.494,Music,,United States of America,English,2011.0,2010.0,2010s
+235222,The Rolling Stones: Sweet Summer Sun - Hyde Park Live,7.5,16,Released,2013-11-04,0,118,0,en,1.273,Music,JA Digital,United Kingdom,English,2013.0,2010.0,2010s
+296082,Austin to Boston,7.4,16,Released,2015-06-12,0,72,0,en,1.269,"Documentary, Music","Sideshow Alley, Communion Music","United Kingdom, United States of America, Australia",English,2015.0,2010.0,2010s
+433413,Residente,6.8,16,Released,2017-03-11,0,90,0,en,2.27,"Music, Documentary",Paraiso Pictures,,"English, Spanish",2017.0,2010.0,2010s
+397919,Rammstein: In Amerika - Live from Madison Square Garden,8.2,16,Released,2010-12-11,0,101,0,de,1.52,Music,Universal Music Group,United States of America,German,2010.0,2010.0,2010s
+76896,Gerry,5.9,16,Released,2011-06-15,0,131,6000000,fr,4.497,"Drama, Romance, Music",,Canada,French,2011.0,2010.0,2010s
+620039,Aznavour by Charles,6.8,15,Released,2019-10-02,0,76,0,fr,3.108,"Documentary, Music","Anna Sanders Films, Artisan Producteur, Mélodium, France 3 Cinéma, Canal+, France Télévisions","France, Switzerland","English, French",2019.0,2010.0,2010s
+411608,Waterboys,5.9,15,Released,2016-10-02,0,90,450000,nl,4.271,"Drama, Comedy, Music",Venfilm,"United Kingdom, Netherlands","Dutch, English",2016.0,2010.0,2010s
+84347,Paul Simon: Under African Skies,7.3,15,Released,2012-05-11,0,102,0,en,2.614,"Music, Documentary",RadicalMedia,"South Africa, United States of America",English,2012.0,2010.0,2010s
+653151,Les Misérables: The Staged Concert,7.2,15,Released,2019-12-02,0,180,0,en,4.619,Music,Cameron Mackintosh Ltd.,United Kingdom,English,2019.0,2010.0,2010s
+114575,Big Easy Express,6.7,15,Released,2012-03-17,0,66,0,en,1.18,"Documentary, Music","Woodshed Films Inc., S2BN Films",United States of America,English,2012.0,2010.0,2010s
+442392,Everything Is Love,5.4,15,Released,2016-01-20,0,100,0,tr,3.398,"Comedy, Drama, Music",Avşar Film,Turkey,Turkish,2016.0,2010.0,2010s
+98069,Charles Bradley: Soul of America,6.8,15,Released,2012-03-09,0,75,0,en,1.145,"Music, Documentary",Roco Films,United States of America,English,2012.0,2010.0,2010s
+406054,Perfect Pitch,7.5,15,Released,2012-01-02,0,5,0,en,0.793,"Music, Family",,,English,2012.0,2010.0,2010s
+381020,Alive and Kicking,6.8,15,Released,2017-01-06,0,88,0,en,1.548,"Music, Documentary, History",Swing Pictures,"Sweden, United States of America",English,2017.0,2010.0,2010s
+458803,Sepultura Endurance,8.3,15,Released,2017-05-21,0,100,50000,pt,1.411,"Documentary, Music","O2 Filmes, Interface Filmes",Brazil,"English, Portuguese",2017.0,2010.0,2010s
+282017,Wacken,6.4,15,Released,2014-07-24,0,96,0,de,2.392,"Music, Documentary",NFP Marketing & Distribution,Germany,"German, English",2014.0,2010.0,2010s
+104950,Holy Musical B@man!,7.767,15,Released,2012-03-22,0,128,0,en,1.672,"Music, Comedy",Starkid Productions,United States of America,English,2012.0,2010.0,2010s
+499091,A Kind of America 3,6.7,15,Released,2018-02-15,0,103,0,hu,0.842,"Comedy, Music",SKYFILM Studio Ltd,Hungary,Hungarian,2018.0,2010.0,2010s
+545581,Rudeboy: The Story of Trojan Records,6.7,15,Released,2018-10-12,0,85,0,en,0.843,"Documentary, Music",Pulse Films,"Jamaica, United Kingdom",English,2018.0,2010.0,2010s
+55567,Standing Ovation,3.9,15,Released,2010-07-16,531826,105,0,en,2.929,"Comedy, Music, Family",,,English,2010.0,2010.0,2010s
+357920,"12 Years of DFA: Too Old To Be New, Too New To Be Classic",5.833,15,Released,2013-05-06,0,14,0,en,1.12,"Music, Documentary",,,,2013.0,2010.0,2010s
+374056,Sound! Euphonium the Movie – Welcome to the Kitauji High School Concert Band,5.433,15,Released,2016-04-23,0,103,0,ja,4.365,"Animation, Drama, Music","Kyoto Animation, Lantis, Shochiku",Japan,Japanese,2016.0,2010.0,2010s
+602310,Still Laugh-In: The Stars Celebrate,5.3,15,Released,2019-05-14,0,60,0,en,2.893,"Comedy, Music, TV Movie, Documentary",,,English,2019.0,2010.0,2010s
+455732,"Can't Stop, Won't Stop: A Bad Boy Story",6.4,15,Released,2017-04-27,0,80,0,en,2.153,"Documentary, Music","Live Nation Productions, Apple",United States of America,English,2017.0,2010.0,2010s
+79955,On the Beat,5.4,15,Released,2011-08-12,0,100,0,fr,1.186,"Music, Romance",Gaëa Films,Canada,French,2011.0,2010.0,2010s
+438553,Haruta & Chika,7.1,15,Released,2017-03-04,0,118,0,ja,3.024,"Drama, Music, Romance",KADOKAWA,Japan,Japanese,2017.0,2010.0,2010s
+593876,Jennifer Lopez - iHeartRadio Music Festival,9.5,15,Released,2011-09-23,0,0,0,en,1.592,Music,,,English,2011.0,2010.0,2010s
+502140,Paradox,3.6,15,Released,2018-03-15,0,73,0,en,2.759,"Music, Western",,United States of America,English,2018.0,2010.0,2010s
+369533,Adele at the BBC,6.8,15,Released,2015-11-20,0,65,0,en,2.619,Music,BBC One,United Kingdom,English,2015.0,2010.0,2010s
+543726,VS.,5.7,15,Released,2018-10-19,0,100,0,en,1.589,"Drama, Music","BBC Film, Lorton Entertainment, Silvertown Films",United Kingdom,English,2018.0,2010.0,2010s
+372478,Taylor Swift: Speak Now,8.1,15,Released,2010-11-25,0,43,0,en,2.491,"Music, Documentary",Todd Cassetty Welding Service,United States of America,English,2010.0,2010.0,2010s
+203182,Can't Stand Losing You: Surviving The Police,6.2,15,Released,2012-11-09,0,83,0,en,2.204,"Documentary, Music",Bob Yari Productions,,English,2012.0,2010.0,2010s
+56891,Passione,6.393,14,Released,2010-09-04,71666,90,0,it,1.822,"History, Music","Squeezed Heart Production, RAI","Italy, United States of America","English, Arabic, Italian",2010.0,2010.0,2010s
+56772,Queen: Live at the Rainbow,7.786,14,Released,2014-09-08,0,80,0,en,2.509,"Music, Documentary",Queen Films,United Kingdom,English,2014.0,2010.0,2010s
+461923,Breaking Brooklyn,7.786,14,Released,2018-05-25,0,97,0,en,1.666,"Drama, Family, Music, Romance","Opposite Field Pictures, Take 3 Productions, 1991 Broadway Theatre Group",United States of America,English,2018.0,2010.0,2010s
+521755,Muse: Drones World Tour,8.5,14,Released,2018-04-12,0,90,0,en,0.888,Music,"Trafalgar Film Productions Ltd., Warner Bros. Records",Netherlands,English,2018.0,2010.0,2010s
+138061,American Juggalo,6.733,14,Released,2011-09-25,0,24,0,en,1.597,"Documentary, Music",,United States of America,English,2011.0,2010.0,2010s
+367416,The von Trapp Family: A Life of Music,6.1,14,Released,2015-11-12,0,98,0,de,4.06,"Drama, Music","ORF, Clasart Film- und Fernsehproduktion, Concorde Media, Tele München Group (TMG)","Germany, United States of America",,2015.0,2010.0,2010s
+597958,Gordon Lightfoot: If You Could Read My Mind,6.6,14,Released,2019-04-27,0,88,0,en,1.16,"Documentary, Music",,Canada,English,2019.0,2010.0,2010s
+67760,Kylie Minogue: Aphrodite Les Folies - Live in London,8.2,14,Released,2011-06-19,0,120,0,en,1.551,Music,Blink TV,United Kingdom,English,2011.0,2010.0,2010s
+45644,Opeth: In Live Concert At The Royal Albert Hall,8.1,14,Released,2010-09-20,0,163,0,en,0.83,"Music, Documentary",,,,2010.0,2010.0,2010s
+81447,The Ballad of Genesis and Lady Jaye,7.143,14,Released,2012-03-08,0,72,0,en,1.596,"Documentary, Music","CNAP/Image-Mouvement, New York State Council on the Arts, Experimental Television Center, IFP Market, Film/Video Studio Program at the Wexner Center for the Arts, French Institute Alliance Française, Sarah Jacobson Film Grant",United States of America,English,2012.0,2010.0,2010s
+282454,"Guns N' Roses: Appetite for Democracy – Live at the Hard Rock Casino, Las Vegas",6.4,14,Released,2012-11-21,0,164,0,en,1.423,Music,Rock Fuel Media,United States of America,English,2012.0,2010.0,2010s
+543294,Song Lang,7.0,14,Released,2018-08-17,0,101,0,vi,1.217,"Drama, Music",Studio68,Vietnam,Vietnamese,2018.0,2010.0,2010s
+593754,Jennifer Lopez: All I Have,9.6,14,Released,2016-01-20,0,90,0,en,0.875,Music,,,English,2016.0,2010.0,2010s
+74495,Bandage,6.393,14,Released,2010-01-16,0,119,0,ja,3.193,"Drama, Music, Romance","Nippon Television Network Corporation, D.N. Dream Partners, OORONG-SHA, Rockwell Eyes, J Storm, VAP, TOHO, Yomiuri Telecasting Corporation, keyworks, Basara Pictures",Japan,Japanese,2010.0,2010.0,2010s
+438522,May It Last: A Portrait of the Avett Brothers,7.6,14,Released,2017-09-12,725286,107,0,en,1.334,"Music, Documentary",Oscilloscope,,English,2017.0,2010.0,2010s
+219079,Green Day - Rock am Ring Live,9.1,14,Released,2013-06-08,0,0,0,de,2.296,Music,,,English,2013.0,2010.0,2010s
+47863,Punching the Clown,7.286,14,Released,2010-10-22,0,91,0,en,1.866,"Comedy, Music",Viens Films,United States of America,,2010.0,2010.0,2010s
+107515,Hatsune Miku Live Party 2011 (MikuPa)/Sapporo,8.4,14,Released,2011-08-17,0,0,0,ja,0.763,Music,,Japan,Japanese,2011.0,2010.0,2010s
+412354,Death Metal,5.8,14,Released,2016-07-22,0,5,0,en,1.118,"Music, Comedy, Horror",,United States of America,English,2016.0,2010.0,2010s
+450608,Saturday Church,7.1,14,Released,2018-11-14,0,82,0,en,3.901,"Romance, Drama, Music, Fantasy","Round Films, Spring Pictures",United States of America,English,2018.0,2010.0,2010s
+645362,The Kacey Musgraves Christmas Show,6.357,14,Released,2019-11-29,0,45,0,en,1.794,Music,"Amazon Studios, Fulwell 73, Sandbox",United States of America,English,2019.0,2010.0,2010s
+248417,Patch Town,5.5,14,Released,2014-01-04,0,85,0,en,1.829,"Music, Adventure, Comedy, Fantasy, Science Fiction",,,English,2014.0,2010.0,2010s
+381809,Jennifer Lopez - iHeartRadio Music Festival,8.9,14,Released,2015-01-20,0,0,0,en,1.129,Music,Universal Pictures,United States of America,English,2015.0,2010.0,2010s
+255885,Breadcrumb Trail,7.357,14,Released,2014-04-15,0,90,0,en,1.001,"Documentary, Music",,United States of America,English,2014.0,2010.0,2010s
+80293,Trigger,5.036,14,Released,2010-09-12,0,78,0,en,2.383,"Drama, Music",United Orange,Canada,English,2010.0,2010.0,2010s

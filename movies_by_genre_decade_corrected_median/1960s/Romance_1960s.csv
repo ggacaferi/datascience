@@ -1,0 +1,413 @@
+id,title,vote_average,vote_count,status,release_date,revenue,runtime,budget,original_language,popularity,genres,production_companies,production_countries,spoken_languages,year,decade,decade_label
+164,Breakfast at Tiffany's,7.676,3883,Released,1961-10-06,9500000,115,2500000,en,21.54,"Comedy, Romance, Drama","Paramount, Jurow-Shepherd",United States of America,"English, Portuguese",1961.0,1960.0,1960s
+37247,The Graduate,7.649,3023,Released,1967-12-21,104945305,106,3000000,en,20.369,"Comedy, Drama, Romance","Lawrence Turman Films, Inc., AVCO Embassy Pictures",United States of America,English,1967.0,1960.0,1960s
+15121,The Sound of Music,7.7,2986,Released,1965-03-29,286214286,174,8200000,en,24.204,"Drama, Family, Music, Romance","Robert Wise Productions, Argyle Enterprises, 20th Century Fox",United States of America,"English, German",1965.0,1960.0,1960s
+284,The Apartment,8.222,2016,Released,1960-06-21,25000000,125,3000000,en,24.186,"Comedy, Drama, Romance","The Mirisch Company, United Artists",United States of America,English,1960.0,1960.0,1960s
+802,Lolita,7.349,1856,Released,1962-06-13,9250000,154,2000000,en,25.037,"Drama, Comedy, Romance","Seven Arts Productions, Transworld Pictures, Metro-Goldwyn-Mayer British Studios, Metro-Goldwyn-Mayer","United Kingdom, United States of America",English,1962.0,1960.0,1960s
+1725,West Side Story,7.3,1716,Released,1961-12-13,43656822,151,6000000,en,15.47,"Crime, Drama, Romance","Seven Arts Productions, The Mirisch Company",United States of America,"English, Spanish",1961.0,1960.0,1960s
+4808,Charade,7.7,1230,Released,1963-12-05,13475000,113,4000000,en,15.878,"Comedy, Mystery, Romance","Stanley Donen Films, Universal Pictures",United States of America,"English, French, German, Italian",1963.0,1960.0,1960s
+11113,My Fair Lady,7.5,1161,Released,1964-10-21,72661442,170,17000000,en,19.547,"Romance, Drama, Comedy",Warner Bros. Pictures,United States of America,English,1964.0,1960.0,1960s
+907,Doctor Zhivago,7.517,1019,Released,1965-12-22,111858363,200,11000000,en,21.684,"Drama, Romance, War","Metro-Goldwyn-Mayer, Carlo Ponti Production","Italy, United Kingdom, United States of America","English, Russian",1965.0,1960.0,1960s
+506,Marnie,7.159,1004,Released,1964-07-17,7000000,130,2135000,en,13.143,"Thriller, Mystery, Drama, Romance, Crime","Universal Pictures, Alfred J. Hitchcock Productions",United States of America,English,1964.0,1960.0,1960s
+1628,Jules and Jim,7.6,867,Released,1962-01-23,8000000,110,3162500,fr,15.823,"Drama, Romance","Les Films du Carrosse, Sédif Productions (as S.E.D.I.F.)",France,"English, French, German",1962.0,1960.0,1960s
+990,The Hustler,7.704,866,Released,1961-09-25,7600000,134,2000000,en,13.673,"Drama, Romance","Rossen Films, 20th Century Fox",United States of America,English,1961.0,1960.0,1960s
+662,La Jetée,7.877,799,Released,1962-02-16,8000000,28,3162500,fr,14.466,"Romance, Science Fiction","Argos Films, Radio-Télévision Française",France,"German, French",1962.0,1960.0,1960s
+649,Belle de Jour,7.398,774,Released,1967-05-24,8000000,101,3162500,fr,34.246,"Drama, Romance","Paris Films Productions, Five Films, Robert et Raymond Hakim","France, Italy","French, Mongolian, Spanish",1967.0,1960.0,1960s
+1879,Guess Who's Coming to Dinner,7.568,744,Released,1967-12-11,56666667,108,4000000,en,16.738,"Drama, Comedy, Romance","Stanley Kramer Productions, Columbia Pictures",United States of America,English,1967.0,1960.0,1960s
+2134,The Time Machine,7.35,735,Released,1960-05-25,5902,103,750000,en,26.468,"Thriller, Adventure, Fantasy, Science Fiction, Romance","Galaxy Films Inc., George Pal Productions, Metro-Goldwyn-Mayer",United States of America,English,1960.0,1960.0,1960s
+5967,The Umbrellas of Cherbourg,7.393,676,Released,1964-02-19,8000000,93,7,fr,15.686,"Drama, Romance","Parc Film, Madeleine Films, Beta Film","France, Germany",French,1964.0,1960.0,1960s
+8095,Cleopatra,7.1,653,Released,1963-06-12,71000000,248,44000000,en,20.828,"Drama, History, Romance","MCL Films S.A., Walwa Films S.A., 20th Century Fox","United States of America, United Kingdom, Switzerland",English,1963.0,1960.0,1960s
+6003,Romeo and Juliet,7.354,602,Released,1968-04-02,38901218,138,3162500,en,16.115,"Drama, Romance","Paramount, Dino de Laurentiis Cinematografica, BHE Films, Verona Produzione","Italy, United Kingdom","English, Italian",1968.0,1960.0,1960s
+41050,La Notte,7.955,594,Released,1961-01-24,8000000,122,3162500,it,14.872,"Drama, Romance","Nepi Film, Silver Films, Sofitedip","Italy, France",Italian,1961.0,1960.0,1960s
+17887,Barefoot in the Park,7.103,530,Released,1967-05-25,30000000,106,2000000,en,11.079,"Comedy, Romance","Nancy Enterprises Inc. (I), Paramount, Hal Wallis Productions",United States of America,English,1967.0,1960.0,1960s
+2433,The Young Girls of Rochefort,7.659,527,Released,1967-03-08,8000000,126,3162500,fr,13.302,"Romance, Comedy, Drama","Parc Film, Madeleine Films",France,French,1967.0,1960.0,1960s
+3001,How to Steal a Million,7.489,527,Released,1966-07-13,4400000,123,6400000,en,17.969,"Comedy, Crime, Romance","World Wide Productions, 20th Century Fox",United States of America,English,1966.0,1960.0,1960s
+8422,Rocco and His Brothers,8.068,513,Released,1960-10-06,8000000,178,3162500,it,15.651,"Crime, Drama, Romance","Titanus, Les Films Marceau","Italy, France",Italian,1960.0,1960.0,1960s
+8073,Band of Outsiders,7.58,502,Released,1964-08-05,182857,97,120000,fr,10.626,"Crime, Drama, Romance","Orsay Films, Anouchka Films, Columbia Films",France,"English, French",1964.0,1960.0,1960s
+49687,Marriage Italian Style,7.767,449,Released,1964-12-18,8000000,102,3162500,it,12.004,"Drama, Comedy, Romance","Compagnia Cinematografica Champion, Les Films Concordia","Italy, France",Italian,1964.0,1960.0,1960s
+4024,Last Year at Marienbad,7.5,437,Released,1961-05-25,8000000,95,3162500,fr,10.676,"Drama, Romance","Cineriz, Cormoran Films, Silver Films, Argos Films, Cinétel, Terra Film","France, Italy",French,1961.0,1960.0,1960s
+912,The Thomas Crown Affair,6.85,431,Released,1968-06-26,14000000,102,4300000,en,16.695,"Crime, Romance","The Mirisch Company, Solar Productions, Simkoe",United States of America,English,1968.0,1960.0,1960s
+21135,L'Eclisse,7.807,418,Released,1962-04-12,8000000,126,3162500,it,9.4,"Romance, Drama","Cineriz, Interopa Film, Paris Film Productions","Italy, France","English, Italian",1962.0,1960.0,1960s
+42801,"Yesterday, Today and Tomorrow",7.554,377,Released,1963-12-21,8000000,119,3162500,it,11.988,"Drama, Comedy, Romance","Les Films Concordia, Compagnia Cinematografica Champion","France, Italy",Italian,1963.0,1960.0,1960s
+18331,The Nutty Professor,6.6,374,Released,1963-06-04,8000000,107,3162500,en,16.785,"Comedy, Romance, Science Fiction","Paramount, Jerry Lewis Productions",United States of America,"English, French, Italian",1963.0,1960.0,1960s
+255,Stolen Kisses,7.328,373,Released,1968-09-04,1500000,90,350000,fr,11.305,"Comedy, Drama, Romance","Les Films du Carrosse, Les Productions Artistes Associés",France,French,1968.0,1960.0,1960s
+16085,Funny Girl,7.207,363,Released,1968-09-19,52223306,155,14000000,en,15.987,"Comedy, Drama, Romance","Columbia Pictures, Rastar Productions",United States of America,English,1968.0,1960.0,1960s
+2690,Irma la Douce,7.451,357,Released,1963-06-05,25200000,147,5000000,en,14.768,"Comedy, Romance","Phalanx Productions, The Mirisch Company, United Artists",United States of America,English,1963.0,1960.0,1960s
+4710,Masculin Féminin,7.336,342,Released,1966-03-22,8000000,105,3162500,fr,10.902,"Drama, Romance","SF Studios, Sandrews, Anouchka Films, Argos Films","Sweden, France","English, French, Swedish",1966.0,1960.0,1960s
+31522,A Woman Is a Woman,7.4,332,Released,1961-09-06,100655,83,160000,fr,7.282,"Comedy, Drama, Romance","Euro International Film, Rome Paris Films","France, Italy",French,1961.0,1960.0,1960s
+11536,The Misfits,6.939,329,Released,1961-02-01,8200000,124,4000000,en,15.113,"Western, Drama, Romance","United Artists, Seven Arts Productions, Metro-Goldwyn-Mayer",United States of America,English,1961.0,1960.0,1960s
+11506,The Silence,7.497,326,Released,1963-09-23,8000000,95,3162500,sv,8.397,"Drama, Romance",SF Studios,Sweden,"Spanish, Swedish, English, German, French",1963.0,1960.0,1960s
+14030,"Hello, Dolly!",6.943,323,Released,1969-12-12,33208099,149,24000000,en,15.786,"Comedy, Romance, Music","Chenault Productions, 20th Century Fox",United States of America,English,1969.0,1960.0,1960s
+20875,Operation Y and Other Shurik's Adventures,7.927,268,Released,1965-07-24,8000000,95,3162500,ru,14.28,"Comedy, Romance, Crime",Mosfilm,Soviet Union,"Russian, Uzbek, Ukrainian",1965.0,1960.0,1960s
+48831,My Night at Maud's,7.734,250,Released,1969-06-04,8000000,110,3162500,fr,9.764,"Romance, Comedy, Drama","Two World Entertainment, FFD, Les Films de la Pléiade, Les Films des deux mondes, Les Films du Carrosse, Les Films du Losange, Les Productions de la Guéville, Renn Productions, Simar Films, SFP",France,French,1969.0,1960.0,1960s
+16638,El Cid,6.856,243,Released,1961-10-24,8000000,182,6250000,en,13.179,"Action, Drama, History, Romance, War","Samuel Bronston Productions, Dear Film, Allied Artists Pictures","Italy, United States of America","English, Latin",1961.0,1960.0,1960s
+28569,Splendor in the Grass,7.452,242,Released,1961-10-10,8000000,124,3162500,en,13.34,"Drama, Romance","Newton Productions, NBI Productions, Warner Bros. Pictures",United States of America,English,1961.0,1960.0,1960s
+42726,A Man and a Woman,7.296,235,Released,1966-05-27,8000000,102,3162500,fr,7.747,"Drama, Romance",Les Films 13,France,French,1966.0,1960.0,1960s
+256,Antoine and Colette,7.225,227,Released,1962-06-22,8000000,30,3162500,fr,9.782,"Comedy, Drama, Romance",Les Films du Carrosse,France,French,1962.0,1960.0,1960s
+40641,Lola,7.177,223,Released,1961-03-03,8000000,89,3162500,fr,12.279,"Drama, Romance","Rome Paris Films, Carlo Ponti Production",France,"French, English",1961.0,1960.0,1960s
+5767,Two for the Road,7.016,219,Released,1967-04-27,8000000,112,3162500,en,11.188,"Comedy, Drama, Romance",Stanley Donen Films,United Kingdom,"English, Italian, French",1967.0,1960.0,1960s
+11694,Cat Ballou,6.374,215,Released,1965-06-24,20666667,97,3162500,en,10.31,"Comedy, Romance, Western","Harold Hecht Productions, Columbia Pictures",United States of America,English,1965.0,1960.0,1960s
+20878,"Kidnapping, Caucasian Style",7.888,201,Released,1967-04-01,8000000,82,3162500,ru,9.392,"Comedy, Romance, Music","Mosfilm, Goskino USSR",Soviet Union,Russian,1967.0,1960.0,1960s
+4837,La Collectionneuse,6.9,197,Released,1967-03-02,8000000,86,3162500,fr,7.429,"Drama, Comedy, Romance","Rome Paris Films, Les Films du Losange",France,"French, English",1967.0,1960.0,1960s
+28289,Cactus Flower,7.161,190,Released,1969-12-16,25800000,103,3000000,en,12.373,"Comedy, Romance","Frankovich Productions, Columbia Pictures",United States of America,English,1969.0,1960.0,1960s
+15598,Alfie,6.456,181,Released,1966-03-29,8000000,114,3162500,en,11.875,"Comedy, Drama, Romance","Paramount, Lewis Gilbert Productions",United Kingdom,English,1966.0,1960.0,1960s
+5769,Tom Jones,6.0,179,Released,1963-08-24,37600000,128,1000000,en,11.091,"Adventure, Comedy, Romance",Woodfall Film Productions,United Kingdom,English,1963.0,1960.0,1960s
+1719,The Soft Skin,7.187,179,Released,1964-04-20,8000000,119,3162500,fr,11.28,"Drama, Romance","Les Films du Carrosse, Societé d'Exploitation et de Distribution de Films (SEDIF), Simar Films",France,"French, Portuguese, English",1964.0,1960.0,1960s
+53023,Happiness,7.497,176,Released,1965-02-10,8000000,79,3162500,fr,9.042,"Drama, Romance",Parc Film,France,French,1965.0,1960.0,1960s
+1651,Mississippi Mermaid,6.624,173,Released,1969-06-18,7356000,123,1600000,fr,6.643,"Crime, Drama, Romance, Thriller","Produzioni Associate Delphos, Les Films du Carrosse, Les Productions Artistes Associés","France, Italy",French,1969.0,1960.0,1960s
+30462,The Comancheros,6.744,172,Released,1961-12-22,8000000,105,4260000,en,12.27,"Romance, Western, Action, Adventure",20th Century Fox,United States of America,English,1961.0,1960.0,1960s
+53021,"Kiss Me, Stupid",7.156,170,Released,1964-12-22,8000000,125,3500000,en,10.683,"Comedy, Romance","Phalanx Productions, Claude Productions, The Mirisch Company, United Artists, Lopert Pictures Corporation",United States of America,English,1964.0,1960.0,1960s
+32488,Days of Wine and Roses,7.467,166,Released,1963-01-17,8000000,117,3162500,en,12.024,"Drama, Romance","Jalem Productions, Warner Bros. Pictures",United States of America,English,1963.0,1960.0,1960s
+42694,Who's That Knocking at My Door,6.265,162,Released,1967-11-15,8000000,90,3162500,en,10.461,"Drama, Romance",Trimod Films,United States of America,English,1967.0,1960.0,1960s
+6643,The Unforgiven,6.234,160,Released,1960-04-06,8000000,125,5000000,en,15.778,"Romance, Western, Drama","Hill-Hecht-Lancaster Productions, James Productions, United Artists",United States of America,English,1960.0,1960.0,1960s
+22829,Paris When It Sizzles,6.309,160,Released,1964-03-16,8000000,110,3162500,en,9.672,"Romance, Comedy","Paramount, Richard Quine Productions, George Axelrod Productions",United States of America,English,1964.0,1960.0,1960s
+13671,The Music Man,7.122,156,Released,1962-06-19,8000000,151,3162500,en,10.392,"Comedy, Family, Music, Romance",Warner Bros. Pictures,United States of America,English,1962.0,1960.0,1960s
+44450,Angelique,6.912,153,Released,1964-12-08,8000000,117,3162500,fr,12.437,"Adventure, Romance, History","Compagnie Industrielle et Commerciale Cinématographique (CICC), Fono Roma, Franco London Films","France, Italy, Germany",French,1964.0,1960.0,1960s
+2984,A Countess from Hong Kong,6.135,152,Released,1967-01-05,2000000,107,3500000,en,9.993,"Comedy, Romance","Universal Pictures, Charles Chaplin Productions",United Kingdom,English,1967.0,1960.0,1960s
+30295,Father Goose,7.007,152,Released,1964-12-10,8000000,118,3162500,en,14.682,"Adventure, Comedy, Romance",Granox Productions,United States of America,"Italian, French, English, Japanese",1964.0,1960.0,1960s
+25560,The Taming of the Shrew,6.987,151,Released,1967-03-08,8000000,117,4000000,en,20.239,"Comedy, Romance","Columbia Pictures, Royal Films International, FAI","Italy, United States of America","English, Latin",1967.0,1960.0,1960s
+12708,That Touch of Mink,6.507,148,Released,1962-06-14,8000000,99,3162500,en,11.301,"Comedy, Romance","Universal Pictures, Arwin Productions",United States of America,"Italian, English",1962.0,1960.0,1960s
+24014,Let's Make Love,6.463,148,Released,1960-09-08,8000000,119,3162500,en,10.883,"Comedy, Romance","The Company of Artists, 20th Century Fox",United States of America,"Arabic, German, French, Italian, English",1960.0,1960.0,1960s
+60773,Bay of Angels,6.789,147,Released,1963-03-01,8000000,84,3162500,fr,7.789,"Romance, Drama",Sud-Pacifique Films,"France, Monaco",French,1963.0,1960.0,1960s
+23030,Arabesque,6.2,145,Released,1966-05-04,8000000,105,4800000,en,8.47,"Adventure, Comedy, Romance, Thriller, Action, Crime","Universal Pictures, Stanley Donen Films",United States of America,English,1966.0,1960.0,1960s
+39387,Loves of a Blonde,7.1,144,Released,1965-11-12,8000000,81,3162500,cs,9.224,"Drama, Comedy, Romance",Filmové studio Barrandov,Czechoslovakia,Czech,1965.0,1960.0,1960s
+26782,Shadows of Forgotten Ancestors,7.7,139,Released,1965-10-18,8000000,91,3162500,uk,10.707,"Drama, Romance",Dovzhenko Film Studios,Soviet Union,Ukrainian,1965.0,1960.0,1960s
+3681,What's New Pussycat?,5.963,136,Released,1965-06-22,8000000,108,3162500,en,10.629,"Comedy, Romance",Famous Artists Productions,"France, United States of America",English,1965.0,1960.0,1960s
+18209,Bedazzled,6.248,135,Released,1967-10-30,8000000,103,600000,en,11.392,"Fantasy, Comedy, Romance",Stanley Donen Films,United Kingdom,English,1967.0,1960.0,1960s
+61711,La Vérité,7.7,135,Released,1960-11-02,8000000,127,3162500,fr,9.269,"Drama, Romance, Crime","Han Productions, C.E.I.A.P., Iéna Productions","France, Italy","English, French",1960.0,1960.0,1960s
+22650,Any Number Can Win,7.2,134,Released,1963-03-19,8000000,118,3162500,fr,8.097,"Romance, Crime, Drama","Compagnia Cinematografica Mondiale (CCM), Compagnie Internationale de Productions Cinématographiques (CIPRA), Cité Films","France, Italy",French,1963.0,1960.0,1960s
+34181,Gertrud,7.2,132,Released,1964-12-19,8000000,119,3162500,da,6.941,"Drama, Romance",Palladium,Denmark,Danish,1964.0,1960.0,1960s
+40894,Lover Come Back,7.027,130,Released,1961-12-20,16937969,107,3162500,en,6.469,"Comedy, Romance","7 Pictures, Nob Hill Productions Inc., Arwin Productions",United States of America,English,1961.0,1960.0,1960s
+14703,The Night of the Iguana,7.135,130,Released,1964-08-06,12000000,118,3000000,en,10.844,"Drama, Romance","Seven Arts Productions, Metro-Goldwyn-Mayer",United States of America,"English, Spanish",1964.0,1960.0,1960s
+63892,"Léon Morin, Priest",6.98,128,Released,1961-09-21,8000000,117,3162500,fr,6.037,"Romance, Drama","Rome Paris Films, Concordia Compagnia Cinematografica","France, Italy","German, French, English",1961.0,1960.0,1960s
+20848,The White Sun of the Desert,7.203,128,Released,1969-12-14,8000000,83,3162500,ru,7.716,"Action, Drama, Romance, Comedy, Adventure, War","Lenfilm, Mosfilm",Soviet Union,Russian,1969.0,1960.0,1960s
+15875,Donovan's Reef,6.212,125,Released,1963-06-12,6600000,109,2686000,en,10.773,"Adventure, Comedy, Romance",Paramount,United States of America,"French, English, Italian",1963.0,1960.0,1960s
+52959,Star!,6.553,122,Released,1968-07-18,14000000,176,14320000,en,7.712,"Drama, Music, Romance","Robert Wise Productions, 20th Century Fox",United States of America,English,1968.0,1960.0,1960s
+37230,Saturday Night and Sunday Morning,6.971,120,Released,1960-10-27,8000000,90,3162500,en,10.207,"Drama, Romance",Woodfall Film Productions,United Kingdom,English,1960.0,1960.0,1960s
+2098,Viva Las Vegas,6.271,120,Released,1964-02-08,9400000,85,1000000,en,7.446,"Comedy, Drama, Music, Romance","Jack Cummings Productions, Winters Hollywood Entertainment Holdings Corporation, Metro-Goldwyn-Mayer",United States of America,English,1964.0,1960.0,1960s
+45267,Boccaccio '70,7.034,119,Released,1962-02-22,8000000,208,3162500,it,11.538,"Romance, Fantasy, Comedy","Cineriz, Francinex, Concordia Compagnia Cinematografica, Gray Film","France, Italy","German, Italian",1962.0,1960.0,1960s
+35790,Charulata,7.6,119,Released,1964-04-17,8000000,117,3162500,bn,10.34,"Drama, Romance",R.D. Bansal & Co.,India,"Bengali, English",1964.0,1960.0,1960s
+22183,Angelique and the King,6.6,119,Released,1966-01-31,8000000,100,3162500,fr,14.275,"Adventure, History, Romance","Les Films Borderie, Fono Roma, Francos Films","France, Italy, Germany",French,1966.0,1960.0,1960s
+25767,The Grass Is Greener,6.298,118,Released,1960-12-23,6000000,104,3162500,en,7.166,"Comedy, Romance",Grandon Productions,United Kingdom,English,1960.0,1960.0,1960s
+24134,Darling,6.756,117,Released,1965-08-03,8000000,122,3162500,en,16.381,"Drama, Romance","Vic Films Productions, Joseph Janni Production",United Kingdom,"English, French, Italian",1965.0,1960.0,1960s
+3547,Reflections in a Golden Eye,6.496,116,Released,1967-10-13,8000000,108,4500000,en,7.205,"Drama, Romance, Thriller",Warner Bros-Seven Arts,United States of America,English,1967.0,1960.0,1960s
+29478,A Raisin in the Sun,7.634,112,Released,1961-05-28,8000000,128,1500000,en,7.52,"Drama, Romance",Columbia Pictures,United States of America,English,1961.0,1960.0,1960s
+44453,Angelique: The Road To Versailles,6.9,110,Released,1965-07-07,8000000,105,3162500,fr,9.241,"Adventure, Mystery, Romance",Compagnie Industrielle et Commerciale Cinématographique (CICC),"France, Italy, Germany",French,1965.0,1960.0,1960s
+56233,The Girl with a Pistol,6.817,109,Released,1968-09-20,8000000,102,3162500,it,10.791,"Romance, Comedy, Drama",Documento Film,"Italy, United Kingdom","English, Italian",1968.0,1960.0,1960s
+4939,Send Me No Flowers,6.813,107,Released,1964-10-14,8000000,100,3162500,en,7.773,"Comedy, Romance",Universal Pictures,United States of America,English,1964.0,1960.0,1960s
+40652,The Married Woman,6.995,107,Released,1964-12-04,8000000,95,120000,fr,9.496,"Drama, Romance","Orsay Films, Anouchka Films",France,French,1964.0,1960.0,1960s
+39231,Man's Favorite Sport?,7.0,106,Released,1964-01-31,8000000,120,3162500,en,8.446,"Comedy, Romance","Universal Pictures, Gibraltar Productions, Laurel Productions",United States of America,English,1964.0,1960.0,1960s
+22522,Anne of the Thousand Days,7.005,104,Released,1969-12-18,8000000,145,3162500,en,11.279,"Drama, History, Romance","Hal Wallis Productions, Universal Pictures",United Kingdom,"Spanish, English",1969.0,1960.0,1960s
+41857,Bandolero!,6.534,104,Released,1968-06-01,12000000,106,3162500,en,10.749,"Romance, Western",20th Century Fox,United States of America,English,1968.0,1960.0,1960s
+3055,Valley of the Dolls,5.9,103,Released,1967-12-27,50000000,123,5000000,en,19.902,"Drama, Romance","Red Lion, 20th Century Fox",United States of America,English,1967.0,1960.0,1960s
+81399,The Bakery Girl of Monceau,6.961,103,Released,1963-01-01,8000000,23,3162500,fr,7.675,Romance,"Studios Africa, Les Films du Losange","Algeria, France",French,1963.0,1960.0,1960s
+44446,Angelique and the Sultan,6.529,102,Released,1968-03-13,8000000,105,3162500,fr,8.255,"Adventure, Romance, History",Compagnie Industrielle et Commerciale Cinématographique (CICC),"France, Italy, Germany",French,1968.0,1960.0,1960s
+20932,Father Frost,6.305,100,Released,1964-10-24,8000000,79,3162500,ru,9.502,"Family, Fantasy, Comedy, Romance",Gorky Film Studios,Soviet Union,Russian,1964.0,1960.0,1960s
+33632,Sweet Bird of Youth,6.88,100,Released,1962-03-21,8000000,120,3162500,en,10.428,"Drama, Romance","Roxbury Productions, Metro-Goldwyn-Mayer",United States of America,English,1962.0,1960.0,1960s
+26535,Billy Liar,6.919,99,Released,1963-08-15,35609,98,3162500,en,10.076,"Comedy, Drama, Romance","Vic Films Productions, Waterfall Productions",United Kingdom,English,1963.0,1960.0,1960s
+29266,War and Peace,7.727,99,Released,1966-03-14,8000000,422,100000000,ru,10.31,"War, Drama, History, Romance",Mosfilm,Soviet Union,"German, French, Hungarian, Russian",1966.0,1960.0,1960s
+11396,The Last Adventure,6.857,98,Released,1967-04-12,8000000,112,3162500,fr,9.057,"Adventure, Drama, Romance","SNC, CGIC, Compagnia Generale Finanziaria Cinematografica","France, Italy",French,1967.0,1960.0,1960s
+42788,Before the Revolution,7.077,97,Released,1964-05-13,8000000,107,3162500,it,5.519,"Romance, Drama",Iride Cinematografica,Italy,Italian,1964.0,1960.0,1960s
+74544,Accident,6.198,96,Released,1967-02-09,8000000,105,600000,en,13.999,"Crime, Drama, Romance",Royal Avenue Chelsea,United Kingdom,English,1967.0,1960.0,1960s
+34145,The Big Risk,7.191,94,Released,1960-03-23,8000000,110,3162500,fr,8.313,"Crime, Thriller, Romance","Les Films Odéon, Mondex Films, Filmsonor, Zebra Film","France, Italy","French, Italian",1960.0,1960.0,1960s
+66027,Women in Love,6.6,93,Released,1969-09-13,8000000,131,1250000,en,10.744,"Drama, Romance",Brandywine Productions Ltd.,United Kingdom,"German, English, Italian",1969.0,1960.0,1960s
+6523,North to Alaska,6.624,93,Released,1960-11-07,8000000,122,3500000,en,18.799,"Western, Comedy, Romance",20th Century Fox,United States of America,English,1960.0,1960.0,1960s
+29146,Charly,6.5,92,Released,1968-09-23,814666,103,950000,en,8.696,"Drama, Romance, Science Fiction","ABC Pictures, Cinerama Releasing Corporation",United States of America,English,1968.0,1960.0,1960s
+86764,Suzanne’s Career,6.56,92,Released,1963-02-01,8000000,54,3162500,fr,5.229,"Drama, Romance",Les Films du Losange,France,French,1963.0,1960.0,1960s
+47837,The Fugitive Kind,7.0,91,Released,1960-04-14,8000000,119,3162500,en,6.654,"Romance, Drama","Pennebaker Productions, United Artists",United States of America,English,1960.0,1960.0,1960s
+61475,Pale Flower,7.39,91,Released,1964-03-01,8000000,96,3162500,ja,6.919,"Drama, Crime, Romance, Action","Ninjin Club, Shochiku",Japan,Japanese,1964.0,1960.0,1960s
+17768,A Funny Thing Happened on the Way to the Forum,6.139,90,Released,1966-10-16,8000000,99,3162500,en,6.178,"Comedy, Music, Romance","United Artists, Melvin Frank Production","United Kingdom, United States of America",English,1966.0,1960.0,1960s
+33364,A Patch of Blue,7.624,89,Released,1965-12-10,6792000,105,800000,en,10.222,"Drama, Romance",Metro-Goldwyn-Mayer,United States of America,English,1965.0,1960.0,1960s
+13343,The Ghost & Mr. Chicken,6.659,88,Released,1966-01-20,8000000,90,700000,en,8.093,"Comedy, Family, Mystery, Romance",Universal Pictures,United States of America,"English, Spanish",1966.0,1960.0,1960s
+20975,The Girls,7.563,87,Released,1962-03-07,8000000,96,3162500,ru,5.562,"Comedy, Romance",Mosfilm,Soviet Union,Russian,1962.0,1960.0,1960s
+1676,Will Penny,6.44,83,Released,1967-12-19,8000000,110,3162500,en,13.063,"Western, Romance",Paramount,United States of America,English,1967.0,1960.0,1960s
+65012,This Property Is Condemned,6.311,82,Released,1966-08-03,2600000,110,4620000,en,9.986,"Drama, Romance","Seven Arts Productions, Paramount",United States of America,English,1966.0,1960.0,1960s
+32489,Thoroughly Modern Millie,6.883,81,Released,1967-03-22,8000000,138,3162500,en,11.093,"Comedy, Music, Romance","Ross Hunter Productions, Universal Pictures",United States of America,"German, English, Spanish, French, Italian",1967.0,1960.0,1960s
+49697,Girl with a Suitcase,7.3,80,Released,1961-02-09,8000000,121,3162500,it,6.68,"Comedy, Drama, Romance","Titanus, Société Générale de Cinématographie (S.G.C.)","Italy, France",Italian,1961.0,1960.0,1960s
+42305,Who's Minding the Store?,7.0,78,Released,1963-11-28,8000000,90,3162500,en,8.987,"Comedy, Romance",Paramount,United States of America,English,1963.0,1960.0,1960s
+30080,Ship of Fools,6.571,78,Released,1965-07-29,8000000,149,3162500,en,5.853,"Drama, Romance","Stanley Kramer Productions, Columbia Pictures",United States of America,"English, Spanish, German",1965.0,1960.0,1960s
+38775,Night Tide,6.349,76,Released,1961-07-01,8000000,84,3162500,en,5.72,"Thriller, Mystery, Romance, Horror","Phoenix Films, The Filmgroup, American International Pictures",United States of America,English,1961.0,1960.0,1960s
+3469,Far from the Madding Crowd,6.8,75,Released,1967-06-18,8000000,166,3162500,en,9.465,"Drama, Romance, History","Vic Films Productions, Metro-Goldwyn-Mayer",United Kingdom,English,1967.0,1960.0,1960s
+82311,Wild River,7.367,75,Released,1960-05-26,8000000,110,3162500,en,8.691,"Drama, Romance",20th Century Fox,United States of America,English,1960.0,1960.0,1960s
+32969,Pretty Poison,6.793,75,Released,1968-07-18,8000000,89,1800000,en,4.839,"Crime, Drama, Romance, Thriller",20th Century Fox,United States of America,English,1968.0,1960.0,1960s
+11799,Viva Maria!,6.1,73,Released,1965-11-22,8000000,120,3162500,fr,8.183,"Adventure, Comedy, Romance, Western","Nouvelles Éditions de Films (NEF), Les Productions Artistes Associés, Vides Cinematografica","France, Italy","Spanish, German, English, French",1965.0,1960.0,1960s
+30204,"Move Over, Darling",6.658,73,Released,1963-12-19,8000000,103,3162500,en,7.156,"Comedy, Romance",Arcola Pictures,United States of America,"Spanish, English",1963.0,1960.0,1960s
+18692,Fun in Acapulco,5.8,71,Released,1963-11-27,6758000,97,3162500,en,7.349,"Comedy, Romance, Music","Paramount, Wallis-Hazen Inc.",United States of America,English,1963.0,1960.0,1960s
+35188,The Disorderly Orderly,6.331,71,Released,1964-12-16,8000000,89,3162500,en,10.667,"Comedy, Romance","Jerry Lewis Productions, Paramount",United States of America,English,1964.0,1960.0,1960s
+84636,The Immortal Story,7.321,70,Released,1968-06-01,8000000,63,3162500,en,9.183,"Drama, Romance, TV Movie","Albina Productions S.a.r.l., Office de Radiodiffusion Télévision Française",France,English,1968.0,1960.0,1960s
+124611,Time to Love,7.696,69,Released,1965-10-09,8000000,89,3162500,tr,6.195,"Drama, Romance",Troya Film,Turkey,Turkish,1965.0,1960.0,1960s
+32726,Hellfighters,6.384,69,Released,1968-11-27,8000000,121,3162500,en,5.963,"Action, Adventure, Romance",Universal Pictures,United States of America,"English, Spanish",1968.0,1960.0,1960s
+38151,It Started in Naples,6.36,68,Released,1960-08-06,8000000,100,3162500,en,10.029,"Comedy, Romance, Drama","Capri Productions, Paramount",United States of America,"English, Italian",1960.0,1960.0,1960s
+22386,Come September,6.8,67,Released,1961-01-01,14170000,112,3162500,en,9.055,"Comedy, Romance","Universal International Pictures, Raoul Walsh Enterprises",United States of America,"English, Italian",1961.0,1960.0,1960s
+66956,This Special Friendship,8.149,67,Released,1964-09-04,8000000,96,3162500,fr,8.706,"Drama, Romance","Lux Compagnie Cinématographique de France, Progéfi",France,French,1964.0,1960.0,1960s
+23574,What a Way to Go!,7.1,66,Released,1964-10-12,13298000,111,20000000,en,8.075,"Comedy, Romance","APJAC Productions, Orchard Productions",United States of America,"French, English",1964.0,1960.0,1960s
+43685,Amphibian Man,6.946,65,Released,1962-01-03,8000000,96,3162500,ru,3.581,"Adventure, Science Fiction, Romance","Lenfilm, Goskino USSR",Soviet Union,Russian,1962.0,1960.0,1960s
+26817,Sex and the Single Girl,6.662,65,Released,1964-12-25,8000000,110,3162500,en,9.691,"Comedy, Romance","Fernwood Productions Inc., Reynard, Warner Bros. Pictures",United States of America,English,1964.0,1960.0,1960s
+42618,Sweet Charity,6.731,65,Released,1969-02-25,20000000,149,8000000,en,8.359,"Comedy, Music, Romance",Universal Pictures,United States of America,English,1969.0,1960.0,1960s
+11387,Lord Jim,6.8,65,Released,1965-02-15,8000000,154,3162500,en,9.212,"Adventure, Drama, Romance","Columbia British Productions, Columbia Pictures, Keep Films","United Kingdom, United States of America",English,1965.0,1960.0,1960s
+56260,"Toto, Fabrizi and the Young People Today",7.203,64,Released,1960-08-18,8000000,92,3162500,it,4.556,"Romance, Comedy","D.D.L., Cine Produzione Astoria",Italy,Italian,1960.0,1960.0,1960s
+55836,A Gentle Woman,6.9,64,Released,1969-08-27,8000000,88,3162500,fr,5.86,"Romance, Drama","Marianne Productions, Parc Film",France,French,1969.0,1960.0,1960s
+22233,The Thrill of It All,7.111,63,Released,1963-07-17,8000000,108,3162500,en,7.902,"Comedy, Romance","Ross Hunter Productions, Arwin Productions",United States of America,English,1963.0,1960.0,1960s
+18978,Camelot,6.151,63,Released,1967-10-25,31500000,179,13000000,en,8.782,"Adventure, Music, Romance",Warner Bros-Seven Arts,United States of America,English,1967.0,1960.0,1960s
+43012,Taras Bulba,6.262,63,Released,1962-11-21,4000000,119,7000000,en,11.378,"Adventure, Romance, History, War, Drama","Avala Film, Harold Hecht Productions, United Artists","United States of America, Yugoslavia","English, Latin",1962.0,1960.0,1960s
+19414,Please Don't Eat the Daisies,6.159,63,Released,1960-03-31,5150000,112,1775000,en,7.337,"Comedy, Family, Romance","Euterpe Productions, Metro-Goldwyn-Mayer",United States of America,English,1960.0,1960.0,1960s
+49225,Age of Consent,5.96,62,Released,1969-05-13,8000000,108,3162500,en,11.585,"Comedy, Drama, Romance",Nautilus Productions,"Australia, United Kingdom",English,1969.0,1960.0,1960s
+42791,The Americanization of Emily,6.645,62,Released,1964-10-27,8000000,115,3162500,en,7.168,"Comedy, Drama, Romance, War","Filmways Pictures, Metro-Goldwyn-Mayer",United States of America,English,1964.0,1960.0,1960s
+60437,Lilith,6.484,62,Released,1964-10-01,8000000,114,3162500,en,6.649,"Drama, Romance, Thriller","Columbia Pictures, Centaur Enterprises",United States of America,English,1964.0,1960.0,1960s
+21323,More,6.574,61,Released,1969-08-04,8000000,117,3162500,de,6.43,"Romance, Drama, Crime","Jet Films, Les Films du Losange","Germany, France, Luxembourg","English, French, German, Spanish",1969.0,1960.0,1960s
+38720,Walk Don't Run,6.375,60,Released,1966-06-29,8000000,114,3162500,en,9.554,"Comedy, Romance",Columbia Pictures,United States of America,"English, Italian, Japanese",1966.0,1960.0,1960s
+43039,Never on Sunday,6.85,60,Released,1960-05-24,8000000,91,151000,el,4.622,"Comedy, Romance","MelinaFilm, Lopert Pictures Corporation",Greece,"English, Greek, Russian",1960.0,1960.0,1960s
+27419,The Good Girls,6.483,60,Released,1960-04-22,8000000,100,3162500,fr,5.091,"Mystery, Drama, Romance","Panitalia, Paris Film","France, Italy","Italian, French",1960.0,1960.0,1960s
+15734,Girls! Girls! Girls!,5.211,57,Released,1962-11-21,8000000,99,3162500,en,8.809,"Comedy, Music, Romance","Hal Wallis Productions, Paramount",United States of America,English,1962.0,1960.0,1960s
+54464,The Fiancés of Macdonald Bridge,6.4,56,Released,1961-01-01,8000000,5,3162500,fr,3.09,"Comedy, Romance",Rome Paris Films,France,No Language,1961.0,1960.0,1960s
+1787,Les Biches,6.241,56,Released,1968-03-22,8000000,100,3162500,fr,2.821,"Drama, Romance",Alexandra Films,"France, Italy",French,1968.0,1960.0,1960s
+32328,Gay Purr-ee,6.527,56,Released,1962-10-24,8000000,85,3162500,en,7.661,"Animation, Music, Romance, Family","United Productions of America (UPA), Warner Bros. Pictures",United States of America,"Spanish, English, French",1962.0,1960.0,1960s
+33666,The Glass Bottom Boat,6.2,56,Released,1966-06-09,8000000,110,3162500,en,8.429,"Comedy, Romance","Reame Productions, Euterpe Productions, Arwin Productions, Metro-Goldwyn-Mayer",United States of America,English,1966.0,1960.0,1960s
+42744,The Knack... and How to Get It,5.9,55,Released,1965-05-01,8000000,85,3162500,en,5.153,"Comedy, Romance",Woodfall Film Productions,United Kingdom,English,1965.0,1960.0,1960s
+70496,Woman in Chains,7.065,54,Released,1968-11-20,8000000,106,3162500,fr,4.958,"Drama, Romance","Fono Roma, Les Films Corona","France, Italy",French,1968.0,1960.0,1960s
+39495,Love with the Proper Stranger,6.7,54,Released,1963-12-25,8000000,102,8500000,en,4.962,"Comedy, Drama, Romance","Paramount, Boardwalk Productions",United States of America,"English, Italian",1963.0,1960.0,1960s
+68429,"Go, Go Second Time Virgin",6.9,54,Released,1969-01-01,8000000,66,3162500,ja,5.344,"Drama, Romance, Thriller",Wakamatsu Production,Japan,Japanese,1969.0,1960.0,1960s
+36236,The Witches,6.0,54,Released,1967-02-22,8000000,111,3162500,it,9.444,"Comedy, Drama, Romance","Les Productions Artistes Associés, Dino de Laurentiis Cinematografica","France, Italy",Italian,1967.0,1960.0,1960s
+33710,Paris Blues,6.5,52,Released,1961-09-27,8000000,98,3162500,en,8.423,"Romance, Drama, Music","Monmouth, Pennebaker Productions, Diane Productions, Jason Films, Monica Corp.",United States of America,"French, English",1961.0,1960.0,1960s
+85942,Model Shop,6.654,52,Released,1969-02-11,8000000,95,3162500,en,6.264,"Drama, Romance",Columbia Pictures,"France, United States of America",English,1969.0,1960.0,1960s
+42515,The Man Called Flintstone,6.269,52,Released,1966-08-03,8000000,89,3162500,en,5.758,"Animation, Family, Adventure, Music, Romance, Mystery, Comedy",Hanna-Barbera Productions,United States of America,English,1966.0,1960.0,1960s
+85035,Thumbelina,6.904,52,Released,1964-10-10,8000000,30,3162500,ru,2.313,"Adventure, Animation, Family, Romance",Soyuzmultfilm,Soviet Union,Russian,1964.0,1960.0,1960s
+71827,Patriotism,6.904,52,Released,1966-04-12,8000000,28,3162500,ja,4.909,"Drama, Romance","TOHO, Art Theatre Guild",Japan,"Japanese, No Language",1966.0,1960.0,1960s
+48612,The Arrangement,6.696,51,Released,1969-11-18,8000000,125,3162500,en,5.652,"Drama, Romance",Athena Productions,United States of America,English,1969.0,1960.0,1960s
+88527,Cruel Story of Youth,6.776,49,Released,1960-06-03,8000000,96,3162500,ja,7.411,"Drama, Romance, Crime",Shochiku,Japan,Japanese,1960.0,1960.0,1960s
+89484,Home from the Hill,6.8,49,Released,1960-03-03,8000000,150,3162500,en,11.297,"Drama, Romance",Sol C. Siegel Productions,United States of America,"English, French",1960.0,1960.0,1960s
+20879,Wedding in Malinovka,7.188,49,Released,1967-06-06,8000000,95,3162500,ru,2.675,"Comedy, Romance, Music",Lenfilm,Soviet Union,Russian,1967.0,1960.0,1960s
+42635,"Rachel, Rachel",6.49,49,Released,1968-08-26,3000000,101,780000,en,6.835,"Drama, Romance",Kayos Productions,United States of America,English,1968.0,1960.0,1960s
+83429,Evenings on a Farm near Dikanka,7.406,48,Released,1961-12-15,8000000,66,3162500,ru,1.817,"Comedy, Fantasy, Romance",Gorky Film Studios,Soviet Union,"Russian, Ukrainian",1961.0,1960.0,1960s
+33765,A Kind of Loving,6.927,48,Released,1962-04-12,581138,108,213084,en,3.705,"Drama, Romance","Vic Films Productions, Joseph Janni Production, Waterhall Productions",United Kingdom,English,1962.0,1960.0,1960s
+95838,Blood for a Silver Dollar,6.6,48,Released,1965-08-08,8000000,99,3162500,it,8.15,"Western, Action, Romance","Les Films Corona, Adriatica Film, Dorica Film, Explorer Film '58, Fono Roma, Franco Roma","France, Italy",Italian,1965.0,1960.0,1960s
+45948,A Story of Water,6.454,47,Released,1961-03-03,8000000,12,3162500,fr,2.849,"Adventure, Comedy, Romance",Les Films de la Pléiade,France,French,1961.0,1960.0,1960s
+27862,Walking the Streets of Moscow,7.564,47,Released,1964-04-11,8000000,78,3162500,ru,4.196,"Romance, Comedy",Mosfilm,Soviet Union,Russian,1964.0,1960.0,1960s
+62369,"Help Me, My Love",7.436,47,Released,1969-10-03,8000000,120,3162500,it,4.704,"Romance, Comedy",Documento Film,Italy,Italian,1969.0,1960.0,1960s
+90560,Red Angel,7.6,46,Released,1966-10-01,8000000,95,3162500,ja,6.954,"War, Drama, Romance, History",Daiei Film,Japan,Japanese,1966.0,1960.0,1960s
+73267,Three Plus Two,7.609,46,Released,1963-07-03,8000000,100,3162500,ru,2.972,"Comedy, Romance","Rīgas kinostudija, Gorky Film Studios",Soviet Union,Russian,1963.0,1960.0,1960s
+149465,"War and Peace, Part II: Natasha Rostova",7.402,46,Released,1966-07-20,8000000,98,3162500,ru,6.474,"Romance, Drama, History, War",Mosfilm,Soviet Union,Russian,1966.0,1960.0,1960s
+109667,David and Lisa,7.522,45,Released,1962-12-26,8000000,95,185000,en,6.659,"Drama, Romance","Vision Associates Productions, Lisa and David Company",United States of America,English,1962.0,1960.0,1960s
+71520,Last Woman on Earth,4.411,45,Released,1960-08-05,8000000,71,3162500,en,7.454,"Mystery, Romance, Science Fiction, Drama","Roger Corman Productions, The Filmgroup","Puerto Rico, United States of America",English,1960.0,1960.0,1960s
+8773,Love at Twenty,6.656,45,Released,1962-06-22,8000000,110,3162500,fr,4.248,"Drama, Romance","Ulysse Productions, Unitec Films, Cinesecolo, TOHO, Beta Film, Zespół Filmowy ""Kamera""","Germany, France, Italy, Japan, Poland","Italian, Japanese, Polish, French, German",1962.0,1960.0,1960s
+49683,Inside Daisy Clover,5.739,44,Released,1965-12-22,8000000,128,4500000,en,8.492,"Drama, Music, Romance","Park Place Production, Warner Bros. Pictures",United States of America,English,1965.0,1960.0,1960s
+55150,Invitation to a Gunfighter,5.67,44,Released,1964-10-14,8000000,92,3162500,en,4.91,"Romance, Western","Stanley Kramer Productions, Hermes Productions, Larcas Productions, United Artists",United States of America,English,1964.0,1960.0,1960s
+29722,The Girl on a Motorcycle,5.3,43,Released,1968-06-21,8000000,91,3162500,en,6.024,"Drama, Action, Thriller, Romance","Mid-Atlantic Film, Ares Production, SNC","France, United Kingdom",English,1968.0,1960.0,1960s
+45713,Double Suicide,7.0,43,Released,1969-05-24,8000000,105,3162500,ja,4.656,"Drama, Romance","hyogensha, Art Theatre Guild",Japan,Japanese,1969.0,1960.0,1960s
+2094,Roustabout,5.907,43,Released,1964-11-11,3000000,101,3162500,en,6.646,"Music, Romance","Hal Wallis Productions, Paramount",United States of America,English,1964.0,1960.0,1960s
+42795,The Moon-Spinners,5.826,43,Released,1964-07-16,8000000,118,3162500,en,8.567,"Mystery, Family, Thriller, Romance",Walt Disney Productions,United States of America,English,1964.0,1960.0,1960s
+138030,The Coward,7.119,42,Released,1965-05-07,8000000,70,3162500,bn,3.369,"Drama, Romance",R.D. Bansal & Co.,India,"English, Bengali",1965.0,1960.0,1960s
+61041,Woman Times Seven,6.44,42,Released,1967-09-29,8000000,100,3162500,en,5.891,"Romance, Comedy, Drama","Joseph E. Levine Productions, Embassy Pictures Corporation","Italy, France, United States of America",English,1967.0,1960.0,1960s
+17604,She,6.012,42,Released,1965-04-18,8000000,106,3162500,en,6.142,"Adventure, Fantasy, Romance","Hammer Film Productions, Metro-Goldwyn-Mayer",United Kingdom,English,1965.0,1960.0,1960s
+44519,Mughal-e-Azam,7.0,42,Released,1960-08-05,8000000,197,3162500,hi,3.108,"Drama, Romance",Sterling Investment Corp.,India,"Hindi, Urdu",1960.0,1960.0,1960s
+8745,It Happened at the World's Fair,5.805,41,Released,1963-04-03,8000000,105,3162500,en,5.199,"Comedy, Music, Romance","Ted Richmond Productions, Metro-Goldwyn-Mayer",United States of America,English,1963.0,1960.0,1960s
+18894,"Paradise, Hawaiian Style",5.171,41,Released,1966-06-15,2500000,91,2000000,en,4.139,"Music, Comedy, Romance",Paramount,United States of America,English,1966.0,1960.0,1960s
+25892,Cinderella,6.256,41,Released,1965-02-22,8000000,78,3162500,en,9.662,"Fantasy, Romance, TV Movie, Music",CBS Studios,United States of America,English,1965.0,1960.0,1960s
+77915,The Sandpiper,6.427,41,Released,1965-06-23,8000000,117,3162500,en,5.918,"Drama, Romance","Venice Productions, Filmways Pictures, Metro-Goldwyn-Mayer",United States of America,English,1965.0,1960.0,1960s
+42622,Finian's Rainbow,5.8,40,Released,1968-10-09,11600000,144,3500000,en,7.688,"Fantasy, Romance, Family",Warner Bros-Seven Arts,United States of America,English,1968.0,1960.0,1960s
+97105,Amblin',6.288,40,Released,1968-12-18,8000000,26,15000,en,2.696,"Drama, Romance",Sigma III Corp,United States of America,English,1968.0,1960.0,1960s
+42541,From the Terrace,6.7,40,Released,1960-07-15,8000000,149,3162500,en,6.675,"Drama, Romance",Linebrook,United States of America,English,1960.0,1960.0,1960s
+42719,Georgy Girl,6.488,40,Released,1966-08-04,8000000,99,3162500,en,7.822,"Comedy, Drama, Romance","Everglades Productions, Columbia Pictures",United Kingdom,"English, Italian",1966.0,1960.0,1960s
+164777,The Magnificent Cuckold,6.7,39,Released,1964-10-19,8000000,119,3162500,it,5.836,"Comedy, Romance",Les Films Copernic,"Italy, France",Italian,1964.0,1960.0,1960s
+73824,Love Is a Funny Thing,6.5,39,Released,1969-12-12,8000000,115,3162500,fr,3.305,"Drama, Romance","Produzioni Associate Delphos, Les Productions Artistes Associés, Les Films Ariane, Les Films 13","France, Italy","English, French",1969.0,1960.0,1960s
+14689,Hawaii,6.4,39,Released,1966-10-10,34562222,189,15000000,en,9.039,"Drama, Adventure, Romance, History","The Mirisch Company, United Artists, Pan Arts",United States of America,English,1966.0,1960.0,1960s
+43029,Bells Are Ringing,6.397,39,Released,1960-06-23,8000000,126,3162500,en,5.563,"Comedy, Music, Romance",Metro-Goldwyn-Mayer,United States of America,"French, English",1960.0,1960.0,1960s
+64525,Paranoia,5.962,39,Released,1969-02-07,8000000,91,3162500,it,4.14,"Drama, Romance, Thriller","Société Nouvelle de Cinématographie, Titanus","France, Italy",Italian,1969.0,1960.0,1960s
+257261,My Prostitute Love,7.7,38,Released,1968-05-25,8000000,89,3162500,tr,3.264,"Drama, Romance",Şeref Film,Turkey,Turkish,1968.0,1960.0,1960s
+12078,Larks on a String,7.039,38,Released,1969-01-01,8000000,94,3162500,cs,3.273,"Drama, Romance, Comedy",Filmové studio Barrandov,Czechoslovakia,Czech,1969.0,1960.0,1960s
+64079,The Gypsy Moths,6.054,37,Released,1969-08-29,8000000,107,3162500,en,6.19,"Romance, Drama, Action","John Frankenheimer Productions Inc., Metro-Goldwyn-Mayer, Edward Lewis Productions",United States of America,English,1969.0,1960.0,1960s
+111017,Return to Peyton Place,6.8,37,Released,1961-05-05,8000000,123,3162500,en,6.889,"Drama, Romance",Jerry Wald Productions,United States of America,English,1961.0,1960.0,1960s
+18691,Frankie and Johnny,5.743,37,Released,1966-03-31,8000000,87,3162500,en,8.319,"Comedy, Music, Romance",Edward Small Productions,United States of America,English,1966.0,1960.0,1960s
+126432,Two in the Shadow,7.861,36,Released,1967-11-18,8000000,108,3162500,ja,3.526,"Romance, Drama",TOHO,Japan,"English, Japanese",1967.0,1960.0,1960s
+42692,Elvira Madigan,6.8,36,Released,1967-04-24,8000000,91,3162500,sv,6.294,"Drama, Romance, History",Europa Film,Sweden,"Danish, Swedish",1967.0,1960.0,1960s
+42607,"Goodbye, Mr. Chips",6.75,36,Released,1969-11-05,8000000,155,9000000,en,8.479,"Drama, Music, Romance","APJAC Productions, Metro-Goldwyn-Mayer British Studios",United Kingdom,English,1969.0,1960.0,1960s
+42718,The Pornographers,7.403,36,Released,1966-03-12,8000000,128,3162500,ja,26.33,"Comedy, Drama, Romance","Nikkatsu Corporation, Imamura Productions",Japan,Japanese,1966.0,1960.0,1960s
+42728,You're a Big Boy Now,6.3,35,Released,1966-09-09,8000000,97,3162500,en,4.849,"Comedy, Romance",Seven Arts Productions,United States of America,English,1966.0,1960.0,1960s
+221213,María Isabel,8.1,35,Released,1967-04-25,8000000,116,3162500,es,1.702,"Comedy, Drama, Romance",Películas Rodríguez,Mexico,Spanish,1967.0,1960.0,1960s
+26299,Clambake,5.786,35,Released,1967-12-04,8000000,99,3162500,en,6.939,"Comedy, Music, Romance","Rhodes Pictures, Levy-Gardner-Laven, United Artists",United States of America,English,1967.0,1960.0,1960s
+47616,The Yellow Rolls-Royce,6.3,35,Released,1964-12-31,8000000,122,3900000,en,6.265,"Comedy, Drama, Romance","De Grunwald Productions, Metro-Goldwyn-Mayer British Studios",United Kingdom,English,1964.0,1960.0,1960s
+42696,"Love Affair, or the Case of the Missing Switchboard Operator",6.8,34,Released,1967-09-22,8000000,79,3162500,sh,1.818,"Drama, Comedy, Romance",Avala Film,Yugoslavia,Serbian,1967.0,1960.0,1960s
+42634,Petulia,5.9,34,Released,1968-06-10,1600000,105,3162500,en,6.986,"Drama, Romance","Warner Bros-Seven Arts, Petersham Pictures",United Kingdom,"Spanish, English",1968.0,1960.0,1960s
+294896,Love at Sea,7.057,34,Released,1966-05-01,8000000,73,3162500,fr,4.017,"Romance, Drama",Filmax,France,French,1966.0,1960.0,1960s
+18693,Speedway,5.691,34,Released,1968-06-07,8000000,94,3000000,en,3.835,"Comedy, Music, Romance",Metro-Goldwyn-Mayer,United States of America,English,1968.0,1960.0,1960s
+87208,Adalen 31,6.8,33,Released,1969-05-01,8000000,114,3162500,sv,2.728,"Drama, History, Romance",SF Studios,Sweden,Swedish,1969.0,1960.0,1960s
+104616,Tómbola,6.2,33,Released,1962-07-02,8000000,103,3162500,es,2.053,Romance,,Spain,Spanish,1962.0,1960.0,1960s
+42783,Kissin' Cousins,4.879,33,Released,1964-03-06,8000000,96,3162500,en,4.134,"Comedy, Music, Romance",Four-Leaf Productions,United States of America,English,1964.0,1960.0,1960s
+128960,The Substitute,6.3,33,Released,1961-12-31,8000000,10,3162500,en,1.76,"Comedy, Animation, Romance, Family",Zagreb Film,Yugoslavia,No Language,1961.0,1960.0,1960s
+76344,Two for the Seesaw,6.2,32,Released,1962-11-21,3000000,119,3162500,en,2.501,Romance,"Argyle Productions, Seesaw Productions, The Mirisch Company, United Artists",United States of America,English,1962.0,1960.0,1960s
+76000,The L-Shaped Room,6.7,32,Released,1962-11-20,8000000,126,3162500,en,3.387,"Drama, Romance","Romulus Films, British Lion Films",United Kingdom,English,1962.0,1960.0,1960s
+4932,A Guide for the Married Man,6.081,32,Released,1967-01-01,5000000,89,3325000,en,4.107,"Comedy, Romance",20th Century Fox,United States of America,English,1967.0,1960.0,1960s
+61194,Beyond the Time Barrier,6.0,32,Released,1960-09-08,8000000,75,125000,en,3.257,"Romance, Science Fiction",Miller Consolidated Pictures (MCP),United States of America,English,1960.0,1960.0,1960s
+45608,The World of Suzie Wong,6.5,32,Released,1960-11-10,8000000,126,3162500,en,6.522,"Drama, Romance","World Enterprises, Paramount","United Kingdom, United States of America","Mandarin, English",1960.0,1960.0,1960s
+61892,Sunday in New York,6.766,32,Released,1963-11-13,8000000,105,3162500,en,5.181,"Comedy, Romance","Seven Arts Productions, Metro-Goldwyn-Mayer",United States of America,English,1963.0,1960.0,1960s
+4194,A Matter of Resistance,6.7,31,Released,1966-01-25,8000000,93,3162500,fr,3.623,"Comedy, Romance","Les Productions de la Guéville, Ancinex, Cobela Films",France,"English, French",1966.0,1960.0,1960s
+32388,Golden Swallow,6.21,31,Released,1968-04-03,8000000,104,3162500,zh,5.843,"Action, Adventure, Romance",Shaw Brothers,Hong Kong,Mandarin,1968.0,1960.0,1960s
+84119,Goodbye Again,7.0,31,Released,1961-05-23,8000000,120,3162500,en,7.167,"Drama, Romance","Argus Film Produktie, Mercury Productions","France, United States of America","English, French",1961.0,1960.0,1960s
+63888,Mayerling,6.274,31,Released,1968-10-31,8000000,140,5000000,en,7.3,"Drama, Romance, History","Winchester Productions, Les Films Corona, Alexandra Film","France, United Kingdom","German, English, French",1968.0,1960.0,1960s
+49112,Tramway,6.048,31,Released,1966-01-01,8000000,5,3162500,pl,1.407,"Drama, Romance",PWSFTviT,Poland,,1966.0,1960.0,1960s
+91478,Minnesota Clay,6.1,31,Released,1964-11-12,8000000,93,3162500,it,3.13,"Romance, Action, War, Western","Franco London Films, Ultra Film, Jaguar Films","Italy, France, Spain",Italian,1964.0,1960.0,1960s
+43532,Summer Holiday,6.0,31,Released,1963-02-18,8000000,103,3162500,en,4.116,"Music, Romance","Associated British Picture Corporation, American International Pictures",United Kingdom,English,1963.0,1960.0,1960s
+60543,More Than a Miracle,5.887,31,Released,1967-10-19,8000000,104,3162500,it,4.183,"Romance, Comedy, Fantasy","Cinecittà, Les Films Concordia, Compagnia Cinematografica Champion","France, Italy",Italian,1967.0,1960.0,1960s
+84050,Fanny,6.7,31,Released,1961-06-28,8000000,133,3162500,en,6.166,"Drama, Romance","Mansfield Productions, Warner Bros. Pictures",United States of America,English,1961.0,1960.0,1960s
+95548,Baby the Rain Must Fall,6.452,31,Released,1965-01-12,8000000,100,3162500,en,4.86,"Drama, Romance","Park Place Production, Solar Productions, Columbia Pictures",United States of America,English,1965.0,1960.0,1960s
+18690,Spinout,5.6,31,Released,1966-10-06,8000000,93,3162500,en,5.186,"Comedy, Music, Romance","Euterpe Productions, Metro-Goldwyn-Mayer",United States of America,English,1966.0,1960.0,1960s
+137726,The Departure,6.6,31,Released,1967-03-06,8000000,85,3162500,fr,3.489,"Comedy, Drama, Romance",Elisabeth Films,Belgium,French,1967.0,1960.0,1960s
+3582,The Millionairess,5.567,30,Released,1960-10-18,8000000,89,3162500,en,4.715,"Comedy, Romance",Dimitri De Grunwald Production,United Kingdom,"Spanish, English",1960.0,1960.0,1960s
+105596,The Fighting Musketeers,7.2,30,Released,1961-10-04,8000000,102,3162500,fr,7.131,"Adventure, History, Romance","Les Films Borderie, Les Films Modernes, Le Film d'Art, Fono Film","France, Italy",French,1961.0,1960.0,1960s
+25105,Flower Drum Song,6.117,30,Released,1961-11-09,8000000,133,3162500,en,4.711,"Comedy, Music, Romance","Universal Pictures, Fields Productions",United States of America,"English, Cantonese",1961.0,1960.0,1960s
+39506,Story of a Prostitute,6.7,30,Released,1965-02-27,8000000,96,3162500,ja,4.767,"Drama, Romance, War",Nikkatsu Corporation,Japan,Japanese,1965.0,1960.0,1960s
+116236,Crazy Desire,6.7,30,Released,1962-03-15,8000000,110,3162500,it,43.164,"Romance, Comedy, Drama",D.D.L.,Italy,Italian,1962.0,1960.0,1960s
+66916,Love on a Pillow,6.1,29,Released,1962-09-05,8000000,102,3162500,fr,6.139,"Drama, Romance","Incei Film, Francos Films","France, Italy",French,1962.0,1960.0,1960s
+100812,The Laughing Woman,7.067,29,Released,1969-08-24,8000000,86,3162500,it,6.518,"Romance, Drama, Thriller",Cemo Film,Italy,Italian,1969.0,1960.0,1960s
+63212,Le Combat dans l’île,6.9,29,Released,1962-05-10,8000000,104,3162500,fr,4.169,"Drama, Romance, Thriller",Nouvelles Éditions de Films (NEF),France,French,1962.0,1960.0,1960s
+46205,Sissi - Forever My Love,6.6,29,Released,1962-03-27,8000000,147,3162500,de,6.506,"Romance, Drama",Paramount,Austria,German,1962.0,1960.0,1960s
+64963,Rough Night in Jericho,6.5,28,Released,1967-08-01,1750000,104,3162500,en,4.656,"Romance, Western","Universal Pictures, Martin Rackin Productions, Universal Studios Entertainment",United States of America,English,1967.0,1960.0,1960s
+85620,Blood and Roses,5.9,28,Released,1960-09-14,8000000,79,3162500,fr,4.761,"Horror, Romance","Paramount, Films EGE, Documento Film","France, Italy",French,1960.0,1960.0,1960s
+42623,"I Love You, Alice B. Toklas!",5.0,28,Released,1968-10-18,8000000,92,3162500,en,9.047,"Comedy, Romance",Warner Bros-Seven Arts,United States of America,"English, Spanish",1968.0,1960.0,1960s
+39225,With Six You Get Eggroll,6.661,28,Released,1968-08-07,8000000,95,3162500,en,4.145,"Comedy, Romance, Family","Arwin Productions, Cinema Center Films",United States of America,English,1968.0,1960.0,1960s
+43049,Where the Boys Are,6.222,27,Released,1960-12-28,3500000,99,2000000,en,6.401,"Comedy, Drama, Romance","Euterpe Productions, Metro-Goldwyn-Mayer",United States of America,"Spanish, English",1960.0,1960.0,1960s
+45335,Double Trouble,4.8,27,Released,1967-04-05,1600000,91,3162500,en,4.601,"Comedy, Crime, Drama, Music, Romance",Metro-Goldwyn-Mayer,United States of America,English,1967.0,1960.0,1960s
+63293,Three Poplars on Plyuschikha Street,7.63,27,Released,1968-04-29,8000000,79,3162500,ru,1.395,"Drama, Romance",Gorky Film Studios,Soviet Union,"Russian, Uzbek",1968.0,1960.0,1960s
+36731,The Roman Spring of Mrs. Stone,6.8,27,Released,1961-12-28,8000000,103,3162500,en,4.991,"Drama, Romance","Seven Arts Productions, Warner Bros. Pictures",United States of America,English,1961.0,1960.0,1960s
+18373,The Family Way,6.6,27,Released,1966-12-18,8000000,115,3162500,en,4.808,"Comedy, Drama, Romance",Jambox,United Kingdom,English,1966.0,1960.0,1960s
+83957,Rapture,7.185,27,Released,1965-08-23,8000000,105,3162500,en,4.512,"Drama, Romance",Panoramic Productions,"United States of America, France","English, French",1965.0,1960.0,1960s
+32825,Wild in the Country,6.4,27,Released,1961-06-15,8000000,114,3162500,en,4.912,"Drama, Romance","The Company of Artists, 20th Century Fox",United States of America,English,1961.0,1960.0,1960s
+47454,"Presentation, or Charlotte and Her Steak",5.6,27,Released,1961-11-20,8000000,12,3162500,fr,2.07,"Comedy, Romance",Guy de Ray,France,French,1961.0,1960.0,1960s
+298621,Wall Engravings,7.426,27,Released,1968-02-07,8000000,68,3162500,fr,2.943,"Drama, Romance",Machafilms,France,French,1968.0,1960.0,1960s
+61742,John and Mary,6.056,27,Released,1969-12-14,8000000,92,3162500,en,3.175,"Drama, Romance","Debrod, 20th Century Fox",United States of America,English,1969.0,1960.0,1960s
+111965,The Diary of an Innocent Boy,6.1,27,Released,1968-01-12,8000000,103,3162500,fr,5.811,"Comedy, Romance","Paramount, Marianne Productions, Parc Film",France,French,1968.0,1960.0,1960s
+42986,The Courtship of Eddie's Father,6.288,26,Released,1963-03-27,8000000,120,3162500,en,5.692,"Drama, Comedy, Family, Romance",Metro-Goldwyn-Mayer,United States of America,English,1963.0,1960.0,1960s
+51445,The Trap,7.115,26,Released,1966-04-07,8000000,106,3162500,en,3.691,"Adventure, Drama, Romance",The Rank Organisation,"Canada, United Kingdom",English,1966.0,1960.0,1960s
+109774,We'll Live Till Monday,7.923,26,Released,1968-07-02,8000000,106,3162500,ru,1.648,"Romance, Drama",Gorky Film Studios,Soviet Union,Russian,1968.0,1960.0,1960s
+80484,Guide,6.4,26,Released,1965-02-06,8000000,183,3162500,hi,2.952,"Romance, Drama",Navketan International Films,India,"English, Hindi",1965.0,1960.0,1960s
+83437,When the Trees Were Tall,7.115,26,Released,1961-12-25,8000000,95,3162500,ru,2.371,"Drama, Romance",Gorky Film Studios,Soviet Union,Russian,1961.0,1960.0,1960s
+37377,The Glory Guys,6.6,26,Released,1965-07-07,8000000,112,3162500,en,7.118,"Drama, Action, Western, Romance",Levy-Gardner-Laven,United States of America,English,1965.0,1960.0,1960s
+20622,Padosan,6.8,26,Released,1968-11-29,8000000,157,3162500,hi,3.522,"Comedy, Music, Romance",Mehmood Productions,India,Hindi,1968.0,1960.0,1960s
+31253,Girl in Gold Boots,2.6,26,Released,1968-04-25,8000000,94,3162500,en,2.665,"Drama, Crime, Music, Romance",,United States of America,English,1968.0,1960.0,1960s
+85926,Strangers When We Meet,6.2,25,Released,1960-06-29,8000000,117,3162500,en,4.62,"Romance, Drama","Richard Quine Productions, Bryna Productions, Columbia Pictures",United States of America,English,1960.0,1960.0,1960s
+47189,Capricious Summer,6.74,25,Released,1968-05-24,8000000,74,3162500,cs,2.299,"Comedy, Romance",Filmové studio Barrandov,Czechoslovakia,Czech,1968.0,1960.0,1960s
+42798,A New Kind of Love,6.3,25,Released,1963-10-10,8000000,110,3162500,en,6.282,"Comedy, Romance",Paramount,United States of America,"English, French",1963.0,1960.0,1960s
+90563,The April Fools,6.021,25,Released,1969-05-28,8000000,95,3162500,en,6.215,"Drama, Comedy, Romance","Cinema Center Films, Jalem Productions",United States of America,"English, French",1969.0,1960.0,1960s
+64811,Girl with Green Eyes,6.76,25,Released,1964-05-14,8000000,91,3162500,en,4.9,"Drama, Romance","Woodfall Film Productions, United Artists",United Kingdom,"French, English",1964.0,1960.0,1960s
+33730,Fitzwilly,6.5,25,Released,1967-12-20,8000000,102,3162500,en,4.629,"Comedy, Romance",The Mirisch Company,United States of America,English,1967.0,1960.0,1960s
+105406,Who Was That Lady?,6.3,25,Released,1960-04-08,8000000,115,3162500,en,5.424,"Comedy, Romance","Columbia Pictures, Ansark-Sidney",United States of America,English,1960.0,1960.0,1960s
+18682,Girl Happy,6.68,25,Released,1965-04-14,8000000,96,3162500,en,4.558,"Comedy, Music, Romance",Euterpe Productions,United States of America,English,1965.0,1960.0,1960s
+4153,Vengeance of the Three Musketeers,6.78,25,Released,1961-10-25,8000000,91,3162500,fr,5.671,"Adventure, Romance, History","Borderie, Le Film d'Art, Les Films Modernes",France,French,1961.0,1960.0,1960s
+48110,Phaedra,5.9,25,Released,1962-05-25,8000000,115,3162500,en,5.609,"Romance, Drama","MelinaFilm, Joele, Jorilie","France, Greece, United States of America","Greek, English",1962.0,1960.0,1960s
+80324,Innocent Sorcerers,6.9,25,Released,1960-12-17,8000000,83,3162500,pl,3.971,"Romance, Drama","Zespół Filmowy ""Kadr"", WFF Lodz",Poland,Polish,1960.0,1960.0,1960s
+45256,Do Not Disturb,5.688,24,Released,1965-12-22,8000000,102,3890000,en,5.32,"Comedy, Romance",20th Century Fox,United States of America,"French, English",1965.0,1960.0,1960s
+18686,"Live a Little, Love a Little",5.646,24,Released,1968-10-23,8000000,89,3162500,en,6.345,"Comedy, Music, Romance",Metro-Goldwyn-Mayer,United States of America,English,1968.0,1960.0,1960s
+7506,Harum Scarum,4.667,24,Released,1965-12-15,3100000,85,2400000,en,3.136,"Comedy, Crime, Music, Romance",Four-Leaf Productions,United States of America,English,1965.0,1960.0,1960s
+18645,Tickle Me,5.8,24,Released,1965-06-30,5000000,90,1500000,en,3.977,"Comedy, Music, Romance, Western",Allied Artists Pictures,United States of America,"French, English",1965.0,1960.0,1960s
+43035,Heller in Pink Tights,5.8,24,Released,1960-03-01,8000000,100,3162500,en,5.241,"Adventure, Romance, Western",Paramount,United States of America,English,1960.0,1960.0,1960s
+154578,Tomorrow Is My Turn,6.7,24,Released,1960-10-27,8000000,125,3162500,fr,2.041,"Romance, Drama, War","UFA, Franco London Films, Joria, Société des Films Gibe","France, Germany, Italy","French, German",1960.0,1960.0,1960s
+46081,If a Man Answers,6.0,24,Released,1962-10-10,8000000,102,3162500,en,2.654,"Comedy, Romance","Universal International Pictures, Ross Hunter Productions",United States of America,English,1962.0,1960.0,1960s
+33726,Can-Can,6.625,24,Released,1960-03-09,8000000,131,6000000,en,3.221,"Music, Comedy, Romance",Suffolk-Cummings Productions,United States of America,"English, French",1960.0,1960.0,1960s
+104441,Nanami: The Inferno of First Love,6.9,24,Released,1968-05-25,8000000,108,3162500,ja,1.765,"Drama, Romance",Art Theatre Guild,Japan,Japanese,1968.0,1960.0,1960s
+42626,Isadora,6.2,24,Released,1968-09-14,8000000,131,3162500,en,9.26,"Drama, History, Music, Romance","Universal Pictures, Hakim, Paris Film","France, United Kingdom",English,1968.0,1960.0,1960s
+118566,"Good Bye, Till Tomorrow",6.7,24,Released,1960-05-25,8000000,88,3162500,pl,3.108,"Drama, Romance","Film Polski, Zespół Filmowy ""Kadr""",Poland,Polish,1960.0,1960.0,1960s
+43750,Under the Yum-Yum Tree,6.348,23,Released,1963-10-23,8000000,110,3162500,en,4.073,"Comedy, Romance",Sonnis,United States of America,English,1963.0,1960.0,1960s
+39219,The Facts of Life,5.413,23,Released,1960-11-14,8000000,103,3162500,en,2.988,"Drama, Comedy, Romance",HLP,United States of America,English,1960.0,1960.0,1960s
+11643,"If It's Tuesday, This Must Be Belgium",5.7,23,Released,1969-04-24,6000000,105,3162500,en,7.236,"Romance, Comedy, Adventure",Wolper Pictures,United States of America,English,1969.0,1960.0,1960s
+42731,A Thousand Clowns,6.957,23,Released,1965-12-13,8000000,118,3162500,en,2.886,"Comedy, Drama, Romance",Harrell,United States of America,English,1965.0,1960.0,1960s
+60991,Diary of a Nudist,4.5,23,Released,1961-12-27,8000000,72,3162500,en,7.1,Romance,Dawn Productions,United States of America,English,1961.0,1960.0,1960s
+91721,Nothing But a Man,7.5,23,Released,1964-12-27,8000000,95,3162500,en,2.672,"Drama, Romance","Nothing But a Man Company, DuArt Film and Video",United States of America,English,1964.0,1960.0,1960s
+147566,Love,5.0,23,Released,1964-12-31,8000000,4,3162500,ja,1.116,"Animation, Romance",,Japan,No Language,1964.0,1960.0,1960s
+74137,The Wedding Party,4.6,23,Released,1969-04-09,43,92,3162500,en,3.157,"Comedy, Romance",Oudine Productions,United States of America,English,1969.0,1960.0,1960s
+36446,Camille 2000,6.0,23,Released,1969-07-15,8000000,130,3162500,en,3.826,"Drama, Romance",Spear Productions,Italy,English,1969.0,1960.0,1960s
+82858,Sweet Deceptions,6.4,23,Released,1960-10-15,8000000,88,3162500,it,5.134,"Romance, Drama","Les Films Marceau-Cocinor, Laetitia Film, Titanus, Société Générale de Cinématographie (S.G.C.)","France, Italy",Italian,1960.0,1960.0,1960s
+90022,"Have Sword, Will Travel",7.1,23,Released,1969-12-25,8000000,101,3162500,zh,7.445,"Action, Adventure, Crime, Mystery, Romance",Shaw Brothers,Hong Kong,Mandarin,1969.0,1960.0,1960s
+42604,"Goodbye, Columbus",5.5,22,Released,1969-04-03,8000000,102,3162500,en,5.598,"Comedy, Drama, Romance","Paramount, Willow Tree",United States of America,English,1969.0,1960.0,1960s
+35057,Boys' Night Out,5.932,22,Released,1962-06-21,8000000,115,3162500,en,4.981,"Comedy, Romance","Metro-Goldwyn-Mayer, Joseph E. Levine Productions, Kimco-Filmways",United States of America,"English, Italian",1962.0,1960.0,1960s
+94917,Summer and Smoke,7.0,22,Released,1961-11-16,8000000,118,3162500,en,5.684,"Drama, Romance","Paramount, Hal Wallis Productions",United States of America,English,1961.0,1960.0,1960s
+35620,Trace of Stones,6.3,22,Released,1966-06-30,8000000,139,3162500,de,2.507,"Drama, Comedy, Romance",DEFA,East Germany,German,1966.0,1960.0,1960s
+39113,Bikini Beach,5.8,22,Released,1964-07-22,8000000,99,3162500,en,6.059,"Comedy, Music, Romance",American International Pictures,United States of America,English,1964.0,1960.0,1960s
+33342,Akitsu Springs,6.7,22,Released,1962-06-15,8000000,113,3162500,ja,4.73,"Romance, Drama",Shochiku,Japan,Japanese,1962.0,1960.0,1960s
+52906,Goodbye Charlie,5.7,21,Released,1964-11-18,8000000,116,3162500,en,3.051,"Comedy, Romance, Fantasy",20th Century Fox,,English,1964.0,1960.0,1960s
+118487,Forest of the Hanged,6.738,21,Released,1965-03-16,8000000,158,3162500,ro,1.676,"Drama, History, War, Romance","Filmstudio București, România Film",Romania,Romanian,1965.0,1960.0,1960s
+186783,"Mata Hari, Agent H21",5.5,21,Released,1964-01-29,8000000,98,3162500,fr,3.547,"Drama, History, Romance, War","Fida Cinematografica, Filmel, Les Films du Carrosse, Simar Films","France, Italy","French, German, Spanish",1964.0,1960.0,1960s
+108179,The Seed of Man,6.5,21,Released,1969-09-27,8000000,113,3162500,it,4.668,"Drama, Science Fiction, Romance, Fantasy",Polifilm,Italy,Italian,1969.0,1960.0,1960s
+123790,The Female: Seventy Times Seven,5.9,21,Released,1962-08-30,8000000,92,3162500,es,2.252,"Drama, Romance",Araucania Films,Argentina,Spanish,1962.0,1960.0,1960s
+38831,Lady with the Dog,5.7,21,Released,1960-01-28,8000000,83,3162500,ru,3.323,"Romance, Drama",Lenfilm,Soviet Union,Russian,1960.0,1960.0,1960s
+27922,Don't Grieve!,6.095,21,Released,1968-12-22,8000000,90,3162500,ka,1.949,"Romance, Comedy, Drama","Mosfilm, Georgia-Film",Soviet Union,Georgian,1968.0,1960.0,1960s
+32831,"Buona Sera, Mrs. Campbell",5.9,20,Released,1968-10-23,8000000,108,3162500,en,5.165,"Comedy, Romance","Connaught Productions, United Artists",United States of America,"English, French, Italian",1968.0,1960.0,1960s
+109379,The Peach Thief,6.8,20,Released,1964-11-09,8000000,84,3162500,bg,1.995,"Drama, War, Romance","Sofiya, Boyana Film",Bulgaria,"Bulgarian, French, Serbian",1964.0,1960.0,1960s
+76277,The Marriage of Balzaminov,7.525,20,Released,1964-12-25,8000000,85,3162500,ru,1.524,"Comedy, Romance",Mosfilm,Soviet Union,Russian,1964.0,1960.0,1960s
+66837,Fortunate,7.7,20,Released,1960-11-16,8000000,121,3162500,fr,2.395,"Comedy, Romance",,"France, Italy",French,1960.0,1960.0,1960s
+45598,The Trouble with Girls,4.9,20,Released,1969-06-24,8000000,97,3162500,en,6.002,"Comedy, Music, Romance",Metro-Goldwyn-Mayer,United States of America,English,1969.0,1960.0,1960s
+104810,July Rain,7.579,20,Released,1967-08-07,8000000,109,3162500,ru,2.422,"Drama, Romance",Mosfilm,Soviet Union,Russian,1967.0,1960.0,1960s
+45631,Heartbeat,6.825,20,Released,1968-10-30,8000000,103,3162500,fr,3.463,"Drama, Romance","PEA, Les Films Ariane, Les Productions Artistes Associés","France, Italy",French,1968.0,1960.0,1960s
+62365,It Happened in '43,7.1,20,Released,1960-09-15,8000000,105,3162500,it,1.73,"War, Drama, Romance","Ajace Produzioni Cinematografiche, Euro International Film",Italy,Italian,1960.0,1960.0,1960s
+63401,L’Amour Fou,7.053,19,Released,1969-01-15,8000000,252,3162500,fr,3.445,"Romance, Drama","Sogexportfilm, Les Films Mareau, Cocinor",France,French,1969.0,1960.0,1960s
+107248,The Love Eterne,7.0,19,Released,1963-04-03,8000000,122,3162500,zh,5.704,"Music, Drama, Romance",Shaw Brothers,Hong Kong,Mandarin,1963.0,1960.0,1960s
+18694,Change of Habit,5.816,19,Released,1969-11-10,8000000,93,3162500,en,7.235,"Crime, Drama, Music, Romance","Universal Pictures, NBC",United States of America,English,1969.0,1960.0,1960s
+124058,A Gathering of Eagles,5.3,19,Released,1963-06-21,8000000,115,3162500,en,6.684,"Drama, Romance",Universal International Pictures,United States of America,English,1963.0,1960.0,1960s
+39214,"Boy, Did I Get a Wrong Number!",5.421,19,Released,1966-06-08,8000000,99,3162500,en,3.472,"Comedy, Romance",Edward Small Productions,United States of America,English,1966.0,1960.0,1960s
+148430,Dzhamilya,6.5,19,Released,1969-10-13,8000000,78,3162500,ru,1.635,"War, Drama, Romance","Mosfilm, Kyrgyzfilm",Soviet Union,Russian,1969.0,1960.0,1960s
+281380,Giacomo Casanova: Childhood and Adolescence,6.4,19,Released,1969-10-30,8000000,117,3162500,it,3.089,"Romance, Drama, History",Mega Film,Italy,Italian,1969.0,1960.0,1960s
+115647,Seisaku's Wife,7.2,19,Released,1965-06-25,8000000,93,3162500,ja,3.271,"War, Drama, Romance",Daiei Film,Japan,Japanese,1965.0,1960.0,1960s
+3008,10:30 P.M. Summer,5.632,19,Released,1966-10-24,8000000,85,3162500,en,2.72,"Drama, Romance, Crime","Jorilie, Argos Films, United Artists","Spain, United States of America","English, French",1966.0,1960.0,1960s
+38773,Three on a Couch,5.6,19,Released,1966-03-01,8000000,109,3162500,en,3.071,"Comedy, Romance","Jerry Lewis Productions, Columbia Pictures",United States of America,"English, Italian",1966.0,1960.0,1960s
+54494,The Sterile Cuckoo,5.3,19,Released,1969-10-22,8000000,107,3162500,en,4.049,Romance,"Paramount, Boardwalk Productions",United States of America,English,1969.0,1960.0,1960s
+379508,Throbs at the Desk,6.278,18,Released,1963-11-11,8000000,114,3162500,el,1.523,"Romance, Comedy",Th. Damaskinos & V. Michaelides,Greece,Greek,1963.0,1960.0,1960s
+45247,Light in the Piazza,6.2,18,Released,1962-02-07,8000000,102,3162500,en,2.693,"Drama, Romance",Metro-Goldwyn-Mayer,United States of America,English,1962.0,1960.0,1960s
+95727,A Place for Lovers,5.278,18,Released,1968-12-19,8000000,90,3162500,it,4.012,"Drama, Romance",Metro-Goldwyn-Mayer,"Italy, France","English, Italian",1968.0,1960.0,1960s
+210861,Seasons,6.417,18,Released,1969-01-01,8000000,9,3162500,ru,1.142,"Romance, Animation",Soyuzmultfilm,Soviet Union,No Language,1969.0,1960.0,1960s
+53617,Pajama Party,5.222,18,Released,1964-11-11,8000000,87,3162500,en,2.19,"Comedy, Music, Romance, Science Fiction",American International Pictures,United States of America,English,1964.0,1960.0,1960s
+147009,Anna Karenina,5.944,18,Released,1967-11-06,8000000,145,3162500,ru,5.026,"Drama, Romance",Mosfilm,Soviet Union,Russian,1967.0,1960.0,1960s
+52841,Bachelor in Paradise,6.583,18,Released,1961-11-01,8000000,109,3162500,en,4.33,"Comedy, Romance",Metro-Goldwyn-Mayer,United States of America,English,1961.0,1960.0,1960s
+49776,"Stay Away, Joe",5.111,18,Released,1968-03-08,8000000,102,3162500,en,3.276,"Western, Music, Comedy, Romance",Metro-Goldwyn-Mayer,United States of America,"English, Spanish",1968.0,1960.0,1960s
+71002,Slogan,5.4,18,Released,1969-07-27,8000000,90,3162500,fr,4.311,"Drama, Comedy, Romance","Hamster Productions, Orphée Productions",France,French,1969.0,1960.0,1960s
+330493,Eshaet Hob,7.7,18,Released,1960-11-20,8000000,90,3162500,ar,1.393,"Comedy, Romance","Dollar Film, Studio Misr",Egypt,Arabic,1960.0,1960.0,1960s
+88930,All in a Night's Work,5.9,18,Released,1961-03-15,8000000,94,3162500,en,3.318,"Comedy, Romance",Hal Wallis Productions,United States of America,"English, Italian",1961.0,1960.0,1960s
+63682,A Game for Six Lovers,4.824,17,Released,1960-01-20,8000000,95,3162500,fr,2.377,"Comedy, Romance",Les Films de la Pléiade,France,French,1960.0,1960.0,1960s
+138906,Le Grand Amour,6.588,17,Released,1969-03-21,8000000,87,3162500,fr,2.476,"Comedy, Romance","Madeleine Films, C.A.P.A.C., Les Productions de la Guéville",France,French,1969.0,1960.0,1960s
+33729,Come Blow Your Horn,4.8,17,Released,1963-06-05,8000000,112,3162500,en,3.563,"Drama, Comedy, Romance","Essex Productions, Paramount",United States of America,English,1963.0,1960.0,1960s
+83440,Brief Encounters,5.9,17,Released,1967-12-13,8000000,96,3162500,ru,1.915,"Romance, Drama",Odessa Film Studio,Soviet Union,Russian,1967.0,1960.0,1960s
+71725,Man Is Not a Bird,6.147,17,Released,1965-03-06,8000000,72,3162500,sh,1.711,"Drama, Romance, Comedy",Avala Film,Yugoslavia,Serbo-Croatian,1965.0,1960.0,1960s
+198558,Colossus and the Headhunters,2.4,17,Released,1963-01-10,8000000,81,3162500,it,1.608,"Action, Adventure, Romance","Alta Vista, RCM Produzione Cinematografica, American International Pictures",Italy,Italian,1963.0,1960.0,1960s
+80988,Young Aphrodites,6.647,17,Released,1963-06-06,8000000,88,3162500,el,1.317,"Drama, Romance","Minos Films, Anzervos",Greece,Greek,1963.0,1960.0,1960s
+42991,Billy Rose's Jumbo,5.588,17,Released,1962-12-06,8000000,125,3162500,en,4.052,"Comedy, Music, Romance","Euterpe Productions, Arwin Productions, Metro-Goldwyn-Mayer",United States of America,English,1962.0,1960.0,1960s
+43007,Period of Adjustment,5.853,17,Released,1962-10-31,8000000,112,3162500,en,2.744,"Comedy, Drama, Romance","Marten Pictures, Metro-Goldwyn-Mayer",United States of America,English,1962.0,1960.0,1960s
+234961,I Neraida Kai to Palikari,6.059,17,Released,1969-12-22,8000000,102,3162500,el,1.434,"Comedy, Romance",Finos Film,Greece,Greek,1969.0,1960.0,1960s
+26879,How to Stuff a Wild Bikini,5.853,17,Released,1965-07-14,8000000,93,3162500,en,3.808,"Comedy, Music, Romance",American International Pictures,United States of America,English,1965.0,1960.0,1960s
+188434,Hideout in the Sun,5.375,16,Released,1960-07-01,8000000,70,3162500,en,2.585,"Drama, Crime, Romance","Wica Productions, Astor Pictures Corporation",United States of America,English,1960.0,1960.0,1960s
+17976,Something's Got to Give,6.6,16,Released,1962-08-04,8000000,37,3162500,en,2.884,"Comedy, Romance",20th Century Fox,United States of America,English,1962.0,1960.0,1960s
+83422,Scarlet Sails,6.406,16,Released,1961-06-07,8000000,88,3162500,ru,1.873,"Romance, Drama, Fantasy",Mosfilm,Soviet Union,Russian,1961.0,1960.0,1960s
+79254,The Man in the Buick,6.563,16,Released,1968-01-12,8000000,0,3162500,fr,2.279,"Comedy, Crime, Romance",Gafer,France,"German, French",1968.0,1960.0,1960s
+200502,Agent 38-24-36,6.2,16,Released,1964-03-12,8000000,110,3162500,fr,3.58,"Comedy, Romance","Les Productions Belles Rives, Flora Film","France, Italy",French,1964.0,1960.0,1960s
+64998,The Magnificent Trio,6.5,16,Released,1966-11-08,8000000,103,3162500,zh,3.985,"Action, Drama, Romance",Shaw Brothers,Hong Kong,Mandarin,1966.0,1960.0,1960s
+201429,Divided Heaven,6.375,16,Released,1964-10-02,8000000,116,3162500,de,1.952,"Drama, Romance",DEFA,East Germany,German,1964.0,1960.0,1960s
+126415,"Man, Pride and Vengeance",5.9,16,Released,1967-12-22,8000000,100,3162500,it,3.334,"Action, Drama, Romance, Western","Fono Roma, Terra-Filmkunst","Germany, Italy",Italian,1967.0,1960.0,1960s
+39309,Wonderwall,5.1,16,Released,1968-05-17,8000000,92,3162500,en,4.034,"Drama, Romance",,United Kingdom,English,1968.0,1960.0,1960s
+386880,Children of Don Quixote,7.833,15,Released,1967-07-27,8000000,78,3162500,ru,0.696,"Romance, Comedy","Tretye Tvorcheskoe Obyedinenie, Mosfilm",Soviet Union,Russian,1967.0,1960.0,1960s
+43745,That Funny Feeling,6.0,15,Released,1965-08-14,8000000,93,3162500,en,1.904,"Comedy, Romance",Universal Pictures,United States of America,English,1965.0,1960.0,1960s
+98248,A Walk with Love and Death,5.9,15,Released,1969-10-05,8000000,90,2410000,en,3.125,"Adventure, Drama, History, Romance, War",20th Century Fox,United States of America,English,1969.0,1960.0,1960s
+83234,April,5.5,15,Released,1961-01-22,8000000,47,3162500,ka,1.117,"Romance, Comedy, Drama",Georgianfilm,Soviet Union,Georgian,1961.0,1960.0,1960s
+70498,A Fine Madness,4.733,15,Released,1966-06-29,8000000,107,3162500,en,3.707,"Comedy, Drama, Romance","Pan Arts, Warner Bros. Pictures",United States of America,English,1966.0,1960.0,1960s
+64628,The Sweet Body of Deborah,5.267,15,Released,1968-03-20,8000000,95,3162500,it,8.117,"Drama, Mystery, Thriller, Romance","Flora Film, Zenith Cinematografica, Lux Compagnie Cinématographique de France","France, Italy","Italian, English",1968.0,1960.0,1960s
+63568,But What If This Is Love?,5.9,15,Released,1961-06-06,8000000,102,3162500,ru,1.459,"Romance, Drama",Mosfilm,Soviet Union,Russian,1961.0,1960.0,1960s
+65890,Green Gold,6.0,15,Released,1964-09-18,8000000,90,3162500,cs,1.396,"Romance, Music, Drama",Filmové studio Barrandov,Czechoslovakia,Czech,1964.0,1960.0,1960s
+206004,Son of Samson,6.2,15,Released,1960-11-24,8000000,94,3162500,it,2.944,"Adventure, Action, Drama, Romance","Compagnie Industrielle et Commerciale Cinématographique (CICC), Panda - Società per l'Industria Cinematografica, Gallus Films, Dubrava Film","France, Italy, Yugoslavia",Italian,1960.0,1960.0,1960s
+47784,Half a Sixpence,6.0,15,Released,1967-12-21,8000000,143,3162500,en,2.578,"Music, Drama, Romance","Paramount, Ameran Films",United Kingdom,English,1967.0,1960.0,1960s
+45486,Anna,5.4,15,Released,1967-01-13,8000000,87,3162500,fr,3.613,"Comedy, Romance, Music",Office de Radiodiffusion Télévision Française,France,French,1967.0,1960.0,1960s
+301494,The Lady and the Tramp,5.267,15,Released,1968-12-30,8000000,109,3162500,el,1.537,"Comedy, Romance",Finos Film,Greece,Greek,1968.0,1960.0,1960s
+76565,The Big Grasshopper,6.6,15,Released,1967-01-11,8000000,95,3162500,fr,2.766,"Comedy, Romance",,France,French,1967.0,1960.0,1960s
+81315,The Doll,6.1,15,Released,1968-12-12,8000000,152,3162500,pl,2.19,"Drama, Romance","Zespół Filmowy ""Kamera"", WFF Lodz, WFF Wroclaw",Poland,Polish,1968.0,1960.0,1960s
+67683,"Shine, Shine, My Star",6.2,15,Released,1969-06-06,8000000,94,3162500,ru,1.5,"Comedy, Drama, Romance",Mosfilm,Soviet Union,"German, Russian",1969.0,1960.0,1960s
+198890,Madalena,5.967,15,Released,1960-10-24,8000000,91,3162500,el,1.495,"Drama, Romance",Finos Film,Greece,Greek,1960.0,1960.0,1960s
+214487,The Romance of Aniceto and Francisca,5.5,14,Released,1967-06-01,8000000,63,3162500,es,1.41,"Romance, Drama",Renacimiento Films,Argentina,Spanish,1967.0,1960.0,1960s
+91282,There Is Such a Lad,6.8,14,Released,1966-01-04,8000000,101,3162500,ru,1.459,"Comedy, Romance",Gorky Film Studios,Soviet Union,Russian,1966.0,1960.0,1960s
+117167,That Splendid November,5.893,14,Released,1969-04-05,8000000,95,3162500,it,3.332,"Romance, Drama","Adelphia Compagnia Cinematografica, Les Productions Artistes Associés","France, Italy",Italian,1969.0,1960.0,1960s
+43006,My Geisha,6.4,14,Released,1962-03-09,8000000,120,3162500,en,4.529,"Comedy, Romance","Sachiko, Paramount",United States of America,"Japanese, English",1962.0,1960.0,1960s
+63291,Come Tomorrow...,7.4,14,Released,1962-12-03,8000000,98,3162500,ru,2.521,"Comedy, Romance, Music, Drama",Odessa Film Studio,Soviet Union,Russian,1962.0,1960.0,1960s
+121942,Barrier,6.75,14,Released,1966-11-18,8000000,77,3162500,pl,1.879,"Drama, Romance","Zespół Filmowy ""Kamera"", WFDiF",Poland,Polish,1966.0,1960.0,1960s
+81871,The Dolls,6.1,14,Released,1965-01-27,8000000,107,3162500,it,3.088,"Comedy, Romance","Documento Film, Orsay Films","France, Italy",Italian,1965.0,1960.0,1960s
+89763,The Girl in Lovers Lane,2.929,14,Released,1960-06-16,8000000,78,3162500,en,2.976,"Drama, Romance, Crime","Brigadier Pictures, Robert Roark Productions, The Filmgroup",United States of America,English,1960.0,1960.0,1960s
+89675,"Eugene, Little Eugene and Katyusha",6.8,14,Released,1967-08-21,8000000,85,3162500,ru,1.17,"Comedy, Romance, War, Drama",Lenfilm,Soviet Union,Russian,1967.0,1960.0,1960s
+41861,Stars of Eger,7.5,14,Released,1968-08-12,8000000,145,3162500,hu,3.207,"War, History, Romance, Adventure",Mafilm,Hungary,Hungarian,1968.0,1960.0,1960s
+191407,Siberian Lady Macbeth,6.0,14,Released,1962-07-27,8000000,93,3162500,sh,2.017,"Romance, Drama, Mystery","Avala Film, Altura Films International",Yugoslavia,Serbo-Croatian,1962.0,1960.0,1960s
+258631,The Girl and the Echo,6.6,14,Released,1964-12-28,8000000,67,3162500,lt,3.263,"Drama, Family, Romance",Lithuanian Film Studio,Soviet Union,Lithuanian,1964.0,1960.0,1960s
+190785,Clear Skies,6.25,14,Released,1961-05-20,8000000,110,3162500,ru,2.245,"War, Drama, Romance",Mosfilm,Soviet Union,Russian,1961.0,1960.0,1960s
+273265,Cairo 30,7.5,14,Released,1966-01-02,8000000,132,3162500,ar,1.184,"Romance, Drama",Cairo Cinema Company,Egypt,Arabic,1966.0,1960.0,1960s
+180971,Loving Couples,5.714,14,Released,1964-12-20,8000000,118,3162500,sv,2.021,"Drama, Romance",Sandrews,Sweden,Swedish,1964.0,1960.0,1960s

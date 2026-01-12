@@ -1,0 +1,689 @@
+id,title,vote_average,vote_count,status,release_date,revenue,runtime,budget,original_language,popularity,genres,production_companies,production_countries,spoken_languages,year,decade,decade_label
+239,Some Like It Hot,8.108,3153,Released,1959-03-19,25000000,122,2883848,en,30.733,"Comedy, Romance, Crime","The Mirisch Company, Ashton Productions, United Artists",United States of America,English,1959.0,1950.0,1950s
+872,Singin' in the Rain,8.167,2845,Released,1952-04-09,7200000,103,2540800,en,30.111,"Comedy, Romance",Metro-Goldwyn-Mayer,United States of America,English,1952.0,1950.0,1950s
+804,Roman Holiday,7.885,1827,Released,1953-08-26,12000000,119,1500000,en,22.102,"Romance, Comedy, Drama",Paramount,United States of America,"English, Italian",1953.0,1950.0,1950s
+381,To Catch a Thief,7.303,1358,Released,1955-08-03,8750000,106,2500000,en,16.206,"Mystery, Thriller, Romance, Comedy, Crime",Paramount,United States of America,"French, English",1955.0,1950.0,1950s
+6620,Sabrina,7.523,1124,Released,1954-09-10,10000000,113,2239000,en,16.24,"Comedy, Romance",Paramount,United States of America,"English, French",1954.0,1950.0,1950s
+759,Gentlemen Prefer Blondes,7.324,856,Released,1953-07-14,5300000,91,2300000,en,14.153,"Comedy, Romance",20th Century Fox,United States of America,"English, French",1953.0,1950.0,1950s
+10653,The Seven Year Itch,7.078,809,Released,1955-06-03,12000000,104,1800000,en,14.684,"Comedy, Romance","Charles K. Feldman Group, 20th Century Fox",United States of America,English,1955.0,1950.0,1950s
+11219,The Trouble with Harry,7.003,743,Released,1955-10-03,7000000,99,1200000,en,11.329,"Comedy, Mystery, Thriller","Alfred J. Hitchcock Productions, Paramount",United States of America,English,1955.0,1950.0,1950s
+24382,Big Deal on Madonna Street,8.109,633,Released,1958-07-26,6746000,106,1800000,it,8.799,"Comedy, Crime","Lux Film, Vides Cinematografica",Italy,Italian,1958.0,1950.0,1950s
+13320,Funny Face,6.991,614,Released,1957-02-13,6746000,103,1800000,en,15.971,"Comedy, Romance, Music",Paramount,United States of America,English,1957.0,1950.0,1950s
+12548,I Vitelloni,7.654,611,Released,1953-09-17,6746000,103,1800000,it,13.608,"Comedy, Drama","Peg-Films, Cité Films, ENIC","Italy, France",Italian,1953.0,1950.0,1950s
+11787,Harvey,7.683,542,Released,1950-12-04,6746000,104,1800000,en,12.368,"Comedy, Fantasy",Universal International Pictures,United States of America,English,1950.0,1950.0,1950s
+632,Stalag 17,7.707,532,Released,1953-05-29,6746000,120,1661530,en,16.389,"Comedy, War, Mystery, Drama",Paramount,United States of America,"English, German, Russian",1953.0,1950.0,1950s
+1059,The Hidden Fortress,7.96,531,Released,1958-12-28,6746000,139,1800000,ja,20.464,"Adventure, Drama, Action, Comedy",TOHO,Japan,Japanese,1958.0,1950.0,1950s
+2769,An American in Paris,7.028,522,Released,1951-09-26,6981000,113,5635000,en,10.782,"Comedy, Music, Romance","Loew's Incorporated, Metro-Goldwyn-Mayer",United States of America,"English, French, German",1951.0,1950.0,1950s
+16563,Seven Brides for Seven Brothers,7.211,487,Released,1954-07-22,5000000,103,1800000,en,19.158,"Comedy, Drama, Western","Metro-Goldwyn-Mayer, Loew's Incorporated",United States of America,English,1954.0,1950.0,1950s
+427,Mon Oncle,7.401,480,Released,1958-05-10,6746000,118,1800000,fr,13.393,Comedy,"Gaumont Distribution, Specta Films, Alter Films, Film del Centauro, Cady Films, Gray Film","France, Italy",French,1958.0,1950.0,1950s
+10297,How to Marry a Millionaire,6.822,463,Released,1953-10-29,6746000,95,1800000,en,19.248,"Comedy, Romance",20th Century Fox,United States of America,"Arabic, Italian, French, Latin, English",1953.0,1950.0,1950s
+3109,The Quiet Man,7.309,461,Released,1952-07-21,3800000,129,1750000,en,18.309,"Romance, Comedy, Drama",Republic Pictures,United States of America,"English, Irish",1952.0,1950.0,1950s
+13368,White Christmas,7.204,446,Released,1954-10-14,6746000,120,1800000,en,14.188,"Comedy, Music, Romance",Paramount,United States of America,English,1954.0,1950.0,1950s
+2897,Around the World in Eighty Days,6.7,442,Released,1956-10-17,42000000,182,6000000,en,15.0,"Adventure, Comedy, Family, Fantasy, Romance",Michael Todd Company,United States of America,"English, Spanish, French",1956.0,1950.0,1950s
+457,Sissi,7.364,435,Released,1955-12-22,6746000,102,1800000,de,13.139,"Comedy, Drama, Romance",Herzog,Austria,French,1955.0,1950.0,1950s
+5506,The Ladykillers,7.261,423,Released,1955-12-08,6746000,91,1800000,en,13.198,"Comedy, Crime","Ealing Studios, Michael Balcon Productions",United Kingdom,English,1955.0,1950.0,1950s
+778,Monsieur Hulot's Holiday,6.997,399,Released,1953-02-25,6746000,87,1800000,fr,12.155,Comedy,"Cady, DisCina, Specta Films",France,"English, French",1953.0,1950.0,1950s
+15265,The Red Balloon,7.717,344,Released,1956-08-24,48980,34,1800000,fr,11.855,"Comedy, Drama, Family, Fantasy",Films Montsouris,France,French,1956.0,1950.0,1950s
+55960,"Toto, Peppino, and the Hussy",8.038,314,Released,1956-08-23,6746000,101,1800000,it,7.867,"Comedy, Romance",D.D.L.,Italy,"English, Spanish, Italian",1956.0,1950.0,1950s
+55823,The Great War,8.142,313,Released,1959-10-28,6746000,130,1800000,it,9.234,"Drama, Comedy, War","Gray Film, Dino de Laurentiis Cinematografica","France, Italy","German, Italian",1959.0,1950.0,1950s
+9660,Operation Petticoat,7.155,309,Released,1959-12-05,6800000,124,1800000,en,17.356,"Comedy, War",Granart Company,United States of America,English,1959.0,1950.0,1950s
+458,Sissi: The Young Empress,7.155,307,Released,1956-12-01,6746000,107,1800000,de,15.191,"Drama, Comedy, Romance",Erma-Film,"Austria, Germany",French,1956.0,1950.0,1950s
+17281,Gigi,6.237,287,Released,1958-05-15,13200000,116,3319355,en,11.897,"Comedy, Romance","Arthur Freed Production, Metro-Goldwyn-Mayer",United States of America,"English, French",1958.0,1950.0,1950s
+18299,Love in the Afternoon,7.007,279,Released,1957-05-29,2000000,130,2100000,en,11.964,"Comedy, Romance","Billy Wilder Productions, Allied Artists Pictures",United States of America,"English, French",1957.0,1950.0,1950s
+58007,Poverty and Nobility,8.0,267,Released,1954-04-17,6746000,90,1800000,it,6.577,Comedy,"Excelsa Film, Minerva Film",Italy,Italian,1954.0,1950.0,1950s
+11972,Don Camillo,7.667,256,Released,1952-03-28,6746000,107,1800000,it,9.027,Comedy,"Francinex, Amato Film, Rizzoli Film","France, Italy","French, Italian",1952.0,1950.0,1950s
+4952,Pillow Talk,7.173,248,Released,1959-10-07,18750000,102,1600000,en,11.89,"Comedy, Romance",Arwin Productions,United States of America,"English, French",1959.0,1950.0,1950s
+43361,The White Sheik,7.226,241,Released,1952-09-20,6746000,83,1800000,it,6.633,"Romance, Comedy","Produzione Distribuzione Cinematografica, Organizzazione Film Internazionali (OFI)",Italy,Italian,1952.0,1950.0,1950s
+19178,The Trip Across Paris,7.3,237,Released,1956-10-26,6746000,80,1800000,fr,6.232,"Comedy, Drama","Continental Produzione, Franco London Films","France, Italy","German, French",1956.0,1950.0,1950s
+62395,The Miracle of Marcelino,7.179,234,Released,1955-02-24,6746000,91,1800000,es,16.316,"Drama, Comedy","Koch Media, Chamartín, Falco Film","Italy, Spain","Spanish, Italian",1955.0,1950.0,1950s
+24008,Monkey Business,6.693,223,Released,1952-09-03,2000000,97,1800000,en,10.94,Comedy,20th Century Fox,United States of America,English,1952.0,1950.0,1950s
+28276,Good Morning,7.688,218,Released,1959-05-12,6746000,94,1800000,ja,8.402,"Comedy, Family, Drama",Shochiku,Japan,Japanese,1959.0,1950.0,1950s
+43294,An American in Rome,7.2,218,Released,1954-12-10,6746000,85,1800000,it,7.663,Comedy,"Minerva Film, Ponti-De Laurentiis Cinematografica, Excelsa Film",Italy,Italian,1954.0,1950.0,1950s
+11700,Smiles of a Summer Night,7.429,217,Released,1955-12-26,6746000,109,1800000,sv,7.288,"Comedy, Romance",SF Studios,Sweden,Swedish,1955.0,1950.0,1950s
+32961,The Lavender Hill Mob,7.146,209,Released,1951-06-28,6746000,78,1800000,en,7.654,"Comedy, Crime","Ealing Studios, The Rank Organisation",United Kingdom,English,1951.0,1950.0,1950s
+4825,Guys and Dolls,6.6,206,Released,1955-12-23,6874673,150,5500000,en,8.39,"Comedy, Crime, Romance","Samuel Goldwyn Productions, Metro-Goldwyn-Mayer",United States of America,English,1955.0,1950.0,1950s
+53210,Duck Amuck,8.1,206,Released,1953-02-28,6746000,7,1800000,en,5.691,"Animation, Comedy, Family","Warner Bros. Pictures, Warner Bros. Cartoons",United States of America,English,1953.0,1950.0,1950s
+43379,Miracle in Milan,7.265,204,Released,1951-02-08,6746000,97,1800000,it,7.711,"Comedy, Drama, Fantasy","Produzioni De Sica, ENIC",Italy,Italian,1951.0,1950.0,1950s
+11578,The Return of Don Camillo,7.272,202,Released,1953-06-05,6746000,115,1800000,fr,7.575,Comedy,"Francinex, Rizzoli Film","France, Italy","French, Italian",1953.0,1950.0,1950s
+56068,The Band of Honest Men,7.7,200,Released,1956-04-12,6746000,101,1800000,it,8.333,Comedy,D.D.L.,Italy,Italian,1956.0,1950.0,1950s
+11424,High Society,6.92,199,Released,1956-07-17,6746000,107,2000000,en,17.445,"Comedy, Music, Romance","Sol C. Siegel Productions, Bing Crosby Productions, Metro-Goldwyn-Mayer",United States of America,"English, French, Italian",1956.0,1950.0,1950s
+24010,Bus Stop,6.1,198,Released,1956-08-31,7270000,96,220000,en,12.918,"Comedy, Drama, Romance","Marilyn Monroe Productions, 20th Century Fox",United States of America,English,1956.0,1950.0,1950s
+29376,The Band Wagon,7.2,190,Released,1953-08-07,3500000,112,2900000,en,8.246,"Comedy, Music, Romance",Metro-Goldwyn-Mayer,United States of America,"French, English",1953.0,1950.0,1950s
+2006,"Bell, Book and Candle",6.5,188,Released,1958-12-25,6746000,106,1800000,en,10.851,"Comedy, Fantasy, Romance","Julian Blaustein Productions, Columbia Pictures",United States of America,"English, French, Italian",1958.0,1950.0,1950s
+43372,Bellissima,7.826,184,Released,1951-12-28,6746000,115,1800000,it,9.22,"Comedy, Drama","Film Bellissima, CEI Incom",Italy,Italian,1951.0,1950.0,1950s
+28973,A King in New York,6.854,182,Released,1957-09-12,6746000,104,1800000,en,13.058,Comedy,Charles Chaplin Productions,United Kingdom,English,1957.0,1950.0,1950s
+20758,Father of the Bride,6.983,179,Released,1950-05-18,6746000,92,1800000,en,10.212,"Comedy, Drama, Family, Romance",Metro-Goldwyn-Mayer,United States of America,English,1950.0,1950.0,1950s
+53217,"What's Opera, Doc?",7.509,174,Released,1957-07-06,6746000,7,1800000,en,5.665,"Animation, Comedy, Family",Warner Bros. Cartoons,United States of America,English,1957.0,1950.0,1950s
+11839,The Court Jester,7.296,169,Released,1955-12-24,6746000,101,4000000,en,8.115,"Music, Adventure, Comedy","Dena Enterprises, Paramount",United States of America,English,1955.0,1950.0,1950s
+32568,The Man in the White Suit,6.798,163,Released,1951-08-07,6746000,85,1800000,en,7.289,"Comedy, Science Fiction","The Rank Organisation, Ealing Studios",United Kingdom,English,1951.0,1950.0,1950s
+56287,Scandal in Sorrento,7.0,162,Released,1955-12-22,6746000,106,1800000,it,9.131,"Romance, Comedy",Titanus,Italy,"French, Italian",1955.0,1950.0,1950s
+24012,The Prince and the Showgirl,6.4,161,Released,1957-06-13,6746000,115,1800000,en,9.308,"Comedy, Romance",Warner Bros. Pictures,"United Kingdom, United States of America","English, French, Georgian, German",1957.0,1950.0,1950s
+45099,Cops and Robbers,7.551,158,Released,1951-11-29,6746000,105,1800000,it,5.951,Comedy,"Lux Film, Golden Film, Ponti-De Laurentiis Cinematografica",Italy,Italian,1951.0,1950.0,1950s
+11579,Don Camillo's Last Round,7.215,157,Released,1955-09-29,6746000,97,1800000,it,7.456,"Comedy, History",Rizzoli Film,Italy,"French, Italian",1955.0,1950.0,1950s
+52971,Rabbit of Seville,7.535,157,Released,1950-12-16,6746000,8,1800000,en,6.434,"Animation, Comedy, Family",Warner Bros. Cartoons,United States of America,English,1950.0,1950.0,1950s
+1377,Houseboat,6.388,156,Released,1958-11-19,6746000,110,1800000,en,12.772,"Comedy, Drama, Family, Romance",Paramount,United States of America,"English, French, Italian",1958.0,1950.0,1950s
+5996,We're No Angels,7.1,156,Released,1955-07-07,3000000,106,1800000,en,9.165,"Comedy, Crime",Paramount,United States of America,"French, English, Italian",1955.0,1950.0,1950s
+14117,Calamity Jane,6.9,155,Released,1953-11-04,6746000,101,1800000,en,12.482,"Comedy, Music, Romance, Western",Warner Bros. Pictures,United States of America,English,1953.0,1950.0,1950s
+22874,Indiscreet,6.569,153,Released,1958-07-16,6746000,100,1800000,en,9.998,"Comedy, Romance","Grandon Productions Ltd., Warner Bros. Pictures","United Kingdom, United States of America",English,1958.0,1950.0,1950s
+53211,One Froggy Evening,7.673,153,Released,1955-12-30,6746000,7,1800000,en,4.754,"Animation, Comedy, Family, Music","Warner Bros. Pictures, Warner Bros. Cartoons",United States of America,English,1955.0,1950.0,1950s
+67409,Duck Dodgers in the 24½th Century,7.6,149,Released,1953-07-25,6746000,7,1800000,en,6.193,"Animation, Comedy, Science Fiction","Warner Bros. Pictures, Warner Bros. Cartoons",United States of America,English,1953.0,1950.0,1950s
+56402,"Bread, Love and Dreams",7.0,145,Released,1953-12-22,6746000,87,1800000,it,8.169,"Romance, Drama, Comedy",Titanus,Italy,Italian,1953.0,1950.0,1950s
+52954,Rabbit Seasoning,7.364,143,Released,1952-09-20,6746000,7,1800000,en,5.605,"Animation, Action, Comedy, Family","Warner Bros. Pictures, Warner Bros. Cartoons",United States of America,English,1952.0,1950.0,1950s
+24481,Born Yesterday,7.2,142,Released,1950-12-25,6746000,103,1800000,en,9.748,"Comedy, Drama, Romance",Columbia Pictures,United States of America,English,1950.0,1950.0,1950s
+37853,Mister Roberts,7.059,136,Released,1955-07-10,6746000,123,1800000,en,7.76,"Comedy, Drama, War","Warner Bros. Pictures, Orange Productions",United States of America,English,1955.0,1950.0,1950s
+56340,The Widower,7.482,136,Released,1959-11-20,6746000,87,1800000,it,4.988,Comedy,"Paneuropa, Cino del Duca",Italy,Italian,1959.0,1950.0,1950s
+37628,The Criminal Life of Archibaldo de la Cruz,7.352,132,Released,1955-05-19,6746000,89,1800000,es,7.073,"Comedy, Crime, Drama",Alianza Cinematográfica Española,Mexico,Spanish,1955.0,1950.0,1950s
+22642,A Bucket of Blood,6.5,125,Released,1959-10-21,6746000,66,50000,en,7.636,"Comedy, Horror","American International Pictures, Alta Vista Productions",United States of America,English,1959.0,1950.0,1950s
+11570,The Crimson Pirate,7.004,122,Released,1952-09-27,6746000,105,1850000,en,12.672,"Adventure, Comedy",Hecht-Lancaster Productions,United States of America,English,1952.0,1950.0,1950s
+53220,Rabbit Fire,7.4,120,Released,1951-05-19,6746000,7,1800000,en,5.874,"Animation, Action, Comedy, Family","Warner Bros. Pictures, Warner Bros. Cartoons",United States of America,"French, English",1951.0,1950.0,1950s
+22733,Beat the Devil,6.176,119,Released,1953-11-26,6746000,95,1000000,en,9.551,"Adventure, Comedy","Rizzoli-Haggiag, Romulus Films, Santana Pictures Corporation","Italy, United Kingdom, United States of America","Arabic, English, Italian",1953.0,1950.0,1950s
+66540,Ali Baba and the Forty Thieves,6.304,112,Released,1954-12-24,6746000,92,1800000,fr,9.981,"Adventure, Comedy",Films du Cyclope,France,French,1954.0,1950.0,1950s
+58736,The Cow and I,6.752,111,Released,1959-12-16,6746000,118,1800000,fr,6.387,"War, Comedy, Adventure","Les Films du Cyclope, Da-Ma Cinematografica","France, Italy","French, German",1959.0,1950.0,1950s
+33444,Speedy Gonzales,6.927,110,Released,1955-09-17,6746000,7,1800000,en,4.862,"Animation, Family, Comedy",Warner Bros. Pictures,United States of America,"English, Spanish",1955.0,1950.0,1950s
+56122,The Gold of Naples,7.38,108,Released,1954-12-03,6746000,131,1800000,it,5.829,"Drama, Comedy",Ponti-De Laurentiis Cinematografica,Italy,Italian,1954.0,1950.0,1950s
+16410,Hobson's Choice,7.36,107,Released,1954-04-19,6746000,107,1800000,en,7.927,"Comedy, Drama","London Films Productions, British Lion Films",United Kingdom,English,1954.0,1950.0,1950s
+28272,Equinox Flower,7.614,105,Released,1958-09-07,6746000,118,1800000,ja,7.084,"Comedy, Drama",Shochiku,Japan,Japanese,1958.0,1950.0,1950s
+43317,Artists and Models,6.8,105,Released,1955-11-07,3800000,110,1500000,en,9.447,Comedy,"Hal Wallis Productions, Paramount",United States of America,English,1955.0,1950.0,1950s
+50030,La Ronde,7.519,104,Released,1950-09-27,6746000,95,1800000,fr,7.647,"Drama, Romance, Comedy",Films Sacha Gordine,France,French,1950.0,1950.0,1950s
+43258,Friendly Persuasion,6.529,103,Released,1956-11-25,8000000,137,3000000,en,11.734,"Drama, History, War, Family, Comedy","Allied Artists, B-M Productions",United States of America,English,1956.0,1950.0,1950s
+19715,Donald in Mathmagic Land,7.277,101,Released,1959-06-26,6746000,27,1800000,en,6.904,"Comedy, Animation, Fantasy, Family",Walt Disney Productions,United States of America,"English, Spanish",1959.0,1950.0,1950s
+31936,Welcome Mr. Marshall!,7.389,99,Released,1953-04-04,6746000,78,1800000,es,6.664,Comedy,Unión Industrial Cinematográfica,Spain,"English, Spanish",1953.0,1950.0,1950s
+43360,Le Plaisir,7.732,99,Released,1952-02-29,6746000,97,1800000,fr,20.833,"Drama, Comedy, Romance","Stera Films, Compagnie Commerciale Française Cinématographique (CCFC), C.C.F.C",France,French,1952.0,1950.0,1950s
+13383,Santa Claus,5.667,99,Released,1959-11-26,6746000,94,1800000,es,4.949,"Family, Fantasy, Horror, Comedy",Cinematográfica Calderón S.A.,Mexico,Spanish,1959.0,1950.0,1950s
+12649,The Mouse That Roared,6.2,97,Released,1959-07-17,6746000,83,1800000,en,11.775,Comedy,"Highroad Productions, Columbia Pictures",United Kingdom,English,1959.0,1950.0,1950s
+61080,Pluto's Christmas Tree,7.093,97,Released,1952-11-21,6746000,7,1800000,en,8.527,"Animation, Comedy, Family",Walt Disney Productions,United States of America,English,1952.0,1950.0,1950s
+120301,Dos tipos de cuidado,8.188,96,Released,1953-11-05,6746000,111,1800000,es,5.284,"Comedy, Drama, Romance, Music","Cinematográfica Atlántida, Estudios Churubusco Azteca",Mexico,Spanish,1953.0,1950.0,1950s
+83765,Feed the Kitty,7.302,95,Released,1952-02-02,6746000,7,1800000,en,4.17,"Animation, Comedy, Family",Warner Bros. Cartoons,United States of America,English,1952.0,1950.0,1950s
+51406,Neighbours,7.421,95,Released,1952-01-01,6746000,8,1800000,en,3.476,"Animation, Comedy",ONF | NFB,Canada,No Language,1952.0,1950.0,1950s
+24203,Desk Set,6.995,95,Released,1957-08-02,6746000,103,1800000,en,10.176,"Comedy, Romance",20th Century Fox,United States of America,English,1957.0,1950.0,1950s
+58074,"Totò, Peppino e i fuorilegge",7.644,94,Released,1956-12-21,6746000,98,1800000,it,7.028,Comedy,"Cineriz, D.D.L., Manenti Film",Italy,Italian,1956.0,1950.0,1950s
+57996,Neapolitan Turk,7.356,94,Released,1953-09-16,6746000,86,1800000,it,5.182,Comedy,Rosa Film,Italy,Italian,1953.0,1950.0,1950s
+53224,"Duck! Rabbit, Duck!",7.355,93,Released,1953-10-03,6746000,7,1800000,en,3.731,"Animation, Action, Comedy","Warner Bros. Pictures, Warner Bros. Cartoons",United States of America,English,1953.0,1950.0,1950s
+26661,Abbott and Costello Meet the Mummy,6.097,93,Released,1955-06-23,6746000,79,1800000,en,12.571,"Comedy, Horror, Fantasy, Adventure",Universal Pictures,United States of America,"English, French",1955.0,1950.0,1950s
+16347,Auntie Mame,7.016,92,Released,1958-12-04,6746000,143,1800000,en,11.11,"Comedy, Drama",Warner Bros. Pictures,United States of America,"French, English",1958.0,1950.0,1950s
+62547,Fan-Fan the Tulip,6.8,91,Released,1952-03-20,6746000,102,1800000,fr,7.657,"Romance, Adventure, Comedy, War","Amato Produzione, Filmsonor, Les Films Ariane, Rizzoli Editore","France, Italy",French,1952.0,1950.0,1950s
+88765,Robin Hood Daffy,6.8,90,Released,1958-03-08,6746000,7,1800000,en,5.139,"Animation, Comedy, Family","Warner Bros. Pictures, Warner Bros. Cartoons",United States of America,English,1958.0,1950.0,1950s
+45189,Sube y baja,8.006,90,Released,1959-01-01,6746000,108,1800000,es,10.731,Comedy,POSA Films,Mexico,Spanish,1959.0,1950.0,1950s
+67699,Trick or Treat,6.938,89,Released,1952-10-10,6746000,8,1800000,en,7.082,"Comedy, Animation, Family",Walt Disney Productions,United States of America,English,1952.0,1950.0,1950s
+51912,The Overtaxed,7.136,88,Released,1959-04-10,6746000,100,1800000,it,6.571,Comedy,"CEI Incom, Champs-Élysées Productions, Maxima Film","Italy, France",Italian,1959.0,1950.0,1950s
+20324,The Importance of Being Earnest,7.199,88,Released,1952-06-02,6746000,95,1800000,en,7.134,"Romance, Comedy","Javelin Films, British Film-Makers",United Kingdom,English,1952.0,1950.0,1950s
+35847,The Mischief Makers,6.707,87,Released,1957-11-14,6746000,18,1800000,fr,4.835,Comedy,Les Films du Carrosse,France,French,1957.0,1950.0,1950s
+44521,Neither Seen Nor Recognized,6.925,87,Released,1958-04-23,6746000,95,1800000,fr,5.447,"Comedy, Family",Champs-Élysées Productions,France,French,1958.0,1950.0,1950s
+62036,Fiasco in Milan,7.075,87,Released,1959-12-19,6746000,105,1800000,it,8.441,Comedy,"Vides Cinematografica, Société Générale de Cinématographie (S.G.C.), Titanus","France, Italy",Italian,1959.0,1950.0,1950s
+21468,There's No Business Like Show Business,6.0,87,Released,1954-12-16,6746000,117,1800000,en,11.412,"Music, Comedy",20th Century Fox,United States of America,English,1954.0,1950.0,1950s
+28190,The Red Inn,6.835,85,Released,1951-10-19,6746000,104,1800000,fr,4.929,"Comedy, Crime",Memnon Films,France,"French, Italian, German",1951.0,1950.0,1950s
+34933,Bully for Bugs,7.112,85,Released,1953-08-08,6746000,7,1800000,en,5.685,"Animation, Action, Comedy","Warner Bros. Pictures, Warner Bros. Cartoons",United States of America,English,1953.0,1950.0,1950s
+18646,Royal Wedding,6.4,85,Released,1951-03-08,3900000,93,1700000,en,8.337,"Comedy, Music, Romance",Metro-Goldwyn-Mayer,United States of America,English,1951.0,1950.0,1950s
+33475,Abbott and Costello Meet the Invisible Man,6.518,83,Released,1951-04-12,6746000,82,627000,en,7.767,"Comedy, Science Fiction, Crime",Universal Pictures,United States of America,English,1951.0,1950.0,1950s
+33454,Scaramouche,7.049,82,Released,1952-05-08,6746000,115,3005000,en,11.886,"Adventure, Comedy, Romance","Loew's Incorporated, Metro-Goldwyn-Mayer",United States of America,English,1952.0,1950.0,1950s
+43137,Teacher's Pet,6.796,81,Released,1958-04-01,6746000,120,1800000,en,9.652,"Comedy, Romance",Perlsea Company,United States of America,English,1958.0,1950.0,1950s
+30131,El Siete Machos,8.044,79,Released,1951-02-05,6746000,108,1800000,es,8.272,"Comedy, Western",POSA Films,Mexico,Spanish,1951.0,1950.0,1950s
+45213,French Cancan,7.244,78,Released,1955-04-27,6746000,102,1800000,fr,9.136,"Romance, Comedy, Drama, Music","Jolly Film, Franco London Films","France, Italy",French,1955.0,1950.0,1950s
+40933,El bolero de Raquel,7.09,78,Released,1957-10-09,6746000,101,1800000,es,5.898,Comedy,POSA Films,Mexico,Spanish,1957.0,1950.0,1950s
+34857,Kiss Me Kate,6.552,77,Released,1953-11-26,6746000,109,1800000,en,13.506,"Comedy, Music, Romance","Metro-Goldwyn-Mayer, Loew's Incorporated",United States of America,"French, English, Italian",1953.0,1950.0,1950s
+101503,Ali Baba Bunny,6.675,77,Released,1957-02-09,6746000,7,1800000,en,4.6,"Animation, Family, Comedy","Warner Bros. Pictures, Warner Bros. Cartoons",United States of America,English,1957.0,1950.0,1950s
+36916,The Men Who Tread on the Tiger's Tail,6.82,75,Released,1952-04-24,6746000,59,1800000,ja,8.386,"Drama, Comedy, History, Thriller",TOHO,Japan,Japanese,1952.0,1950.0,1950s
+63178,Totó in color,7.4,75,Released,1952-04-08,6746000,93,1800000,it,4.322,Comedy,"Lux Film, Golden Film, Humanitas Films",Italy,Italian,1952.0,1950.0,1950s
+56435,The Sign of Venus,6.933,75,Released,1955-03-12,6746000,101,1800000,it,5.483,"Romance, Comedy, Drama",Titanus,Italy,Italian,1955.0,1950.0,1950s
+88766,The Scarlet Pumpernickel,6.669,74,Released,1950-03-04,6746000,7,1800000,en,5.143,"Adventure, Animation, Comedy","Warner Bros. Pictures, Warner Bros. Cartoons",United States of America,"French, English",1950.0,1950.0,1950s
+56518,The Flowers of St. Francis,7.169,74,Released,1950-12-15,6746000,87,1800000,it,5.783,"Drama, Comedy, History","Rizzoli Film, Cineriz",Italy,"Italian, Latin",1950.0,1950.0,1950s
+43389,Variety Lights,7.2,74,Released,1950-12-06,6746000,93,1800000,it,5.378,"Drama, Comedy, Romance",Capitolium,Italy,"English, Italian",1950.0,1950.0,1950s
+33839,Cheaper by the Dozen,6.308,73,Released,1950-03-31,6746000,85,1800000,en,9.124,"Comedy, Drama, Family",20th Century Fox,United States of America,English,1950.0,1950.0,1950s
+15944,The Shaggy Dog,6.069,72,Released,1959-03-19,17658000,104,1250000,en,11.262,"Comedy, Family, Fantasy",Walt Disney Productions,United States of America,"English, French",1959.0,1950.0,1950s
+23152,People Will Talk,7.097,72,Released,1951-08-29,6746000,110,1800000,en,7.397,"Comedy, Drama, Romance",20th Century Fox,United States of America,"English, Italian",1951.0,1950.0,1950s
+42581,Rock-a-Bye Baby,6.8,71,Released,1958-07-23,6746000,103,1800000,en,6.979,Comedy,"Paramount, York Pictures Corporation",United States of America,English,1958.0,1950.0,1950s
+66177,Totò Double or Nothing?,6.9,71,Released,1956-05-03,6746000,92,1800000,it,6.502,Comedy,"Titanus, Athena Cinematografica",Italy,Italian,1956.0,1950.0,1950s
+57522,47 Talking Corpses,7.12,71,Released,1950-12-22,6746000,86,1800000,it,4.2,Comedy,Produzione Films Cinematografici,Italy,Italian,1950.0,1950.0,1950s
+3023,Abbott and Costello Meet Dr. Jekyll and Mr. Hyde,6.436,70,Released,1953-08-01,2616000,76,724805,en,6.121,"Comedy, Horror, Science Fiction",Universal Pictures,United States of America,English,1953.0,1950.0,1950s
+40996,El bombero atómico,8.309,68,Released,1952-09-10,6746000,95,1800000,es,6.036,Comedy,POSA Films,Mexico,Spanish,1952.0,1950.0,1950s
+71652,Full Spead Ahead,8.1,65,Released,1951-09-13,6746000,120,1800000,es,4.392,"Comedy, Music",Películas Rodríguez,Mexico,Spanish,1951.0,1950.0,1950s
+414831,"Beep, Beep",7.2,65,Released,1952-05-23,6746000,7,1800000,en,4.281,"Animation, Comedy, Family",Warner Bros. Cartoons,United States of America,English,1952.0,1950.0,1950s
+34082,Road to Bali,6.2,65,Released,1953-01-29,6746000,91,1800000,en,5.938,Comedy,Bing Crosby Productions,United States of America,English,1953.0,1950.0,1950s
+25209,Annie Get Your Gun,6.75,64,Released,1950-05-01,8000000,107,3768785,en,8.368,"Action, Comedy, Music, Romance, Western",Metro-Goldwyn-Mayer,United States of America,English,1950.0,1950.0,1950s
+61829,Poor But Beautiful,6.865,63,Released,1957-01-23,6746000,97,1800000,it,4.391,"Romance, Comedy","Titanus, Société Générale de Cinématographie (S.G.C.)","Italy, France",Italian,1957.0,1950.0,1950s
+32110,Carry On Sergeant,6.4,62,Released,1958-08-15,6746000,84,1800000,en,5.871,"Comedy, War","Peter Rogers Productions, Anglo-Amalgamated",United Kingdom,English,1958.0,1950.0,1950s
+41300,Si yo fuera diputado,7.444,62,Released,1952-01-30,6746000,95,1800000,es,4.868,Comedy,POSA Films,Mexico,Spanish,1952.0,1950.0,1950s
+34783,I'm All Right Jack,6.738,61,Released,1959-08-18,6746000,105,1800000,en,4.643,Comedy,Charter Film Productions,United Kingdom,English,1959.0,1950.0,1950s
+56167,The Golden Coach,7.246,61,Released,1952-12-05,6746000,105,1800000,en,5.118,"History, Comedy, Drama, Romance","Panaria Film, Delphinus, Hoche Productions","France, Italy",English,1952.0,1950.0,1950s
+74914,8 Ball Bunny,6.7,61,Released,1950-07-08,6746000,7,1800000,en,2.853,"Animation, Comedy, Family","Warner Bros. Pictures, Warner Bros. Cartoons",United States of America,English,1950.0,1950.0,1950s
+46852,The Two Mouseketeers,6.6,60,Released,1952-03-15,6746000,8,1800000,en,3.572,"Animation, Comedy, Family, Action","MGM Cartoon Studio, Metro-Goldwyn-Mayer, Loew's Incorporated, Quimby-Hanna/Barbera",United States of America,"English, French",1952.0,1950.0,1950s
+63258,Carnival Night,7.0,60,Released,1956-12-29,6746000,78,1800000,ru,3.942,"Comedy, Romance, Music",Mosfilm,Soviet Union,Russian,1956.0,1950.0,1950s
+43259,Hollywood or Bust,6.1,60,Released,1956-12-06,6746000,95,1800000,en,5.206,Comedy,Paramount,United States of America,English,1956.0,1950.0,1950s
+82779,El señor fotógrafo,8.242,60,Released,1953-09-02,6746000,100,1800000,es,6.399,"Comedy, Thriller",POSA Films,Mexico,Spanish,1953.0,1950.0,1950s
+33668,Designing Woman,6.5,60,Released,1957-05-16,6746000,118,1800000,en,7.233,"Comedy, Romance",Metro-Goldwyn-Mayer,United States of America,"Italian, English",1957.0,1950.0,1950s
+56544,The Law Is the Law,7.169,59,Released,1958-09-17,6746000,86,1800000,fr,4.929,Comedy,"Filmsonor, Les Films Ariane, Lux Film, Vides Cinematografica, France Cinéma Productions","France, Italy","French, Italian",1958.0,1950.0,1950s
+17640,It's Always Fair Weather,7.155,58,Released,1955-08-30,2374000,102,2771000,en,6.413,"Comedy, Music, Romance",Metro-Goldwyn-Mayer,United States of America,"Italian, English",1955.0,1950.0,1950s
+33575,Pat and Mike,6.379,58,Released,1952-06-13,6746000,95,1800000,en,5.674,"Comedy, Romance",Metro-Goldwyn-Mayer,United States of America,English,1952.0,1950.0,1950s
+46990,Gerald McBoing-Boing,6.552,58,Released,1950-11-02,6746000,8,1800000,en,3.34,"Animation, Comedy, Family",United Productions of America (UPA),United States of America,English,1950.0,1950.0,1950s
+324146,The Poulterer Hawk,7.991,57,Released,1951-01-26,6746000,103,1800000,es,3.422,"Drama, Adventure, Comedy",,Mexico,Spanish,1951.0,1950.0,1950s
+37124,Will Success Spoil Rock Hunter?,6.868,57,Released,1957-07-29,6746000,93,1800000,en,4.39,"Comedy, Romance",20th Century Fox,United States of America,English,1957.0,1950.0,1950s
+80374,Toto and the Kings of Rome,7.1,57,Released,1952-10-15,6746000,99,1800000,it,3.535,Comedy,"Golden Film, Humanitas Films, Titanus",Italy,Italian,1952.0,1950.0,1950s
+63857,Too Bad She's Bad,7.036,56,Released,1954-12-28,6746000,91,1800000,it,3.723,"Romance, Comedy",Documento Film,Italy,Italian,1954.0,1950.0,1950s
+93014,The Hollywood Bowl,7.1,56,Released,1950-09-16,6746000,8,1800000,en,2.811,"Animation, Comedy, Family",MGM Cartoon Studio,United States of America,No Language,1950.0,1950.0,1950s
+40957,It Happened to Jane,6.179,56,Released,1959-05-24,6746000,97,1800000,en,7.532,"Comedy, Romance",Columbia Pictures,United States of America,"English, Italian",1959.0,1950.0,1950s
+65534,Poison,7.134,56,Released,1951-11-30,6746000,85,1800000,fr,3.916,Comedy,Gaumont,France,French,1951.0,1950.0,1950s
+22968,Father's Little Dividend,6.438,56,Released,1951-04-05,6746000,82,1800000,en,5.706,"Romance, Comedy",Metro-Goldwyn-Mayer,United States of America,English,1951.0,1950.0,1950s
+78572,All the Boys Are Called Patrick,6.645,55,Released,1959-05-06,6746000,21,1800000,fr,4.007,"Comedy, Romance",Les Films de la Pléiade,France,French,1959.0,1950.0,1950s
+42839,The Girl Can't Help It,6.2,55,Released,1956-12-01,6746000,98,1800000,en,5.343,"Comedy, Music",20th Century Fox,United States of America,English,1956.0,1950.0,1950s
+70106,Utopia,5.667,54,Released,1951-10-17,6746000,82,1800000,en,5.499,Comedy,"Films EGE, Fortezza Film, Franco London Films, La Société des Films Sirius","France, Italy",English,1951.0,1950.0,1950s
+74005,Are We Men or Corporals?,6.63,54,Released,1955-08-26,6746000,92,1800000,it,2.627,Comedy,Lux Film,Italy,"English, Italian, German",1955.0,1950.0,1950s
+69544,Waiting Women,6.556,54,Released,1952-11-03,6746000,107,1800000,sv,5.133,"Drama, Comedy",SF Studios,Sweden,"French, Swedish",1952.0,1950.0,1950s
+43239,Silk Stockings,6.75,54,Released,1957-06-28,6746000,117,1800000,en,9.105,"Comedy, Music, Romance",Metro-Goldwyn-Mayer,United States of America,English,1957.0,1950.0,1950s
+71655,School for Tramps,7.713,54,Released,1955-01-27,6746000,99,1800000,es,6.055,"Comedy, Romance, Music","Diana Films, S.A.",Mexico,Spanish,1955.0,1950.0,1950s
+118003,The King of the Neighborhood,8.3,53,Released,1950-02-04,6746000,100,1800000,es,5.542,"Comedy, Crime, Romance",AS Films S.A.,Mexico,Spanish,1950.0,1950.0,1950s
+102161,Operation: Rabbit,6.689,52,Released,1952-01-19,6746000,7,1800000,en,4.418,"Animation, Action, Comedy","Warner Bros. Pictures, Warner Bros. Cartoons",United States of America,English,1952.0,1950.0,1950s
+58513,The Beauty of the Devil,7.4,52,Released,1950-03-17,6746000,96,1800000,fr,6.24,"Comedy, Drama, Fantasy","Franco London Films, Universalia Film, ENIC, Cohen Media Group",France,French,1950.0,1950.0,1950s
+57991,Frisky,7.3,52,Released,1954-12-06,6746000,94,1800000,it,8.531,"Comedy, Romance",Titanus,Italy,Italian,1954.0,1950.0,1950s
+60195,Il conte Max,7.098,51,Released,1957-08-30,6746000,99,1800000,it,2.948,Comedy,"Cineriz, Ca.Mo. Film, Balcázar","Italy, Spain",Italian,1957.0,1950.0,1950s
+33673,His Kind of Woman,6.657,51,Released,1951-08-15,2000000,120,1825000,en,7.865,"Thriller, Crime, Comedy",RKO Radio Pictures,United States of America,"English, Spanish, Italian",1951.0,1950.0,1950s
+64782,A Lesson in Love,6.87,50,Released,1954-10-04,6746000,96,1800000,sv,4.882,"Drama, Comedy, Romance",SF Studios,Sweden,"Danish, Swedish",1954.0,1950.0,1950s
+68986,Johann Mouse,6.6,50,Released,1953-03-21,6746000,8,1800000,en,3.923,"Animation, Comedy, Family","MGM Cartoon Studio, Metro-Goldwyn-Mayer, Quimby-Hanna/Barbera",United States of America,English,1953.0,1950.0,1950s
+20127,It Should Happen to You,7.02,50,Released,1954-01-15,6746000,86,1800000,en,6.409,"Comedy, Romance",Columbia Pictures,United States of America,English,1954.0,1950.0,1950s
+63179,Toto the Sheik,6.8,50,Released,1950-11-30,6746000,93,1800000,it,5.249,Comedy,Manenti Film,Italy,Italian,1950.0,1950.0,1950s
+24518,"The Long, Long Trailer",6.888,49,Released,1954-02-19,6746000,96,1800000,en,8.568,"Comedy, Romance",Metro-Goldwyn-Mayer,United States of America,"Spanish, English",1954.0,1950.0,1950s
+40867,The Pajama Game,6.418,49,Released,1957-08-29,6746000,103,1800000,en,6.729,"Comedy, Music",Warner Bros. Pictures,United States of America,English,1957.0,1950.0,1950s
+22390,Pardners,6.827,49,Released,1956-08-01,6746000,88,1800000,en,7.689,"Comedy, Western",Paramount,United States of America,English,1956.0,1950.0,1950s
+79253,Sleepy-Time Tom,6.8,49,Released,1951-05-26,6746000,7,1800000,en,3.237,"Animation, Comedy","Metro-Goldwyn-Mayer, MGM Cartoon Studio",United States of America,English,1951.0,1950.0,1950s
+52973,"Water, Water Every Hare",7.245,49,Released,1952-04-19,6746000,7,1800000,en,3.083,"Animation, Comedy, Family",Warner Bros. Cartoons,United States of America,English,1952.0,1950.0,1950s
+83794,Hare-Way to the Stars,6.927,48,Released,1958-03-29,6746000,6,1800000,en,2.139,"Animation, Comedy, Science Fiction, Family",Warner Bros. Cartoons,United States of America,English,1958.0,1950.0,1950s
+83750,Devil May Hare,6.635,48,Released,1954-06-19,6746000,7,1800000,en,2.873,"Animation, Comedy, Family","Warner Bros. Pictures, Warner Bros. Cartoons",United States of America,"English, French",1954.0,1950.0,1950s
+11402,The Belles of St. Trinian's,6.146,48,Released,1954-09-28,6746000,91,1800000,en,11.493,Comedy,"London Films Productions, British Lion Film Corporation",United Kingdom,English,1954.0,1950.0,1950s
+32107,Carry On Nurse,6.5,48,Released,1959-01-30,6746000,86,1800000,en,6.956,Comedy,"Peter Rogers Productions, Beaconsfield Productions, Anglo-Amalgamated",United Kingdom,English,1959.0,1950.0,1950s
+54163,Bearly Asleep,6.708,48,Released,1955-08-19,6746000,7,1800000,en,6.639,"Animation, Comedy",Walt Disney Productions,United States of America,English,1955.0,1950.0,1950s
+19968,No Time for Sergeants,7.229,48,Released,1958-07-05,6746000,119,1800000,en,5.021,"Comedy, War",Warner Bros. Pictures,United States of America,English,1958.0,1950.0,1950s
+55503,Don's Fountain of Youth,6.8,47,Released,1953-05-30,6746000,6,1800000,en,5.468,"Animation, Comedy",Walt Disney Productions,United States of America,English,1953.0,1950.0,1950s
+32113,Carry On Teacher,6.3,47,Released,1959-08-20,6746000,86,1800000,en,4.547,Comedy,"Beaconsfield Productions, Peter Rogers Productions, Anglo-Amalgamated",United Kingdom,English,1959.0,1950.0,1950s
+23325,At War with the Army,5.351,47,Released,1950-04-14,6746000,93,1800000,en,6.904,Comedy,Fred F. Finklehoffe Productions,United States of America,English,1950.0,1950.0,1950s
+34000,The Million Pound Note,6.83,46,Released,1954-01-07,6746000,90,1800000,en,8.69,"Comedy, Romance",Rank Organization,United Kingdom,"English, Italian",1954.0,1950.0,1950s
+83746,Broom-Stick Bunny,6.9,46,Released,1956-02-25,6746000,7,1800000,en,3.647,"Animation, Family, Comedy","Warner Bros. Pictures, Warner Bros. Cartoons",United States of America,English,1956.0,1950.0,1950s
+18698,Jack and the Beanstalk,5.783,46,Released,1952-04-07,6746000,78,1800000,en,7.078,"Comedy, Fantasy, Music",Exclusive Productions Inc.,United States of America,English,1952.0,1950.0,1950s
+44747,The Caddy,6.633,45,Released,1953-08-10,6746000,95,1800000,en,5.062,Comedy,"Paramount, York Pictures Corporation",United States of America,"English, Italian",1953.0,1950.0,1950s
+118313,Zipping Along,6.674,45,Released,1953-09-18,6746000,7,1800000,en,3.547,"Animation, Family, Comedy","Warner Bros. Pictures, Warner Bros. Cartoons",United States of America,English,1953.0,1950.0,1950s
+79015,Dr. Knock,7.333,45,Released,1951-03-21,6746000,98,1800000,fr,5.146,Comedy,Les Productions Jacques Roitfeld,France,French,1951.0,1950.0,1950s
+76568,The Sheepman,6.716,45,Released,1958-05-01,6746000,85,1800000,en,7.983,"Western, Comedy",Metro-Goldwyn-Mayer,United States of America,English,1958.0,1950.0,1950s
+67600,The Simple Things,6.356,45,Released,1953-04-18,6746000,7,1800000,en,6.125,"Animation, Comedy, Family",Walt Disney Productions,United States of America,English,1953.0,1950.0,1950s
+44461,Charlotte and Her Boyfriend,6.444,45,Released,1958-12-31,6746000,13,1800000,fr,3.005,Comedy,Les Films de la Pléiade,France,French,1958.0,1950.0,1950s
+24381,The Titfield Thunderbolt,6.9,45,Released,1953-03-04,6746000,84,1800000,en,4.86,Comedy,"Michael Balcon Productions, Ealing Studios",United Kingdom,English,1953.0,1950.0,1950s
+43232,Les Girls,6.5,45,Released,1957-10-03,6746000,114,1800000,en,6.157,"Comedy, Music, Romance","Sol C. Siegel Productions, Metro-Goldwyn-Mayer",United States of America,English,1957.0,1950.0,1950s
+46363,The Story of Vickie,6.932,44,Released,1954-12-15,6746000,103,1800000,de,5.811,"Drama, History, Comedy, Romance",Erma-Filmproduktionsgesellschaft,Austria,German,1954.0,1950.0,1950s
+151430,Ben and Me,6.7,44,Released,1953-11-11,6746000,21,1800000,en,2.85,"Animation, Comedy, Family","Walt Disney Productions, Buena Vista Pictures",United States of America,English,1953.0,1950.0,1950s
+33472,Abbott and Costello Go to Mars,5.67,44,Released,1953-04-06,1250000,77,762446,en,3.978,"Comedy, Science Fiction",Universal International Pictures,United States of America,"English, Italian",1953.0,1950.0,1950s
+48252,Toto and the Women,6.8,43,Released,1952-12-20,6746000,93,1800000,it,5.345,Comedy,,Italy,Italian,1952.0,1950.0,1950s
+82369,Il medico dei pazzi,7.2,43,Released,1954-10-19,6746000,83,1800000,it,7.283,Comedy,"Variety Film, Carlo Ponti Cinematografica",Italy,Italian,1954.0,1950.0,1950s
+90912,Texas Tom,6.6,43,Released,1950-03-11,6746000,7,1800000,en,3.656,"Animation, Comedy, Western, Family","Metro-Goldwyn-Mayer, MGM Cartoon Studio",United States of America,English,1950.0,1950.0,1950s
+37610,The Geisha Boy,6.7,42,Released,1958-11-02,6746000,98,1800000,en,4.522,Comedy,Paramount,United States of America,"English, Japanese",1958.0,1950.0,1950s
+36918,The Emperor and the Golem,6.964,42,Released,1952-01-04,6746000,144,1800000,cs,3.183,"Comedy, Fantasy, Horror",Československý státní film,Czechoslovakia,Czech,1952.0,1950.0,1950s
+71839,The Moon Is Blue,6.4,42,Released,1953-07-08,6746000,99,400000,en,7.252,"Comedy, Romance","Otto Preminger Films, United Artists",United States of America,English,1953.0,1950.0,1950s
+10626,The Captain from Kopenick,7.122,41,Released,1956-08-15,6746000,93,1800000,de,5.182,"Comedy, Drama",Real-Film GmbH,Germany,German,1956.0,1950.0,1950s
+72669,Little Quacker,6.817,41,Released,1950-01-07,6746000,7,1800000,en,2.459,"Animation, Comedy","MGM Cartoon Studio, Metro-Goldwyn-Mayer",United States of America,English,1950.0,1950.0,1950s
+86735,Magical Maestro,6.476,41,Released,1952-02-09,6746000,6,1800000,en,3.243,"Animation, Comedy, Family","MGM Cartoon Studio, Metro-Goldwyn-Mayer",United States of America,English,1952.0,1950.0,1950s
+48627,Room for One More,6.305,41,Released,1952-01-10,6746000,98,1800000,en,4.64,"Comedy, Family",Warner Bros. Pictures,United States of America,"French, English",1952.0,1950.0,1950s
+53751,Corn Chips,7.1,41,Released,1951-03-23,6746000,7,1800000,en,5.448,"Animation, Family, Comedy",Walt Disney Productions,United States of America,English,1951.0,1950.0,1950s
+135530,Totò cerca moglie,6.3,41,Released,1950-03-15,6746000,74,1800000,it,2.716,Comedy,,Italy,Italian,1950.0,1950.0,1950s
+16939,Last Holiday,7.3,40,Released,1950-05-15,6746000,88,1800000,en,8.862,"Comedy, Drama","Watergate, Associated British Picture Corporation",United Kingdom,English,1950.0,1950.0,1950s
+61934,The Long Gray Line,6.875,40,Released,1955-02-09,6746000,138,1800000,en,7.637,"Comedy, Drama","Rota Productions, Columbia Pictures",United States of America,English,1955.0,1950.0,1950s
+43101,Picnic on the Grass,6.538,40,Released,1959-11-11,6746000,91,1800000,fr,3.58,"Romance, Comedy",Compagnie Jean Renoir,France,French,1959.0,1950.0,1950s
+33725,A Hole in the Head,6.113,40,Released,1959-09-15,6746000,120,1800000,en,7.987,Comedy,SinCap Productions,United States of America,English,1959.0,1950.0,1950s
+64958,"Totò, Peppino e le fanatiche",6.6,40,Released,1958-08-22,6746000,85,1800000,it,3.117,Comedy,"Cine Produzione Astoria, D.D.L.",Italy,Italian,1958.0,1950.0,1950s
+100395,Birds Anonymous,7.2,39,Released,1957-08-10,6746000,7,1800000,en,3.016,"Animation, Comedy, Family",Warner Bros. Cartoons,United States of America,English,1957.0,1950.0,1950s
+43346,Genevieve,6.551,39,Released,1953-05-28,6746000,86,1800000,en,3.097,Comedy,"La Société des Films Sirius, J. Arthur Rank Organisation",United Kingdom,English,1953.0,1950.0,1950s
+147915,Bugs and Thugs,6.859,39,Released,1954-03-13,6746000,7,1800000,en,4.034,"Animation, Comedy, Crime, Family","Warner Bros. Pictures, Warner Bros. Cartoons",United States of America,English,1954.0,1950.0,1950s
+52199,Invasion of the Saucer-Men,4.885,39,Released,1957-06-01,6746000,69,1800000,en,3.98,"Horror, Science Fiction, Comedy","Malibu Productions, American International Pictures",United States of America,English,1957.0,1950.0,1950s
+77053,Robin Hoodwinked,6.3,38,Released,1958-06-06,6746000,6,1800000,en,3.147,"Animation, Comedy","Metro-Goldwyn-Mayer, MGM Cartoon Studio",United States of America,English,1958.0,1950.0,1950s
+99089,Hic-cup Pup,6.4,38,Released,1954-04-17,6746000,6,1800000,en,2.091,"Animation, Comedy, Family",MGM Cartoon Studio,United States of America,English,1954.0,1950.0,1950s
+43139,The Horse's Mouth,6.961,38,Released,1958-11-11,6746000,95,1800000,en,3.625,Comedy,Knightsbridge Films,United Kingdom,English,1958.0,1950.0,1950s
+43338,Illusion Travels by Streetcar,6.368,38,Released,1954-03-10,6746000,90,1800000,es,3.765,"Adventure, Comedy, Drama",Clasa Films Mundiales,Mexico,Spanish,1954.0,1950.0,1950s
+67593,The New Neighbor,6.7,38,Released,1953-08-01,6746000,7,1800000,en,5.944,"Animation, Comedy",Walt Disney Productions,United States of America,English,1953.0,1950.0,1950s
+163041,A Toothful Smile,5.2,38,Released,1957-05-20,6746000,2,1800000,pl,1.741,Comedy,,Poland,No Language,1957.0,1950.0,1950s
+72675,Little Runaway,6.7,38,Released,1952-06-14,6746000,7,1800000,en,2.514,"Animation, Comedy, Family","MGM Cartoon Studio, Metro-Goldwyn-Mayer",United States of America,English,1952.0,1950.0,1950s
+55533,The Duck Doctor,6.4,38,Released,1952-02-26,6746000,7,1800000,en,3.586,"Comedy, Animation","Metro-Goldwyn-Mayer, MGM Cartoon Studio",United States of America,English,1952.0,1950.0,1950s
+100307,Hillbilly Hare,6.8,38,Released,1950-08-12,6746000,7,1800000,en,2.075,"Animation, Action, Comedy","Warner Bros. Pictures, Warner Bros. Cartoons",United States of America,English,1950.0,1950.0,1950s
+56710,Fit to Be Tied,6.9,37,Released,1952-07-26,6746000,7,1800000,en,2.7,"Animation, Comedy",MGM Cartoon Studio,United States of America,English,1952.0,1950.0,1950s
+91204,Three Little Bops,6.8,37,Released,1957-01-04,6746000,7,1800000,en,2.328,"Animation, Family, Comedy","Warner Bros. Pictures, Warner Bros. Cartoons",United States of America,English,1957.0,1950.0,1950s
+60061,Side Street Story,7.4,37,Released,1950-09-21,6746000,91,1800000,it,2.822,Comedy,Dino de Laurentiis Cinematografica,Italy,Italian,1950.0,1950.0,1950s
+53441,You're Never Too Young,6.6,37,Released,1955-08-25,6746000,102,1800000,en,4.549,Comedy,Paramount,United States of America,English,1955.0,1950.0,1950s
+109539,The Sun Shines Bright,6.459,37,Released,1953-05-02,6746000,102,1800000,en,5.444,"Comedy, Drama","Argosy Pictures, Republic Pictures",United States of America,"German, English",1953.0,1950.0,1950s
+82113,A Day in Court,6.581,37,Released,1954-01-28,6746000,97,1800000,it,3.043,"Comedy, Drama","Excelsa Film, Documento Film, Minerva Film",Italy,Italian,1954.0,1950.0,1950s
+54167,Beezy Bear,6.9,37,Released,1955-09-02,6746000,7,1800000,en,6.383,"Animation, Comedy",Walt Disney Productions,United States of America,English,1955.0,1950.0,1950s
+50444,Mr. Peek-a-Boo,6.306,36,Released,1951-04-06,6746000,90,1800000,fr,5.08,Comedy,"Silver Films, Fides, Cité Films","Italy, France",French,1951.0,1950.0,1950s
+44478,"Taxi, Trailer and Bullfight",5.9,36,Released,1958-11-22,6746000,86,1800000,fr,3.819,Comedy,"Champs-Élysées Productions, Lambor Films, P.A.C.",France,"French, Italian",1958.0,1950.0,1950s
+333349,The Sleeping Beauty,7.2,36,Released,1952-08-29,6746000,75,1800000,es,1.885,"Comedy, Fantasy","Producciones Cinematográficas Valdés, Producciones Mier y Brooks",Mexico,Spanish,1952.0,1950.0,1950s
+67698,Trailer Horn,6.528,36,Released,1950-04-28,6746000,6,1800000,en,3.661,"Animation, Comedy",Walt Disney Productions,United States of America,English,1950.0,1950.0,1950s
+55510,Dragon Around,7.1,36,Released,1954-07-16,6746000,7,1800000,en,4.652,"Animation, Comedy",Walt Disney Productions,United States of America,English,1954.0,1950.0,1950s
+79044,Crazy for Love,6.3,36,Released,1952-11-07,6746000,94,1800000,fr,4.928,Comedy,Cité Films,France,French,1952.0,1950.0,1950s
+69116,The Flying Cat,6.8,35,Released,1952-01-12,6746000,7,1800000,en,2.693,"Animation, Comedy",MGM Cartoon Studio,United States of America,English,1952.0,1950.0,1950s
+52974,What's Up Doc?,6.5,35,Released,1950-06-17,6746000,7,1800000,en,2.738,"Animation, Comedy, Family, Music","Warner Bros. Pictures, Warner Bros. Cartoons",United States of America,English,1950.0,1950.0,1950s
+314097,Los hijos de María Morales,6.9,35,Released,1952-08-13,6746000,114,1800000,es,2.053,"Drama, Comedy",Producciones Dyana,Mexico,Spanish,1952.0,1950.0,1950s
+76486,La cambiale,6.514,35,Released,1959-11-19,6746000,105,1800000,it,6.036,Comedy,Jolly Film,Italy,Italian,1959.0,1950.0,1950s
+101508,Bunny Hugged,6.7,35,Released,1951-03-10,6746000,7,1800000,en,2.329,"Animation, Comedy","Warner Bros. Pictures, Warner Bros. Cartoons",United States of America,English,1951.0,1950.0,1950s
+43313,The Teahouse of the August Moon,5.914,35,Released,1957-07-01,6746000,123,1800000,en,7.925,Comedy,Metro-Goldwyn-Mayer,United States of America,"English, Japanese",1957.0,1950.0,1950s
+53014,Cat Napping,6.8,35,Released,1951-12-08,6746000,7,1800000,en,2.463,"Animation, Comedy","Metro-Goldwyn-Mayer, MGM Cartoon Studio",United States of America,English,1951.0,1950.0,1950s
+73676,The Missing Mouse,6.6,35,Released,1953-01-10,6746000,7,1800000,en,2.148,"Animation, Comedy","Metro-Goldwyn-Mayer, MGM Cartoon Studio",United States of America,English,1953.0,1950.0,1950s
+40513,Blue Cat Blues,6.3,35,Released,1956-11-06,6746000,7,1800000,en,2.343,"Comedy, Animation",Metro-Goldwyn-Mayer,United States of America,English,1956.0,1950.0,1950s
+77566,Safety Second,6.6,35,Released,1950-07-01,6746000,7,1800000,en,2.378,"Comedy, Animation","Metro-Goldwyn-Mayer, MGM Cartoon Studio",United States of America,English,1950.0,1950.0,1950s
+82778,El Portero,7.5,35,Released,1950-09-08,6746000,113,1800000,es,5.165,Comedy,POSA Films,Mexico,Spanish,1950.0,1950.0,1950s
+94177,Triplet Trouble,7.0,34,Released,1952-04-19,6746000,7,1800000,en,2.338,"Animation, Comedy","Metro-Goldwyn-Mayer, MGM Cartoon Studio",United States of America,English,1952.0,1950.0,1950s
+107592,The Catered Affair,7.029,34,Released,1956-06-14,6746000,92,1800000,en,6.246,"Comedy, Drama, Romance",Metro-Goldwyn-Mayer,United States of America,English,1956.0,1950.0,1950s
+82470,The Art of Getting Along,6.7,34,Released,1954-12-29,6746000,85,1800000,it,2.991,Comedy,Documento Film,Italy,Italian,1954.0,1950.0,1950s
+53156,Elena and Her Men,5.897,34,Released,1956-09-12,6746000,95,1800000,fr,2.632,"Drama, Comedy, Romance","Electra Compagnia Cinematografica, Franco London Films, Les Films Gibé","France, Italy",French,1956.0,1950.0,1950s
+53849,Cruise Cat,6.7,34,Released,1952-10-18,6746000,7,1800000,en,3.016,"Animation, Comedy","Metro-Goldwyn-Mayer, MGM Cartoon Studio",United States of America,English,1952.0,1950.0,1950s
+139723,"Deduce, You Say",7.0,34,Released,1956-09-29,6746000,7,1800000,en,3.228,"Animation, Comedy, Family",Warner Bros. Cartoons,United States of America,English,1956.0,1950.0,1950s
+87197,Symphony in Slang,7.088,34,Released,1951-06-16,6746000,7,1800000,en,1.82,"Animation, Comedy, Family",Metro-Goldwyn-Mayer,United States of America,English,1951.0,1950.0,1950s
+93007,Tom and Chérie,6.3,34,Released,1955-09-09,6746000,7,1800000,en,1.993,"Comedy, Animation",MGM Cartoon Studio,United States of America,English,1955.0,1950.0,1950s
+68625,Jerry and the Lion,6.9,34,Released,1950-04-08,6746000,7,1800000,en,3.187,"Animation, Comedy","MGM Cartoon Studio, Metro-Goldwyn-Mayer",United States of America,English,1950.0,1950.0,1950s
+77554,Royal Cat Nap,6.3,34,Released,1958-03-07,6746000,7,1800000,en,2.86,"Comedy, Animation","Metro-Goldwyn-Mayer, MGM Cartoon Studio",United States of America,"French, English",1958.0,1950.0,1950s
+73627,Mice Follies,7.4,34,Released,1954-09-04,6746000,7,1800000,en,2.735,"Animation, Comedy, Family","Metro-Goldwyn-Mayer, MGM Cartoon Studio",United States of America,No Language,1954.0,1950.0,1950s
+85747,Sunday in August,6.6,34,Released,1950-03-07,6746000,75,1800000,it,2.422,"Comedy, Drama","Fincine, Colonna Film",Italy,Italian,1950.0,1950.0,1950s
+174720,Maksim Perepelitsa,7.206,34,Released,1955-12-12,6746000,94,1800000,ru,2.139,Comedy,Lenfilm,Soviet Union,Russian,1955.0,1950.0,1950s
+100366,The Ducksters,6.7,33,Released,1950-09-02,6746000,7,1800000,en,2.675,"Animation, Comedy",Warner Bros. Cartoons,United States of America,English,1950.0,1950.0,1950s
+74952,Baby Buggy Bunny,6.6,33,Released,1954-12-18,6746000,7,1800000,en,1.968,"Animation, Comedy","Warner Bros. Pictures, Warner Bros. Cartoons",United States of America,English,1954.0,1950.0,1950s
+33754,Scared Stiff,6.591,33,Released,1953-04-27,6746000,108,1800000,en,5.057,Comedy,"Paramount, Wallis-Hazen Inc.",United States of America,English,1953.0,1950.0,1950s
+69096,Just Ducky,6.8,33,Released,1953-09-05,6746000,7,1800000,en,2.026,"Animation, Comedy, Family","Metro-Goldwyn-Mayer, MGM Cartoon Studio",United States of America,English,1953.0,1950.0,1950s
+83813,Kiss Me Cat,6.5,33,Released,1953-02-21,6746000,7,1800000,en,2.519,"Animation, Family, Comedy","Warner Bros. Pictures, Warner Bros. Cartoons",United States of America,"French, English",1953.0,1950.0,1950s
+72679,Little School Mouse,6.8,33,Released,1954-05-29,6746000,8,1800000,en,2.66,"Animation, Comedy, Family","Metro-Goldwyn-Mayer, MGM Cartoon Studio",United States of America,No Language,1954.0,1950.0,1950s
+66989,Let's Stick Together,6.652,33,Released,1952-04-25,6746000,7,1800000,en,5.377,"Animation, Comedy",Walt Disney Productions,United States of America,English,1952.0,1950.0,1950s
+92002,That's My Mommy,6.742,33,Released,1955-11-19,6746000,6,1800000,en,3.546,"Animation, Comedy",MGM Cartoon Studio,United States of America,English,1955.0,1950.0,1950s
+80743,"Susie, the Little Blue Coupe",6.394,33,Released,1952-06-06,6746000,8,1800000,en,3.575,"Animation, Comedy",Walt Disney Productions,United States of America,English,1952.0,1950.0,1950s
+97917,Two Little Indians,6.7,33,Released,1953-10-17,6746000,7,1800000,en,3.285,"Animation, Comedy","MGM Cartoon Studio, Metro-Goldwyn-Mayer",United States of America,English,1953.0,1950.0,1950s
+123513,The Good Soldier Švejk,7.833,33,Released,1957-08-23,6746000,108,1800000,cs,2.202,"Comedy, War",Filmové studio Barrandov,Czechoslovakia,Czech,1957.0,1950.0,1950s
+74098,Muscle Beach Tom,6.5,33,Released,1956-09-07,6746000,7,1800000,en,1.725,"Animation, Comedy",Metro-Goldwyn-Mayer,United States of America,No Language,1956.0,1950.0,1950s
+41293,Tailored gentleman,6.8,32,Released,1954-09-01,6746000,100,1800000,es,3.976,"Comedy, Drama",POSA Films,Mexico,Spanish,1954.0,1950.0,1950s
+34931,Big House Bunny,6.7,32,Released,1950-04-23,6746000,7,1800000,en,2.919,"Animation, Family, Comedy","Warner Bros. Pictures, Warner Bros. Cartoons",United States of America,English,1950.0,1950.0,1950s
+79025,A Hero of Our Times,6.742,32,Released,1955-09-15,6746000,85,1800000,it,4.997,Comedy,"Titanus, Vides Cinematografica",Italy,Italian,1955.0,1950.0,1950s
+54179,Designs on Jerry,6.8,32,Released,1955-09-02,6746000,7,1800000,en,2.175,"Animation, Comedy, Family","Metro-Goldwyn-Mayer, MGM Cartoon Studio",United States of America,No Language,1955.0,1950.0,1950s
+41253,Damn Yankees,6.5,32,Released,1958-09-26,6746000,111,1800000,en,5.929,"Comedy, Fantasy, Music",Warner Bros. Pictures,United States of America,English,1958.0,1950.0,1950s
+54479,Donald Applecore,6.5,32,Released,1952-01-18,6746000,7,1800000,en,2.679,"Animation, Comedy",Walt Disney Productions,United States of America,English,1952.0,1950.0,1950s
+64382,The Reluctant Debutante,6.9,32,Released,1958-08-14,6746000,94,1800000,en,7.115,"Comedy, Romance",Metro-Goldwyn-Mayer,United States of America,"English, Italian",1958.0,1950.0,1950s
+99102,The Vanishing Duck,6.5,32,Released,1958-05-02,6746000,7,1800000,en,4.206,"Animation, Comedy, Family",Metro-Goldwyn-Mayer,United States of America,English,1958.0,1950.0,1950s
+101504,Barbary-Coast Bunny,6.5,32,Released,1956-07-21,6746000,7,1800000,en,2.656,"Animation, Family, Comedy, Western","Warner Bros. Pictures, Warner Bros. Cartoons",United States of America,"French, English",1956.0,1950.0,1950s
+43369,The Card,7.0,32,Released,1952-02-25,6746000,85,1800000,en,5.125,Comedy,A Ronald Neame Production,United Kingdom,English,1952.0,1950.0,1950s
+74176,Neapolitan Mouse,6.0,32,Released,1954-10-02,6746000,7,1800000,en,3.182,"Comedy, Animation","Metro-Goldwyn-Mayer, MGM Cartoon Studio",United States of America,"English, Italian",1954.0,1950.0,1950s
+40533,His Mouse Friday,6.3,32,Released,1951-07-07,6746000,7,1800000,en,2.143,"Comedy, Animation, Family","Metro-Goldwyn-Mayer, MGM Cartoon Studio",United States of America,English,1951.0,1950.0,1950s
+43096,Gidget,6.125,32,Released,1959-04-09,1500000,95,1800000,en,5.446,"Comedy, Romance",Columbia Pictures,United States of America,English,1959.0,1950.0,1950s
+43326,The Tender Trap,6.172,32,Released,1955-11-04,6746000,111,1800000,en,4.52,"Comedy, Music, Romance",Metro-Goldwyn-Mayer,United States of America,"English, Italian",1955.0,1950.0,1950s
+48954,The 'Maggie',6.0,31,Released,1954-02-25,6746000,92,1800000,en,4.896,Comedy,Ealing Studios,United Kingdom,"English, Gaelic",1954.0,1950.0,1950s
+75975,Posse Cat,6.5,31,Released,1954-01-30,6746000,6,1800000,en,2.376,"Comedy, Animation","Metro-Goldwyn-Mayer, MGM Cartoon Studio",United States of America,English,1954.0,1950.0,1950s
+15787,The Delicate Delinquent,6.6,31,Released,1957-06-06,6746000,101,1800000,en,4.928,Comedy,York Pictures Corporation,United States of America,English,1957.0,1950.0,1950s
+67158,Out of Scale,7.4,31,Released,1951-11-02,6746000,7,1800000,en,4.024,"Animation, Comedy",,United States of America,English,1951.0,1950.0,1950s
+33474,Abbott and Costello in the Foreign Legion,6.129,31,Released,1950-08-05,6746000,80,1800000,en,3.36,"Comedy, Adventure",Universal International Pictures,United States of America,English,1950.0,1950.0,1950s
+58182,The Stooge,6.629,31,Released,1952-12-21,6746000,100,1800000,en,4.406,"Comedy, Drama, Romance","Paramount, Wallis-Hazen Inc.",United States of America,English,1952.0,1950.0,1950s
+68620,Jerry and Jumbo,6.8,31,Released,1953-02-21,6746000,7,1800000,en,3.299,"Animation, Comedy, Family","Metro-Goldwyn-Mayer, MGM Cartoon Studio",United States of America,No Language,1953.0,1950.0,1950s
+77609,Saturday Evening Puss,6.6,31,Released,1950-01-14,6746000,7,1800000,en,2.273,"Animation, Comedy","Metro-Goldwyn-Mayer, MGM Cartoon Studio",United States of America,English,1950.0,1950.0,1950s
+156545,¿Qué te ha dado esa mujer?,7.5,31,Released,1951-12-20,6746000,100,1800000,es,1.981,Comedy,Películas Rodríguez,Mexico,Spanish,1951.0,1950.0,1950s
+74580,Peek-a-boo,5.172,31,Released,1954-10-15,6746000,95,1800000,fr,6.134,Comedy,"Lux Film, Optimax film","Italy, France",French,1954.0,1950.0,1950s
+33017,The Magnificent Tramp,7.306,31,Released,1959-04-08,6746000,79,1800000,fr,2.768,"Comedy, Drama","Filmsonor, Intermondia Films, Pretoria Film","France, Italy",French,1959.0,1950.0,1950s
+107612,The Rocket from Calabuch,7.5,31,Released,1956-09-28,6746000,93,1800000,es,3.429,Comedy,"Águila Films, Films Costellazione","Italy, Spain",Spanish,1956.0,1950.0,1950s
+74445,Tototarzan,5.871,31,Released,1950-10-31,6746000,87,1800000,it,2.427,Comedy,Cinematografica Distributori Indipendenti,Italy,Italian,1950.0,1950.0,1950s
+39016,Living It Up,6.452,31,Released,1954-07-15,6746000,95,1800000,en,3.065,"Comedy, Music",Paramount,United States of America,English,1954.0,1950.0,1950s
+84589,Hyde and Hare,5.967,30,Released,1955-08-27,6746000,7,1800000,en,3.626,"Animation, Comedy",Warner Bros. Cartoons,United States of America,English,1955.0,1950.0,1950s
+74002,Mucho Mouse,6.5,30,Released,1957-09-06,6746000,7,1800000,en,1.832,"Animation, Comedy",MGM Cartoon Studio,United States of America,"English, Spanish",1957.0,1950.0,1950s
+74810,The Sheep Has Five Legs,5.8,30,Released,1954-09-24,6746000,104,1800000,fr,4.694,Comedy,Cocinex,France,French,1954.0,1950.0,1950s
+73689,Mouse for Sale,6.3,30,Released,1955-05-21,6746000,7,1800000,en,3.705,"Animation, Comedy","MGM Cartoon Studio, Metro-Goldwyn-Mayer",United States of America,English,1955.0,1950.0,1950s
+46842,Baby Butch,6.6,30,Released,1954-08-14,6746000,7,1800000,en,1.947,"Animation, Family, Comedy","Metro-Goldwyn-Mayer, MGM Cartoon Studio",United States of America,English,1954.0,1950.0,1950s
+343288,El mil amores,6.9,30,Released,1954-11-19,6746000,104,1800000,es,4.113,"Comedy, Drama, Music",Filmex,Mexico,Spanish,1954.0,1950.0,1950s
+63270,Toto in Madrid,6.6,30,Released,1959-02-06,6746000,99,1800000,it,2.765,Comedy,"Jolly Film, Cormoran Films, Hesperia Films, Titanus","Italy, France, Spain","Spanish, Italian",1959.0,1950.0,1950s
+48937,"Venice, the Moon and You",6.0,30,Released,1958-10-03,6746000,96,1800000,it,3.146,Comedy,"Titanus, Société Générale de Cinématographie (S.G.C.), Compagnia Cinematografica","France, Italy",Italian,1958.0,1950.0,1950s
+92297,Timid Tabby,6.4,30,Released,1957-04-19,6746000,7,1800000,en,1.985,"Animation, Comedy, Family","MGM Cartoon Studio, Metro-Goldwyn-Mayer",United States of America,English,1957.0,1950.0,1950s
+57233,The Framed Cat,6.9,30,Released,1950-10-21,6746000,7,1800000,en,3.036,"Animation, Comedy","Metro-Goldwyn-Mayer, MGM Cartoon Studio",United States of America,English,1950.0,1950.0,1950s
+92010,That's My Pup!,6.867,30,Released,1953-04-25,6746000,7,1800000,en,2.811,"Animation, Comedy, Family","Metro-Goldwyn-Mayer, MGM Cartoon Studio",United States of America,English,1953.0,1950.0,1950s
+61447,Grand Canyonscope,6.5,30,Released,1954-12-23,6746000,7,1800000,en,4.855,"Animation, Comedy",Walt Disney Productions,United States of America,English,1954.0,1950.0,1950s
+102167,Rabbit Rampage,7.19,30,Released,1955-06-11,6746000,7,1800000,en,2.244,"Animation, Comedy, Family",Warner Bros. Cartoons,United States of America,English,1955.0,1950.0,1950s
+5648,The Immoral Mr. Teas,4.317,30,Released,1959-05-22,6746000,63,1800000,en,2.387,Comedy,"Pad-Ram Enterprises, PAD Productions",United States of America,English,1959.0,1950.0,1950s
+83749,Chow Hound,6.4,29,Released,1951-06-16,6746000,7,1800000,en,2.126,"Animation, Family, Comedy","Warner Bros. Pictures, Warner Bros. Cartoons",United States of America,"French, English",1951.0,1950.0,1950s
+43121,The Rickshaw Man,7.052,29,Released,1958-04-21,6746000,103,1800000,ja,4.042,"Drama, Comedy, Action",TOHO,Japan,Japanese,1958.0,1950.0,1950s
+57200,The Flying Sorceress,6.3,29,Released,1956-01-27,6746000,7,1800000,en,2.013,"Animation, Comedy",MGM Cartoon Studio,United States of America,English,1956.0,1950.0,1950s
+81308,The Miller's Beautiful Wife,5.7,29,Released,1955-10-27,6746000,98,1800000,it,5.21,"Romance, Comedy","Ponti-De Laurentiis Cinematografica, Titanus",Italy,Italian,1955.0,1950.0,1950s
+117478,Two Cents Worth of Hope,6.293,29,Released,1952-04-10,6746000,93,1800000,it,3.449,"Comedy, Romance",Universalcine,Italy,Italian,1952.0,1950.0,1950s
+47713,The Counterfeit Coin,7.845,29,Released,1955-12-28,6746000,118,1800000,el,3.587,"Comedy, Romance, Drama",Anzervos,Greece,Greek,1955.0,1950.0,1950s
+83015,The Happiest Days of Your Life,6.241,29,Released,1950-03-08,6746000,81,1800000,en,5.373,Comedy,"Individual Pictures, London Films Productions",United Kingdom,English,1950.0,1950.0,1950s
+60193,You're on Your Own,7.241,29,Released,1959-09-04,6746000,105,1800000,it,3.105,Comedy,Cineriz,Italy,Italian,1959.0,1950.0,1950s
+62457,Oh! Sabella,7.2,29,Released,1957-08-29,6746000,85,1800000,it,2.703,Comedy,"Franco London Films, Titanus, Compagnia Cinematografica","France, Italy",Italian,1957.0,1950.0,1950s
+118979,All a Bir-r-r-d,5.9,29,Released,1950-06-24,6746000,7,1800000,en,2.24,"Animation, Comedy, Family","Warner Bros. Pictures, Warner Bros. Cartoons",United States of America,English,1950.0,1950.0,1950s
+75121,Pet Peeve,6.4,29,Released,1954-11-20,6746000,6,1800000,en,2.826,"Animation, Comedy",MGM Cartoon Studio,United States of America,English,1954.0,1950.0,1950s
+55506,Downbeat Bear,6.4,29,Released,1956-10-12,6746000,7,1800000,en,2.8,"Comedy, Animation",Metro-Goldwyn-Mayer,United States of America,English,1956.0,1950.0,1950s
+126280,Claws for Alarm,7.0,29,Released,1954-05-22,6746000,7,1800000,en,2.427,"Animation, Comedy",Warner Bros. Cartoons,United States of America,English,1954.0,1950.0,1950s
+55508,Downhearted Duckling,6.5,29,Released,1954-11-13,6746000,6,1800000,en,4.446,"Animation, Comedy, Family","Metro-Goldwyn-Mayer, MGM Cartoon Studio",United States of America,English,1954.0,1950.0,1950s
+59149,Destinazione Piovarolo,6.857,28,Released,1955-12-16,6746000,85,1800000,it,3.852,Comedy,"Lux Film, D.D.L.",Italy,Italian,1955.0,1950.0,1950s
+78331,The Solid Gold Cadillac,6.6,28,Released,1956-08-22,6746000,99,1800000,en,4.42,"Comedy, Romance",Columbia Pictures,United States of America,English,1956.0,1950.0,1950s
+101275,Kill Me Because I'm Dying!!!,7.5,28,Released,1951-12-21,6746000,99,1800000,es,1.993,Comedy,,Mexico,Spanish,1951.0,1950.0,1950s
+84749,Deputy Droopy,6.429,28,Released,1955-10-28,6746000,7,1800000,en,3.977,"Animation, Comedy, Family",MGM Cartoon Studio,United States of America,English,1955.0,1950.0,1950s
+100345,Rocket Squad,6.1,28,Released,1956-03-10,6746000,7,1800000,en,1.298,"Animation, Comedy, Science Fiction","Warner Bros. Pictures, Warner Bros. Cartoons",United States of America,English,1956.0,1950.0,1950s
+100348,Show Biz Bugs,7.0,28,Released,1957-11-02,6746000,7,1800000,en,1.375,"Animation, Comedy, Family","Warner Bros. Pictures, Warner Bros. Cartoons",United States of America,English,1957.0,1950.0,1950s
+58470,The Green Man,7.196,28,Released,1956-12-21,6746000,80,1800000,en,4.496,"Comedy, Crime",Grenadier Films,United Kingdom,English,1956.0,1950.0,1950s
+94419,The Dog House,6.7,28,Released,1952-11-29,6746000,6,1800000,en,2.062,"Animation, Comedy, Family","Metro-Goldwyn-Mayer, MGM Cartoon Studio",United States of America,English,1952.0,1950.0,1950s
+80316,Phffft,6.389,28,Released,1954-11-10,6746000,88,1800000,en,5.194,"Comedy, Romance",Columbia Pictures,United States of America,"English, French",1954.0,1950.0,1950s
+35185,The Smallest Show on Earth,6.7,28,Released,1957-04-09,6746000,83,1800000,en,2.81,Comedy,Hallmark Productions,United Kingdom,English,1957.0,1950.0,1950s
+43251,The Sad Sack,5.768,28,Released,1957-11-27,6746000,98,1800000,en,3.623,Comedy,"Hal Wallis Productions, Paramount",United States of America,"English, French",1957.0,1950.0,1950s
+51258,Barbecue Brawl,6.589,28,Released,1956-12-14,6746000,7,1800000,en,2.844,"Comedy, Animation",Metro-Goldwyn-Mayer,United States of America,English,1956.0,1950.0,1950s
+79263,Smarty Cat,6.3,28,Released,1955-10-14,6746000,7,1800000,en,2.263,"Animation, Comedy",Metro-Goldwyn-Mayer,United States of America,English,1955.0,1950.0,1950s
+30801,Son of Paleface,6.3,28,Released,1952-07-14,6746000,95,1800000,en,2.917,"Comedy, Western","Paramount, Hope Enterprises",United States of America,English,1952.0,1950.0,1950s
+76015,Push-Button Kitty,6.5,28,Released,1952-09-06,6746000,7,1800000,en,2.311,"Comedy, Animation","Metro-Goldwyn-Mayer, MGM Cartoon Studio",United States of America,English,1952.0,1950.0,1950s
+93619,Tops with Pops,6.1,27,Released,1957-02-22,6746000,8,1800000,en,1.286,"Animation, Comedy","MGM Cartoon Studio, Metro-Goldwyn-Mayer",United States of America,English,1957.0,1950.0,1950s
+40531,Happy Go Ducky,6.6,27,Released,1958-01-03,6746000,6,1800000,en,2.185,"Comedy, Animation, Family","Metro-Goldwyn-Mayer, MGM Cartoon Studio",United States of America,English,1958.0,1950.0,1950s
+26155,The Invisible Boy,4.815,27,Released,1957-10-18,6746000,90,1800000,en,2.974,"Science Fiction, Comedy, Adventure",Metro-Goldwyn-Mayer,United States of America,English,1957.0,1950.0,1950s
+100374,The Hypo-Chondri-Cat,6.3,27,Released,1950-04-15,6746000,7,1800000,en,1.612,"Animation, Family, Comedy","Warner Bros. Pictures, Warner Bros. Cartoons",United States of America,English,1950.0,1950.0,1950s
+74530,Nit-Witty Kitty,7.1,27,Released,1951-10-06,6746000,7,1800000,en,1.67,"Animation, Comedy","Metro-Goldwyn-Mayer, MGM Cartoon Studio",United States of America,English,1951.0,1950.0,1950s
+47717,The Ogre of Athens,7.019,27,Released,1956-03-05,6746000,99,1800000,el,2.927,"Crime, Comedy, Thriller, Drama",Athens Film Company,Greece,Greek,1956.0,1950.0,1950s
+39015,Sailor Beware,6.185,27,Released,1952-02-08,6746000,108,1800000,en,4.745,Comedy,"Paramount, Wallis-Hazen Inc.",United States of America,English,1952.0,1950.0,1950s
+82060,The Moralist,6.4,27,Released,1959-06-30,6746000,93,1800000,it,3.307,Comedy,"Avers Films, Napoleon Film",Italy,Italian,1959.0,1950.0,1950s
+78078,The Devil's Disciple,6.5,27,Released,1959-08-20,6746000,82,1800000,en,4.282,"Drama, War, Comedy, History","Brynaprod S.A., Hecht-Hill-Lancaster Productions","United Kingdom, United States of America",English,1959.0,1950.0,1950s
+118312,Going! Going! Gosh!,6.8,27,Released,1952-08-23,6746000,7,1800000,en,2.282,"Animation, Family, Comedy","Warner Bros. Pictures, Warner Bros. Cartoons",United States of America,English,1952.0,1950.0,1950s
+80571,The Green Mare,5.9,27,Released,1959-10-29,6746000,90,1800000,fr,2.737,"Comedy, Drama",,"France, Italy",French,1959.0,1950.0,1950s
+44804,Mexican Bus Ride,6.6,27,Released,1952-06-25,6746000,80,1800000,es,1.611,"Comedy, Drama",Producciones Isla S.A.,Mexico,Spanish,1952.0,1950.0,1950s
+313228,Music School,7.5,27,Released,1955-10-12,6746000,86,1800000,es,1.543,"Comedy, Family",Producciones Zacarías S.A,"Cuba, Mexico",Spanish,1955.0,1950.0,1950s
+84036,Southbound Duckling,6.2,27,Released,1955-03-12,6746000,6,1800000,en,2.452,"Animation, Comedy",MGM Cartoon Studio,United States of America,English,1955.0,1950.0,1950s
+56499,Babette Goes to War,5.4,26,Released,1959-09-18,6746000,106,1800000,fr,4.625,"Comedy, War","Les Films Ariane, Iéna Productions",France,French,1959.0,1950.0,1950s
+366851,Une Femme Coquette,5.923,26,Released,1955-02-26,6746000,10,1800000,fr,1.852,"Comedy, Romance",Actua-Film,Switzerland,French,1955.0,1950.0,1950s
+81724,Laughter in Paradise,6.942,26,Released,1951-06-01,6746000,97,1800000,en,6.564,Comedy,Mario Zampi Productions,United Kingdom,English,1951.0,1950.0,1950s
+142770,True Friends,7.269,26,Released,1954-04-20,6746000,102,1800000,ru,6.29,"Romance, Comedy",Mosfilm,Soviet Union,Russian,1954.0,1950.0,1950s
+148176,A Chairy Tale,6.5,26,Released,1957-12-31,6746000,12,1800000,en,1.494,"Comedy, Animation",ONF | NFB,Canada,No Language,1957.0,1950.0,1950s
+554678,The Chaplin Revue,7.5,26,Released,1959-09-01,6746000,119,1800000,en,2.604,Comedy,Roy Export Company Establishment,United Kingdom,English,1959.0,1950.0,1950s
+33476,Abbott and Costello Meet the Keystone Kops,6.192,26,Released,1955-02-02,6746000,80,736,en,3.528,Comedy,Universal International Pictures,United States of America,English,1955.0,1950.0,1950s
+44071,Gideon's Day,6.2,26,Released,1958-03-25,6746000,91,1800000,en,3.631,"Crime, Drama, Comedy",Columbia British Productions,United Kingdom,English,1958.0,1950.0,1950s
+67165,Rugged Bear,7.2,26,Released,1953-10-23,6746000,6,1800000,en,2.633,"Animation, Comedy",Walt Disney Productions,United States of America,English,1953.0,1950.0,1950s
+34928,Ballot Box Bunny,6.8,26,Released,1951-10-06,6746000,8,1800000,en,2.241,"Animation, Comedy",Warner Bros. Cartoons,United States of America,English,1951.0,1950.0,1950s
+169669,14 Carrot Rabbit,6.5,26,Released,1952-03-15,6746000,7,1800000,en,1.978,"Animation, Comedy, Family",Warner Bros. Cartoons,United States of America,English,1952.0,1950.0,1950s
+76754,Giants and Toys,6.75,26,Released,1958-06-22,6746000,95,1800000,ja,2.595,Comedy,Daiei Film,Japan,Japanese,1958.0,1950.0,1950s
+67555,The Gates of Paris,6.712,26,Released,1957-09-27,6746000,106,1800000,fr,3.921,"Comedy, Drama",,"France, Italy",French,1957.0,1950.0,1950s
+52367,Kiss Them for Me,5.462,26,Released,1957-12-10,6746000,105,1800000,en,2.549,"Comedy, Romance, War","Jerry Wald Productions, 20th Century Fox",United States of America,"English, Italian",1957.0,1950.0,1950s
+55559,The Egg and Jerry,6.2,26,Released,1956-03-23,6746000,8,1800000,en,2.745,"Animation, Comedy, Family","MGM Cartoon Studio, Metro-Goldwyn-Mayer",United States of America,No Language,1956.0,1950.0,1950s
+55859,Knock On Wood,6.577,26,Released,1954-04-06,6746000,103,1800000,en,4.16,"Action, Comedy","Dena Productions, Paramount",United States of America,English,1954.0,1950.0,1950s
+52957,Rabbit's Kin,6.2,26,Released,1952-11-15,6746000,7,1800000,en,1.473,"Animation, Family, Comedy",Warner Bros. Cartoons,United States of America,English,1952.0,1950.0,1950s
+43359,Jumping Jacks,6.4,25,Released,1952-06-11,6746000,96,1800000,en,3.448,Comedy,Paramount,United States of America,English,1952.0,1950.0,1950s
+93266,Tom's Photo Finish,6.6,25,Released,1957-11-01,6746000,6,1800000,en,2.275,"Comedy, Animation","Metro-Goldwyn-Mayer, MGM Cartoon Studio",United States of America,English,1957.0,1950.0,1950s
+72000,Life with Tom,6.3,25,Released,1953-11-21,6746000,8,1800000,en,1.586,"Comedy, Animation","Metro-Goldwyn-Mayer, MGM Cartoon Studio",United States of America,English,1953.0,1950.0,1950s
+64041,Toto in Paris,6.36,25,Released,1958-10-23,6746000,97,1800000,it,2.135,Comedy,"Jolly Film, Gallus Films","France, Italy",Italian,1958.0,1950.0,1950s
+43310,The King and Four Queens,5.44,25,Released,1956-12-21,6746000,86,1800000,en,5.745,"Adventure, Western, Mystery, Comedy","Russ-Field Productions, United Artists",United States of America,English,1956.0,1950.0,1950s
+125217,A Sun-Tribe Myth from the Bakumatsu Era,7.42,25,Released,1957-07-14,6746000,110,1800000,ja,4.43,"Comedy, Drama",Nikkatsu Corporation,Japan,Japanese,1957.0,1950.0,1950s
+53581,Money from Home,5.72,25,Released,1953-12-31,6746000,100,1800000,en,5.99,"Comedy, Music","Paramount, Hal Wallis Productions",United States of America,English,1953.0,1950.0,1950s
+82346,Excellent,6.1,25,Released,1955-11-22,6746000,92,1800000,it,2.427,Comedy,Documento Film,Italy,Italian,1955.0,1950.0,1950s
+41204,On Moonlight Bay,6.58,25,Released,1951-07-26,6746000,95,1800000,en,6.161,"Comedy, Family, Music, Romance",Warner Bros. Pictures,United States of America,English,1951.0,1950.0,1950s
+82367,Il marito,6.34,25,Released,1958-02-06,6746000,82,1800000,it,2.182,Comedy,"Fortunia Film, Chamartín","Italy, Spain",Italian,1958.0,1950.0,1950s
+82057,Nero's Mistress,5.8,25,Released,1956-09-13,6746000,83,1800000,it,5.057,"Comedy, History","Les Films Marceau, Titanus, Vides Cinematografica","France, Italy",Italian,1956.0,1950.0,1950s
+110924,The Little Apartment,6.5,25,Released,1959-06-15,1690,87,1800000,es,3.422,Comedy,Documento Film,Spain,Spanish,1959.0,1950.0,1950s
+49587,"Once Upon a Time, There Was a King...",8.06,25,Released,1955-02-11,6746000,107,1800000,cs,3.246,"Family, Comedy, Fantasy",Studio uměleckého filmu Praha,Czechoslovakia,Czech,1955.0,1950.0,1950s
+83677,A Witch's Tangled Hare,6.0,25,Released,1959-10-31,6746000,6,1800000,en,1.662,"Animation, Comedy, Family",Warner Bros. Cartoons,United States of America,English,1959.0,1950.0,1950s
+151446,Boobs in the Woods,7.1,24,Released,1950-01-28,6746000,7,1800000,en,2.072,"Animation, Comedy, Family",Warner Bros. Cartoons,United States of America,English,1950.0,1950.0,1950s
+151447,Golden Yeggs,6.3,24,Released,1950-08-05,6746000,7,1800000,en,1.654,"Animation, Comedy",Warner Bros. Cartoons,United States of America,English,1950.0,1950.0,1950s
+145948,Canned Feud,7.1,24,Released,1951-02-03,6746000,7,1800000,en,2.849,"Animation, Family, Comedy","Warner Bros. Pictures, Warner Bros. Cartoons",United States of America,"English, French",1951.0,1950.0,1950s
+145813,Bunker Hill Bunny,7.0,24,Released,1950-09-23,6746000,7,1800000,en,2.321,"Animation, Comedy","Warner Bros. Pictures, Warner Bros. Cartoons",United States of America,English,1950.0,1950.0,1950s
+76008,Pup on a Picnic,6.5,24,Released,1955-04-30,6746000,7,1800000,en,2.057,"Animation, Comedy, Family","MGM Cartoon Studio, Metro-Goldwyn-Mayer",United States of America,English,1955.0,1950.0,1950s
+43387,Francis,5.667,24,Released,1950-02-08,6746000,91,1800000,en,3.179,"Comedy, Family, Fantasy, War",Universal International Pictures,United States of America,English,1950.0,1950.0,1950s
+80439,"Poor Girl, Pretty Girl",6.771,24,Released,1957-12-20,6746000,94,1800000,it,3.197,"Romance, Comedy","Titanus, Compagnia Cinematografica, Franco London Films","France, Italy",Italian,1957.0,1950.0,1950s
+108275,El enamorado,6.8,24,Released,1952-09-05,6746000,95,1800000,es,3.179,"Comedy, Drama, Romance, Western",Producciones Zacarías S.A,Mexico,Spanish,1952.0,1950.0,1950s
+82481,The Bachelor,6.583,24,Released,1955-12-30,6746000,88,1800000,it,3.71,Comedy,Film Costellazione,Italy,Italian,1955.0,1950.0,1950s
+53454,Bee at the Beach,6.1,24,Released,1950-10-13,6746000,6,1800000,en,2.249,"Animation, Comedy",Walt Disney Productions,United States of America,English,1950.0,1950.0,1950s
+66436,The Grand Manoeuvre,6.5,24,Released,1955-10-25,6746000,106,1800000,fr,5.029,"Comedy, Romance","Filmsonor, S.E.C.A., Cinétel, Rizzoli Film","France, Italy",French,1955.0,1950.0,1950s
+100052,Miracles of Thursday,6.7,24,Released,1957-08-22,6746000,84,1800000,es,2.845,Comedy,"Ariel, DIC","Italy, Spain",Spanish,1957.0,1950.0,1950s
+39318,Alias Jesse James,5.917,24,Released,1959-03-20,6746000,92,1800000,en,4.734,"Comedy, Western","Hope Enterprises, United Artists",United States of America,English,1959.0,1950.0,1950s
+73747,"Guardia, guardia scelta, brigadiere e maresciallo",6.1,24,Released,1956-04-20,6746000,87,1800000,it,2.494,Comedy,"ENIC, Imperial Film",Italy,Italian,1956.0,1950.0,1950s
+49176,O Dreamland,6.1,24,Released,1953-01-01,6746000,13,1800000,en,1.208,"Documentary, Comedy",Sequence Films,United Kingdom,English,1953.0,1950.0,1950s
+118486,Scrambled Aches,6.9,24,Released,1957-01-25,6746000,7,1800000,en,1.935,"Animation, Comedy",Warner Bros. Cartoons,United States of America,English,1957.0,1950.0,1950s
+111471,That Happy Couple,6.333,24,Released,1953-08-31,6746000,78,1800000,es,1.877,Comedy,Altamira,Spain,Spanish,1953.0,1950.0,1950s
+235149,A Star Is Bored,6.5,24,Released,1956-09-14,6746000,7,1800000,en,2.121,"Animation, Comedy",Warner Bros. Cartoons,United States of America,English,1956.0,1950.0,1950s
+199717,Doctor and the Healer,7.271,24,Released,1957-12-04,6746000,102,1800000,it,2.142,Comedy,"Royal Film, Francinex, Cineriz","Italy, France",Italian,1957.0,1950.0,1950s
+105721,The Running Jumping & Standing Still Film,5.4,24,Released,1959-10-31,6746000,11,1800000,en,1.886,Comedy,,United Kingdom,No Language,1959.0,1950.0,1950s
+288921,Poor Millionaires,6.0,24,Released,1959-05-02,6746000,88,1800000,it,1.902,Comedy,"Titanus, Compagnia Cinematografica",Italy,Italian,1959.0,1950.0,1950s
+118349,Guided Muscle,6.9,24,Released,1955-12-10,6746000,7,1800000,en,2.167,"Animation, Comedy, Family",Warner Bros. Cartoons,United States of America,English,1955.0,1950.0,1950s
+37079,God's Little Acre,6.022,23,Released,1958-09-23,6746000,118,1800000,en,7.615,"Romance, Drama, Comedy",Security Pictures,United States of America,English,1958.0,1950.0,1950s
+47456,Véronique and Her Dunce,6.3,23,Released,1959-02-11,6746000,18,1800000,fr,2.06,Comedy,Ajym Films,France,French,1959.0,1950.0,1950s
+46011,Call Me Madam,6.3,23,Released,1953-03-25,6746000,113,1800000,en,4.315,"Comedy, Music, Romance",20th Century Fox,United States of America,English,1953.0,1950.0,1950s
+48849,Daughter of Deceit,5.9,23,Released,1951-08-28,6746000,78,1800000,es,2.621,"Comedy, Drama",Ultramar Films,Mexico,Spanish,1951.0,1950.0,1950s
+327049,What a Woman!,6.239,23,Released,1956-02-03,6746000,100,1800000,it,1.245,Comedy,"Le Louvre Film, Documento Film","France, Italy",Italian,1956.0,1950.0,1950s
+67756,Topaze,6.682,23,Released,1951-01-25,6746000,136,1800000,fr,2.154,Comedy,Les Films Marcel Pagnol,France,French,1951.0,1950.0,1950s
+52932,Busy Buddies,6.5,23,Released,1956-05-04,6746000,6,1800000,en,2.21,"Animation, Comedy, Family","MGM Cartoon Studio, Metro-Goldwyn-Mayer",United States of America,English,1956.0,1950.0,1950s
+54769,Three Men in the Snow,7.37,23,Released,1955-07-14,6746000,93,1800000,de,1.75,Comedy,Ring-Film,Austria,German,1955.0,1950.0,1950s
+41228,The Proud Princess,7.217,23,Released,1952-09-26,6746000,94,1800000,cs,1.951,"Family, Comedy",Československý státní film,Czechoslovakia,Czech,1952.0,1950.0,1950s
+61048,The Swan,7.13,23,Released,1956-04-26,6746000,112,1800000,en,6.054,"Comedy, Drama, Romance",Metro-Goldwyn-Mayer,United States of America,English,1956.0,1950.0,1950s
+83775,From A to Z-Z-Z-Z,5.7,23,Released,1954-10-16,6746000,7,1800000,en,1.976,"Animation, Family, Comedy","Warner Bros. Pictures, Warner Bros. Cartoons",United States of America,English,1954.0,1950.0,1950s
+93628,Tot Watchers,5.9,23,Released,1958-08-01,6746000,6,1800000,en,3.069,"Comedy, Animation","MGM Cartoon Studio, Metro-Goldwyn-Mayer",United States of America,English,1958.0,1950.0,1950s
+102144,Mister 880,6.9,23,Released,1950-09-29,6746000,90,1800000,en,6.862,"Comedy, Crime, Romance",20th Century Fox,United States of America,"Spanish, English",1950.0,1950.0,1950s
+71132,Totò all'inferno,6.2,23,Released,1955-03-16,6746000,88,1800000,it,2.3,Comedy,"Excelsa Film, Carlo Ponti Cinematografica, Minerva Film",Italy,Italian,1955.0,1950.0,1950s
+66993,Lion Down,6.1,23,Released,1951-01-05,6746000,7,1800000,en,1.564,"Comedy, Family, Animation",Walt Disney Productions,United States of America,English,1951.0,1950.0,1950s
+118607,"Whoa, Be-Gone!",6.9,23,Released,1958-04-11,6746000,6,1800000,en,1.501,"Animation, Comedy",Warner Bros. Cartoons,United States of America,English,1958.0,1950.0,1950s
+145946,Scent-imental Romeo,6.8,23,Released,1951-03-24,6746000,6,1800000,en,2.096,"Animation, Comedy, Family, Romance","Warner Bros. Pictures, Warner Bros. Cartoons",United States of America,"English, French",1951.0,1950.0,1950s
+38364,The Square Peg,6.4,23,Released,1958-12-04,6746000,89,1800000,en,2.938,"War, Comedy",The Rank Organisation,United Kingdom,English,1958.0,1950.0,1950s
+68242,Doctor in the House,6.3,23,Released,1954-03-23,6746000,92,1800000,en,5.547,Comedy,The Rank Organisation,United Kingdom,English,1954.0,1950.0,1950s
+53718,That's My Boy,5.848,23,Released,1951-05-31,6746000,104,1800000,en,3.468,Comedy,"Paramount, Wallis-Hazen Inc.",United States of America,English,1951.0,1950.0,1950s
+84587,The Hasty Hare,6.6,23,Released,1952-06-07,6746000,7,1800000,en,2.765,"Animation, Comedy, Family, Science Fiction","Warner Bros. Pictures, Warner Bros. Cartoons",United States of America,"French, English",1952.0,1950.0,1950s
+62351,The dollars are coming!,6.8,23,Released,1957-03-29,6746000,82,1800000,it,3.156,Comedy,Fortunia Film,Italy,Italian,1957.0,1950.0,1950s
+67159,Out on a Limb,6.6,23,Released,1950-12-15,6746000,7,1800000,en,2.07,"Animation, Comedy",Walt Disney Productions,United States of America,English,1950.0,1950.0,1950s
+101512,Knight-Mare Hare,6.543,23,Released,1955-10-01,6746000,7,1800000,en,2.62,"Animation, Comedy, Family","Warner Bros. Pictures, Warner Bros. Cartoons",United States of America,English,1955.0,1950.0,1950s
+51840,April Fools' Day,6.063,23,Released,1954-07-28,6746000,102,1800000,fr,4.138,Comedy,"Intermondia Films, Victory Film",France,French,1954.0,1950.0,1950s
+67138,No Hunting,6.4,23,Released,1955-01-14,6746000,6,1800000,en,1.209,"Animation, Comedy","Walt Disney Productions, RKO Radio Pictures",United States of America,English,1955.0,1950.0,1950s
+83688,Bedevilled Rabbit,6.3,22,Released,1957-04-13,6746000,7,1800000,en,1.79,"Animation, Family, Comedy","Warner Bros. Pictures, Warner Bros. Cartoons",United States of America,English,1957.0,1950.0,1950s
+11095,I Often Think of Piroschka,7.0,22,Released,1955-12-29,6746000,92,1800000,de,2.644,"Romance, Comedy","Georg Witt Film, Bavaria Film",Germany,"Hungarian, German",1955.0,1950.0,1950s
+34932,Big Top Bunny,6.227,22,Released,1951-12-01,6746000,7,1800000,en,2.161,"Animation, Comedy, Family","Warner Bros. Pictures, Warner Bros. Cartoons",United States of America,English,1951.0,1950.0,1950s
+53770,Crazy Over Daisy,6.1,22,Released,1950-03-24,6746000,6,1800000,en,2.036,"Animation, Comedy",Walt Disney Productions,United States of America,English,1950.0,1950.0,1950s
+67178,"Totò, Vittorio and the Doctor",5.2,22,Released,1957-12-23,6746000,98,1800000,it,2.9,Comedy,"Unidis, Jolly Film, Produzione D.S. (Dario Sabatello)",Italy,Italian,1957.0,1950.0,1950s
+188801,My Little Duckaroo,6.3,22,Released,1954-11-27,6746000,7,1800000,en,2.116,"Animation, Comedy, Western, Family","Warner Bros. Pictures, Warner Bros. Cartoons",United States of America,English,1954.0,1950.0,1950s
+65656,Beauties of the Night,6.409,22,Released,1952-11-14,6746000,87,1800000,fr,4.05,"Music, Comedy, Romance, Fantasy",,"France, Italy","German, French",1952.0,1950.0,1950s
+63795,Abbott and Costello Meet Captain Kidd,5.9,22,Released,1952-12-27,6746000,70,450000,en,5.935,"Adventure, Comedy",Woodley Productions Inc.,United States of America,English,1952.0,1950.0,1950s
+71255,Moonbird,5.5,22,Released,1959-01-01,6746000,10,1800000,en,1.377,"Animation, Comedy, Family",,United States of America,English,1959.0,1950.0,1950s
+102184,Cheese Chasers,6.9,22,Released,1951-08-25,6746000,7,1800000,en,1.855,"Animation, Family, Comedy","Warner Bros. Pictures, Warner Bros. Cartoons",United States of America,English,1951.0,1950.0,1950s
+102175,To Hare Is Human,7.2,22,Released,1956-12-15,6746000,7,1800000,en,1.463,"Animation, Comedy",Warner Bros. Cartoons,United States of America,English,1956.0,1950.0,1950s
+37123,The Sheriff of Fractured Jaw,6.7,22,Released,1958-10-28,6746000,103,1800000,en,3.338,"Western, Comedy","Angel Productions, 20th Century Fox","United Kingdom, United States of America",English,1958.0,1950.0,1950s
+38404,Bela Lugosi Meets a Brooklyn Gorilla,3.667,22,Released,1952-09-04,6746000,74,1800000,en,3.784,"Comedy, Science Fiction, Horror",Jack Broder Productions Inc.,United States of America,English,1952.0,1950.0,1950s
+84903,The Marrying Kind,6.932,22,Released,1952-02-01,6746000,92,1800000,en,2.362,"Comedy, Drama",Columbia Pictures,United States of America,English,1952.0,1950.0,1950s
+84757,Droopy's Double Trouble,7.0,22,Released,1951-11-17,6746000,7,1800000,en,2.241,"Animation, Comedy, Family",MGM Cartoon Studio,United States of America,"English, French",1951.0,1950.0,1950s
+89160,Father Brown,6.114,22,Released,1954-06-08,6746000,91,1800000,en,2.901,"Comedy, Crime, Mystery","Facet Productions, Columbia Pictures Corporation",United Kingdom,English,1954.0,1950.0,1950s
+36922,The Kaiser's Lackey,6.455,22,Released,1951-08-31,6746000,109,1800000,de,2.085,"History, Drama, Comedy",DEFA,East Germany,German,1951.0,1950.0,1950s
+118482,There They Go-Go-Go!,6.3,22,Released,1956-11-09,6746000,7,1800000,en,1.832,"Animation, Comedy",Warner Bros. Cartoons,United States of America,English,1956.0,1950.0,1950s
+89900,Ewa Wants to Sleep,6.818,22,Released,1958-03-17,6746000,95,1800000,pl,2.36,Comedy,"Zespół Filmowy ""Syrena"", WFF Lodz",Poland,Polish,1958.0,1950.0,1950s
+235156,Roman Legion-Hare,6.7,22,Released,1955-11-10,6746000,7,1800000,en,1.976,"Animation, Comedy","Warner Bros. Pictures, Warner Bros. Cartoons",United States of America,English,1955.0,1950.0,1950s
+83760,Ducking the Devil,6.2,22,Released,1957-08-17,6746000,7,1800000,en,2.069,"Animation, Family, Comedy","Warner Bros. Pictures, Warner Bros. Cartoons",United States of America,English,1957.0,1950.0,1950s
+64984,The Admirable Crichton,6.9,22,Released,1957-06-11,6746000,94,1800000,en,3.295,"Adventure, Comedy, Romance",Modern Screen Play,United Kingdom,English,1957.0,1950.0,1950s
+108232,The Mating Season,6.364,22,Released,1951-01-12,6746000,101,1800000,en,3.311,"Comedy, Drama, Romance",Paramount,United States of America,English,1951.0,1950.0,1950s
+87218,The Three Little Pups,6.476,21,Released,1953-12-26,6746000,7,1800000,en,2.224,"Animation, Comedy, Family",MGM Cartoon Studio,United States of America,English,1953.0,1950.0,1950s
+217648,Fathers and Sons,6.8,21,Released,1957-02-21,6746000,99,1800000,it,1.753,Comedy,Royal Film,Italy,Italian,1957.0,1950.0,1950s
+45588,Angels in the Outfield,6.429,21,Released,1951-10-19,6746000,99,1800000,en,6.654,"Comedy, Family, Fantasy",Metro-Goldwyn-Mayer,United States of America,English,1951.0,1950.0,1950s
+169958,The Tricyclist,5.6,21,Released,1957-12-04,6746000,0,1800000,fr,2.858,Comedy,Les Films du Cyclope,France,French,1957.0,1950.0,1950s
+49843,The Naked Truth,6.8,21,Released,1957-12-03,6746000,91,1800000,en,3.029,Comedy,"The Rank Organisation, Mario Zampi Productions",United Kingdom,English,1957.0,1950.0,1950s
+80032,I Love Melvin,6.429,21,Released,1953-03-20,6746000,77,1800000,en,2.231,"Music, Comedy, Romance",Metro-Goldwyn-Mayer,United States of America,English,1953.0,1950.0,1950s
+74213,Beautiful but Dangerous,6.2,21,Released,1955-10-21,6746000,107,1800000,it,5.487,"Comedy, Drama, Romance, Music","Sédif Productions, GE.S.I. Cinematografica","France, Italy",Italian,1955.0,1950.0,1950s
+118498,Zoom and Bored,6.3,21,Released,1957-09-13,6746000,7,1800000,en,1.658,"Animation, Comedy",Warner Bros. Cartoons,United States of America,English,1957.0,1950.0,1950s
+54176,Chips Ahoy,6.2,21,Released,1956-02-24,6746000,6,1800000,en,1.694,"Animation, Comedy",Walt Disney Productions,United States of America,English,1956.0,1950.0,1950s
+50926,The Great Rupert,5.762,21,Released,1950-03-01,6746000,88,1800000,en,3.328,"Family, Comedy","George Pal Productions, Eagle-Lion Films",United States of America,English,1950.0,1950.0,1950s
+24512,The Lemon Drop Kid,6.7,21,Released,1951-04-02,6746000,91,1800000,en,3.838,"Comedy, Music, Romance",Paramount,United States of America,English,1951.0,1950.0,1950s
+52365,Dream Wife,5.881,21,Released,1953-06-19,6746000,100,1800000,en,2.391,"Comedy, Romance",Metro-Goldwyn-Mayer,United States of America,English,1953.0,1950.0,1950s
+58006,Ferdinand I King of Naples,6.9,21,Released,1959-12-22,6746000,105,1800000,it,2.643,Comedy,"Titanus, Société Générale de Cinématographie (S.G.C.)","France, Italy",Italian,1959.0,1950.0,1950s
+106928,Beanstalk Bunny,6.7,21,Released,1955-02-12,6746000,7,1800000,en,1.724,"Animation, Comedy, Family",Warner Bros. Cartoons,United States of America,English,1955.0,1950.0,1950s
+235168,Sh-h-h-h-h-h,7.0,21,Released,1955-06-05,6746000,6,1800000,en,0.833,"Animation, Comedy","Walter Lantz Productions, Universal Pictures",United States of America,English,1955.0,1950.0,1950s
+62034,Toto and Carolina,6.4,21,Released,1955-03-02,6746000,93,1800000,it,3.325,"Romance, Comedy",Rosa Film,Italy,Italian,1955.0,1950.0,1950s
+83745,Boyhood Daze,5.8,21,Released,1957-04-20,6746000,7,1800000,en,2.336,"Animation, Family, Comedy",Warner Bros. Pictures,United States of America,English,1957.0,1950.0,1950s
+288526,The Auntie from Chicago,7.0,21,Released,1957-12-16,6746000,72,1800000,el,2.957,Comedy,Finos Film,Greece,Greek,1957.0,1950.0,1950s
+109502,Here Comes Martin Corona,7.0,21,Released,1952-05-23,6746000,87,1800000,es,2.044,"Comedy, Drama, Western",Producciones Zacarías S.A,Mexico,Spanish,1952.0,1950.0,1950s
+84109,Private's Progress,6.31,21,Released,1956-02-17,6746000,97,1800000,en,5.71,"Comedy, War","Charter Film Productions, British Lion Film Corporation, Boulting Brothers",United Kingdom,"German, Russian, Japanese, English",1956.0,1950.0,1950s
+6914,The Spessart Inn,6.5,21,Released,1958-01-14,6746000,99,1800000,de,2.461,"Adventure, Comedy, Music","Bavaria Film, Georg-Witt-Film",Germany,German,1958.0,1950.0,1950s
+76009,Puppy Tale,6.8,21,Released,1954-01-23,6746000,7,1800000,en,1.93,"Animation, Comedy, Family","MGM Cartoon Studio, Metro-Goldwyn-Mayer",United States of America,No Language,1954.0,1950.0,1950s
+80365,Totò cerca pace,6.3,20,Released,1954-12-17,6746000,87,1800000,it,1.561,Comedy,"Rosa Film, Titanus",Italy,Italian,1954.0,1950.0,1950s
+116949,Wham-Bam-Slam!,6.7,20,Released,1955-09-01,6746000,16,1800000,en,1.244,Comedy,Columbia Pictures,United States of America,English,1955.0,1950.0,1950s
+360183,The Witch Suckled Them,7.0,20,Released,1958-02-26,6746000,0,1800000,es,1.955,Comedy,,,Spanish,1958.0,1950.0,1950s
+24258,We Have Only One Life,7.8,20,Released,1958-05-08,6746000,111,1800000,el,1.45,"Comedy, Drama",Finos Film,Greece,Greek,1958.0,1950.0,1950s
+33117,Tea for Two,6.05,20,Released,1950-09-01,6746000,98,1800000,en,4.892,"Comedy, Music, Romance",Warner Bros. Pictures,United States of America,English,1950.0,1950.0,1950s
+102524,The Machine That Kills Bad People,6.85,20,Released,1952-05-14,6746000,85,1800000,it,2.458,"Comedy, Fantasy",Tevere Film,Italy,Italian,1952.0,1950.0,1950s
+73833,Of Life and Love,6.4,20,Released,1954-02-03,6746000,97,1800000,it,1.825,Comedy,"Fortunia Film, Titanus",Italy,Italian,1954.0,1950.0,1950s
+235027,Tweety and the Beanstalk,6.8,20,Released,1957-05-16,6746000,7,1800000,en,1.705,"Animation, Comedy",Warner Bros. Cartoons,United States of America,English,1957.0,1950.0,1950s
+257801,School for Buglars,7.1,20,Released,1958-05-09,6746000,95,1800000,es,2.341,"Comedy, Crime",Filmex,Mexico,Spanish,1958.0,1950.0,1950s
+188751,Little Red Rodent Hood,7.0,20,Released,1952-05-03,6746000,7,1800000,en,1.592,"Animation, Family, Comedy","Warner Bros. Pictures, Warner Bros. Cartoons",United States of America,"English, French",1952.0,1950.0,1950s
+68340,Doctor at Large,5.6,20,Released,1957-03-26,6746000,104,1800000,en,3.701,"Comedy, Romance",The Rank Organisation,United Kingdom,English,1957.0,1950.0,1950s
+66877,Hold That Pose,6.5,20,Released,1950-11-03,6746000,7,1800000,en,2.342,"Comedy, Animation",,United States of America,English,1950.0,1950.0,1950s
+189996,Edward and Caroline,6.675,20,Released,1951-04-06,6746000,88,1800000,fr,1.461,Comedy,"Compagnie Industrielle et Commerciale Cinématographique (CICC), Union Générale Cinématographique (UGC)",France,"English, French",1951.0,1950.0,1950s
+165869,Southern Fried Rabbit,6.8,20,Released,1953-05-02,6746000,6,1800000,en,1.427,"Animation, Comedy","Warner Bros. Pictures, Warner Bros. Cartoons",United States of America,English,1953.0,1950.0,1950s
+111678,"Rally 'Round the Flag, Boys!",5.325,20,Released,1958-12-23,6746000,106,1800000,en,3.982,"Comedy, Romance",20th Century Fox,United States of America,"English, Italian",1958.0,1950.0,1950s
+49701,Fool's Mate,7.0,20,Released,1956-11-01,6746000,28,1800000,fr,2.02,"Comedy, Romance",Les Films de la Pléiade,France,French,1956.0,1950.0,1950s
+61643,Too Many Crooks,7.2,20,Released,1959-03-08,6746000,87,1800000,en,1.99,Comedy,,United Kingdom,English,1959.0,1950.0,1950s
+235813,Wild Over You,6.3,20,Released,1953-07-11,6746000,7,1800000,en,1.302,"Animation, Comedy, Family",Warner Bros. Cartoons,United States of America,"English, French",1953.0,1950.0,1950s
+50356,Susan Slept Here,6.214,20,Released,1954-07-28,6746000,98,1800000,en,4.192,"Comedy, Drama","RKO Radio Pictures, Harriet Parsons Productions",United States of America,English,1954.0,1950.0,1950s
+38388,Trouble in Store,6.0,20,Released,1953-12-14,6746000,85,1800000,en,2.466,Comedy,,United Kingdom,English,1953.0,1950.0,1950s
+84591,Jumpin' Jupiter,6.474,19,Released,1955-08-06,6746000,7,1800000,en,1.63,"Science Fiction, Animation, Comedy",Warner Bros. Cartoons,United States of America,English,1955.0,1950.0,1950s
+4382,Rosemary,6.4,19,Released,1958-06-28,6746000,101,1800000,de,1.703,"Drama, Comedy, Crime, Music",Roxy Film,Germany,"French, English, German",1958.0,1950.0,1950s
+71636,Beware of Love,6.6,19,Released,1954-12-08,6746000,93,1800000,es,1.323,"Comedy, Drama, Western",Producciones Zacarías S.A,Mexico,Spanish,1954.0,1950.0,1950s
+81049,"Papa, Maman, la Bonne et moi",6.1,19,Released,1954-11-26,6746000,104,1800000,fr,3.626,"Comedy, Romance",Champs-Élysées Productions,France,French,1954.0,1950.0,1950s
+60966,My Sister Eileen,6.842,19,Released,1955-09-22,6746000,108,1800000,en,5.103,"Comedy, Music",Columbia Pictures,United States of America,English,1955.0,1950.0,1950s
+117767,Eroica,7.0,19,Released,1958-01-04,6746000,80,1800000,pl,1.358,"Comedy, Drama","ZRF ""Kadr""",Poland,Polish,1958.0,1950.0,1950s
+234996,Touché and Go,6.5,19,Released,1957-10-11,6746000,6,1800000,en,1.077,"Animation, Comedy",,United States of America,English,1957.0,1950.0,1950s
+67160,Plutopia,5.4,19,Released,1951-05-18,6746000,7,1800000,en,2.118,"Animation, Comedy, Family",Walt Disney Productions,United States of America,English,1951.0,1950.0,1950s
+178103,The Rising of the Moon,6.921,19,Released,1957-08-10,6746000,81,1800000,en,4.04,Comedy,Four Provinces Films,Ireland,English,1957.0,1950.0,1950s
+83763,Feline Frame-Up,6.7,19,Released,1954-02-13,6746000,6,1800000,en,1.949,"Animation, Family, Comedy","Warner Bros. Pictures, Warner Bros. Cartoons",United States of America,English,1954.0,1950.0,1950s
+132225,The Creation of the World,6.921,19,Released,1958-04-04,6746000,87,1800000,cs,2.148,"Animation, Comedy, Family",Krátký film Praha – Studio Bratři v triku,Czechoslovakia,Czech,1958.0,1950.0,1950s
+80031,The Magnet,6.3,19,Released,1950-10-01,6746000,79,1800000,en,3.03,Comedy,Ealing Studios,United Kingdom,English,1950.0,1950.0,1950s
+188755,Tabasco Road,6.4,19,Released,1957-07-20,6746000,6,1800000,en,1.973,"Animation, Family, Comedy",Warner Bros. Pictures,United States of America,English,1957.0,1950.0,1950s
+74765,Gangster Boss,6.316,19,Released,1959-03-20,6746000,92,1800000,fr,1.613,Comedy,Gaumont,"France, Italy",French,1959.0,1950.0,1950s
+63960,Crazy in the Noodle,6.263,19,Released,1957-05-14,6746000,72,1800000,fr,2.606,"Comedy, Romance, Crime",,France,French,1957.0,1950.0,1950s
+67540,Royal Affairs in Versailles,7.395,19,Released,1954-02-10,6746000,165,1800000,fr,3.75,"Drama, History, Comedy",Cocinex,"France, Italy",French,1954.0,1950.0,1950s
+67506,Test Pilot Donald,6.4,19,Released,1951-06-08,6746000,7,1800000,en,1.94,"Animation, Comedy",,United States of America,English,1951.0,1950.0,1950s
+121169,Lovelorn Leghorn,6.5,19,Released,1951-09-08,6746000,7,1800000,en,1.729,"Animation, Family, Comedy","Warner Bros. Pictures, Warner Bros. Cartoons",United States of America,English,1951.0,1950.0,1950s
+67709,Up a Tree,7.1,19,Released,1955-09-23,6746000,7,1800000,en,2.118,"Animation, Comedy",Walt Disney Productions,United States of America,English,1955.0,1950.0,1950s
+234818,Apes of Wrath,6.8,19,Released,1959-04-18,6746000,7,1800000,en,1.585,"Animation, Comedy",Warner Bros. Cartoons,United States of America,English,1959.0,1950.0,1950s
+158023,Mayabazar,7.605,19,Released,1957-03-27,6746000,181,1800000,te,4.857,"Fantasy, Drama, Comedy",Vijaya Vahini Studios,India,Telugu,1957.0,1950.0,1950s
+86747,One Cab's Family,6.2,19,Released,1952-05-17,6746000,8,1800000,en,1.192,"Animation, Comedy, Family","Metro-Goldwyn-Mayer, MGM Cartoon Studio",United States of America,,1952.0,1950.0,1950s
+52470,My Man Godfrey,6.4,19,Released,1957-10-11,6746000,92,1800000,en,3.199,Comedy,Universal International Pictures,United States of America,English,1957.0,1950.0,1950s
+84755,Drag-A-Long Droopy,6.7,18,Released,1954-02-20,6746000,8,1800000,en,1.384,"Animation, Comedy, Family, Western",Fred Quimby Productions,United States of America,English,1954.0,1950.0,1950s
+297560,Maiden's Cheek,6.722,18,Released,1959-11-16,6746000,98,1800000,el,1.796,Comedy,Finos Film,Greece,Greek,1959.0,1950.0,1950s
+256663,The Moon Has Risen,6.8,18,Released,1955-01-08,6746000,102,1800000,ja,1.997,"Drama, Romance, Comedy",Nikkatsu Corporation,Japan,Japanese,1955.0,1950.0,1950s
+87192,Rock-a-Bye Bear,7.5,18,Released,1952-07-12,6746000,7,1800000,en,2.013,"Animation, Comedy","MGM Cartoon Studio, Quimby-Hanna/Barbera",United States of America,English,1952.0,1950.0,1950s
+43311,The Opposite Sex,5.2,18,Released,1956-11-15,2760000,116,1800000,en,6.035,"Comedy, Music, Romance",Metro-Goldwyn-Mayer,United States of America,English,1956.0,1950.0,1950s
+87206,The First Bad Man,6.1,18,Released,1955-09-30,6746000,6,1800000,en,1.568,"Animation, Comedy, Family, Western","Metro-Goldwyn-Mayer, MGM Cartoon Studio",United States of America,English,1955.0,1950.0,1950s
+83669,90 Day Wondering,5.1,18,Released,1956-12-01,6746000,8,1800000,en,2.224,"Animation, Family, Comedy","The United States Air Force, Warner Bros. Pictures",United States of America,English,1956.0,1950.0,1950s
+62396,3 Ring Circus,5.5,18,Released,1954-12-22,6746000,103,1800000,en,4.625,Comedy,Paramount,United States of America,English,1954.0,1950.0,1950s
+226809,Two Scent's Worth,6.4,18,Released,1955-10-15,6746000,7,1800000,en,1.51,"Animation, Comedy, Romance, Family",Warner Bros. Cartoons,United States of America,English,1955.0,1950.0,1950s
+40686,Trouble Along the Way,6.0,18,Released,1953-04-04,6746000,110,1800000,en,3.562,"Comedy, Drama",Warner Bros. Pictures,United States of America,English,1953.0,1950.0,1950s
+68805,"He Thief, She Thief",6.0,18,Released,1958-03-12,6746000,100,1800000,it,2.334,Comedy,"Maxima Film, Montfluor Film",Italy,Italian,1958.0,1950.0,1950s
+167487,The Policeman of the 16th Precinct,7.778,18,Released,1959-05-30,6746000,84,1800000,el,1.741,Comedy,Finos Film,Greece,Greek,1959.0,1950.0,1950s
+62742,Francis in the Navy,5.611,18,Released,1955-08-24,6746000,80,1800000,en,3.634,"Comedy, Family, Fantasy, Romance",Universal International Pictures,United States of America,English,1955.0,1950.0,1950s
+68880,Il coraggio,6.5,18,Released,1955-12-24,6746000,93,1800000,it,1.582,Comedy,D.D.L.,Italy,Italian,1955.0,1950.0,1950s
+125264,Carmen Comes Home,6.6,18,Released,1951-03-21,6746000,86,1800000,ja,2.894,"Comedy, Music",Shochiku,Japan,Japanese,1951.0,1950.0,1950s
+123514,I Dutifully Report,7.194,18,Released,1958-01-03,6746000,91,1800000,cs,2.816,"Comedy, War",Filmové studio Barrandov,Czechoslovakia,"German, Czech",1958.0,1950.0,1950s
+100319,Lumber Jerks,6.1,18,Released,1955-06-25,6746000,7,1800000,en,1.599,"Animation, Comedy, Family",Warner Bros. Cartoons,United States of America,English,1955.0,1950.0,1950s
+16904,Blue Murder at St. Trinian's,6.25,18,Released,1957-12-01,6746000,86,1800000,en,3.719,Comedy,"John Harvel Productions, British Lion Films",United Kingdom,English,1957.0,1950.0,1950s
+41084,Champagne for Caesar,7.4,18,Released,1950-05-11,6746000,99,1800000,en,5.906,Comedy,Cardinal Pictures (II),United States of America,English,1950.0,1950.0,1950s
+199649,Stupor Duck,6.111,18,Released,1956-07-06,6746000,7,1800000,en,0.644,"Animation, Comedy, Family","Warner Bros. Pictures, Warner Bros. Cartoons",United States of America,English,1956.0,1950.0,1950s
+72613,What Price Glory,5.444,18,Released,1952-08-22,6746000,110,1800000,en,3.889,"Drama, Comedy, Romance, War",20th Century Fox,United States of America,English,1952.0,1950.0,1950s
+163082,Much Ado About Nutting,6.7,18,Released,1953-05-23,6746000,7,1800000,en,1.727,"Animation, Comedy, Family",Warner Bros. Cartoons,United States of America,No Language,1953.0,1950.0,1950s
+151431,A Kid for Two Farthings,6.6,18,Released,1956-01-20,6746000,96,1800000,en,2.891,"Family, Comedy, Drama",London Films Productions,United Kingdom,English,1956.0,1950.0,1950s
+146466,A Broken Leghorn,6.5,18,Released,1959-09-26,6746000,6,1800000,en,1.263,"Animation, Comedy",Warner Bros. Cartoons,United States of America,English,1959.0,1950.0,1950s
+117423,French Rarebit,6.3,18,Released,1951-06-30,6746000,7,1800000,en,1.014,"Animation, Comedy","Warner Bros. Pictures, Warner Bros. Cartoons",United States of America,English,1951.0,1950.0,1950s
+43233,Lucky Jim,5.4,18,Released,1957-09-17,6746000,95,1800000,en,3.167,Comedy,"British Lion Films, Charter Film Productions, Boulting Brothers",United Kingdom,English,1957.0,1950.0,1950s
+42880,The Love Lottery,4.8,18,Released,1954-01-30,6746000,89,1800000,en,3.974,"Comedy, Romance","Ealing Studios, J. Arthur Rank Organisation",United Kingdom,English,1954.0,1950.0,1950s
+163036,Snow Business,6.3,18,Released,1953-01-17,6746000,7,1800000,en,2.193,"Animation, Comedy",Warner Bros. Cartoons,United States of America,English,1953.0,1950.0,1950s
+43240,Tammy and the Bachelor,7.2,18,Released,1957-06-14,6746000,89,1800000,en,3.458,"Comedy, Romance",Universal International Pictures,United States of America,English,1957.0,1950.0,1950s
+45599,The Tunnel of Love,6.139,18,Released,1958-11-21,6746000,98,1800000,en,3.286,"Comedy, Romance",Arwin Productions,United States of America,English,1958.0,1950.0,1950s
+261878,Zwei Herzen und ein Thron,7.0,17,Released,1955-09-29,6746000,0,1800000,de,1.398,Comedy,,,German,1955.0,1950.0,1950s
+163050,The Legend of Rockabye Point,7.4,17,Released,1955-04-11,6746000,6,1800000,en,1.927,"Animation, Comedy",Walter Lantz Productions,United States of America,English,1955.0,1950.0,1950s
+56011,Pigs Is Pigs,7.5,17,Released,1954-05-21,6746000,10,1800000,en,1.954,"Animation, Comedy, Music","Walt Disney Productions, RKO Radio Pictures",United States of America,English,1954.0,1950.0,1950s
+84676,Cock-a-Doodle Dog,6.4,17,Released,1951-02-10,6746000,6,1800000,en,1.142,"Animation, Comedy","Metro-Goldwyn-Mayer, MGM Cartoon Studio",United States of America,No Language,1951.0,1950.0,1950s
+84747,Daredevil Droopy,6.5,17,Released,1951-03-31,6746000,6,1800000,en,1.292,"Animation, Comedy",Metro-Goldwyn-Mayer,United States of America,,1951.0,1950.0,1950s
+84752,Dixieland Droopy,6.9,17,Released,1954-12-04,6746000,8,1800000,en,1.753,"Animation, Comedy, Family",Metro-Goldwyn-Mayer,United States of America,English,1954.0,1950.0,1950s
+95455,The Man in the Raincoat,7.4,17,Released,1957-02-22,6746000,106,1800000,fr,1.611,"Comedy, Mystery","Abbey Films, Cité Films, Monica-Films","France, Italy","English, French",1957.0,1950.0,1950s
+143092,Don't Give Up the Ship,6.147,17,Released,1959-07-03,6746000,89,1800000,en,3.018,Comedy,"Paramount, Hal Wallis Productions",United States of America,"Spanish, English",1959.0,1950.0,1950s
+50426,Two Nights with Cleopatra,4.971,17,Released,1954-02-04,6746000,78,1800000,it,5.277,"Comedy, Romance","Rosa Film, Excelsa Film, Minerva Film",Italy,Italian,1954.0,1950.0,1950s
+45811,It Happened in the Penitentiary,5.9,17,Released,1955-10-19,6746000,91,1800000,it,2.112,Comedy,"Fortunia Film, Titanus",Italy,Italian,1955.0,1950.0,1950s
+80543,Be Beautiful But Shut Up,5.324,17,Released,1958-05-07,6746000,110,1800000,fr,3.259,"Comedy, Crime",Films EGE,France,French,1958.0,1950.0,1950s
+6001,Charles' Aunt,6.765,17,Released,1959-10-12,6746000,101,1800000,da,1.563,"Comedy, Family",Saga Film,Denmark,Danish,1959.0,1950.0,1950s
+337880,También de dolor se canta,7.1,17,Released,1950-08-31,6746000,97,1800000,es,1.162,"Comedy, Drama, Music",Producciones Mier y Brooks,Mexico,Spanish,1950.0,1950.0,1950s
+93834,The Overcoat,6.941,17,Released,1952-10-03,6746000,103,1800000,it,2.722,"Fantasy, Comedy, Drama","Faro Film, Titanus",Italy,Italian,1952.0,1950.0,1950s
+53469,Canvas Back Duck,6.2,17,Released,1953-12-25,6746000,7,1800000,en,1.193,"Animation, Comedy",Walt Disney Productions,United States of America,English,1953.0,1950.0,1950s
+43193,Dangerous When Wet,5.938,17,Released,1953-06-18,6746000,95,1800000,en,4.383,"Comedy, Music, Romance",Metro-Goldwyn-Mayer,United States of America,"French, English",1953.0,1950.0,1950s
+80381,Toto and Marcellino,6.206,17,Released,1958-04-22,6746000,97,1800000,it,2.072,Comedy,"Euro International Film, Compagnie Industrielle et Commerciale Cinématographique (CICC)","France, Italy",Italian,1958.0,1950.0,1950s
+66880,"Hook, Lion and Sinker",6.4,17,Released,1950-09-01,6746000,7,1800000,en,1.293,"Animation, Comedy",,,English,1950.0,1950.0,1950s
+53050,Ghost of Dragstrip Hollow,4.176,17,Released,1959-07-01,6746000,65,1800000,en,1.766,"Comedy, Horror",Alta Vista Productions,United States of America,English,1959.0,1950.0,1950s
+190197,Go Fly a Kit,6.3,16,Released,1957-02-03,6746000,7,1800000,en,1.041,"Animation, Comedy",,,English,1957.0,1950.0,1950s
+49195,Natürlich die Autofahrer,6.0,16,Released,1959-08-20,6746000,82,1800000,de,1.858,Comedy,,Germany,German,1959.0,1950.0,1950s
+33479,Comin' Round the Mountain,6.2,16,Released,1951-07-26,6746000,77,1800000,en,3.122,"Comedy, Music",Universal International Pictures,United States of America,English,1951.0,1950.0,1950s
+57217,The Flying Squirrel,6.2,16,Released,1954-11-12,6746000,7,1800000,en,2.029,"Animation, Comedy",Walt Disney Productions,United States of America,English,1954.0,1950.0,1950s
+150500,So You Think You're Not Guilty,5.7,16,Released,1950-04-15,6746000,10,1800000,en,1.679,Comedy,Richard L. Bare Productions,United States of America,English,1950.0,1950.0,1950s
+189193,Rabbit Romeo,6.3,16,Released,1957-12-15,6746000,7,1800000,en,1.279,"Animation, Comedy",Warner Bros. Cartoons,United States of America,Italian,1957.0,1950.0,1950s
+146648,"Hook, Line and Stinker",6.6,16,Released,1958-10-11,6746000,6,1800000,en,0.804,"Animation, Comedy",Warner Bros. Cartoons,United States of America,English,1958.0,1950.0,1950s
+235934,Little Beau Pepé,6.4,16,Released,1952-03-28,6746000,7,1800000,en,0.696,"Animation, Comedy, Family","Warner Bros. Pictures, Warner Bros. Cartoons",United States of America,"French, English",1952.0,1950.0,1950s
+25962,La famiglia Passaguai,6.6,16,Released,1951-12-20,6746000,91,1800000,it,1.729,Comedy,Alfa Film XXXVII,Italy,Italian,1951.0,1950.0,1950s
+82768,Drop the Curtain,6.8,16,Released,1955-08-31,6746000,103,1800000,es,2.048,Comedy,POSA Films,Mexico,Spanish,1955.0,1950.0,1950s
+56437,Three Girls from Rome,6.344,16,Released,1952-02-01,6746000,99,1800000,it,1.21,"Comedy, Drama, Romance",Cine Produzione Astoria,Italy,Italian,1952.0,1950.0,1950s
+51166,La Parisienne,5.6,16,Released,1957-12-16,8000000,86,450000,fr,2.849,Comedy,"Les Films Ariane, Filmsonor, Cinétel, Rizzoli Film","France, Italy",French,1957.0,1950.0,1950s
+48929,Shree 420,7.6,16,Released,1955-09-06,6746000,168,1800000,hi,4.595,"Romance, Drama, Comedy",R.K. Films Ltd.,India,Hindi,1955.0,1950.0,1950s
+101510,Forward March Hare,6.4,16,Released,1953-02-14,6746000,7,1800000,en,2.05,"Animation, Comedy, Family, War",Warner Bros. Cartoons,United States of America,English,1953.0,1950.0,1950s
+71777,Totò nella Luna,5.8,16,Released,1958-11-28,6746000,93,1800000,it,1.793,Comedy,"Maxima Film, Montfluor Film, Variety Film Production",Italy,"English, Italian",1958.0,1950.0,1950s
+29577,On the Riviera,6.2,16,Released,1951-04-20,6746000,89,1800000,en,3.429,"Comedy, Music, Romance",20th Century Fox,United States of America,English,1951.0,1950.0,1950s
+24004,We're Not Married!,6.0,16,Released,1952-07-11,6746000,86,1800000,en,3.613,"Comedy, Romance",20th Century Fox,United States of America,English,1952.0,1950.0,1950s
+301491,The Hurdy-Gurdy,7.5,16,Released,1955-12-12,6746000,91,1800000,el,2.57,"Drama, Comedy",Finos Film,Greece,Greek,1955.0,1950.0,1950s
+43144,The Wild Women of Wongo,2.8,16,Released,1958-01-01,6746000,71,1800000,en,2.516,"Adventure, Comedy, Fantasy","Jaywall Productions, Wolcott Productions",United States of America,English,1958.0,1950.0,1950s
+87202,The Chump Champ,6.7,16,Released,1950-11-04,6746000,7,1800000,en,2.368,"Animation, Comedy",MGM Cartoon Studio,United States of America,English,1950.0,1950.0,1950s
+273607,Days of Love,6.8,16,Released,1954-11-19,6746000,98,1800000,it,1.462,"Romance, Comedy, Drama","Excelsa Film, Minerva Film",Italy,Italian,1954.0,1950.0,1950s
+46007,Anything Goes,5.8,16,Released,1956-04-27,6746000,106,1800000,en,2.616,"Comedy, Music",,United States of America,English,1956.0,1950.0,1950s
+131216,Roses for the Prosecutor,7.0,16,Released,1959-09-24,6746000,97,1800000,de,2.335,"Drama, Comedy",Kurt Ulrich Filmproduktion,Germany,German,1959.0,1950.0,1950s
+19590,By the Light of the Silvery Moon,5.9,16,Released,1953-03-26,6746000,101,1800000,en,2.574,"Comedy, Family, Music, Romance",Warner Bros. Pictures,United States of America,English,1953.0,1950.0,1950s
+59270,Mother Riley Meets the Vampire,4.25,16,Released,1952-07-11,6746000,74,1800000,en,1.945,"Comedy, Horror",Fernwood Productions Inc.,United Kingdom,English,1952.0,1950.0,1950s
+103150,Gitana tenías que ser,7.5,16,Released,1953-11-19,6746000,88,1800000,es,1.944,"Comedy, Romance","Cesáreo González, Filmex","Mexico, Spain",Spanish,1953.0,1950.0,1950s
+162511,Hare Brush,6.8,16,Released,1955-05-07,6746000,7,1800000,en,1.63,"Animation, Comedy","Warner Bros. Pictures, Warner Bros. Cartoons",United States of America,English,1955.0,1950.0,1950s
+43354,The Captain's Paradise,5.5,15,Released,1953-09-28,6746000,94,1800000,en,8.126,"Romance, Comedy, Drama","London Films Productions, British Lion Films",United Kingdom,English,1953.0,1950.0,1950s
+84601,The Wearing of the Grin,5.9,15,Released,1951-07-28,6746000,7,1800000,en,2.699,"Animation, Comedy",Warner Bros. Cartoons,United States of America,English,1951.0,1950.0,1950s
+43257,Bundle of Joy,6.5,15,Released,1956-12-12,6746000,98,1800000,en,2.92,"Comedy, Music, Romance",Edmund Grainger Productions,United States of America,English,1956.0,1950.0,1950s
+187881,The Innocent,6.0,15,Released,1956-09-20,6746000,105,1800000,es,4.173,"Comedy, Music",Producciones Matouk,Mexico,Spanish,1956.0,1950.0,1950s
+43309,The Gamma People,5.233,15,Released,1956-12-01,6746000,79,1800000,en,2.442,"Science Fiction, Horror, Comedy","Warwick Film Productions, Columbia Pictures",United Kingdom,English,1956.0,1950.0,1950s
+188805,Rocket-bye Baby,6.5,15,Released,1956-08-04,6746000,7,1800000,en,1.294,"Science Fiction, Animation, Family, Comedy","Warner Bros. Pictures, Warner Bros. Cartoons",United States of America,English,1956.0,1950.0,1950s
+188762,Mexicali Shmoes,6.4,15,Released,1959-07-04,6746000,7,1800000,en,1.484,"Animation, Comedy, Family",Warner Bros. Pictures,United States of America,English,1959.0,1950.0,1950s
+98364,The Actress,6.167,15,Released,1953-09-25,6746000,90,1800000,en,1.516,"Comedy, Drama",Metro-Goldwyn-Mayer,United States of America,English,1953.0,1950.0,1950s
+119799,Room and Bird,6.4,15,Released,1951-06-02,6746000,7,1800000,en,2.346,"Animation, Comedy, Family","Warner Bros. Pictures, Warner Bros. Cartoons",United States of America,English,1951.0,1950.0,1950s
+146568,Figaro qua... Figaro là,5.9,15,Released,1950-10-12,6746000,83,1800000,it,1.761,Comedy,Golden Film,Italy,Italian,1950.0,1950.0,1950s
+12551,Hochzeit auf Immenhof,6.9,15,Released,1956-09-11,6746000,94,1800000,de,0.839,"Comedy, Drama, Family",Arca Filmproduktion,Germany,German,1956.0,1950.0,1950s
+44134,Barnacle Bill,6.333,15,Released,1957-12-17,6746000,87,1800000,en,3.979,Comedy,Ealing Studios,United Kingdom,English,1957.0,1950.0,1950s
+188754,The High and the Flighty,7.0,15,Released,1956-02-18,6746000,7,1800000,en,1.552,"Animation, Family, Comedy","Warner Bros. Pictures, Warner Bros. Cartoons",United States of America,English,1956.0,1950.0,1950s
+188741,"Home, Tweet Home",7.2,15,Released,1950-01-14,6746000,7,1800000,en,1.317,"Animation, Family, Comedy","Warner Bros. Pictures, Warner Bros. Cartoons",United States of America,"French, English",1950.0,1950.0,1950s
+12781,The Flying Classroom,7.7,15,Released,1954-09-02,6746000,92,1800000,de,1.7,"Family, Comedy, Drama",Carlton Film GmbH (München),Germany,German,1954.0,1950.0,1950s
+331958,"Laterna, Poverty and Carnation",7.2,15,Released,1957-04-01,6746000,86,1800000,el,0.915,Comedy,Finos Film,Greece,Greek,1957.0,1950.0,1950s
+29741,"Have Rocket, Will Travel",4.933,15,Released,1959-08-01,6746000,76,1800000,en,3.494,"Comedy, Science Fiction",Columbia Pictures,United States of America,English,1959.0,1950.0,1950s
+235799,No Parking Hare,6.5,15,Released,1954-05-01,6746000,7,1800000,en,0.794,"Animation, Comedy","Warner Bros. Pictures, Warner Bros. Cartoons",United States of America,English,1954.0,1950.0,1950s
+71127,I tre ladri,6.3,15,Released,1954-09-27,6746000,102,1800000,it,2.899,Comedy,"Rizzoli Film, Francinex, Franco London Films","France, Italy",Italian,1954.0,1950.0,1950s
+55441,Fancy Pants,5.533,15,Released,1950-07-19,6746000,92,1800000,en,3.181,"Music, Comedy, Western",Paramount,United States of America,English,1950.0,1950.0,1950s
+52618,Ferien auf Immenhof,6.6,15,Released,1957-09-03,6746000,94,1800000,de,2.112,"Comedy, Family, Drama",Arca Filmproduktion,Germany,German,1957.0,1950.0,1950s
+48646,Androcles and the Lion,5.8,15,Released,1952-12-01,6746000,98,1800000,en,4.945,Comedy,RKO Radio Pictures,United States of America,English,1952.0,1950.0,1950s
+27629,Here Comes the Groom,5.0,15,Released,1951-09-20,6746000,113,1800000,en,5.003,"Comedy, Music, Romance",Paramount,United States of America,"French, English",1951.0,1950.0,1950s
+8419,Die Mädels vom Immenhof,6.6,15,Released,1955-08-11,6746000,91,1800000,de,1.446,"Drama, Comedy, Family",Arca Filmproduktion,Germany,German,1955.0,1950.0,1950s
+69781,Immer die Radfahrer,6.2,15,Released,1958-09-11,6746000,97,1800000,de,1.444,Comedy,"Wiener Mundus-Film, Kurt Ulrich Filmproduktion","Austria, Germany",German,1958.0,1950.0,1950s
+204019,Punch Trunk,6.1,15,Released,1953-12-19,6746000,7,1800000,en,2.121,"Animation, Comedy",Warner Bros. Cartoons,United States of America,English,1953.0,1950.0,1950s
+74812,The Thieves,5.4,15,Released,1959-06-27,6746000,82,1800000,it,1.62,Comedy,"I.C.M., C. Fénix Films","Italy, Spain",Italian,1959.0,1950.0,1950s
+204812,Robot Rabbit,6.5,15,Released,1953-12-12,6746000,7,1800000,en,0.882,"Animation, Comedy","Warner Bros. Pictures, Warner Bros. Cartoons",United States of America,English,1953.0,1950.0,1950s
+33522,Lost in Alaska,6.3,15,Released,1952-08-13,6746000,76,1800000,en,3.334,"Comedy, Adventure",Universal International Pictures,United States of America,English,1952.0,1950.0,1950s
+68339,Doctor at Sea,5.5,15,Released,1955-07-12,6746000,93,1800000,en,4.575,Comedy,,United Kingdom,English,1955.0,1950.0,1950s
+340211,The Third Word,6.7,15,Released,1956-07-03,6746000,100,1800000,es,1.472,"Comedy, Romance",Filmex,Mexico,Spanish,1956.0,1950.0,1950s
+81306,Monpti,6.967,15,Released,1957-09-12,6746000,96,1800000,de,1.834,"Romance, Drama, Comedy",Neue Deutsche Filmgesellschaft (NDF),Germany,German,1957.0,1950.0,1950s
+51026,Puss Cafe,6.8,15,Released,1950-06-09,6746000,7,1800000,en,2.019,"Animation, Comedy, Family",Walt Disney Productions,United States of America,English,1950.0,1950.0,1950s
+66969,That Naughty Girl,6.533,15,Released,1956-04-10,6746000,86,1800000,fr,3.946,"Comedy, Romance","Selb-Film, Lutetia, SLPF",France,French,1956.0,1950.0,1950s
+67173,Spare the Rod,6.1,15,Released,1954-01-15,6746000,7,1800000,en,2.838,"Animation, Family, Comedy","Walt Disney Productions, RKO Radio Pictures",United States of America,English,1954.0,1950.0,1950s
+75532,Where Is Freedom?,6.429,14,Released,1954-03-05,6746000,93,1800000,it,2.473,"Drama, Comedy","Ponti-De Laurentiis Cinematografica, Golden Film",Italy,Italian,1954.0,1950.0,1950s
+82063,"We, the Women",6.1,14,Released,1953-10-27,6746000,97,1800000,it,1.677,Comedy,"Titanus, Film Costellazione",Italy,Italian,1953.0,1950.0,1950s
+235567,This Is a Life?,6.2,14,Released,1955-07-09,6746000,7,1800000,en,1.396,"Animation, Comedy","Warner Bros. Pictures, Warner Bros. Cartoons",United States of America,English,1955.0,1950.0,1950s
+45208,It Happened at the Police Station,6.4,14,Released,1954-10-29,6746000,94,1800000,it,2.822,Comedy,Fortunia Film,Italy,Italian,1954.0,1950.0,1950s
+235144,The Unexpected Pest,6.4,14,Released,1956-06-01,6746000,6,1800000,en,0.842,"Animation, Comedy",,,,1956.0,1950.0,1950s
+109441,Don't Go Near the Water,5.143,14,Released,1957-11-14,6746000,107,1800000,en,2.222,"Adventure, Comedy, Romance, War","Metro-Goldwyn-Mayer, Avon Productions",United States of America,English,1957.0,1950.0,1950s
+34060,Way of Youth,6.3,14,Released,1959-09-23,6746000,90,1800000,fr,3.661,Comedy,,France,French,1959.0,1950.0,1950s
+160286,Casey Bats Again,6.6,14,Released,1954-06-18,6746000,8,1800000,en,2.827,"Animation, Comedy, Family",Walt Disney Productions,United States of America,"German, English",1954.0,1950.0,1950s
+235804,Satan's Waitin',6.7,14,Released,1954-08-07,6746000,7,1800000,en,1.832,"Animation, Comedy",Warner Bros. Cartoons,United States of America,English,1954.0,1950.0,1950s
+460053,Los legionarios,6.6,14,Released,1958-08-06,6746000,96,1800000,es,1.339,Comedy,,,Spanish,1958.0,1950.0,1950s
+109936,Off Limits,6.0,14,Released,1952-12-30,6746000,89,1800000,en,2.966,Comedy,Paramount,United States of America,English,1952.0,1950.0,1950s
+105054,The Man Who Wagged His Tail,7.2,14,Released,1957-09-27,6746000,88,1800000,it,2.554,"Comedy, Fantasy","Falco, Chamartín","Italy, Spain",Italian,1957.0,1950.0,1950s
+139308,The Bounty Hunter,6.893,14,Released,1954-09-25,6746000,79,1800000,en,4.614,"Action, Comedy, Romance, Western",Transcona Enterprises,United States of America,English,1954.0,1950.0,1950s
+106833,April Love,6.357,14,Released,1957-11-27,3700000,97,1425000,en,2.509,"Comedy, Drama",20th Century Fox,United States of America,English,1957.0,1950.0,1950s
+139485,Sette ore di guai,6.0,14,Released,1951-10-17,6746000,81,1800000,it,0.901,Comedy,"Humanitas Films, Golden Film",Italy,Italian,1951.0,1950.0,1950s
+67757,The Wild Oat,7.1,14,Released,1953-02-27,6746000,103,1800000,fr,2.911,Comedy,"Cité Films, Fidès, Peg Produzione","France, Italy",French,1953.0,1950.0,1950s
+43377,Lullaby of Broadway,5.8,14,Released,1951-03-26,6746000,92,1800000,en,1.803,"Comedy, Music, Romance",Warner Bros. Pictures,United States of America,English,1951.0,1950.0,1950s
+147285,Heaven Scent,6.1,14,Released,1956-03-31,6746000,7,1800000,en,1.625,"Animation, Comedy, Family, Romance",,,English,1956.0,1950.0,1950s
+32618,A Midsummer Night's Dream,7.5,14,Released,1959-09-25,6746000,76,1800000,cs,2.048,"Animation, Fantasy, Comedy",Krátký film Praha – Studio kresleného a loutkového filmu Praha,Czechoslovakia,Czech,1959.0,1950.0,1950s
+45581,As Young as You Feel,6.6,14,Released,1951-06-15,6746000,77,1800000,en,3.714,Comedy,20th Century Fox,United States of America,English,1951.0,1950.0,1950s
+33480,"Dance With Me, Henry",5.1,14,Released,1956-12-17,6746000,79,1800000,en,2.815,Comedy,Robert Goldstein Productions,United States of America,English,1956.0,1950.0,1950s
+57849,Casanova's Big Night,6.5,14,Released,1954-04-07,6746000,86,1800000,en,5.238,"Comedy, Adventure",Paramount,United States of America,English,1954.0,1950.0,1950s
+151207,She Couldn't Say No,5.643,14,Released,1954-02-15,6746000,89,1800000,en,3.161,Comedy,RKO Radio Pictures,United States of America,English,1954.0,1950.0,1950s
+235148,Napoleon Bunny-Part,6.7,14,Released,1956-06-16,6746000,7,1800000,en,0.881,"Animation, Comedy","Warner Bros. Pictures, Warner Bros. Cartoons",United States of America,English,1956.0,1950.0,1950s
+81872,Love on the Riviera,5.4,14,Released,1958-11-27,6746000,106,1800000,it,3.135,"Comedy, Romance","Maxima Film, Monteluce Film, Gallus Films","France, Italy",Italian,1958.0,1950.0,1950s
+89725,The Bowery Boys Meet the Monsters,5.2,14,Released,1954-06-06,6746000,65,1800000,en,2.089,"Comedy, Horror, Science Fiction",Allied Artists Pictures,United States of America,English,1954.0,1950.0,1950s
+74718,O Costa d'África,7.7,14,Released,1954-09-19,6746000,90,1800000,pt,1.423,"Family, Comedy",,Portugal,Portuguese,1954.0,1950.0,1950s
+6693,Die Deutschmeister,7.0,14,Released,1955-08-11,6746000,106,1800000,de,2.395,"Drama, Music, Comedy, Romance",Erma-Film,Austria,German,1955.0,1950.0,1950s
+64955,Le sei mogli di Barbablù,5.1,14,Released,1950-11-10,6746000,75,1800000,it,1.321,Comedy,Golden Film,Italy,Italian,1950.0,1950.0,1950s
+25893,The Seven Little Foys,6.0,14,Released,1955-09-30,6746000,93,1800000,en,2.656,"Comedy, Drama, Family","Paramount, Hope Enterprises",United States of America,"English, German",1955.0,1950.0,1950s
+40953,The Iron Petticoat,6.0,14,Released,1956-09-01,6746000,87,1800000,en,3.302,Comedy,"Romulus Films, Hope Enterprises, London Films Productions, Remus",United States of America,"English, Italian",1956.0,1950.0,1950s
+16089,Love Nest,5.8,14,Released,1951-10-10,6746000,84,1800000,en,6.913,"Drama, Comedy, Romance",20th Century Fox,United States of America,English,1951.0,1950.0,1950s
+136772,A Ticket to Tomahawk,5.429,14,Released,1950-05-19,6746000,87,1800000,en,3.479,"Comedy, Music, Western",20th Century Fox,United States of America,"English, Mandarin",1950.0,1950.0,1950s
+235943,Oily Hare,6.6,14,Released,1952-07-25,6746000,7,1800000,en,1.181,"Animation, Comedy",Warner Bros. Cartoons,United States of America,English,1952.0,1950.0,1950s
+52775,Fanfare,7.2,14,Released,1958-10-04,6746000,86,1800000,nl,1.63,"Comedy, Music","Sapphire Filmproduktiemaatschappij, Filmex","Netherlands, Mexico",Dutch,1958.0,1950.0,1950s
+46150,Nishi Ginza Station,5.6,14,Released,1958-07-29,6746000,52,1800000,ja,2.881,"Comedy, Drama",Nikkatsu Corporation,Japan,Japanese,1958.0,1950.0,1950s
+188981,The Blue Sky Maiden,6.5,14,Released,1957-10-07,6746000,89,1800000,ja,3.011,"Drama, Comedy",Daiei Film,Japan,Japanese,1957.0,1950.0,1950s

@@ -1,0 +1,298 @@
+id,title,vote_average,vote_count,status,release_date,revenue,runtime,budget,original_language,popularity,genres,production_companies,production_countries,spoken_languages,year,decade,decade_label
+539,Psycho,8.437,9272,Released,1960-06-22,32000000,109,806947,en,51.373,"Horror, Drama, Thriller",Shamley Productions,United States of America,English,1960.0,1960.0,1960s
+805,Rosemary's Baby,7.813,3536,Released,1968-06-12,33395426,138,3200000,en,34.702,"Drama, Horror, Thriller",William Castle Productions,United States of America,English,1968.0,1960.0,1960s
+646,Dr. No,6.995,3270,Released,1962-10-07,59567035,110,1200000,en,28.018,"Adventure, Action, Thriller","United Artists, Eon Productions, Danjaq",United Kingdom,"English, French",1962.0,1960.0,1960s
+658,Goldfinger,7.345,3259,Released,1964-09-20,124881062,110,2500000,en,27.343,"Adventure, Action, Thriller","Eon Productions, Danjaq, United Artists",United Kingdom,"Mandarin, English, Spanish",1964.0,1960.0,1960s
+657,From Russia with Love,7.072,2689,Released,1963-10-10,78900000,115,2500000,en,27.531,"Action, Thriller, Adventure","United Artists, Eon Productions, Danjaq","United Kingdom, United States of America","English, Russian, Turkish, Romanian",1963.0,1960.0,1960s
+5925,The Great Escape,7.942,2276,Released,1963-07-03,11744471,173,4000000,en,49.875,"Adventure, Drama, History, Thriller, War","The Mirisch Company, United Artists",United States of America,"English, German, French, Russian",1963.0,1960.0,1960s
+660,Thunderball,6.644,2077,Released,1965-12-11,141195658,130,5500000,en,27.879,"Adventure, Action, Thriller",Eon Productions,United Kingdom,"English, French",1965.0,1960.0,1960s
+667,You Only Live Twice,6.557,1959,Released,1967-06-13,111584787,117,9500000,en,27.294,"Action, Thriller, Adventure","Eon Productions, Danjaq, United Artists",United Kingdom,"English, Japanese, Russian",1967.0,1960.0,1960s
+668,On Her Majesty's Secret Service,6.582,1681,Released,1969-12-18,64574493,142,6000000,en,22.017,"Adventure, Action, Thriller","Eon Productions, United Artists",United Kingdom,"English, German",1969.0,1960.0,1960s
+11878,Yojimbo,8.121,1265,Released,1961-04-25,7178000,110,1900000,ja,19.091,"Drama, Thriller",TOHO,Japan,Japanese,1961.0,1960.0,1960s
+1052,Blow-Up,7.4,1110,Released,1966-12-18,7178000,112,1800000,en,19.804,"Drama, Mystery, Thriller","Bridge Films, Carlo Ponti Production, Metro-Goldwyn-Mayer","United Kingdom, United States of America, Italy",English,1966.0,1960.0,1960s
+506,Marnie,7.159,1004,Released,1964-07-17,7000000,130,2135000,en,13.143,"Thriller, Mystery, Drama, Romance, Crime","Universal Pictures, Alfred J. Hitchcock Productions",United States of America,English,1964.0,1960.0,1960s
+916,Bullitt,7.138,987,Released,1968-10-17,42300873,113,5500000,en,27.583,"Action, Crime, Thriller","Solar Productions, Warner Bros-Seven Arts",United States of America,English,1968.0,1960.0,1960s
+10242,What Ever Happened to Baby Jane?,7.9,938,Released,1962-10-12,7178000,135,980000,en,18.647,"Drama, Horror, Thriller","The Associates & Aldrich Company, Seven Arts Productions, Warner Bros. Pictures",United States of America,English,1962.0,1960.0,1960s
+10633,In the Heat of the Night,7.669,929,Released,1967-08-02,27379978,109,2000000,en,16.62,"Crime, Drama, Mystery, Thriller","United Artists, The Mirisch Company",United States of America,English,1967.0,1960.0,1960s
+5511,Le Samouraï,7.83,899,Released,1967-10-25,39481,105,1900000,fr,13.699,"Crime, Thriller","Compagnie Industrielle et Commerciale Cinématographique (CICC), Fida Cinematografica, Filmel, TC Productions","France, Italy",French,1967.0,1960.0,1960s
+11481,Repulsion,7.441,884,Released,1965-06-01,7178000,105,300000,en,16.277,"Drama, Thriller, Horror","Compton Films, Tekli British Productions",United Kingdom,English,1965.0,1960.0,1960s
+2786,Pierrot le Fou,7.435,767,Released,1965-11-05,7178000,110,300000,fr,15.797,"Drama, Thriller","Dino de Laurentiis Cinematografica, Rome Paris Films, SNC, Films Georges de Beauregard","France, Italy","English, Italian, French",1965.0,1960.0,1960s
+12493,High and Low,8.331,750,Released,1963-03-01,7178000,142,250000,ja,15.094,"Crime, Drama, Mystery, Thriller","TOHO, Kurosawa Production",Japan,Japanese,1963.0,1960.0,1960s
+2134,The Time Machine,7.35,735,Released,1960-05-25,5902,103,750000,en,26.468,"Thriller, Adventure, Fantasy, Science Fiction, Romance","Galaxy Films Inc., George Pal Productions, Metro-Goldwyn-Mayer",United States of America,English,1960.0,1960.0,1960s
+11167,Peeping Tom,7.447,681,Released,1960-05-16,83957,101,150000,en,13.917,"Horror, Thriller, Drama","Michael Powell (Theatre), Anglo-Amalgamated",United Kingdom,English,1960.0,1960.0,1960s
+10536,The Italian Job,6.98,644,Released,1969-06-02,7178000,99,3000000,en,20.341,"Action, Crime, Comedy, Thriller","Paramount, Oakhurst Productions",United Kingdom,"English, Italian",1969.0,1960.0,1960s
+31417,Eyes Without a Face,7.613,617,Released,1960-01-11,58656,84,1900000,fr,8.109,"Drama, Horror, Thriller","Lux Film, Champs-Élysées Productions","France, Italy",French,1960.0,1960.0,1960s
+982,The Manchurian Candidate,7.549,615,Released,1962-10-01,7700000,126,2200000,en,17.928,"Thriller, Drama","MC Productions, United Artists",United States of America,English,1962.0,1960.0,1960s
+15383,Army of Shadows,8.0,560,Released,1969-09-10,741766,145,1900000,fr,10.734,"War, Drama, Thriller","Fono Roma, Les Films Corona","France, Italy","English, French, German",1969.0,1960.0,1960s
+11349,Cape Fear,7.427,519,Released,1962-04-12,103000000,105,35000000,en,13.287,Thriller,"Melville-Talbot Productions, Universal Pictures",United States of America,English,1962.0,1960.0,1960s
+5780,Torn Curtain,6.594,517,Released,1966-07-15,13000000,127,3000000,en,10.982,"Thriller, Mystery","Alfred J. Hitchcock Productions, Universal Pictures",United States of America,"English, German, Norwegian, Slovenian, Swedish",1966.0,1960.0,1960s
+9960,Lord of the Flies,6.713,470,Released,1963-08-13,7178000,92,250000,en,15.451,"Thriller, Adventure, Drama",Two Arts Ltd.,United Kingdom,English,1963.0,1960.0,1960s
+11206,Wait Until Dark,7.4,465,Released,1967-10-26,11000000,108,4000000,en,17.998,Thriller,Warner Bros. Pictures,United States of America,English,1967.0,1960.0,1960s
+2721,Z,7.8,430,Released,1969-02-26,83305,127,1900000,fr,10.946,"Thriller, History, Drama",Valoria Films,"Algeria, France","French, Russian",1969.0,1960.0,1960s
+29259,Le Trou,8.3,408,Released,1960-03-18,33187,132,1900000,fr,13.245,"Crime, Drama, Thriller, History","Titanus, Filmsonor, Play Art","France, Italy",French,1960.0,1960.0,1960s
+10363,Purple Noon,7.562,398,Released,1960-03-10,7178000,115,1900000,fr,15.402,"Crime, Drama, Thriller","Paris Film, Titanus","France, Italy","English, French, Italian",1960.0,1960.0,1960s
+11502,Knife in the Water,7.3,386,Released,1962-03-09,7178000,94,1900000,pl,9.22,"Drama, Thriller","WFF Lodz, WFF Wroclaw, Zespół Filmowy ""Kamera""",Poland,Polish,1962.0,1960.0,1960s
+16672,Woman in the Dunes,8.285,358,Released,1964-02-15,7178000,147,1900000,ja,15.207,"Drama, Thriller","Teshigahara Productions, TOHO",Japan,Japanese,1964.0,1960.0,1960s
+1818,Shoot the Piano Player,7.3,357,Released,1960-11-25,7178000,85,1900000,fr,8.412,"Drama, Thriller, Crime",Les Films de la Pléiade,France,French,1960.0,1960.0,1960s
+28055,Blood and Black Lace,7.4,344,Released,1964-04-10,7178000,88,1900000,it,14.214,"Horror, Mystery, Thriller","Emmepi Cinematografica, Monachia Film, Les Productions Georges de Beauregard, Top-Film","Germany, France, Italy",Italian,1964.0,1960.0,1960s
+2370,Topaz,6.0,339,Released,1969-12-17,6000000,127,4000000,en,12.012,"Drama, Thriller","Universal Pictures, Alfred J. Hitchcock Productions",United States of America,"English, French, Russian, Spanish",1969.0,1960.0,1960s
+502,Fail Safe,7.811,333,Released,1964-10-07,7178000,112,1900000,en,18.076,"Drama, Thriller, War",Columbia Pictures,United States of America,"English, Russian",1964.0,1960.0,1960s
+26039,Point Blank,7.012,333,Released,1967-08-30,3200000,92,2500000,en,11.324,"Crime, Thriller","Winkler Films, Metro-Goldwyn-Mayer",United States of America,English,1967.0,1960.0,1960s
+20620,Seconds,7.283,306,Released,1966-10-05,7178000,107,1900000,en,9.469,"Science Fiction, Horror, Thriller, Drama","Gibraltar Productions, Joel Productions, John Frankenheimer Productions Inc.",United States of America,English,1966.0,1960.0,1960s
+26170,Coogan's Bluff,6.29,286,Released,1968-10-02,3110000,93,1900000,en,15.013,"Action, Crime, Drama, Thriller","Universal Pictures, Malpaso Productions",United States of America,English,1968.0,1960.0,1960s
+315,"Faster, Pussycat! Kill! Kill!",6.434,281,Released,1965-08-06,7178000,84,45000,en,16.981,"Crime, Action, Thriller",Eve Productions Inc.,United States of America,English,1965.0,1960.0,1960s
+3482,The Train,7.507,273,Released,1964-09-24,6800000,133,5800000,en,15.057,"War, Thriller","Les Productions Artistes Associés, Les Films Ariane, Dear Film, United Artists","France, Italy, United States of America","German, English",1964.0,1960.0,1960s
+15247,The Ipcress File,6.794,262,Released,1965-03-18,7178000,109,1900000,en,10.908,"Thriller, Mystery","The Rank Organisation, Lowndes Productions Limited, Steven S.A.",United Kingdom,"Albanian, English",1965.0,1960.0,1960s
+13580,The Spy Who Came in from the Cold,7.052,251,Released,1965-12-16,7178000,112,1900000,en,11.367,"Drama, Thriller",Salem Films Limited,United Kingdom,"Dutch, English",1965.0,1960.0,1960s
+4772,Cul-de-sac,6.81,239,Released,1966-06-17,7178000,112,1900000,en,9.779,"Thriller, Comedy, Crime",Tekli British Productions,United Kingdom,English,1966.0,1960.0,1960s
+25504,Shock Corridor,7.0,235,Released,1963-09-25,7178000,102,1900000,en,8.094,"Drama, Thriller","Leon Fromkess-Sam Firks Productions, Allied Artists Pictures",United States of America,English,1963.0,1960.0,1960s
+20778,Le Doulos,7.437,223,Released,1962-12-13,7178000,108,1900000,fr,9.665,"Drama, Thriller, Crime","Rome Paris Films, Compagnia Cinematografica Champion",France,French,1962.0,1960.0,1960s
+31589,The Bad Sleep Well,7.695,213,Released,1960-09-15,7178000,150,1900000,ja,12.046,"Crime, Drama, Thriller","TOHO, Kurosawa Production",Japan,Japanese,1960.0,1960.0,1960s
+17905,Branded to Kill,7.242,207,Released,1967-06-15,7178000,91,1900000,ja,11.805,"Action, Crime, Drama, Thriller",Nikkatsu Corporation,Japan,Japanese,1967.0,1960.0,1960s
+28049,"Kill, Baby... Kill!",6.933,201,Released,1966-07-08,7178000,83,50000,it,9.295,"Horror, Mystery, Thriller",FUL Films,Italy,Italian,1966.0,1960.0,1960s
+32569,X: The Man with the X-Ray Eyes,6.535,187,Released,1963-07-13,7178000,79,250000,en,11.179,"Horror, Science Fiction, Thriller","Alta Vista Productions, American International Pictures",United States of America,English,1963.0,1960.0,1960s
+21876,Von Ryan's Express,7.1,184,Released,1965-06-23,7178000,117,5760000,en,11.589,"War, Action, Adventure, Thriller","P-R Productions Picture, 20th Century Fox",United States of America,"German, Italian, English",1965.0,1960.0,1960s
+22293,Manos: The Hands of Fate,1.964,181,Released,1966-11-15,7178000,70,19000,en,6.596,"Horror, Thriller","Norm-Iris, Emerson Film Enterprises",United States of America,English,1966.0,1960.0,1960s
+23518,Seven Days in May,7.266,173,Released,1964-02-01,7178000,118,1900000,en,8.412,"Drama, Thriller","Paramount, Joel Productions, Seven Arts Productions",United States of America,"English, French",1964.0,1960.0,1960s
+1651,Mississippi Mermaid,6.624,173,Released,1969-06-18,7356000,123,1600000,fr,6.643,"Crime, Drama, Romance, Thriller","Produzioni Associate Delphos, Les Films du Carrosse, Les Productions Artistes Associés","France, Italy",French,1969.0,1960.0,1960s
+19383,Targets,7.1,172,Released,1968-08-15,7178000,90,130000,en,9.655,"Crime, Thriller","Saticoy Productions, Paramount",United States of America,English,1968.0,1960.0,1960s
+42740,The Collector,7.365,171,Released,1965-06-17,7178000,119,1900000,en,10.265,"Drama, Thriller","Collector Company, Columbia Pictures","United Kingdom, United States of America",English,1965.0,1960.0,1960s
+45706,Tokyo Drifter,7.129,163,Released,1966-04-10,7178000,83,1900000,ja,14.972,"Action, Crime, Thriller",Nikkatsu Corporation,Japan,"English, Japanese",1966.0,1960.0,1960s
+1942,Bunny Lake Is Missing,7.183,156,Released,1965-10-03,7178000,107,1900000,en,7.424,"Mystery, Thriller",Wheel Productions,United Kingdom,English,1965.0,1960.0,1960s
+21143,The Day of the Triffids,6.153,154,Released,1962-07-05,7178000,93,750000,en,11.718,"Horror, Science Fiction, Thriller","Allied Artists Pictures, Security Pictures Ltd.",United Kingdom,English,1962.0,1960.0,1960s
+26268,Harper,6.68,150,Released,1966-02-22,12000000,121,3500000,en,11.048,"Crime, Mystery, Thriller",Gershwin-Kastner,United States of America,English,1966.0,1960.0,1960s
+28503,Dementia 13,5.611,149,Released,1963-09-25,7178000,75,30000,en,7.047,"Horror, Mystery, Thriller","The Filmgroup, Roger Corman Productions, American International Pictures","Ireland, United States of America",English,1963.0,1960.0,1960s
+17657,Ice Station Zebra,6.179,145,Released,1968-10-23,4600000,148,8000000,en,15.38,"Action, Adventure, Thriller","Filmways Pictures, Metro-Goldwyn-Mayer",United States of America,"English, Italian, Russian",1968.0,1960.0,1960s
+23030,Arabesque,6.2,145,Released,1966-05-04,7178000,105,4800000,en,8.47,"Adventure, Comedy, Romance, Thriller, Action, Crime","Universal Pictures, Stanley Donen Films",United States of America,English,1966.0,1960.0,1960s
+28041,The Girl Who Knew Too Much,7.0,142,Released,1963-02-10,7178000,86,1900000,it,8.088,"Mystery, Thriller, Horror","Galatea Film, Coronet s.r.l., American International Pictures",Italy,Italian,1963.0,1960.0,1960s
+42700,The Night of the Generals,6.773,141,Released,1967-01-29,2400000,148,5200000,en,12.335,"Crime, Mystery, Thriller, War","Columbia Pictures, Horizon Pictures, Filmsonor","France, United Kingdom, United States of America","Spanish, French, English, Italian, Polish",1967.0,1960.0,1960s
+751,Murder at the Gallop,6.96,138,Released,1963-06-24,7178000,81,1900000,en,9.046,"Comedy, Crime, Drama, Mystery, Thriller","George H. Brown Productions, Metro-Goldwyn-Mayer British Studios",United Kingdom,English,1963.0,1960.0,1960s
+42329,The Valley of Gwangi,7.231,134,Released,1969-07-24,7178000,96,1900000,en,11.868,"Fantasy, Science Fiction, Thriller, Western, Adventure",Warner Bros-Seven Arts,United States of America,English,1969.0,1960.0,1960s
+757,Murder Most Foul,6.9,134,Released,1964-03-01,7178000,90,1900000,en,11.398,"Comedy, Crime, Drama, Mystery, Thriller","Lawrence P. Bachmann Productions, Metro-Goldwyn-Mayer British Studios",United Kingdom,English,1964.0,1960.0,1960s
+2527,This Man Must Die,7.496,127,Released,1969-09-04,7178000,113,1900000,fr,6.472,"Drama, Thriller","Les Films La Boétie, Rizzoli Film","France, Italy",French,1969.0,1960.0,1960s
+31270,The Great Spy Chase,6.829,126,Released,1964-12-10,7178000,105,1900000,fr,6.829,"Action, Comedy, Mystery, Thriller","Corona Cinematografica, S.N.E. Gaumont, Sicilia Cinematografica, Ultra Film, American International Pictures","France, Italy",French,1964.0,1960.0,1960s
+34388,Funeral in Berlin,6.395,119,Released,1966-12-22,7178000,102,1900000,en,9.507,Thriller,"Paramount, Lowndes Productions Limited",United Kingdom,"German, English",1966.0,1960.0,1960s
+758,Murder Ahoy,7.05,119,Released,1964-09-22,7178000,93,1900000,en,10.929,"Drama, Thriller, Crime, Mystery, Comedy","Metro-Goldwyn-Mayer British Studios, Lawrence P. Bachmann Productions",United Kingdom,English,1964.0,1960.0,1960s
+3547,Reflections in a Golden Eye,6.496,116,Released,1967-10-13,7178000,108,4500000,en,7.205,"Drama, Romance, Thriller",Warner Bros-Seven Arts,United States of America,English,1967.0,1960.0,1960s
+43028,Victim,7.438,113,Released,1961-08-01,7178000,100,1900000,en,11.482,"Drama, Crime, Thriller","Allied Film Makers, J. Arthur Rank Organisation",United Kingdom,English,1961.0,1960.0,1960s
+64568,Taste of Fear,7.023,109,Released,1961-06-05,7178000,82,1900000,en,9.091,"Horror, Mystery, Thriller",Hammer Film Productions,United Kingdom,"English, French, German",1961.0,1960.0,1960s
+68627,Even the Wind Is Afraid,7.752,107,Released,1968-05-30,7178000,88,1900000,es,9.003,"Horror, Thriller, Drama",Tauro Films,Mexico,Spanish,1968.0,1960.0,1960s
+42995,Experiment in Terror,7.042,107,Released,1962-04-12,7178000,123,1900000,en,11.835,"Crime, Thriller","Geoffrey-Kate Productions, Columbia Pictures",United States of America,English,1962.0,1960.0,1960s
+4879,Ten Little Indians,6.311,106,Released,1965-07-31,7178000,92,1900000,en,8.507,"Crime, Mystery, Thriller",Tenlit Films,United Kingdom,English,1965.0,1960.0,1960s
+12617,Midnight Lace,6.588,103,Released,1960-10-13,7400000,108,1900000,en,9.088,"Mystery, Thriller","Arwin Productions, Universal International Pictures, Ross Hunter Productions",United States of America,English,1960.0,1960.0,1960s
+29396,Strait-Jacket,6.569,102,Released,1964-01-19,7178000,93,1900000,en,8.045,"Drama, Horror, Thriller","William Castle Productions, Columbia Pictures",United States of America,English,1964.0,1960.0,1960s
+3092,Seance on a Wet Afternoon,7.2,96,Released,1964-06-19,7178000,111,1900000,en,6.098,"Crime, Drama, Thriller","Allied Film Makers, Beaver Films",United Kingdom,English,1964.0,1960.0,1960s
+67062,Entranced Earth,7.3,95,Released,1967-05-02,7178000,106,1900000,pt,6.386,"Drama, Thriller",Mapa Filmes,Brazil,Portuguese,1967.0,1960.0,1960s
+34145,The Big Risk,7.191,94,Released,1960-03-23,7178000,110,1900000,fr,8.313,"Crime, Thriller, Romance","Les Films Odéon, Mondex Films, Filmsonor, Zebra Film","France, Italy","French, Italian",1960.0,1960.0,1960s
+22543,Dead Ringer,6.936,94,Released,1964-02-19,7178000,115,1900000,en,6.567,"Crime, Drama, Thriller",Warner Bros. Pictures,United States of America,English,1964.0,1960.0,1960s
+8286,The Unfaithful Wife,7.054,93,Released,1969-01-22,7178000,98,1900000,fr,24.164,"Drama, Thriller",Cinegai,"France, Italy",French,1969.0,1960.0,1960s
+19661,Mirage,6.973,93,Released,1965-10-29,7178000,108,1900000,en,11.783,"Mystery, Thriller",Universal Pictures,United States of America,English,1965.0,1960.0,1960s
+39893,The Nanny,6.879,91,Released,1965-10-07,7178000,91,1900000,en,7.006,"Drama, Thriller, Horror","Hammer Film Productions, Associated British Picture Corporation, Seven Arts Productions",United Kingdom,English,1965.0,1960.0,1960s
+25495,Our Man in Havana,6.864,88,Released,1960-01-27,7178000,111,1900000,en,8.605,"Comedy, Crime, Drama, Thriller","Kingsmead Productions, Columbia Pictures",United Kingdom,English,1960.0,1960.0,1960s
+27568,Panic in Year Zero!,6.216,88,Released,1962-07-05,7178000,93,1900000,en,5.696,"Drama, Science Fiction, Thriller",American International Pictures,United States of America,English,1962.0,1960.0,1960s
+52302,Matango,6.799,87,Released,1963-08-11,7178000,89,1900000,ja,12.294,"Horror, Science Fiction, Thriller, Fantasy, Mystery",TOHO,Japan,Japanese,1963.0,1960.0,1960s
+4889,Billion Dollar Brain,5.7,85,Released,1967-11-02,7178000,111,1900000,en,7.049,Thriller,Lowndes Productions Limited,United Kingdom,English,1967.0,1960.0,1960s
+19128,"The 1,000 Eyes of Dr. Mabuse",6.959,85,Released,1960-09-13,7178000,99,1900000,de,5.062,"Crime, Mystery, Thriller","Critérion Film, CEI Incom, Sinister Cinema, Kino Video, Universum Film AG (UFA), CCC Filmkunst","France, Germany, Italy",German,1960.0,1960.0,1960s
+42745,The Skull,5.938,85,Released,1965-08-25,7178000,83,1900000,en,7.802,"Horror, Thriller",Amicus Productions,United Kingdom,English,1965.0,1960.0,1960s
+18513,The Naked Prey,6.645,83,Released,1965-06-01,7178000,96,647649,en,12.575,"Action, Drama, Thriller","Paramount, Theodora Productions, Sven Persson Films","United States of America, South Africa",English,1965.0,1960.0,1960s
+4025,The Prize,6.9,82,Released,1963-12-25,7178000,134,1900000,en,10.421,"Mystery, Thriller",Roxbury Productions,United States of America,English,1963.0,1960.0,1960s
+64624,The House That Screamed,6.494,78,Released,1969-12-01,7178000,100,1900000,es,8.206,"Horror, Mystery, Thriller",Anabel Films,Spain,English,1969.0,1960.0,1960s
+60555,Ride in the Whirlwind,6.143,77,Released,1966-10-23,7178000,82,1900000,en,9.767,"Western, Thriller",Proteus Films,United States of America,English,1966.0,1960.0,1960s
+17744,The Bedford Incident,6.89,77,Released,1965-10-11,7178000,102,1900000,en,10.814,"Action, Drama, Thriller, War","Bedford Productions, Columbia Pictures","United Kingdom, United States of America","English, Russian",1965.0,1960.0,1960s
+14755,The Deadly Affair,6.2,76,Released,1967-01-01,7178000,115,1900000,en,9.672,"Drama, Thriller, Mystery","Sidney Lumet Film Productions, Columbia Pictures",United Kingdom,English,1967.0,1960.0,1960s
+38775,Night Tide,6.349,76,Released,1961-07-01,7178000,84,1900000,en,5.72,"Thriller, Mystery, Romance, Horror","Phoenix Films, The Filmgroup, American International Pictures",United States of America,English,1961.0,1960.0,1960s
+32008,Blast of Silence,6.967,75,Released,1961-03-20,7178000,77,65000,en,7.251,"Action, Crime, Drama, Thriller",Magla Productions,United States of America,English,1961.0,1960.0,1960s
+32969,Pretty Poison,6.793,75,Released,1968-07-18,7178000,89,1800000,en,4.839,"Crime, Drama, Romance, Thriller",20th Century Fox,United States of America,English,1968.0,1960.0,1960s
+68632,The Book of Stone,7.541,74,Released,1969-07-18,7178000,100,1900000,es,3.051,"Horror, Thriller, Drama, Fantasy",Producciones AGSA,Mexico,Spanish,1969.0,1960.0,1960s
+4857,"Farewell, Friend",6.4,73,Released,1968-08-14,7178000,115,1900000,fr,11.516,"Crime, Action, Adventure, Thriller","Greenwich Film Production, Medusa Distribuzione","France, Italy","English, French",1968.0,1960.0,1960s
+28699,Underworld U.S.A.,6.889,72,Released,1961-02-22,7178000,99,1900000,en,4.193,"Crime, Thriller","Globe Enterprises, Columbia Pictures",United States of America,English,1961.0,1960.0,1960s
+29394,Homicidal,6.486,71,Released,1961-07-26,7178000,87,1900000,en,5.309,"Horror, Thriller",William Castle Productions,United States of America,English,1961.0,1960.0,1960s
+11605,The List of Adrian Messenger,6.614,70,Released,1963-05-23,7178000,99,1900000,en,5.153,"Mystery, Thriller",Joel Productions,United States of America,"English, French",1963.0,1960.0,1960s
+46041,The Quiller Memorandum,5.746,68,Released,1966-11-10,1500000,104,1900000,en,4.495,"Thriller, Drama, Crime","The Rank Organisation, Ivan Foxwell Productions",United Kingdom,"English, German",1966.0,1960.0,1960s
+2993,One on Top of the Other,6.6,68,Released,1969-08-15,7178000,108,1900000,it,6.703,"Mystery, Thriller, Horror","Les Productions Jacques Roitfeld, Empire Films, Trébol Films C.C.","France, Italy, Spain",Italian,1969.0,1960.0,1960s
+4931,Madigan,6.098,66,Released,1968-03-29,7178000,101,1900000,en,6.594,"Crime, Drama, Thriller",Universal Pictures,United States of America,English,1968.0,1960.0,1960s
+42787,Lady in a Cage,6.2,65,Released,1964-06-10,7178000,94,1900000,en,8.263,"Drama, Mystery, Thriller, Horror","Paramount, Luther Davis Productions, AEC",United States of America,English,1964.0,1960.0,1960s
+42999,La Commare Secca,6.859,64,Released,1962-08-27,7178000,91,1900000,it,5.902,"Thriller, Drama, Mystery","Cineriz, Compagnia Cinematografica Antonio Cervi",Italy,Italian,1962.0,1960.0,1960s
+66043,The Incident,7.3,64,Released,1967-11-05,7178000,99,105000,en,7.597,"Thriller, Drama, Crime",Moned Associated,United States of America,English,1967.0,1960.0,1960s
+17665,The Shoes of the Fisherman,6.7,64,Released,1968-11-14,7178000,162,6700000,en,8.191,"Drama, Thriller","Cinecittà, Metro-Goldwyn-Mayer",United States of America,"English, Hebrew, Latin",1968.0,1960.0,1960s
+61943,"Django Kill... If You Live, Shoot!",5.968,63,Released,1967-05-03,7178000,100,1900000,it,7.841,"Action, Western, Thriller","GIA Società Cinematografica, Hispamer Films","Italy, Spain",Italian,1967.0,1960.0,1960s
+42344,Paranoiac,6.706,63,Released,1963-01-07,7178000,80,1900000,en,6.361,"Horror, Thriller",Hammer Film Productions,United Kingdom,English,1963.0,1960.0,1960s
+38421,Joy House,6.5,62,Released,1964-06-12,7178000,97,1900000,fr,6.828,"Thriller, Crime","Cité Films, Compagnie Internationale de Productions Cinématographiques (CIPRA)",France,"English, French",1964.0,1960.0,1960s
+42737,Morituri,6.8,62,Released,1965-08-24,7178000,123,1900000,en,4.799,"Action, Drama, Thriller, War","20th Century Fox, Arcola Pictures, Colony Productions",United States of America,English,1965.0,1960.0,1960s
+47240,The Assassin,7.1,62,Released,1961-04-01,7178000,97,1900000,it,6.45,"Crime, Mystery, Thriller","Titanus, Vides Cinematografica, Société Générale de Cinématographie (S.G.C.)","France, Italy",Italian,1961.0,1960.0,1960s
+60437,Lilith,6.484,62,Released,1964-10-01,7178000,114,1900000,en,6.649,"Drama, Romance, Thriller","Columbia Pictures, Centaur Enterprises",United States of America,English,1964.0,1960.0,1960s
+43026,Paris Belongs to Us,6.615,61,Released,1961-12-13,7178000,141,1900000,fr,6.635,"Drama, Mystery, Thriller","Les Films du Carrosse, Ajym Films",France,French,1961.0,1960.0,1960s
+36645,Modesty Blaise,5.2,59,Released,1966-05-01,7178000,120,1900000,en,7.749,"Action, Comedy, Thriller",20th Century Fox,United Kingdom,"English, Arabic, French, Dutch, German, Italian",1966.0,1960.0,1960s
+46570,"Today We Kill, Tomorrow We Die!",6.059,59,Released,1968-03-28,7178000,95,1900000,it,6.361,"Western, Thriller",Produzioni Atlas Consorziate,Italy,Italian,1968.0,1960.0,1960s
+90908,Trans-Europ-Express,6.877,57,Released,1967-01-25,7178000,90,1900000,fr,4.163,Thriller,Como Film,"France, Belgium","Dutch, French",1967.0,1960.0,1960s
+19201,Captain Clegg,6.2,56,Released,1962-06-13,7178000,82,1900000,en,4.271,"Adventure, Crime, Thriller, Horror",Hammer Film Productions,United Kingdom,English,1962.0,1960.0,1960s
+28295,I Saw What You Did,6.286,56,Released,1965-07-21,7178000,82,1900000,en,6.565,"Horror, Thriller","William Castle Productions, Universal Pictures",United States of America,English,1965.0,1960.0,1960s
+42636,The Detective,6.036,55,Released,1968-05-28,6500000,114,4490000,en,5.694,"Drama, Mystery, Thriller, Crime","Arcola Pictures, 20th Century Fox",United States of America,English,1968.0,1960.0,1960s
+37684,36 Hours,7.018,55,Released,1964-11-26,7178000,115,1900000,en,6.877,"Drama, Thriller, War","Perlberg-Seaton Productions, Cherokee Productions, Metro-Goldwyn-Mayer",United States of America,English,1964.0,1960.0,1960s
+68429,"Go, Go Second Time Virgin",6.9,54,Released,1969-01-01,7178000,66,1900000,ja,5.344,"Drama, Romance, Thriller",Wakamatsu Production,Japan,Japanese,1969.0,1960.0,1960s
+114333,The Hunt,6.9,54,Released,1966-11-07,7178000,91,1900000,es,4.105,"Drama, Thriller",Elías Querejeta PC,Spain,"German, Spanish",1966.0,1960.0,1960s
+44695,The Born Losers,6.085,53,Released,1967-07-12,36000000,113,360000,en,6.766,"Action, Drama, Thriller, Western","Otis Productions, Fanfare Films, American International Pictures",United States of America,English,1967.0,1960.0,1960s
+64524,Nightmare,6.775,51,Released,1964-02-28,7178000,83,1900000,en,3.181,"Thriller, Mystery, Horror",Hammer Film Productions,United Kingdom,English,1964.0,1960.0,1960s
+29060,Diary of a Madman,5.95,50,Released,1963-03-06,7178000,96,1900000,en,3.78,"Horror, Thriller","United Artists, Robert E. Kent Productions",United States of America,English,1963.0,1960.0,1960s
+62932,The Curse of the Crying Woman,6.688,48,Released,1961-08-15,7178000,80,1900000,es,5.251,"Thriller, Horror",Cinematográfica ABSA,Mexico,Spanish,1961.0,1960.0,1960s
+71395,Secret Ceremony,6.094,48,Released,1968-10-23,7178000,109,3200000,en,6.083,"Drama, Thriller","Universal Pictures, World Film Services",United Kingdom,English,1968.0,1960.0,1960s
+109133,The Cabinet of Caligari,6.5,48,Released,1962-05-25,7178000,106,1900000,en,5.048,"Horror, Thriller","Associated Producers (API), 20th Century Fox",United States of America,English,1962.0,1960.0,1960s
+37343,Cash on Demand,7.596,47,Released,1961-12-20,7178000,80,1900000,en,4.808,"Crime, Drama, Mystery, Thriller",Hammer Film Productions,United Kingdom,English,1961.0,1960.0,1960s
+42633,No Way to Treat a Lady,6.798,47,Released,1968-03-20,3100000,108,1900000,en,5.722,"Comedy, Thriller",Paramount,United States of America,English,1968.0,1960.0,1960s
+26204,Tony Rome,6.359,46,Released,1967-11-10,7178000,110,3480000,en,5.315,"Crime, Mystery, Thriller","Arcola Pictures, 20th Century Fox",United States of America,"English, Spanish",1967.0,1960.0,1960s
+31634,The Amazing Transparent Man,3.75,46,Released,1960-02-01,7178000,57,1900000,en,5.107,"Science Fiction, Thriller, Horror","Miller Consolidated Pictures (MCP), American International Pictures",United States of America,English,1960.0,1960.0,1960s
+186738,The Red Light Bandit,7.478,45,Released,1968-12-02,7178000,92,1900000,pt,2.052,"Crime, Thriller",Urano Filmes,Brazil,Portuguese,1968.0,1960.0,1960s
+42735,Fanatic,6.5,44,Released,1965-03-21,7178000,97,1900000,en,4.974,"Horror, Thriller, Mystery",Hammer Film Productions,United Kingdom,English,1965.0,1960.0,1960s
+56092,Twisted Nerve,6.8,44,Released,1968-12-20,7178000,112,1900000,en,11.205,"Drama, Thriller, Horror",Charter Film Productions,United Kingdom,English,1968.0,1960.0,1960s
+3051,Eye of the Devil,6.0,44,Released,1966-11-18,7178000,96,1900000,en,5.676,"Horror, Mystery, Thriller","Filmways Pictures, Metro-Goldwyn-Mayer British Studios, Metro-Goldwyn-Mayer",United Kingdom,English,1966.0,1960.0,1960s
+29722,The Girl on a Motorcycle,5.3,43,Released,1968-06-21,7178000,91,1900000,en,6.024,"Drama, Action, Thriller, Romance","Mid-Atlantic Film, Ares Production, SNC","France, United Kingdom",English,1968.0,1960.0,1960s
+42795,The Moon-Spinners,5.826,43,Released,1964-07-16,7178000,118,1900000,en,8.567,"Mystery, Family, Thriller, Romance",Walt Disney Productions,United States of America,English,1964.0,1960.0,1960s
+29103,The Sadist,6.69,42,Released,1963-04-01,7178000,92,1900000,en,2.927,"Horror, Thriller",Fairway International Pictures,United States of America,English,1963.0,1960.0,1960s
+15081,The Three Lives of Thomasina,6.744,41,Released,1963-12-11,7178000,97,1900000,en,3.394,"Fantasy, Drama, Thriller, Science Fiction, Mystery, Family",Walt Disney Productions,United States of America,"English, French, Gaelic",1963.0,1960.0,1960s
+105584,Peppermint Frappé,6.6,41,Released,1967-10-09,7178000,90,1900000,es,7.579,"Drama, Thriller",Elías Querejeta PC,Spain,Spanish,1967.0,1960.0,1960s
+38728,A Colt Is My Passport,6.878,41,Released,1967-02-04,7178000,84,1900000,ja,3.861,"Action, Thriller, Crime",Nikkatsu Corporation,Japan,Japanese,1967.0,1960.0,1960s
+35018,Irezumi,6.863,40,Released,1966-01-15,7178000,86,1900000,ja,10.641,"Drama, Thriller",Daiei Film,Japan,Japanese,1966.0,1960.0,1960s
+5720,Motor Psycho,6.1,40,Released,1965-08-01,7178000,74,38000,en,3.387,"Crime, Thriller","Harlequin Pictures, Eve Productions Inc.",United States of America,English,1965.0,1960.0,1960s
+28287,Venus in Furs,5.125,40,Released,1969-08-19,7178000,86,1900000,en,4.818,"Horror, Thriller","Towers of London Productions, Cinematografica Associati (CI.AS.), Terra-Filmkunst","Germany, Italy, United Kingdom",English,1969.0,1960.0,1960s
+9630,The Ringer,6.875,40,Released,1964-08-21,7178000,85,1900000,de,2.566,"Crime, Thriller, Comedy",Rialto Film Preben-Philipsen,Germany,German,1964.0,1960.0,1960s
+28586,Tormented,4.975,40,Released,1960-09-22,7178000,75,1900000,en,3.632,"Horror, Thriller",Cheviot Productions,United States of America,English,1960.0,1960.0,1960s
+126243,Death Laid an Egg,5.8,39,Released,1968-01-09,7178000,89,1900000,it,6.518,Thriller,"Cine Azimut, Les Films Corona S.R.L. de Nanterre, Summa Cinematografica","France, Italy",Italian,1968.0,1960.0,1960s
+77571,What Ever Happened to Aunt Alice?,6.333,39,Released,1969-08-20,7178000,101,1900000,en,5.704,"Crime, Drama, Horror, Mystery, Thriller","The Associates & Aldrich Company, Palomar Pictures International",United States of America,English,1969.0,1960.0,1960s
+64525,Paranoia,5.962,39,Released,1969-02-07,7178000,91,1900000,it,4.14,"Drama, Romance, Thriller","Société Nouvelle de Cinématographie, Titanus","France, Italy",Italian,1969.0,1960.0,1960s
+54801,Night of the Big Heat,5.4,38,Released,1967-05-01,7178000,94,1900000,en,5.645,"Science Fiction, Horror, Mystery, Thriller",Planet Film Productions,United Kingdom,English,1967.0,1960.0,1960s
+80151,Never Take Sweets from a Stranger,7.25,38,Released,1960-03-04,7178000,81,1900000,en,3.642,"Drama, Mystery, Thriller",Hammer Film Productions,United Kingdom,English,1960.0,1960.0,1960s
+68881,What Ever Happened to Baby Toto?,6.6,38,Released,1964-08-21,7178000,87,1900000,it,3.572,"Comedy, Thriller",PCM,Italy,Italian,1964.0,1960.0,1960s
+42689,Berserk,5.658,38,Released,1967-11-01,7178000,96,1900000,en,5.502,"Crime, Drama, Horror, Mystery, Thriller",Herman Cohen Productions,United Kingdom,English,1967.0,1960.0,1960s
+4999,Woman of Straw,6.2,38,Released,1964-04-28,7178000,122,1900000,en,7.115,"Crime, Drama, Thriller","Michael Relph Productions, United Artists",United Kingdom,English,1964.0,1960.0,1960s
+162510,Strange Voyage,7.2,38,Released,1964-08-09,7178000,89,1900000,es,3.833,"Comedy, Thriller","Ízaro Films, Pro Artis Ibérica",Spain,Spanish,1964.0,1960.0,1960s
+28277,99 Women,5.158,38,Released,1969-03-05,7178000,99,1900000,en,12.894,"Thriller, Drama",Hesperia Films,"Germany, Spain, United Kingdom, Italy, Liechtenstein","German, Italian, English",1969.0,1960.0,1960s
+73208,Robbery,6.4,37,Released,1967-08-01,7178000,110,1900000,en,4.109,"Crime, Thriller",Oakhurst Productions,United Kingdom,English,1967.0,1960.0,1960s
+29403,The Night Walker,6.5,37,Released,1964-12-01,7178000,86,1900000,en,5.831,"Horror, Thriller, Mystery","William Castle Enterprises, Universal Pictures",United States of America,English,1964.0,1960.0,1960s
+251421,Private Property,6.139,36,Released,1960-01-20,7178000,79,1900000,en,2.515,Thriller,"Kana Productions, Daystar Productions",United States of America,English,1960.0,1960.0,1960s
+3481,The Face of Fu Manchu,6.042,36,Released,1965-08-06,1300000,96,1900000,en,7.771,"Crime, Thriller","Constantin Film, Hallam Productions","Germany, United Kingdom",English,1965.0,1960.0,1960s
+27441,Countdown,5.847,36,Released,1967-08-20,7178000,101,1900000,en,4.993,"Science Fiction, Thriller",Warner Bros-Seven Arts,United States of America,English,1967.0,1960.0,1960s
+2516,Our Mother's House,7.114,35,Released,1967-09-14,7178000,105,800000,en,7.111,"Drama, Thriller","Filmways Pictures, Heron Film Productions, Metro-Goldwyn-Mayer British Studios",United Kingdom,English,1967.0,1960.0,1960s
+101898,The She Beast,4.8,35,Released,1966-05-02,7178000,79,1900000,en,18.379,"Thriller, Horror, Comedy","Leigh Production, Euro American Pictures","Italy, United Kingdom",English,1966.0,1960.0,1960s
+24214,The President's Analyst,5.629,35,Released,1967-12-21,7178000,103,1900000,en,4.814,"Comedy, Science Fiction, Thriller","Panpiper Productions, Paramount",United States of America,"Mandarin, English, Russian",1967.0,1960.0,1960s
+92729,Santo in the Treasure of Dracula,6.1,35,Released,1969-07-24,7178000,81,1900000,es,4.928,"Thriller, Action, Adventure, Fantasy, Horror, Science Fiction",Cinematográfica Calderón S.A.,Mexico,"French, Spanish",1969.0,1960.0,1960s
+144299,The Running Man,6.691,34,Released,1963-10-01,7178000,103,1900000,en,5.707,"Crime, Drama, Thriller","Peet Productions, Columbia Pictures Corporation",United Kingdom,English,1963.0,1960.0,1960s
+104244,The Possessed,7.118,34,Released,1965-07-24,7178000,85,1900000,it,3.474,"Mystery, Crime, Drama, Thriller","Istituto Luce Cinecittà, B.R.C. Produzione Film",Italy,Italian,1965.0,1960.0,1960s
+5056,Deadlier Than the Male,6.106,33,Released,1967-02-12,7178000,101,1900000,en,4.403,"Action, Comedy, Thriller",Greater Films Ltd.,United Kingdom,English,1967.0,1960.0,1960s
+57665,The Mask,6.1,32,Released,1961-10-27,7178000,83,1900000,en,5.257,"Horror, Thriller","Beaver-Champion Attractions, Taylor Roffman Productions",Canada,English,1961.0,1960.0,1960s
+365414,Shock Troops,6.8,32,Released,1967-04-05,7178000,110,1900000,fr,3.84,"Thriller, Drama, War, History","Sol Produzione, Les Productions Artistes Associés","France, Italy","French, German",1967.0,1960.0,1960s
+37605,The Last Voyage,6.422,32,Released,1960-02-19,7178000,91,1900000,en,5.725,"Action, Adventure, Drama, Thriller",Metro-Goldwyn-Mayer,United States of America,English,1960.0,1960.0,1960s
+33642,Hells Angels on Wheels,5.3,32,Released,1967-06-01,7178000,95,1900000,en,4.933,"Adventure, Drama, Action, Thriller, Crime",Fanfare Films,United States of America,English,1967.0,1960.0,1960s
+37042,Satan's Sadists,4.734,32,Released,1969-06-01,7178000,86,1900000,en,2.67,"Drama, Action, Thriller",Independent International Pictures (I-I),United States of America,English,1969.0,1960.0,1960s
+31916,The Devil at 4 O'Clock,6.2,31,Released,1961-10-18,7178000,126,1900000,en,4.628,"Adventure, Action, Drama, Thriller",Columbia Pictures,United States of America,"English, French",1961.0,1960.0,1960s
+47003,The Deadly Bees,4.145,31,Released,1966-12-23,7178000,83,1900000,en,3.979,"Horror, Thriller, Mystery",Amicus Productions,United Kingdom,English,1966.0,1960.0,1960s
+63100,Psych-Out,4.983,30,Released,1968-03-06,7178000,101,1900000,en,3.805,"Drama, Thriller, Music","American International Pictures, Dick Clark Productions",United States of America,English,1968.0,1960.0,1960s
+51104,"Krakatoa, East of Java",6.0,30,Released,1968-12-26,7178000,131,1900000,en,5.431,"Action, Adventure, Drama, Thriller","Cinerama Productions Corp., Security Pictures, American Broadcasting Company (ABC)","Italy, United States of America",English,1968.0,1960.0,1960s
+75958,So Sweet... So Perverse,5.383,30,Released,1969-10-31,7178000,89,1900000,it,5.288,"Thriller, Crime, Mystery","Zenith Cinematografica, Flora Film, Tritone Cinematografica, Cedic, Rapid Film, Bercol Films","France, Germany, Italy","English, Italian",1969.0,1960.0,1960s
+76745,The Upper Hand,6.5,30,Released,1966-03-02,7178000,94,1900000,fr,2.858,"Drama, Thriller, Crime","Les Films Copernic, Fida Cinematografica, Gloria Film","France, Germany, Italy","German, English, French",1966.0,1960.0,1960s
+37342,Maniac,6.25,30,Released,1963-05-20,7178000,86,1900000,en,2.664,"Crime, Mystery, Horror, Thriller",Hammer Film Productions,United Kingdom,"French, English",1963.0,1960.0,1960s
+79758,The Big Scare,6.4,29,Released,1964-10-28,7178000,89,1900000,fr,2.032,"Comedy, Thriller","ATICA, SNC, Productions Raimbourg",France,French,1964.0,1960.0,1960s
+42690,Diabolically Yours,6.2,29,Released,1967-12-22,7178000,93,1900000,fr,5.31,"Crime, Drama, Thriller","Comacico, Eichberg-Film, Igor Film","Germany, France, Italy",French,1967.0,1960.0,1960s
+64605,Seven Thieves,6.586,29,Released,1960-03-11,7178000,102,1900000,en,5.715,"Action, Crime, Thriller",20th Century Fox,United States of America,"English, French",1960.0,1960.0,1960s
+100812,The Laughing Woman,7.067,29,Released,1969-08-24,7178000,86,1900000,it,6.518,"Romance, Drama, Thriller",Cemo Film,Italy,Italian,1969.0,1960.0,1960s
+93929,The Haunted House of Horror,4.9,29,Released,1969-07-15,7178000,92,1900000,en,4.491,"Horror, Thriller","Tigon British Film Productions, American International Pictures",United Kingdom,English,1969.0,1960.0,1960s
+76851,Grand Slam,7.1,29,Released,1967-09-28,7178000,121,1900000,it,8.823,"Thriller, Crime","Jolly Film, Coral Producciones Cinematográficas, Constantin Film","Germany, Italy, Spain","German, French, Portuguese, English",1967.0,1960.0,1960s
+63212,Le Combat dans l’île,6.9,29,Released,1962-05-10,7178000,104,1900000,fr,4.169,"Drama, Romance, Thriller",Nouvelles Éditions de Films (NEF),France,French,1962.0,1960.0,1960s
+76875,Games,6.1,28,Released,1967-09-17,7178000,100,1900000,en,3.29,"Thriller, Horror",Universal Pictures,United States of America,English,1967.0,1960.0,1960s
+42717,Circus of Fear,5.0,28,Released,1966-04-29,7178000,91,1900000,en,4.367,"Horror, Mystery, Thriller","Proudweeks, Circus Films","Germany, United Kingdom",English,1966.0,1960.0,1960s
+163017,Birds of Prey,6.667,27,Released,1968-04-06,7178000,105,1900000,fr,5.38,"Thriller, Drama, Adventure, Action","Valoria Films, Producciones Marte, Produzioni Atlas Consorziate, Da Ma Produzione, Dania Film","France, Italy, Mexico","Spanish, French",1968.0,1960.0,1960s
+44769,Caprice,6.173,27,Released,1967-04-18,7178000,92,1900000,en,5.425,"Thriller, Comedy, Crime",Arcola Pictures,United States of America,English,1967.0,1960.0,1960s
+53650,The Ugly American,6.556,27,Released,1963-04-02,7178000,115,1900000,en,3.625,"Thriller, Drama",Universal International Pictures,United States of America,English,1963.0,1960.0,1960s
+43013,The Counterfeit Traitor,6.722,27,Released,1962-04-17,7178000,140,1900000,en,6.408,"War, Thriller, Drama","Perlsea Company, Paramount",United States of America,"Danish, German, English",1962.0,1960.0,1960s
+85765,Boom!,6.096,27,Released,1968-05-26,7178000,113,1900000,en,3.525,"Drama, Thriller","Moon Lake, Universal Pictures, John Heyman Productions",United Kingdom,English,1968.0,1960.0,1960s
+9633,Dead Eyes of London,6.1,27,Released,1961-03-28,7178000,98,1900000,de,4.189,"Crime, Thriller",Rialto Film Preben-Philipsen,Germany,German,1961.0,1960.0,1960s
+46015,The Power,6.385,26,Released,1968-02-21,7178000,108,1900000,en,5.111,"Science Fiction, Thriller","George Pal Productions, Metro-Goldwyn-Mayer",United States of America,English,1968.0,1960.0,1960s
+70635,The Whisperers,6.404,26,Released,1967-07-18,7178000,105,1900000,en,4.65,"Drama, Thriller","United Artists, Pinewood Films, Pinewood Studios (LK), C.T.S. Studios",United Kingdom,English,1967.0,1960.0,1960s
+81773,Deadly Sweet,5.7,26,Released,1967-11-16,7178000,107,1900000,it,5.229,"Drama, Mystery, Thriller","Les Films Corona, Panda - Società per l'Industria Cinematografica","France, Italy",Italian,1967.0,1960.0,1960s
+31123,Red Zone Cuba,2.346,26,Released,1966-11-01,7178000,89,1900000,en,1.158,"Thriller, Action, Adventure",Hollywood Star Pictures,United States of America,English,1966.0,1960.0,1960s
+28533,The Ghost,6.192,26,Released,1963-03-30,7178000,97,1900000,en,3.739,"Horror, Thriller",Panda - Società per l'Industria Cinematografica,Italy,Italian,1963.0,1960.0,1960s
+99372,The Naked Edge,6.2,25,Released,1961-06-28,7178000,100,1900000,en,3.998,"Mystery, Thriller","Pennebaker-Baroda Productions, Baroda, United Artists",United Kingdom,English,1961.0,1960.0,1960s
+43010,Sherlock Holmes and the Deadly Necklace,5.2,25,Released,1962-11-30,7178000,83,1900000,de,4.679,"Drama, Mystery, Thriller","Incei Film, CCC Filmkunst, Critérion Film, CCC Films","France, Germany, Italy, United Kingdom",German,1962.0,1960.0,1960s
+111475,O.S.S. 117: Mission to Tokyo,6.9,25,Released,1966-10-28,7178000,100,1900000,fr,3.18,"Action, Crime, Thriller","CMV Produzione Cinematografica, Lux Compagnie Cinématographique de France","France, Italy","English, French, Japanese",1966.0,1960.0,1960s
+9634,The Indian Scarf,6.4,25,Released,1963-09-13,7178000,86,1900000,de,2.848,"Crime, Thriller",Rialto Film Preben-Philipsen,Germany,German,1963.0,1960.0,1960s
+28652,Love Camp 7,3.9,24,Released,1969-10-04,7178000,96,1900000,en,5.689,"Horror, Thriller, War",Olympic International Films,United States of America,English,1969.0,1960.0,1960s
+28720,The Shadow of the Cat,6.729,24,Released,1961-05-01,7178000,79,1900000,en,3.498,"Horror, Thriller","Universal International Pictures, Hammer Film Productions",United Kingdom,English,1961.0,1960.0,1960s
+93891,Black Test Car,6.708,24,Released,1962-06-30,7178000,95,1900000,ja,2.478,"Thriller, Drama, Action",Daiei Film,Japan,Japanese,1962.0,1960.0,1960s
+5635,The Sinister Monk,6.5,24,Released,1965-12-17,7178000,87,1900000,de,2.406,"Crime, Mystery, Thriller",Rialto Film Preben-Philipsen,Germany,German,1965.0,1960.0,1960s
+86616,The Young Savages,6.6,24,Released,1961-05-24,7178000,103,1900000,en,4.672,"Crime, Drama, Thriller",Contemporary Productions,United States of America,English,1961.0,1960.0,1960s
+28166,She-Devils on Wheels,4.804,23,Released,1968-05-07,7178000,82,1900000,en,3.097,"Crime, Action, Thriller",Mayflower Pictures,United States of America,English,1968.0,1960.0,1960s
+98085,Operation Kid Brother,4.432,22,Released,1967-04-20,7178000,104,1900000,it,3.676,"Action, Thriller",Produzione D.S. (Dario Sabatello),"Italy, United Kingdom",Italian,1967.0,1960.0,1960s
+85246,Who Killed Teddy Bear?,6.318,22,Released,1965-09-01,7178000,94,1900000,en,4.456,"Crime, Drama, Thriller",Phillips Productions,United States of America,English,1965.0,1960.0,1960s
+28784,Hell Is a City,6.6,22,Released,1960-04-10,7178000,98,1900000,en,5.161,"Crime, Thriller",Hammer Film Productions,United Kingdom,English,1960.0,1960.0,1960s
+15375,"Murder, Inc.",6.432,22,Released,1960-06-28,7178000,103,1900000,en,5.235,"Action, Adventure, Crime, Drama, Mystery, Thriller","Princess Production Corporation, 20th Century Fox",United States of America,English,1960.0,1960.0,1960s
+114740,Hands of a Stranger,4.75,22,Released,1962-04-22,7178000,85,1900000,en,4.173,"Horror, Thriller",Glenwood-Neve Productions,United States of America,English,1962.0,1960.0,1960s
+113739,Ring of Terror,1.8,21,Released,1962-02-01,7178000,71,1900000,en,1.413,"Horror, Thriller",,United States of America,English,1962.0,1960.0,1960s
+36631,Never Let Go,6.818,21,Released,1960-06-02,7178000,90,1900000,en,4.714,"Thriller, Crime",Independent Artists,United Kingdom,English,1960.0,1960.0,1960s
+104942,Psychout for Murder,6.6,21,Released,1969-02-03,7178000,88,1900000,it,6.856,"Thriller, Drama","Banco Film, Chiara Film Internazionali, Glori Art, International Coproductions","Argentina, Italy",Italian,1969.0,1960.0,1960s
+101651,The Third Secret,6.024,21,Released,1964-02-02,7178000,103,1900000,en,3.763,"Thriller, Crime, Drama",Hubris Productions,United Kingdom,English,1964.0,1960.0,1960s
+9632,The College Girl Murders,6.2,20,Released,1967-08-11,7178000,88,1900000,de,2.813,"Crime, Thriller, Mystery",Rialto Film Preben-Philipsen,Germany,German,1967.0,1960.0,1960s
+74399,The Champagne Murders,5.9,20,Released,1967-03-31,7178000,105,1900000,fr,4.04,"Crime, Drama, Thriller","Universal Pictures, Universal Pictures France",France,French,1967.0,1960.0,1960s
+31286,The Sinister Urge,2.8,20,Released,1960-12-08,7178000,71,1900000,en,3.761,"Crime, Drama, Thriller",Headliner Productions,United States of America,English,1960.0,1960.0,1960s
+31254,Invasion of the Neptune Men,2.5,20,Released,1961-01-01,7178000,74,1900000,ja,2.78,"Science Fiction, Thriller",Toei Company,Japan,Japanese,1961.0,1960.0,1960s
+46358,The Looking Glass War,5.7,20,Released,1969-05-22,7178000,108,1900000,en,6.214,"Action, Drama, Thriller","Frankovich Productions, Columbia Pictures",United Kingdom,"English, Finnish, German",1969.0,1960.0,1960s
+28064,"The Young, the Evil and the Savage",5.526,19,Released,1968-02-20,7178000,94,1900000,it,2.48,"Mystery, Thriller","Super International Pictures, BGA","France, Italy","English, Italian",1968.0,1960.0,1960s
+61221,13 Frightened Girls,5.5,19,Released,1963-04-18,7178000,89,1900000,en,2.381,"Adventure, Comedy, Thriller","William Castle Productions, Columbia Pictures",United States of America,English,1963.0,1960.0,1960s
+84844,A Dandy in Aspic,6.974,19,Released,1968-04-02,7178000,107,1900000,en,4.518,"Thriller, Drama",Columbia British Productions,United Kingdom,English,1968.0,1960.0,1960s
+104927,The Third Eye,5.8,19,Released,1966-06-11,7178000,98,1900000,it,3.798,"Horror, Thriller",Panda - Società per l'Industria Cinematografica,Italy,Italian,1966.0,1960.0,1960s
+42786,Kitten with a Whip,5.2,19,Released,1964-11-04,7178000,82,1900000,en,3.296,Thriller,Universal Pictures,United States of America,English,1964.0,1960.0,1960s
+42716,Assault on a Queen,5.289,19,Released,1966-06-15,7178000,106,1900000,en,4.402,"Adventure, Crime, Thriller","Sinatra Enterprises, Paramount, Seven Arts Pictures",United States of America,English,1966.0,1960.0,1960s
+28497,Brainstorm,6.6,18,Released,1965-05-05,7178000,105,1900000,en,1.64,Thriller,"William Conrad Productions, Warner Bros. Pictures",United States of America,English,1965.0,1960.0,1960s
+28175,Scum of the Earth!,5.25,18,Released,1963-10-08,7178000,73,11000,en,1.735,"Crime, Drama, Thriller",,United States of America,English,1963.0,1960.0,1960s
+88435,Tattooed Life,7.1,18,Released,1965-11-13,7178000,87,1900000,ja,2.692,"Thriller, Drama, Action, Crime",Nikkatsu Corporation,Japan,Japanese,1965.0,1960.0,1960s
+9635,Again the Ringer,5.833,18,Released,1965-06-04,7178000,95,1900000,de,2.856,"Crime, Thriller",Rialto Film Preben-Philipsen,Germany,German,1965.0,1960.0,1960s
+55943,Night Must Fall,6.972,18,Released,1964-03-18,7178000,92,1900000,en,2.515,Thriller,"Metro-Goldwyn-Mayer British Studios, Lawrence P. Bachmann Productions",United Kingdom,English,1964.0,1960.0,1960s
+51539,The Mind Benders,6.5,18,Released,1963-02-01,7178000,109,1900000,en,3.483,"Thriller, Drama","Michael Relph Productions, American International Pictures, Anglo-Amalgamated",United Kingdom,English,1963.0,1960.0,1960s
+333252,The Black Monocle,6.2,18,Released,1961-08-29,7178000,88,1900000,fr,2.199,"Crime, Thriller, Comedy",Orex Films,France,French,1961.0,1960.0,1960s
+582820,The Calculus Affair,6.412,17,Released,1964-01-01,7178000,58,1900000,fr,3.418,"Animation, Comedy, Thriller, TV Movie",Belvision,Belgium,French,1964.0,1960.0,1960s
+31125,The Hellcats,2.118,17,Released,1968-05-08,7178000,90,1900000,en,1.26,"Action, Thriller","Gemini American, Crown International Pictures",United States of America,English,1968.0,1960.0,1960s
+92725,The Naked Witch,3.1,17,Released,1964-01-01,80000,59,8000,en,2.076,"Horror, Thriller",Alexander Enterprises,United States of America,English,1964.0,1960.0,1960s
+70411,Orgies of Edo,6.1,17,Released,1969-01-09,7178000,89,1900000,ja,22.215,"Drama, Thriller, Horror",Toei Company,Japan,Japanese,1969.0,1960.0,1960s
+98216,House of the Damned,4.618,17,Released,1963-03-01,7178000,62,1900000,en,3.169,"Horror, Thriller","Associated Producers (API), 20th Century Fox",United States of America,English,1963.0,1960.0,1960s
+53654,The Brotherhood,5.6,17,Released,1968-12-01,7178000,96,1900000,en,5.483,"Action, Crime, Drama, Thriller","Paramount, Brotherhood Company",United States of America,"Italian, English",1968.0,1960.0,1960s
+44538,Battle Beneath the Earth,4.5,17,Released,1967-10-01,7178000,91,1900000,en,2.591,"Science Fiction, Thriller","Metro-Goldwyn-Mayer British Studios, Reynolds-Vetters Productions Ltd.",United Kingdom,English,1967.0,1960.0,1960s
+65610,Spotlight on a Murderer,6.8,17,Released,1961-03-31,7178000,95,1900000,fr,3.235,"Mystery, Drama, Thriller",Champs-Élysées Productions,France,French,1961.0,1960.0,1960s
+26199,The Liquidator,6.441,17,Released,1965-11-01,7178000,105,1900000,en,4.001,"Action, Comedy, Crime, Drama, Thriller",Metro-Goldwyn-Mayer British Studios,United Kingdom,English,1965.0,1960.0,1960s
+50409,What a Carve Up!,7.188,16,Released,1961-09-15,7178000,84,1900000,en,3.443,"Horror, Comedy, Thriller, Mystery",New World Films Ltd.,United Kingdom,English,1961.0,1960.0,1960s
+15469,Five Miles to Midnight,6.2,16,Released,1962-12-12,7178000,110,1900000,en,3.256,"Crime, Drama, Thriller","Mercury, Dear Film, Filmsonor","France, Italy","English, French",1962.0,1960.0,1960s
+158873,The Tell-Tale Heart,6.0,16,Released,1960-12-14,7178000,78,1900000,en,2.165,"Horror, Thriller",Danziger Productions Ltd.,United Kingdom,English,1960.0,1960.0,1960s
+169962,Counterpoint,6.1,16,Released,1967-12-22,7178000,106,1900000,en,4.957,"War, Drama, Thriller",Universal Pictures,United States of America,"German, English",1967.0,1960.0,1960s
+109757,This Is Not a Test,5.438,16,Released,1962-01-01,7178000,73,1900000,en,1.209,"Drama, Action, Thriller, Science Fiction",GPA Productions,United States of America,English,1962.0,1960.0,1960s
+36514,Once a Thief,6.6,16,Released,1965-04-24,7178000,107,1900000,en,4.263,"Crime, Drama, Thriller","Compagnie Internationale de Productions Cinématographiques (CIPRA), Metro-Goldwyn-Mayer","France, United States of America","Cantonese, English, Italian",1965.0,1960.0,1960s
+3521,Secret of the Red Orchid,5.3,16,Released,1962-03-01,7178000,84,1900000,de,2.298,"Crime, Thriller, Mystery",Rialto Film Preben-Philipsen,Germany,German,1962.0,1960.0,1960s
+55977,The Blue Panther,5.1,16,Released,1965-08-25,7178000,110,1900000,fr,4.766,"Action, Crime, Thriller","Rome Paris Films, Les Productions Georges de Beauregard, Producciones Cinematográficas D.I.A., Mega Film","France, Italy, Morocco, Spain","French, Italian",1965.0,1960.0,1960s
+82243,Gumnaam,6.2,16,Released,1965-02-06,7178000,151,1900000,hi,5.3,"Mystery, Thriller",Prithvi Pictures,India,Hindi,1965.0,1960.0,1960s
+39779,Portrait in Black,6.2,16,Released,1960-07-27,9200000,112,1400000,en,2.695,"Drama, Thriller",Ross Hunter Productions,United States of America,English,1960.0,1960.0,1960s
+4992,Shark,4.25,16,Released,1969-10-08,7178000,92,1900000,en,2.9,"Action, Thriller, Adventure","Cinematográfica Calderón S.A., Heritage Entertainment Inc.","Mexico, United States of America",English,1969.0,1960.0,1960s
+91796,Return from the Ashes,6.2,16,Released,1965-11-16,7178000,105,1900000,en,4.32,"Drama, Thriller","The Mirisch Company, Orchard Productions",United Kingdom,English,1965.0,1960.0,1960s
+88356,Warning Shot,6.656,16,Released,1967-01-18,7178000,100,1900000,en,3.88,"Crime, Mystery, Thriller",Bob Banner Associates,United States of America,English,1967.0,1960.0,1960s
+95467,The Full Treatment,6.4,16,Released,1960-10-01,7178000,108,1900000,en,2.576,"Mystery, Thriller","Hammer Film Productions, Falcon, Hilary",United Kingdom,"French, English",1960.0,1960.0,1960s
+188110,The Drifter in the Rain,6.1,15,Released,1968-06-08,7178000,87,1900000,es,0.919,"Drama, Thriller, Mystery",Radeant Films,Mexico,Spanish,1968.0,1960.0,1960s
+327558,Cristina Guzmán,5.2,15,Released,1968-11-11,7178000,0,1900000,es,1.261,"Thriller, Drama","Cámara Producciones Cinematográficas S.A., Cesáreo González",Spain,Spanish,1968.0,1960.0,1960s
+107321,Crossplot,5.867,15,Released,1969-11-25,7178000,96,1900000,en,4.597,"Thriller, Action","Bamore, Tribune Productions Inc.",United Kingdom,English,1969.0,1960.0,1960s
+83359,Nobody Runs Forever,5.933,15,Released,1968-08-22,7178000,101,1900000,en,3.194,"Action, Drama, Thriller","Katzka-Berne Productions, The Rank Organisation","United Kingdom, United States of America",English,1968.0,1960.0,1960s
+104935,A Black Veil for Lisa,5.6,15,Released,1968-08-11,7178000,95,1900000,it,3.439,Thriller,"Filmes Cinematografica, PAN Film, Top-Film","Italy, Germany","English, Italian",1968.0,1960.0,1960s
+64628,The Sweet Body of Deborah,5.267,15,Released,1968-03-20,7178000,95,1900000,it,8.117,"Drama, Mystery, Thriller, Romance","Flora Film, Zenith Cinematografica, Lux Compagnie Cinématographique de France","France, Italy","Italian, English",1968.0,1960.0,1960s
+2106,Hot Enough for June,6.3,15,Released,1964-01-01,7178000,98,1900000,en,4.256,"Comedy, Thriller",The Rank Organisation,United Kingdom,"German, English",1964.0,1960.0,1960s
+48922,Jewel Thief,6.2,15,Released,1967-10-27,7178000,186,1900000,hi,4.07,"Thriller, Crime, Drama",Navketan,India,Hindi,1967.0,1960.0,1960s
+241944,Escape from East Berlin,5.867,15,Released,1962-10-22,7178000,96,1900000,en,4.85,"Drama, Thriller","Hans Albin Filmproduktion, Walter Wood Productions","United States of America, Germany",English,1962.0,1960.0,1960s
+74876,The Monocle's Sour Laugh,5.3,15,Released,1964-09-16,7178000,100,1900000,fr,1.122,"Comedy, Thriller","Les Films Marceau, Cocinor, Laetitia Film",France,French,1964.0,1960.0,1960s
+71722,Cruel Gun Story,6.3,15,Released,1964-02-01,7178000,87,1900000,ja,3.169,"Action, Crime, Thriller",Nikkatsu Corporation,Japan,Japanese,1964.0,1960.0,1960s
+33736,Salt & Pepper,5.533,15,Released,1968-07-03,7178000,102,1900000,en,3.578,"Comedy, Crime, Thriller","Chrislaw Productions, Trace-Mark Productions",United States of America,English,1968.0,1960.0,1960s
+50970,Indecent Desires,4.833,15,Released,1968-04-17,7178000,75,1900000,en,3.754,Thriller,Mostest Productions Inc.,United States of America,English,1968.0,1960.0,1960s
+171861,The Flight That Disappeared,5.0,14,Released,1961-09-01,7178000,72,1900000,en,2.663,"Science Fiction, Thriller",Harvard Film Corp.,United States of America,English,1961.0,1960.0,1960s
+467925,The Ghost of Sierra de Cobre,5.6,14,Released,1964-01-01,7178000,80,1900000,en,2.646,"Horror, Thriller, Mystery, TV Movie",,,English,1964.0,1960.0,1960s
+82098,To Skin a Spy,6.179,14,Released,1966-08-24,7178000,0,1900000,fr,2.911,"Crime, Thriller","Les Films de Montfort, Arca-Filmproduktion, Fida Cinematografica","Germany, France, Italy","English, French, German",1966.0,1960.0,1960s
+85644,Riot,5.4,14,Released,1969-01-15,1300000,96,1900000,en,3.388,"Crime, Drama, Thriller","Paramount, William Castle Productions",United States of America,English,1969.0,1960.0,1960s
+85625,Danger Route,5.786,14,Released,1967-10-01,7178000,92,1900000,en,1.535,"Action, Thriller",Amicus Productions,United Kingdom,English,1967.0,1960.0,1960s
+74190,The Hunchback of Soho,6.5,14,Released,1966-09-06,7178000,89,1900000,de,1.726,"Crime, Mystery, Thriller",Rialto Film Preben-Philipsen,Germany,German,1966.0,1960.0,1960s
+105056,The Double Man,5.857,14,Released,1967-04-25,7178000,105,1900000,en,3.53,"Mystery, Thriller","Albion Film Corp. (I), Warner Bros. Pictures",United Kingdom,"German, English",1967.0,1960.0,1960s
+28778,The Devil-Ship Pirates,5.743,14,Released,1964-08-01,7178000,86,1900000,en,2.882,"Action, Adventure, Thriller","Warner-Pathé Distributors, Associated British Picture Corporation, Hammer Film Productions",United Kingdom,English,1964.0,1960.0,1960s
+107353,The Chairman,5.6,14,Released,1969-06-25,7178000,93,1900000,en,3.533,"Action, Thriller","APJAC Productions, 20th Century Fox","United Kingdom, United States of America","English, Mandarin",1969.0,1960.0,1960s
+64936,Murder à la Mod,4.3,14,Released,1968-05-01,7178000,80,1900000,en,2.121,"Crime, Mystery, Thriller, Comedy",,United States of America,English,1968.0,1960.0,1960s
+391069,Night Gallery,7.4,14,Released,1969-11-08,7178000,98,1900000,en,1.913,"TV Movie, Thriller, Horror",Universal Television,United States of America,English,1969.0,1960.0,1960s
+22726,Battle of the Worlds,4.5,14,Released,1961-03-01,7178000,84,1900000,it,2.278,"Science Fiction, Thriller",,,Italian,1961.0,1960.0,1960s
+44141,The Money Trap,5.1,14,Released,1965-09-07,7178000,91,1900000,en,1.727,"Crime, Drama, Thriller",Metro-Goldwyn-Mayer,United States of America,English,1965.0,1960.0,1960s

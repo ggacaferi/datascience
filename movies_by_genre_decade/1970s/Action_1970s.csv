@@ -1,0 +1,613 @@
+id,title,vote_average,vote_count,status,release_date,revenue,runtime,budget,original_language,popularity,genres,production_companies,production_countries,spoken_languages,year,decade,decade_label
+11,Star Wars,8.204,19155,Released,1977-05-25,775398007,121,11000000,en,88.559,"Adventure, Action, Science Fiction","Lucasfilm Ltd., 20th Century Fox",United States of America,English,1977.0,1970.0,1970s
+9659,Mad Max,6.685,3903,Released,1979-04-12,100000000,91,350000,en,30.001,"Adventure, Action, Thriller, Science Fiction","Kennedy Miller Productions, Crossroads, Mad Max Films, American International Pictures",Australia,English,1979.0,1970.0,1970s
+1924,Superman,7.116,3467,Released,1978-12-14,300218018,143,55000000,en,43.678,"Science Fiction, Action, Adventure","Dovemead Films, Film Export A.G., Warner Bros. Pictures, DC Comics","United Kingdom, United States of America",English,1978.0,1970.0,1970s
+984,Dirty Harry,7.461,2201,Released,1971-12-22,35976000,102,4000000,en,19.126,"Action, Crime, Thriller","Warner Bros. Pictures, Malpaso Productions",United States of America,"Spanish, English",1971.0,1970.0,1970s
+11474,The Warriors,7.675,1922,Released,1979-02-09,22490039,94,4000000,en,30.244,"Action, Thriller",Paramount,United States of America,English,1979.0,1970.0,1970s
+681,Diamonds Are Forever,6.39,1878,Released,1971-12-14,116019547,120,7200000,en,33.045,"Adventure, Action, Thriller","United Artists, Eon Productions, Danjaq","United Kingdom, United States of America","English, German",1971.0,1970.0,1970s
+253,Live and Let Die,6.484,1826,Released,1973-06-27,126377836,121,7000000,en,25.922,"Adventure, Action, Thriller","United Artists, Eon Productions, Danjaq",United Kingdom,"English, Hungarian",1973.0,1970.0,1970s
+682,The Man with the Golden Gun,6.438,1819,Released,1974-12-01,97572000,125,7000000,en,30.703,"Adventure, Action, Thriller","United Artists, Eon Productions, Danjaq","United Kingdom, United States of America","Thai, Cantonese, English",1974.0,1970.0,1970s
+698,Moonraker,6.153,1775,Released,1979-06-26,210308099,126,34000000,en,26.572,"Action, Adventure, Thriller, Science Fiction","United Artists, Eon Productions, Danjaq, Les Productions Artistes Associés",United Kingdom,"English, Italian",1979.0,1970.0,1970s
+691,The Spy Who Loved Me,6.8,1764,Released,1977-07-07,185438673,125,13000000,en,28.088,"Adventure, Action, Thriller","Eon Productions, Danjaq","United Kingdom, United States of America","English, Italian, Arabic",1977.0,1970.0,1970s
+9461,Enter the Dragon,7.425,1689,Released,1973-08-17,21485066,102,10000000,en,29.796,Action,"Concord Productions, Warner Bros. Pictures, Orange Sky Golden Harvest",Hong Kong,"Cantonese, English",1973.0,1970.0,1970s
+839,Duel,7.425,1666,Released,1971-11-13,0,89,450000,en,24.37,"Action, Thriller, TV Movie","Universal Television, American Broadcasting Company (ABC)",United States of America,English,1971.0,1970.0,1970s
+1051,The French Connection,7.539,1630,Released,1971-10-09,41158757,104,1800000,en,15.084,"Action, Crime, Thriller","D'Antoni Productions, Schine-Moore Productions, 20th Century Fox",United States of America,"English, French",1971.0,1970.0,1970s
+9394,They Call Me Trinity,7.563,1192,Released,1970-12-22,0,115,0,it,23.625,"Action, Comedy, Western",West Film,Italy,Italian,1970.0,1970.0,1970s
+9462,The Way of the Dragon,7.395,1031,Released,1972-06-01,27000000,100,130000,cn,26.213,"Action, Crime","Orange Sky Golden Harvest, Concord Productions",Hong Kong,"Cantonese, Mandarin, English, Italian",1972.0,1970.0,1970s
+17814,Assault on Precinct 13,7.281,948,Released,1976-11-05,0,91,150000,en,15.916,"Thriller, Action, Crime","Overseas FilmGroup, The CKK Corporation",United States of America,English,1976.0,1970.0,1970s
+10648,Magnum Force,7.129,937,Released,1973-12-13,39768000,124,0,en,23.382,"Drama, Crime, Action","Warner Bros. Pictures, Malpaso Productions",United States of America,English,1973.0,1970.0,1970s
+1687,Escape from the Planet of the Apes,6.299,910,Released,1971-05-20,12348905,98,2500000,en,23.406,"Action, Science Fiction","APJAC Productions, 20th Century Fox",United States of America,English,1971.0,1970.0,1970s
+636,THX 1138,6.453,852,Released,1971-03-11,2437000,86,777000,en,10.154,"Science Fiction, Action, Drama","American Zoetrope, Warner Bros. Pictures",United States of America,English,1971.0,1970.0,1970s
+11713,Fist of Fury,7.3,838,Released,1972-03-22,0,108,100000,zh,20.214,"Drama, Action, Thriller",Orange Sky Golden Harvest,Hong Kong,Mandarin,1972.0,1970.0,1970s
+10803,Logan's Run,6.596,830,Released,1976-06-23,25000000,119,9000000,en,16.344,"Action, Science Fiction",Metro-Goldwyn-Mayer,United States of America,English,1976.0,1970.0,1970s
+11230,Drunken Master,7.344,829,Released,1978-10-05,0,111,0,cn,24.28,"Action, Comedy",Seasonal Film Corporation,Hong Kong,Cantonese,1978.0,1970.0,1970s
+5919,The Towering Inferno,7.018,821,Released,1974-12-14,116000000,165,14000000,en,19.487,"Action, Drama, Thriller","Warner Bros. Pictures, 20th Century Fox, Irwin Allen Productions",United States of America,English,1974.0,1970.0,1970s
+1688,Conquest of the Planet of the Apes,6.13,812,Released,1972-06-29,9700000,88,1700000,en,16.495,"Action, Science Fiction","APJAC Productions, 20th Century Fox",United States of America,English,1972.0,1970.0,1970s
+1705,Battle for the Planet of the Apes,5.704,794,Released,1973-06-15,8844595,93,1700000,en,25.107,"Action, Science Fiction","Apjac International, 20th Century Fox",United States of America,English,1973.0,1970.0,1970s
+551,The Poseidon Adventure,7.104,791,Released,1972-12-13,84563118,117,5000000,en,23.588,"Adventure, Thriller, Action","Kent Productions, 20th Century Fox",United States of America,English,1972.0,1970.0,1970s
+10649,The Enforcer,6.8,783,Released,1976-12-16,46236000,96,9000000,en,16.925,"Crime, Action","Warner Bros. Pictures, Malpaso Productions",United States of America,English,1976.0,1970.0,1970s
+6916,"Watch Out, We're Mad",7.414,733,Released,1974-03-29,36782781,98,0,it,14.658,"Action, Comedy","Capital Film, Filmayer","Spain, Italy","English, Italian",1974.0,1970.0,1970s
+13939,Death Wish,6.896,730,Released,1974-07-24,22000000,93,3000000,en,23.036,"Crime, Drama, Action","Landers-Roberts Productions, Dino De Laurentiis Company, Scimitar Films",United States of America,"French, English, Italian, German",1974.0,1970.0,1970s
+12481,The Big Boss,7.153,669,Released,1971-10-03,0,100,100000,zh,22.694,Action,Orange Sky Golden Harvest,Hong Kong,"Cantonese, Mandarin, Vietnamese",1971.0,1970.0,1970s
+11006,Smokey and the Bandit,6.957,637,Released,1977-05-26,126737428,96,4300000,en,13.32,"Action, Adventure, Comedy",Universal Pictures,United States of America,English,1977.0,1970.0,1970s
+13333,Game of Death,6.401,606,Released,1978-03-23,0,101,850000,cn,17.712,"Drama, Action, Thriller","Orange Sky Golden Harvest, Concord Productions, Columbia Pictures","United States of America, Hong Kong","Cantonese, English",1978.0,1970.0,1970s
+11689,Crime Busters,6.923,575,Released,1977-04-01,0,110,0,it,13.525,"Action, Comedy","Tritone Cinematografica, T.O.T.A.",Italy,Italian,1977.0,1970.0,1970s
+13041,El Topo,7.087,531,Released,1970-12-18,0,125,400000,es,14.117,"Action, Adventure, Drama, Western",Producciones Panicas,Mexico,Spanish,1970.0,1970.0,1970s
+5916,The Getaway,7.079,495,Released,1972-09-20,36734619,123,3352254,en,12.592,"Action, Crime, Thriller","Foster-Brower Productions, First Artists, Solar Productions",United States of America,"English, Spanish",1972.0,1970.0,1970s
+11234,The Omega Man,6.144,486,Released,1971-08-01,8720000,98,0,en,16.711,"Science Fiction, Action",Walter Seltzer Productions,United States of America,English,1971.0,1970.0,1970s
+4909,The Day of the Jackal,7.497,481,Released,1973-05-15,16056255,143,0,en,16.748,"Action, Thriller","Universal Productions France S.A., Warwick Productions, Warwick Film Productions, Universal Pictures","France, United Kingdom","French, Italian, English",1973.0,1970.0,1970s
+17689,The Gauntlet,6.564,460,Released,1977-12-17,26414658,109,5500000,en,15.763,"Drama, Action, Crime, Thriller","Malpaso Productions, Warner Bros. Pictures",United States of America,English,1977.0,1970.0,1970s
+11484,Rollerball,6.217,459,Released,1975-06-25,30000000,125,0,en,12.943,"Action, Science Fiction","United Artists, Algonquin","United States of America, United Kingdom",English,1975.0,1970.0,1970s
+9764,Dersu Uzala,8.009,459,Released,1975-08-02,0,141,4000000,ru,13.872,"Action, Adventure, Drama","Atelier 41, Daiei Film, Mosfilm","Japan, Soviet Union",Russian,1975.0,1970.0,1970s
+8348,Thunderbolt and Lightfoot,6.7,457,Released,1974-05-23,25000000,115,4000000,en,20.14,"Crime, Comedy, Action","Malpaso Productions, United Artists",United States of America,English,1974.0,1970.0,1970s
+8333,The Taking of Pelham One Two Three,7.42,433,Released,1974-10-02,0,104,0,en,12.043,"Crime, Thriller, Action","Palladium, Palomar Pictures International",United States of America,English,1974.0,1970.0,1970s
+9031,I'm for the Hippopotamus,6.7,428,Released,1979-11-30,0,95,0,it,13.686,"Action, Adventure, Comedy",Denver Film Productions,Italy,"French, Italian",1979.0,1970.0,1970s
+9570,The Black Hole,5.858,424,Released,1979-12-18,35841901,98,20000000,en,22.837,"Adventure, Family, Science Fiction, Action",Walt Disney Productions,United States of America,English,1979.0,1970.0,1970s
+13282,Death Race 2000,6.081,418,Released,1975-04-30,8000000,80,300000,en,20.465,"Action, Comedy, Science Fiction",New World Pictures,United States of America,English,1975.0,1970.0,1970s
+15417,Every Which Way but Loose,6.14,403,Released,1978-12-16,85196485,110,5000000,en,18.302,"Action, Comedy, Adventure, Romance, Drama","Malpaso Productions, Warner Bros. Pictures",United States of America,English,1978.0,1970.0,1970s
+11935,Capricorn One,6.76,400,Released,1977-12-10,12000000,123,5000000,en,18.556,"Drama, Action, Thriller, Science Fiction","Associated General Films, ITC Entertainment","United Kingdom, United States of America",English,1977.0,1970.0,1970s
+11951,Vanishing Point,7.182,398,Released,1971-01-15,72266306,99,1300000,en,13.094,"Action, Drama","Cupid Productions, 20th Century Fox",United States of America,English,1971.0,1970.0,1970s
+4923,Zardoz,5.9,390,Released,1974-02-06,1800000,105,1570000,en,13.359,"Fantasy, Action, Thriller, Science Fiction","John Boorman Productions, 20th Century Fox","Ireland, United States of America",English,1974.0,1970.0,1970s
+10711,French Connection II,6.784,372,Released,1975-05-18,12484444,119,4300000,en,13.768,"Action, Crime, Drama, Thriller",20th Century Fox,United States of America,"English, French",1975.0,1970.0,1970s
+2153,The Driver,7.139,371,Released,1978-06-08,0,91,4000000,en,11.69,"Crime, Thriller, Action","20th Century Fox, EMI Films","United Kingdom, United States of America",English,1978.0,1970.0,1970s
+11841,The 36th Chamber of Shaolin,7.467,363,Released,1978-02-02,0,115,0,zh,17.306,"Action, Adventure",Shaw Brothers,Hong Kong,Mandarin,1978.0,1970.0,1970s
+11367,Odds and Evens,6.925,353,Released,1978-10-28,0,110,0,it,0.6,"Comedy, Crime, Action",Derby Cinematografica,Italy,"English, Italian",1978.0,1970.0,1970s
+1721,All the Way Boys,6.7,344,Released,1972-12-22,0,106,0,it,12.427,"Adventure, Action, Comedy","Delta, Tiger Film",Italy,Italian,1972.0,1970.0,1970s
+10839,Cross of Iron,7.0,344,Released,1977-01-29,201,132,6000000,en,16.014,"Drama, Action, History, War","Rapid Film, EMI Films, Terra-Filmkunst","Germany, United Kingdom","German, English, French, Russian",1977.0,1970.0,1970s
+10671,Airport,6.379,339,Released,1970-05-29,100489151,137,10000000,en,14.059,"Action, Drama, Thriller",Ross Hunter Productions,United States of America,"Italian, English",1970.0,1970.0,1970s
+20187,The Eiger Sanction,6.117,338,Released,1975-05-21,14200000,129,0,en,16.413,"Action, Adventure, Drama","Jennings Lang Productions, Universal Pictures, Malpaso Productions",United States of America,"English, Italian",1975.0,1970.0,1970s
+11942,Bring Me the Head of Alfredo Garcia,7.0,324,Released,1974-08-01,0,113,1500000,en,9.957,"Action, Crime, Drama","Optimus Films, Estudios Churubusco Azteca","United States of America, Mexico","English, Latin, Spanish",1974.0,1970.0,1970s
+29425,The Crazies,6.0,320,Released,1973-03-16,0,103,275000,en,12.474,"Thriller, Science Fiction, Action, Horror",Pittsburgh Films,United States of America,English,1973.0,1970.0,1970s
+9584,Convoy,6.275,318,Released,1978-06-27,45000000,110,12000000,en,29.925,"Action, Comedy","United Artists, EMI Films",United States of America,English,1978.0,1970.0,1970s
+482,Shaft,6.486,315,Released,1971-06-25,12121618,100,4000000,en,15.058,"Action, Crime, Thriller","Shaft Productions, Metro-Goldwyn-Mayer",United States of America,English,1971.0,1970.0,1970s
+2487,Lady Snowblood,7.579,312,Released,1973-12-01,0,97,0,ja,10.442,"Action, Crime, Drama","Toho Film (Eiga) Co. Ltd., TOHO",Japan,"English, Japanese",1973.0,1970.0,1970s
+26842,The Message,7.26,311,Released,1976-03-09,15000000,178,10000000,en,20.187,"Adventure, Drama, Action, History",Filmco International Productions,"Kuwait, Lebanon, Libyan Arab Jamahiriya, Morocco, Saudi Arabia, United Kingdom",English,1976.0,1970.0,1970s
+19562,The Magnificent One,7.1,303,Released,1973-11-23,0,95,0,fr,9.745,"Action, Comedy, Romance","Mondex Films, Les Films Ariane, Cerito Films, Oceania Film, Rizzoli Film","France, Italy","Albanian, English, French",1973.0,1970.0,1970s
+11144,They Called Him Bulldozer,6.8,295,Released,1978-09-15,0,110,0,it,10.906,"Action, Comedy","Rialto Film, Leone Film","Germany, Italy",Italian,1978.0,1970.0,1970s
+11123,Earthquake,6.106,289,Released,1974-11-15,79666653,123,7000000,en,15.528,"Action, Drama, Thriller","Universal Pictures, The Filmakers Group",United States of America,English,1974.0,1970.0,1970s
+14140,Herbie Goes to Monte Carlo,5.883,286,Released,1977-06-24,29000000,105,0,en,15.554,"Romance, Comedy, Family, Action, Adventure",Walt Disney Productions,United States of America,"French, English",1977.0,1970.0,1970s
+11372,The Eagle Has Landed,6.64,282,Released,1976-12-24,0,135,6000000,en,17.627,"Adventure, Drama, Action, Thriller, War","Associated General Films, ITC Entertainment",United Kingdom,English,1976.0,1970.0,1970s
+10640,Futureworld,5.917,277,Released,1976-08-13,4200000,108,2500000,en,16.17,"Action, Adventure, Science Fiction, Thriller",American International Pictures,United States of America,English,1976.0,1970.0,1970s
+10770,The Sheriff and the Satellite Kid,6.352,277,Released,1979-08-10,0,88,0,it,7.728,"Comedy, Science Fiction, Action",Leone Film,Italy,"English, Italian",1979.0,1970.0,1970s
+11537,Snake in the Eagle's Shadow,7.254,276,Released,1978-03-01,0,98,0,cn,16.604,"Action, Comedy",Seasonal Film Corporation,Hong Kong,Cantonese,1978.0,1970.0,1970s
+11422,Midway,6.63,262,Released,1976-06-18,43220000,132,0,en,25.693,"Action, Drama, History, War","The Mirisch Company, Universal Pictures",United States of America,English,1976.0,1970.0,1970s
+2926,The Three Musketeers,6.8,262,Released,1973-12-11,22018000,106,0,en,17.01,"Action, Adventure, Comedy","Film Trust S.A., 20th Century Fox, Alexander, Michael and Ilya Salkind Productions","Spain, United Kingdom, United States of America",English,1973.0,1970.0,1970s
+7227,Airport '77,5.583,258,Released,1977-03-11,30000000,114,6000000,en,13.879,"Action, Adventure, Drama, Thriller","Universal Pictures, Jennings Lang Productions",United States of America,English,1977.0,1970.0,1970s
+401306,The Seventh Company Has Been Found,7.381,252,Released,1975-12-10,0,80,0,fr,7.311,"Action, Comedy, War",Gaumont Production,France,"Czech, French, Russian",1975.0,1970.0,1970s
+8446,Bugsy Malone,6.542,250,Released,1976-07-22,0,93,0,en,12.945,"Drama, Action, Comedy, Music, Family","Goodtimes Enterprises, Bugsy Malone Productions, Robert Stigwood Organization, National Film Trustee Company, The Rank Organisation, Paramount",United Kingdom,English,1976.0,1970.0,1970s
+19403,The Mechanic,6.76,246,Released,1972-10-06,0,100,0,en,12.794,"Action, Crime, Thriller","Carlino Productions, Winkler Films, United Artists",United States of America,English,1972.0,1970.0,1970s
+12259,Sholay,6.973,238,Released,1975-08-15,4800000,204,408000,hi,14.682,Action,"Sippy Films, NH Studioz",India,Hindi,1975.0,1970.0,1970s
+11681,The Two Missionaries,6.551,237,Released,1974-12-21,0,95,0,it,11.505,"Action, Adventure, Comedy","Dino de Laurentiis Cinematografica, Marianne Productions, Produzione Cinematografiche Inter.Ma.Co.","France, Italy","English, Italian",1974.0,1970.0,1970s
+40180,Fear Over the City,7.242,231,Released,1975-04-09,0,125,0,fr,8.269,"Action, Crime, Drama, Thriller","Mondial Televisione Film, Cerito Films","France, Italy",French,1975.0,1970.0,1970s
+27932,Airport 1975,5.646,230,Released,1974-10-18,47000000,107,3000000,en,18.787,"Action, Thriller, Drama",Universal Pictures,United States of America,English,1974.0,1970.0,1970s
+7010,The Wild Geese,6.865,226,Released,1978-06-28,9884149,134,11600000,en,11.905,Action,Richmond Productions,"United Kingdom, Switzerland",English,1978.0,1970.0,1970s
+40022,Caliber 9,7.491,212,Released,1972-02-15,0,102,0,it,12.054,"Action, Crime",Cineproduzioni Daunia 70,Italy,Italian,1972.0,1970.0,1970s
+15573,The Cowboys,7.1,209,Released,1972-01-13,7500000,131,6000000,en,13.866,"Western, Adventure, Drama, Action","Sanford Productions (III), Warner Bros. Pictures",United States of America,English,1972.0,1970.0,1970s
+22021,Coffy,6.659,207,Released,1973-06-13,4000000,90,500000,en,14.642,"Action, Thriller, Crime","American International Pictures, Papazian-Hirsch Entertainment International",United States of America,English,1973.0,1970.0,1970s
+5920,Le Mans,6.833,206,Released,1971-06-23,0,104,7500000,en,10.371,"Action, Drama","Cinema Center Films, Solar Productions",United States of America,"English, French, German, Italian",1971.0,1970.0,1970s
+38582,Godzilla vs. Mechagodzilla,7.047,204,Released,1974-03-20,1330000,84,0,ja,14.01,"Action, Science Fiction","TOHO, Toho Eizo Co.",Japan,Japanese,1974.0,1970.0,1970s
+22311,The Inglorious Bastards,6.195,203,Released,1978-02-08,0,99,0,it,11.195,"War, Action","Film Concorde, Capitol Film",Italy,"English, French, German, Italian",1978.0,1970.0,1970s
+17897,The Golden Voyage of Sinbad,6.642,197,Released,1973-12-20,11000000,105,0,en,14.389,"Action, Adventure, Drama, Fantasy, Family",Columbia Pictures,"United Kingdom, United States of America","English, Arabic",1973.0,1970.0,1970s
+41471,Lone Wolf and Cub: Sword of Vengeance,7.5,196,Released,1972-01-15,0,83,0,ja,13.657,"Drama, Action","Katsu Production, TOHO",Japan,Japanese,1972.0,1970.0,1970s
+11612,Even Angels Eat Beans,6.4,194,Released,1973-03-22,0,118,0,it,9.67,"Crime, Action, Comedy","Les Productions Fox Europa, Tritone Cinematografica, Mundial Film","France, Italy, Spain",Italian,1973.0,1970.0,1970s
+32037,The Cassandra Crossing,6.238,181,Released,1976-12-18,15300000,129,6000000,en,11.519,"Action, Thriller","International Cine Productions, Associated General Films, ITC Entertainment","Germany, Italy, United Kingdom, United States of America","German, French, English, Swedish, Italian",1976.0,1970.0,1970s
+28932,F.I.S.T.,6.5,180,Released,1978-04-26,0,145,0,en,10.144,"Drama, Action","United Artists, Chateau Productions",United States of America,English,1978.0,1970.0,1970s
+23330,The Ballad of Cable Hogue,7.033,180,Released,1970-03-18,5000000,121,3716946,en,13.739,"Comedy, Western, Action",Warner Bros. Pictures,United States of America,English,1970.0,1970.0,1970s
+22048,Foxy Brown,6.263,179,Released,1974-04-05,0,94,500000,en,10.325,"Crime, Action",American International Pictures,United States of America,English,1974.0,1970.0,1970s
+19333,Terror of Mechagodzilla,6.884,176,Released,1975-03-15,970000,83,0,ja,13.847,"Action, Adventure, Science Fiction","TOHO, Toho Eizo Co.",Japan,Japanese,1975.0,1970.0,1970s
+14676,A Man Called Horse,6.426,176,Released,1970-05-01,0,114,0,en,11.312,"Western, Action, Adventure, Drama","Sandy Howard Productions, Cinema Center Films, Estudios Churubusco Azteca S.A.","Mexico, United States of America","French, English",1970.0,1970.0,1970s
+22094,Hard Times,6.707,174,Released,1975-08-13,5000000,93,2700000,en,13.406,"Drama, Action, Crime","Columbia Pictures, Claridge Productions, Major Studio Partners",United States of America,English,1975.0,1970.0,1970s
+21948,Rolling Thunder,6.828,174,Released,1977-10-14,0,99,5000000,en,12.445,"Action, Crime, Drama, Thriller",American International Pictures,United States of America,English,1977.0,1970.0,1970s
+11940,Sinbad and the Eye of the Tiger,6.591,171,Released,1977-07-15,16000000,113,3500000,en,14.982,"Action, Adventure, Family, Fantasy, Science Fiction","Andor Films, Columbia Pictures",United Kingdom,English,1977.0,1970.0,1970s
+39464,Godzilla vs. Hedorah,6.8,171,Released,1971-07-24,2768400,85,250000,ja,13.194,"Action, Science Fiction",TOHO,Japan,Japanese,1971.0,1970.0,1970s
+15018,Thriller: A Cruel Picture,6.5,170,Released,1973-05-01,0,106,0,sv,11.003,"Action, Thriller, Crime, Drama","BAV Film, United Producers",Sweden,Swedish,1973.0,1970.0,1970s
+39264,Godzilla vs. Megalon,6.161,168,Released,1973-03-17,980000,82,760000,ja,12.968,"Action, Science Fiction","TOHO, Toho Eizo Co.",Japan,Japanese,1973.0,1970.0,1970s
+14384,Soldier Blue,6.86,168,Released,1970-08-12,0,112,0,en,16.547,"Western, Action, Drama","AVCO Embassy Pictures, Katzka-Loeb",United States of America,"English, French",1970.0,1970.0,1970s
+44154,A Touch of Zen,7.7,166,Released,1971-11-18,0,180,0,zh,13.344,"Action, Adventure, Fantasy","Union Film Company, International Film Company","Hong Kong, Taiwan",Mandarin,1971.0,1970.0,1970s
+19336,Godzilla vs. Gigan,6.338,164,Released,1972-03-12,1780000,89,0,ja,10.609,"Action, Science Fiction","TOHO, Toho Eizo Co.",Japan,Japanese,1972.0,1970.0,1970s
+12310,The Four Musketeers,6.399,164,Released,1974-10-31,0,106,0,en,11.164,"Action, Adventure, Comedy, Drama","Film Trust S.A., Este Films, Alexander, Michael and Ilya Salkind Productions, 20th Century Fox","Spain, United Kingdom, United States of America",English,1974.0,1970.0,1970s
+40420,Cop or Hood,6.391,161,Released,1979-03-28,0,107,0,fr,11.109,"Action, Comedy, Crime","Gaumont, Cerito Films",France,French,1979.0,1970.0,1970s
+14815,The Wind and the Lion,6.599,157,Released,1975-05-22,0,119,0,en,12.141,"Action, Adventure, Drama, History",Metro-Goldwyn-Mayer,United States of America,"German, English, Arabic, French",1975.0,1970.0,1970s
+29723,The Concorde... Airport '79,4.797,155,Released,1979-08-17,13015688,123,14000000,en,11.182,"Action, Drama, Thriller","Universal Pictures, Jennings Lang Productions",United States of America,"English, French, Spanish",1979.0,1970.0,1970s
+17810,Lone Wolf and Cub: Baby Cart at the River Styx,7.3,154,Released,1972-04-22,0,81,0,ja,9.925,"Action, Drama","Katsu Production, TOHO",Japan,Japanese,1972.0,1970.0,1970s
+11048,The Knock Out Cop,6.481,154,Released,1973-10-25,0,110,0,it,9.676,"Action, Comedy, Crime, Drama","C.A.P.A.C., Mondial Televisione Film","France, Italy",Italian,1973.0,1970.0,1970s
+26173,Mr. Majestyk,6.742,149,Released,1974-07-17,0,103,0,en,9.948,"Action, Crime","The Mirisch Company, United Artists",United States of America,English,1974.0,1970.0,1970s
+16246,Gone in 60 Seconds,6.121,145,Released,1974-07-28,40000000,105,1000000,en,12.346,"Action, Crime",Halicki Productions,United States of America,English,1974.0,1970.0,1970s
+11055,Flatfoot in Africa,6.173,142,Released,1978-03-22,0,115,0,it,9.465,"Action, Comedy, Crime, Drama","Rialto Film, Laser Films","Germany, Italy",Italian,1978.0,1970.0,1970s
+19274,Fearless Hyena,6.617,141,Released,1979-02-17,0,97,0,cn,13.224,"Comedy, Action",Lung Cheung Company Limited,"Hong Kong, South Korea",Cantonese,1979.0,1970.0,1970s
+30941,The Anderson Tapes,6.12,137,Released,1971-06-17,0,99,3000000,en,9.432,"Action, Crime, Drama, Thriller","Robert M. Weitman Productions, Columbia Pictures",United States of America,English,1971.0,1970.0,1970s
+225914,Spider-Man,5.971,136,Released,1977-09-14,0,92,0,en,8.107,"Science Fiction, Action, Crime, TV Movie","Danchuk Productions, Charles Fries Productions, Dan Goodman Productions, CBS Studios",United States of America,English,1977.0,1970.0,1970s
+18450,Zorro,6.524,132,Released,1975-03-06,0,124,0,it,10.318,"Adventure, Action, Comedy, Western","Les Productions Artistes Associés, Mondial Televisione Film","France, Italy",Italian,1975.0,1970.0,1970s
+71138,Female Prisoner #701: Scorpion,7.065,131,Released,1972-08-25,0,87,0,ja,10.25,"Crime, Thriller, Action",Toei Company,Japan,Japanese,1972.0,1970.0,1970s
+4546,The Count of Monte-Cristo,6.702,131,Released,1975-10-31,0,119,0,en,21.179,"Adventure, Action, Drama, History, TV Movie","Norman Rosemont Productions, ITC Entertainment","Italy, United Kingdom",English,1975.0,1970.0,1970s
+10670,Rollercoaster,5.953,128,Released,1977-06-10,0,119,0,en,6.691,"Action, Thriller",Universal Pictures,United States of America,English,1977.0,1970.0,1970s
+40160,Meteor,5.071,126,Released,1979-10-19,12600000,107,16000000,en,14.411,"Action, Thriller, Adventure, Science Fiction","Palladium, American International Pictures, Meteor Joint Venture",United States of America,"English, French, Russian",1979.0,1970.0,1970s
+50374,Black Sunday,6.7,126,Released,1977-03-11,15769322,143,8000000,en,8.475,"Action, Drama, Thriller","Paramount, Robert Evans Company",United States of America,English,1977.0,1970.0,1970s
+6609,Keoma,6.96,125,Released,1976-11-25,0,100,0,it,11.382,"Action, Western",Uranos Cinematografica,Italy,Italian,1976.0,1970.0,1970s
+11053,Flatfoot in Hong Kong,6.164,122,Released,1975-06-26,0,108,0,it,7.155,"Action, Comedy, Thriller, Drama",Mondial Televisione Film,Italy,"Cantonese, Mandarin, English, Italian, Thai",1975.0,1970.0,1970s
+41474,Lone Wolf and Cub: Baby Cart to Hades,7.2,122,Released,1972-09-02,0,89,0,ja,9.864,"Drama, Action","TOHO, Katsu Production",Japan,Japanese,1972.0,1970.0,1970s
+40682,The Train Robbers,6.338,120,Released,1973-02-07,0,92,0,en,10.156,"Western, Action",Batjac Productions,United States of America,English,1973.0,1970.0,1970s
+41477,Lone Wolf and Cub: Baby Cart in Peril,7.4,118,Released,1972-12-30,0,81,0,ja,9.083,Action,"TOHO, Katsu Production",Japan,Japanese,1972.0,1970.0,1970s
+23916,Paradise Alley,5.805,118,Released,1978-09-22,7185518,107,0,en,13.822,"Action, Drama","Image Ten, Universal Pictures",United States of America,English,1978.0,1970.0,1970s
+13481,The Five Venoms,6.671,117,Released,1978-08-12,0,102,0,zh,9.191,Action,Shaw Brothers,Hong Kong,Mandarin,1978.0,1970.0,1970s
+65294,The Incredible Hulk,6.343,115,Released,1977-11-04,0,95,0,en,12.272,"Action, Adventure, Science Fiction",Universal Television,United States of America,English,1977.0,1970.0,1970s
+31943,Emperor of the North,6.6,114,Released,1973-05-23,0,118,0,en,15.139,"Adventure, Drama, Action, Thriller","Inter Hemisphere, 20th Century Fox",United States of America,English,1973.0,1970.0,1970s
+32051,Race with the Devil,6.323,113,Released,1975-06-01,0,88,0,en,12.763,"Action, Horror, Thriller","Saber Productions, 20th Century Fox",United States of America,English,1975.0,1970.0,1970s
+25473,Walking Tall,6.653,111,Released,1973-02-22,0,125,500000,en,14.496,"Action, Crime, Drama",Bing Crosby Productions,United States of America,English,1973.0,1970.0,1970s
+40829,Shaolin Wooden Men,6.827,110,Released,1976-10-10,0,97,0,zh,16.22,Action,"Lo Wei Motion Picture Co., Toei Central Film",Hong Kong,"Cantonese, Mandarin",1976.0,1970.0,1970s
+54164,Man of the East,6.7,110,Released,1972-09-28,0,115,0,it,15.949,"Comedy, Western, Action","Les Productions Artistes Associés, Jadran Film, PEA","France, Italy, Yugoslavia",Italian,1972.0,1970.0,1970s
+16214,Hooper,6.311,110,Released,1978-07-28,78000000,99,6000000,en,8.596,"Action, Comedy","Warner Bros. Pictures, Lawrence Gordon Productions",United States of America,English,1978.0,1970.0,1970s
+19174,Dolemite,5.86,107,Released,1975-04-26,12000000,90,120000,en,8.483,"Action, Comedy, Crime","Comedian Intl Enterprise Productions (C.I.E.), Dimension Pictures",United States of America,English,1975.0,1970.0,1970s
+41482,Lone Wolf and Cub: Baby Cart in the Land of Demons,7.3,106,Released,1973-08-11,0,89,0,ja,8.336,"Action, Crime, Drama, Thriller","TOHO, Katsu Production",Japan,Japanese,1973.0,1970.0,1970s
+19017,Dirty Mary Crazy Larry,6.453,106,Released,1974-05-17,0,93,0,en,11.224,"Action, Adventure, Crime, Comedy","Academy Pictures Corporation, 20th Century Fox",United States of America,English,1974.0,1970.0,1970s
+26480,The Legend of the 7 Golden Vampires,5.887,106,Released,1974-07-11,0,89,0,en,11.015,"Action, Horror","Hammer Film Productions, Shaw Brothers","Hong Kong, United Kingdom","Mandarin, English",1974.0,1970.0,1970s
+32080,The Seven-Ups,6.352,105,Released,1973-12-14,0,103,0,en,11.572,"Action, Thriller, Drama, Crime","Philip D'Antoni Productions Inc., 20th Century Fox",United States of America,"English, Spanish",1973.0,1970.0,1970s
+31638,Beyond the Poseidon Adventure,5.005,105,Released,1979-05-18,0,114,0,en,12.945,"Action, Adventure, Drama",Warner Bros. Pictures,United States of America,English,1979.0,1970.0,1970s
+47914,The White Buffalo,5.865,104,Released,1977-05-01,0,97,0,en,11.531,"Western, Adventure, Action","United Artists, Dino De Laurentiis Company",United States of America,English,1977.0,1970.0,1970s
+41486,Lone Wolf and Cub: White Heaven in Hell,7.1,103,Released,1974-04-24,0,83,0,ja,8.335,"Action, Adventure, Drama, Fantasy, History","Katsu Production, TOHO",Japan,Japanese,1974.0,1970.0,1970s
+34184,The Burglars,7.094,101,Released,1971-10-27,33000000,120,0,fr,7.337,"Action, Crime, Thriller","Columbia Films S.A., Vides Cinematografica","France, Italy",French,1971.0,1970.0,1970s
+18818,Lady Snowblood 2: Love Song of Vengeance,6.32,100,Released,1974-06-15,0,89,0,ja,8.617,"Action, Drama, Thriller","TOHO, Toho Film (Eiga) Co. Ltd.",Japan,Japanese,1974.0,1970.0,1970s
+32617,Bite the Bullet,6.372,99,Released,1975-09-26,0,132,4000000,en,9.964,"Action, Western, Adventure","Persky-Bright Productions, Vista, Columbia Pictures",United States of America,"Spanish, English",1975.0,1970.0,1970s
+11512,Hunter Will Get You,6.823,99,Released,1976-02-01,0,110,0,fr,7.947,"Action, Crime, Thriller",Cerito Films,France,French,1976.0,1970.0,1970s
+31604,The Killer Elite,5.799,97,Released,1975-12-19,1000000,122,0,en,14.219,"Crime, Action, Thriller","United Artists, Persky-Bright Productions, Baum/Dantine Productions, Exeter Associates, Arthur Lewis Productions",United States of America,"English, Mandarin",1975.0,1970.0,1970s
+5822,Sweet Sweetback's Baadasssss Song,5.214,96,Released,1971-04-23,15200000,97,150000,en,5.634,"Action, Drama, Crime",Yeah,United States of America,English,1971.0,1970.0,1970s
+29805,Juggernaut,5.974,96,Released,1974-09-25,3400000,109,0,en,16.302,"Thriller, Action","David V. Picker Productions, Two Roads Productions",United Kingdom,English,1974.0,1970.0,1970s
+23847,Across 110th Street,6.875,96,Released,1972-12-19,0,102,0,en,9.37,"Action, Crime, Drama",Film Guarantors,United States of America,"English, Italian",1972.0,1970.0,1970s
+19827,The In-Laws,6.574,95,Released,1979-06-15,38200000,103,9000000,en,12.137,"Action, Adventure, Comedy, Mystery",Warner Bros. Pictures,United States of America,"English, Spanish",1979.0,1970.0,1970s
+27292,Prime Cut,6.548,94,Released,1972-06-28,1500000,84,0,en,8.292,"Action, Crime, Drama","Cinema Center Films, Wizan Productions",United States of America,English,1972.0,1970.0,1970s
+61462,The Italian Connection,7.106,94,Released,1972-09-02,0,100,0,it,7.619,"Crime, Drama, Action","Cineproduzioni Daunia 70, Hermes Synchron","Italy, Germany","English, Italian",1972.0,1970.0,1970s
+28110,Dillinger,6.625,92,Released,1973-07-20,2000000,107,1000000,en,10.542,"Action, Crime, Drama",American International Pictures,United States of America,"Spanish, English",1973.0,1970.0,1970s
+22090,Telefon,6.592,92,Released,1977-12-16,0,102,0,en,8.151,"Thriller, Action, Crime",Metro-Goldwyn-Mayer,United States of America,English,1977.0,1970.0,1970s
+19133,The Big Bus,5.099,91,Released,1976-06-23,0,88,0,en,12.077,"Action, Comedy",Paramount,United States of America,English,1976.0,1970.0,1970s
+21241,Cannonball,5.516,91,Released,1976-07-06,1500000,93,780000,en,10.279,"Action, Comedy","New World Pictures, Cross Country, Harbor Productions, Shaw Brothers","United States of America, Hong Kong","German, English",1976.0,1970.0,1970s
+21376,A Force of One,4.9,88,Released,1979-06-01,20166000,90,3500000,en,7.53,"Action, Adventure, Crime, Drama, Thriller",American Cinema Productions,United States of America,English,1979.0,1970.0,1970s
+42738,Scorpio,6.217,87,Released,1973-04-11,0,110,0,en,7.829,"Action, Drama, Thriller","The Mirisch Company, Scimitar Productions, United Artists",United States of America,"English, French, German",1973.0,1970.0,1970s
+50468,Dr. Strange,5.994,87,Released,1978-09-06,0,93,0,en,11.674,"TV Movie, Action, Adventure, Fantasy, Science Fiction",Universal Television,United States of America,English,1978.0,1970.0,1970s
+61044,Compañeros,6.494,87,Released,1970-12-18,0,118,0,it,10.623,"Action, Comedy, Western","Tritone Cinematografica, Atlántida Films, Terra-Filmkunst","Italy, Germany, Spain","German, Spanish, English, Italian",1970.0,1970.0,1970s
+25763,Damnation Alley,4.953,86,Released,1977-09-10,8720000,91,17000000,en,7.929,"Action, Adventure, Science Fiction",20th Century Fox,United States of America,English,1977.0,1970.0,1970s
+49158,Tentacles,4.717,83,Released,1977-02-25,3000000,102,750000,it,12.165,"Horror, Science Fiction, Adventure, Action","American International Pictures, Esse Ci Cinematografica","Italy, United States of America","Italian, English",1977.0,1970.0,1970s
+49636,Master of the Flying Guillotine,6.53,83,Released,1976-04-24,0,93,0,zh,9.417,"Fantasy, Action",First Films,"Hong Kong, Taiwan",Mandarin,1976.0,1970.0,1970s
+40810,The Street Fighter,6.9,82,Released,1974-02-02,0,90,0,ja,7.661,"Action, Crime","Toei Company, New Line Cinema",Japan,Japanese,1974.0,1970.0,1970s
+31671,Breakout,6.3,82,Released,1975-05-21,16000000,96,1000000,en,8.037,"Action, Adventure, Thriller",Columbia Pictures,United States of America,"English, Spanish",1975.0,1970.0,1970s
+26185,McQ,6.056,81,Released,1974-01-04,0,111,0,en,12.516,Action,"Batjac Productions, Warner Bros. Pictures",United States of America,English,1974.0,1970.0,1970s
+4984,White Lightning,6.213,80,Released,1973-08-06,0,101,0,en,8.954,"Drama, Action, Crime",Levy-Gardner-Laven,United States of America,English,1973.0,1970.0,1970s
+40083,Sometimes a Great Notion,6.9,79,Released,1971-12-17,0,114,3660000,en,9.444,"Action, Adventure, Drama","Universal Pictures, Newman-Foreman Company",United States of America,English,1971.0,1970.0,1970s
+21964,Five Fingers of Death,6.7,79,Released,1972-04-28,0,104,0,zh,11.746,Action,Shaw Brothers,Hong Kong,Mandarin,1972.0,1970.0,1970s
+27396,Brannigan,5.741,79,Released,1975-03-21,0,111,0,en,6.369,"Action, Crime, Drama, Thriller","Levy-Gardner-Laven, Wellborn","United Kingdom, United States of America",English,1975.0,1970.0,1970s
+26659,Hanover Street,5.532,77,Released,1979-05-18,3000000,109,0,en,11.04,"Drama, Romance, War, Action, Adventure","Hanover Street, Columbia Pictures","United Kingdom, United States of America","German, English",1979.0,1970.0,1970s
+20567,Sex and Fury,6.0,77,Released,1973-02-17,0,88,0,ja,10.778,"Action, Crime",Toei Company,Japan,"Japanese, English",1973.0,1970.0,1970s
+6883,Two-Minute Warning,6.158,76,Released,1976-11-12,0,115,0,en,7.013,"Action, Thriller","Universal Pictures, Filmways Pictures",United States of America,English,1976.0,1970.0,1970s
+39872,Female Prisoner Scorpion: Jailhouse 41,7.217,76,Released,1972-12-30,0,90,0,ja,9.545,"Action, Crime, Drama",Toei Company,Japan,Japanese,1972.0,1970.0,1970s
+52633,The Switchblade Sisters,6.54,75,Released,1975-01-05,0,91,0,en,8.271,"Action, Crime, Drama",Centaur Pictures Inc.,United States of America,English,1975.0,1970.0,1970s
+28797,"Black Mama, White Mama",5.377,73,Released,1973-01-19,1000000,87,200000,en,7.945,"Action, Crime, Thriller","Four Associates Ltd, American International Pictures","Philippines, United States of America",English,1973.0,1970.0,1970s
+31948,Gray Lady Down,6.453,73,Released,1978-03-10,5438927,111,0,en,7.213,"Thriller, Drama, Action","Universal Pictures, The Mirisch Company",United States of America,"English, Hungarian, Norwegian",1978.0,1970.0,1970s
+32050,The Black Windmill,6.2,72,Released,1974-05-17,0,106,0,en,5.572,"Thriller, Action, Crime",Universal Pictures,United Kingdom,English,1974.0,1970.0,1970s
+18867,Half a Loaf of Kung Fu,6.3,72,Released,1978-06-30,0,97,0,zh,8.478,"Comedy, Action",Lo Wei Motion Picture Co.,"Hong Kong, Taiwan","Cantonese, Mandarin",1978.0,1970.0,1970s
+18760,Spiritual Kung Fu,5.7,71,Released,1978-11-23,0,99,0,cn,11.877,Action,Lo Wei Motion Picture Co.,Hong Kong,"Mandarin, Cantonese",1978.0,1970.0,1970s
+286002,"Kalimán, the Incredible Man",7.296,71,Released,1972-04-15,0,107,0,es,3.171,"Action, Adventure, Science Fiction",Kalifilms,Mexico,Spanish,1972.0,1970.0,1970s
+42205,Good Guys Wear Black,5.236,70,Released,1978-06-01,18300000,95,1000000,en,6.912,Action,,United States of America,English,1978.0,1970.0,1970s
+57194,The Inheritor,6.4,69,Released,1973-03-22,0,112,0,fr,7.4,"Thriller, Drama, Action","Cinétel, Président Films","France, Italy","French, Italian",1973.0,1970.0,1970s
+35170,Snake and Crane Arts of Shaolin,6.413,69,Released,1978-03-08,0,96,0,cn,11.295,"Action, Drama",Lo Wei Motion Picture Co.,"Hong Kong, Taiwan","Cantonese, Mandarin",1978.0,1970.0,1970s
+21882,Gator,5.225,69,Released,1976-08-25,11000000,115,0,en,8.802,"Drama, Crime, Action","United Artists, Levy-Gardner-Laven",United States of America,English,1976.0,1970.0,1970s
+48855,Four of the Apocalypse,6.514,69,Released,1975-08-12,0,104,0,it,10.583,"Western, Action",Coralta Cinematografica,Italy,Italian,1975.0,1970.0,1970s
+34732,They Call Me Mister Tibbs!,5.659,69,Released,1970-07-10,0,108,0,en,6.387,"Drama, Action, Thriller","The Mirisch Company, United Artists",United States of America,English,1970.0,1970.0,1970s
+18287,Support Your Local Gunfighter,6.529,68,Released,1971-05-26,0,91,0,en,13.198,"Action, Comedy, Western",United Artists,United States of America,English,1971.0,1970.0,1970s
+1386,Rendezvous,7.191,68,Released,1976-01-01,0,8,0,fr,3.39,"Action, Romance",Les Films 13,France,No Language,1976.0,1970.0,1970s
+37455,Police Python 357,6.684,68,Released,1976-03-31,0,125,0,fr,7.734,"Action, Crime, Thriller","Albina Productions S.a.r.l., TIT Filmproduktion","France, Germany",French,1976.0,1970.0,1970s
+26202,The Stone Killer,6.3,67,Released,1973-08-08,0,95,0,en,7.532,"Action, Adventure, Crime","Produzioni Cinematografiche Inter. Ma. Co., Dino de Laurentiis Cinematografica, Rizzoli Film","Italy, United States of America",English,1973.0,1970.0,1970s
+18812,The Magnificent Butcher,6.978,67,Released,1979-12-19,0,108,0,cn,11.064,"Action, Comedy",Orange Sky Golden Harvest,Hong Kong,"Cantonese, Mandarin",1979.0,1970.0,1970s
+71206,"Adiós, Sabata",6.4,67,Released,1970-09-30,0,104,0,it,8.894,"Action, Western, War","PEA, United Artists","Italy, Spain",Italian,1970.0,1970.0,1970s
+18666,New Fist of Fury,5.795,66,Released,1976-07-08,0,114,10000000,zh,9.287,"Action, Drama",Lo Wei Motion Picture Co.,"Hong Kong, Taiwan","Mandarin, Cantonese",1976.0,1970.0,1970s
+69578,What Have They Done to Your Daughters?,7.235,66,Released,1974-08-10,2468000,96,0,it,5.346,"Action, Crime, Thriller, Horror",Primex Italiana,Italy,Italian,1974.0,1970.0,1970s
+40812,Return of the Street Fighter,6.123,65,Released,1974-04-27,0,83,0,ja,6.713,Action,"Toei Company, New Line Cinema",Japan,Japanese,1974.0,1970.0,1970s
+22910,The Big Bird Cage,5.623,65,Released,1972-07-01,0,96,0,en,8.788,"Action, Crime, Drama",New World Pictures,"Philippines, United States of America",English,1972.0,1970.0,1970s
+19108,Breaker! Breaker!,4.808,65,Released,1977-04-01,12000000,86,250000,en,6.684,"Action, Adventure, Crime, Thriller","Paragon Films, American International Pictures",United States of America,English,1977.0,1970.0,1970s
+76871,The Widow Couderc,6.977,65,Released,1971-09-15,0,92,0,fr,6.276,"Action, Drama, Romance","Lira Films, Pegaso Cinematografica",France,French,1971.0,1970.0,1970s
+3786,Buck Rogers in the 25th Century,5.915,64,Released,1979-03-02,21700000,98,3500000,en,5.156,"Science Fiction, Adventure, Action","Universal Pictures, Glen A. Larson Productions, Bruce Lansbury Productions",United States of America,"English, Spanish",1979.0,1970.0,1970s
+67467,The Meeting Place Cannot Be Changed,8.5,64,Released,1979-12-20,0,359,0,ru,3.446,"Action, Crime, Mystery, TV Movie","Odessa Film Studio, Gosteleradio USSR",Soviet Union,Russian,1979.0,1970.0,1970s
+31672,Violent City,6.1,64,Released,1970-09-17,0,103,0,it,6.671,"Action, Crime, Thriller","Unidis, Fono Roma, Jolly Film, Universal Pictures France","France, Italy",Italian,1970.0,1970.0,1970s
+46124,Dragon Fist,6.183,63,Released,1979-04-21,0,97,0,zh,11.702,"Action, Drama",Lo Wei Motion Picture Co.,"Hong Kong, Taiwan","Cantonese, Mandarin",1979.0,1970.0,1970s
+31935,Too Late the Hero,6.476,63,Released,1970-05-20,0,145,6250000,en,6.791,"Drama, Action, War","ABC Pictures, The Associates & Aldrich Company, Palomar Pictures International",United States of America,English,1970.0,1970.0,1970s
+58402,The Boss,6.839,62,Released,1973-02-01,0,109,0,it,5.592,"Drama, Action, Thriller, Crime",Cineproduzioni Daunia 70,Italy,Italian,1973.0,1970.0,1970s
+28303,The Cheyenne Social Club,6.452,62,Released,1970-06-12,0,103,0,en,7.332,"Action, Comedy, Western",National General Pictures,United States of America,English,1970.0,1970.0,1970s
+33104,Don,6.3,62,Released,1978-05-12,0,166,0,hi,6.793,"Action, Adventure, Comedy, Crime, Thriller",Narimanfilm,India,Hindi,1978.0,1970.0,1970s
+42517,The Big Doll House,5.582,61,Released,1971-04-30,10000000,95,125000,en,9.857,"Action, Drama",New World Pictures,"United States of America, Philippines",English,1971.0,1970.0,1970s
+21142,Billy Jack,6.049,61,Released,1971-05-01,0,114,0,en,7.333,"Action, Adventure, Drama",,United States of America,English,1971.0,1970.0,1970s
+26196,Cleopatra Jones,5.705,61,Released,1973-07-13,0,89,0,en,6.181,"Action, Crime, Thriller","Warner Bros. Pictures, William Tennant Productions",United States of America,English,1973.0,1970.0,1970s
+28039,The New One-Armed Swordsman,6.664,61,Released,1971-02-07,0,102,0,zh,6.435,"Action, Drama, History, War",Shaw Brothers,Hong Kong,Mandarin,1971.0,1970.0,1970s
+38022,Amar Akbar Anthony,6.8,61,Released,1977-05-27,0,184,10000000,hi,8.061,"Action, Comedy, Drama","M.K.D. Films Combine, Hirawat Jain and Company, Manmohan Films",India,Hindi,1977.0,1970.0,1970s
+25699,Man on the Roof,7.148,61,Released,1976-10-01,1390687,110,483717,sv,5.437,"Thriller, Action, Crime","SF Studios, Svenska Filminstitutet",Sweden,Swedish,1976.0,1970.0,1970s
+42358,Cold Sweat,5.692,60,Released,1970-12-18,0,94,0,en,10.672,"Thriller, Action","Belgique Ciné, Fair Film, Les Films Corona, Emerson Film Enterprises","Belgium, France, Italy","English, French, Italian",1970.0,1970.0,1970s
+40435,The Super Inframan,5.983,60,Released,1975-01-01,0,90,0,zh,4.921,"Action, Adventure, Science Fiction",Shaw Brothers,Hong Kong,Mandarin,1975.0,1970.0,1970s
+52721,Blackie the Pirate,5.75,60,Released,1971-03-12,0,99,0,it,10.02,"Adventure, Comedy, Action",,"Italy, Spain","English, Italian",1971.0,1970.0,1970s
+40081,Crippled Avengers,6.683,60,Released,1978-12-21,0,106,0,zh,6.535,"Action, Drama",Shaw Brothers,Hong Kong,Mandarin,1978.0,1970.0,1970s
+49967,One-Armed Boxer,6.9,59,Released,1972-08-02,0,89,0,zh,6.13,"Action, Adventure","Cathay Studios, Cheung Ming Film, Orange Sky Golden Harvest","Hong Kong, Taiwan",Mandarin,1972.0,1970.0,1970s
+70627,Ransom,5.5,59,Released,1974-12-06,0,95,0,en,7.198,"Action, Drama, Thriller","Lion International, Rawley Film & Theatre, British Lion Films",United Kingdom,English,1974.0,1970.0,1970s
+22029,Black Caesar,5.924,59,Released,1973-02-07,0,94,0,en,9.029,"Action, Crime, Drama, Thriller","American International Pictures, Larco Productions",United States of America,English,1973.0,1970.0,1970s
+7392,Ilsa: Harem Keeper of the Oil Sheiks,4.746,58,Released,1976-02-29,0,94,0,en,8.984,"Action, Horror, War, Thriller",Mount Everest Enterprises Ltd,Canada,English,1976.0,1970.0,1970s
+38493,Fast Company,5.216,58,Released,1979-05-18,0,91,1200000,en,5.653,"Drama, Action","Quadrant Films, Canadian Film Development Corporation (CFDC), Michael Leibowitz Inc.",Canada,English,1979.0,1970.0,1970s
+52808,"Rome, Armed to the Teeth",6.7,58,Released,1976-10-10,0,95,0,it,3.922,"Action, Crime",,Italy,"German, Italian, English",1976.0,1970.0,1970s
+49642,Dance of the Drunk Mantis,7.167,57,Released,1979-06-26,0,94,0,cn,6.066,"Action, Comedy",Seasonal Film Corporation,Hong Kong,Cantonese,1979.0,1970.0,1970s
+11813,Soldier of Fortune,6.333,57,Released,1976-02-19,0,95,0,it,6.901,"Action, Comedy","Labrador Films, Les Films Jacques Leitienne, Mondial Televisione Film, Imp.Ex.Ci., Cité Films",Italy,"English, Italian, French",1976.0,1970.0,1970s
+197467,Captain America,3.857,56,Released,1979-01-19,0,97,0,en,10.041,"Action, Adventure, Science Fiction, TV Movie",Universal Television,United States of America,English,1979.0,1970.0,1970s
+37608,The New Centurions,6.67,56,Released,1972-08-03,0,103,0,en,6.424,"Crime, Drama, Action","Columbia Pictures, Winkler Films",United States of America,"English, Spanish",1972.0,1970.0,1970s
+45186,Big Bad Mama,5.618,55,Released,1974-09-19,0,83,0,en,7.715,"Action, Comedy, Crime, Drama","New World Pictures, Santa Cruz Productions Inc., Hit Woman Productions Inc.",United States of America,English,1974.0,1970.0,1970s
+32053,The Ultimate Warrior,5.773,55,Released,1975-10-02,0,94,0,en,7.132,"Action, Science Fiction, Thriller",Warner Bros. Pictures,United States of America,"English, Italian",1975.0,1970.0,1970s
+20802,Freebie and the Bean,6.2,55,Released,1974-12-25,0,113,0,en,5.668,"Action, Comedy, Crime",Warner Bros. Pictures,United States of America,"English, Spanish",1974.0,1970.0,1970s
+34800,The Cub Tiger from Kwang Tung,5.118,55,Released,1973-03-31,0,80,0,cn,8.828,"Action, Comedy, Drama",Soon Lee Films,Hong Kong,Cantonese,1973.0,1970.0,1970s
+44630,Aces High,5.827,55,Released,1976-05-19,0,114,1250000,en,8.126,"Action, Drama, War","Les Productions Jacques Roitfeld, S. Benjamin Fisz Productions","France, United Kingdom","English, German, French",1976.0,1970.0,1970s
+166680,Avalanche,3.5,55,Released,1978-09-29,0,94,6500000,en,8.33,"Action, Adventure, Drama",New World Pictures,United States of America,English,1978.0,1970.0,1970s
+38034,The Heroine,4.046,54,Released,1973-04-26,0,84,0,cn,6.032,"Action, Crime",Great Earth Film Company,Hong Kong,Cantonese,1973.0,1970.0,1970s
+39775,Caged Heat,4.87,54,Released,1974-04-19,0,83,180000,en,14.557,Action,"Renegade Women Co, Artists Entertainment Complex, New World Pictures",United States of America,English,1974.0,1970.0,1970s
+62928,The Mummies of Guanajuato,7.2,53,Released,1972-02-03,0,85,0,es,2.978,"Action, Horror","Películas Latinoamericanas S.A., Películas Rodríguez",Mexico,Spanish,1972.0,1970.0,1970s
+70327,Gamera vs. Jiger,5.817,52,Released,1970-03-21,0,83,0,ja,6.071,"Action, Adventure, Science Fiction, Family",Daiei Film,Japan,Japanese,1970.0,1970.0,1970s
+70412,Blind Woman's Curse,6.2,52,Released,1970-06-20,0,85,0,ja,7.106,"Crime, Horror, Drama, Action","Nikkatsu Corporation, Dainichi-Eihai",Japan,Japanese,1970.0,1970.0,1970s
+42230,The Mighty Peking Man,5.346,52,Released,1977-08-11,0,90,0,zh,7.47,"Action, Fantasy, Adventure, Horror",Shaw Brothers,Hong Kong,Mandarin,1977.0,1970.0,1970s
+34462,Women in Cages,5.029,52,Released,1971-10-19,0,81,0,en,9.062,"Action, Crime, Drama","New World Pictures, Balatbat Productions","Philippines, United States of America",English,1971.0,1970.0,1970s
+22460,Deewaar,6.952,52,Released,1975-01-14,0,174,0,hi,6.088,"Action, Crime, Drama",Trimurti Films Pvt. Ltd.,India,Hindi,1975.0,1970.0,1970s
+18257,Black Belt Jones,5.875,52,Released,1974-01-28,0,87,0,en,4.101,"Action, Comedy","Sequoin Films, Warner Bros. Pictures, Sequoia Pictures",United States of America,English,1974.0,1970.0,1970s
+52810,"The Cynic, the Rat & the Fist",6.8,52,Released,1977-02-03,0,100,0,it,5.154,"Action, Crime, Thriller","Dania Film, Medusa Distribuzione",Italy,Italian,1977.0,1970.0,1970s
+70322,Gamera vs. Zigra,4.686,51,Released,1971-07-17,0,87,0,ja,5.734,"Adventure, Science Fiction, Action, Family","Dainichi-Eihai, Daiei Film",Japan,Japanese,1971.0,1970.0,1970s
+225925,Spider-Man Strikes Back,5.54,50,Released,1978-12-21,0,90,0,en,4.342,"Action, Adventure, Family, Fantasy, TV Movie","Charles Fries Productions, CBS Studios",United States of America,English,1978.0,1970.0,1970s
+42601,Zatoichi Meets Yojimbo,6.7,50,Released,1970-01-15,0,115,116,ja,5.952,"Adventure, Action, Drama","Katsu Production, Daiei Film",Japan,Japanese,1970.0,1970.0,1970s
+493,Shaft's Big Score!,6.061,49,Released,1972-06-08,10000000,104,1978000,en,6.71,"Action, Adventure, Crime, Mystery","Shaft Productions, Metro-Goldwyn-Mayer",United States of America,English,1972.0,1970.0,1970s
+74535,Adventures of Captain Vrungel,7.5,49,Released,1979-06-06,0,117,0,ru,2.356,"Animation, Comedy, Adventure, Action",Kyivnaukfilm,Soviet Union,Russian,1979.0,1970.0,1970s
+38099,Hand of Death,5.888,49,Released,1976-07-15,0,97,0,zh,9.881,Action,"Orange Sky Golden Harvest, Paragon Films Ltd.",Hong Kong,Mandarin,1976.0,1970.0,1970s
+26905,Boss Nigger,6.6,48,Released,1975-08-17,0,93,0,en,6.12,"Action, Crime, Western",Dimension Pictures,United States of America,English,1975.0,1970.0,1970s
+494,Shaft in Africa,5.979,48,Released,1973-06-14,1458000,112,2142000,en,7.589,"Action, Crime","Shaft Productions, Metro-Goldwyn-Mayer",United States of America,English,1973.0,1970.0,1970s
+32061,The Doberman Gang,6.4,48,Released,1972-01-01,5000000,87,500000,en,6.427,"Action, Comedy, Crime",Rosamund Productions Inc.,United States of America,English,1972.0,1970.0,1970s
+31941,Who'll Stop the Rain,6.5,48,Released,1978-08-02,0,126,0,en,6.891,"Crime, Action, Drama",Katzka-Jaffe,United States of America,English,1978.0,1970.0,1970s
+91845,The Return of Sister Street Fighter,6.457,47,Released,1975-09-30,0,77,0,ja,7.55,"Action, Crime",Toei Company,Japan,Japanese,1975.0,1970.0,1970s
+63435,Fingers,6.585,47,Released,1978-03-02,0,90,0,en,4.8,"Drama, Action, Thriller",Brut Productions,United States of America,English,1978.0,1970.0,1970s
+23739,Circle of Iron,5.833,47,Released,1978-07-25,0,102,0,en,4.591,"Action, Adventure, Fantasy","Sandy Howard Productions, Richard St. Johns Productions",United States of America,English,1978.0,1970.0,1970s
+56514,Viva! Django,7.1,47,Released,1971-09-29,0,90,0,it,4.849,"Action, Western",,Italy,Italian,1971.0,1970.0,1970s
+26928,Buck and the Preacher,6.152,46,Released,1972-03-17,0,102,0,en,7.133,"Action, Comedy, Western","E & R Productions Corp., Belafonte Enterprises, Columbia Pictures",United States of America,English,1972.0,1970.0,1970s
+80067,The Suspicious Death of a Minor,6.022,45,Released,1975-08-12,0,100,0,it,4.993,"Crime, Action, Comedy, Thriller, Horror",Dania Film,Italy,Italian,1975.0,1970.0,1970s
+42759,The Call of the Wild,6.056,45,Released,1972-11-30,0,100,0,en,5.832,"Action, Adventure, Drama, Family, Western","Norsk Film, Oceania Film, Universal Pictures France, Ízaro Films, CCC Filmkunst","United Kingdom, Germany, France, Spain, Italy",English,1972.0,1970.0,1970s
+59917,Cotton Comes to Harlem,6.3,45,Released,1970-05-27,0,97,1200000,en,5.424,"Action, Comedy, Crime",Formosa Productions,United States of America,English,1970.0,1970.0,1970s
+54008,Sugar Hill,5.7,44,Released,1974-02-01,0,91,0,en,2.717,"Crime, Action, Horror",American International Pictures,United States of America,English,1974.0,1970.0,1970s
+85365,Big Guns,6.307,44,Released,1973-08-23,0,113,0,it,8.076,"Action, Crime, Drama","Lira Films, Mondial Televisione Film, Adel Productions","Italy, France","Italian, French",1973.0,1970.0,1970s
+4788,Revolver,6.8,43,Released,1973-09-27,0,110,0,it,6.34,"Action, Crime, Thriller","Mega Film, Dieter Geissler Filmproduktion, SNC","France, Germany, Italy",Italian,1973.0,1970.0,1970s
+54160,Message from Space,5.826,43,Released,1978-04-29,0,105,0,ja,4.915,"Action, Adventure, Science Fiction","TOHO, Toei Company, TFC",Japan,Japanese,1978.0,1970.0,1970s
+130027,El Arracadas,7.512,43,Released,1978-03-23,0,110,0,es,7.017,"Action, Adventure, Western",Cima Films,Mexico,Spanish,1978.0,1970.0,1970s
+32100,The Human Tornado,5.871,42,Released,1976-10-02,0,96,0,en,4.82,"Action, Comedy",Comedian International,United States of America,English,1976.0,1970.0,1970s
+22121,Truck Turner,6.548,42,Released,1974-06-26,0,91,0,en,4.482,"Drama, Action, Thriller","American International Pictures, Sequoia Pictures",United States of America,English,1974.0,1970.0,1970s
+44699,Mr. Billion,5.464,42,Released,1977-03-03,0,89,0,en,7.134,"Action, Comedy",Pantheon Films,United States of America,"English, Italian",1977.0,1970.0,1970s
+38629,Bear Island,5.8,42,Released,1979-12-05,0,118,12200000,en,7.876,"Thriller, Action, Adventure, Mystery","Bear Island Films (U.K.) Limited, Canadian Film Development Corporation (CFDC), Selkirk Films, Columbia Pictures","Canada, United Kingdom",English,1979.0,1970.0,1970s
+42525,The Last Valley,6.575,41,Released,1971-01-28,0,128,11000000,en,4.825,"Action, History","Season, ABC Pictures, Seamaster Films","United Kingdom, United States of America",English,1971.0,1970.0,1970s
+77165,And God Said to Cain,6.5,41,Released,1970-02-05,0,101,0,it,4.264,"Thriller, Mystery, Western, Action","Produziones DC 7, D.C. 7 Produzione, Peter Carsten Produktion","Germany, Italy",Italian,1970.0,1970.0,1970s
+62754,The Neptune Factor,4.89,41,Released,1973-08-03,0,98,2500000,en,6.069,"Action, Science Fiction",20th Century Fox,Canada,English,1973.0,1970.0,1970s
+21990,The Man from Hong Kong,6.925,41,Released,1975-07-31,0,106,0,en,5.782,"Action, Crime","The Movie Company Pty. Ltd., Australian Film Development Corporation, British Empire Films Australia, Orange Sky Golden Harvest","Australia, Hong Kong",English,1975.0,1970.0,1970s
+77683,"Live Like a Cop, Die Like a Man",6.061,41,Released,1976-03-11,0,100,0,it,3.472,"Action, Crime","Centro Produzioni Cinematografiche Città di Milano, T.D.L. Cinematografica",Italy,Italian,1976.0,1970.0,1970s
+53657,Raid on Rommel,5.7,41,Released,1971-02-12,0,99,0,en,8.061,"War, Action",Universal Pictures,United States of America,English,1971.0,1970.0,1970s
+46111,The Killer Meteors,4.89,41,Released,1976-08-21,0,104,0,zh,6.131,"Action, Thriller",Lo Wei Motion Picture Co.,"Taiwan, Hong Kong",Mandarin,1976.0,1970.0,1970s
+13514,Last Hurrah for Chivalry,7.0,40,Released,1979-11-22,0,106,0,cn,6.522,"Action, Drama",Orange Sky Golden Harvest,Hong Kong,Cantonese,1979.0,1970.0,1970s
+40980,Heroes of the East,7.3,40,Released,1978-12-30,0,105,0,zh,6.42,Action,Shaw Brothers,Hong Kong,Mandarin,1978.0,1970.0,1970s
+61925,The Cop in Blue Jeans,6.1,40,Released,1976-03-11,0,94,0,it,3.712,"Action, Crime, Drama",Cinemaster,Italy,Italian,1976.0,1970.0,1970s
+50146,The Golden Lotus,7.95,40,Released,1974-01-17,0,111,0,zh,75.868,"Romance, Action, Drama",Shaw Brothers,Hong Kong,Mandarin,1974.0,1970.0,1970s
+52874,Battles Without Honor and Humanity: Proxy War,7.413,40,Released,1973-09-25,0,119,0,ja,9.419,"Action, Drama, Crime",Toei Company,Japan,Japanese,1973.0,1970.0,1970s
+17099,Hanzo the Razor: Sword of Justice,6.2,40,Released,1972-12-30,0,94,0,ja,6.698,"Action, Drama","Katsu Production, TOHO",Japan,Japanese,1972.0,1970.0,1970s
+56539,Friday Foster,5.938,40,Released,1975-12-25,0,90,0,en,6.561,"Action, Thriller",American International Pictures,United States of America,English,1975.0,1970.0,1970s
+197481,Captain America II: Death Too Soon,3.625,40,Released,1979-11-23,0,88,0,en,6.593,"Action, Drama, Science Fiction, TV Movie",Universal Television,United States of America,English,1979.0,1970.0,1970s
+29694,One of Our Dinosaurs Is Missing,5.7,40,Released,1975-07-09,0,94,0,en,4.702,"Action, Adventure, Comedy, Drama, Family, Mystery, Thriller",Walt Disney Productions,"United Kingdom, United States of America",English,1975.0,1970.0,1970s
+87514,Skyjacked,6.2,40,Released,1972-05-24,6550000,101,1700000,en,7.51,"Action, Drama, Thriller","Walter Seltzer Productions, Metro-Goldwyn-Mayer",United States of America,English,1972.0,1970.0,1970s
+18259,Black Samurai,5.8,39,Released,1977-02-15,0,85,0,en,4.212,"Action, Adventure, Crime, Romance",,United States of America,English,1977.0,1970.0,1970s
+37626,St. Ives,5.615,39,Released,1976-02-24,0,94,0,en,7.74,"Action, Crime, Thriller",Warner Bros. Pictures,United States of America,English,1976.0,1970.0,1970s
+36682,Hapkido,6.6,39,Released,1972-10-01,0,97,0,zh,6.946,Action,Orange Sky Golden Harvest,"Hong Kong, South Korea","Mandarin, Korean, Italian",1972.0,1970.0,1970s
+72882,Operation: Daybreak,6.859,39,Released,1975-11-01,0,118,0,en,7.48,"Action, War","Vista, Howard R. Schuster, American Allied Pictures, Filmové studio Barrandov","Belgium, Czechoslovakia, United States of America","English, German",1975.0,1970.0,1970s
+66775,Young Winston,6.115,39,Released,1972-07-20,0,149,0,en,4.268,"Action, Adventure, Drama, War",Columbia Pictures,"Morocco, United Kingdom","English, French",1972.0,1970.0,1970s
+51543,The Passage,6.295,39,Released,1979-03-09,0,99,0,en,7.868,"Action, Drama, War","United Artists, Hemdale Film, Passage Films, Monday Films",United Kingdom,English,1979.0,1970.0,1970s
+62001,Cuba,5.513,39,Released,1979-12-21,0,122,0,en,8.415,"Action, Drama, Romance, Thriller, Adventure, War",United Artists,United States of America,"German, English, Spanish, French",1979.0,1970.0,1970s
+47737,Gold,5.6,39,Released,1974-06-08,0,120,0,en,6.278,"Action, Adventure, Drama, Thriller, Romance","Killarney Film Studios, Avton Films",United Kingdom,English,1974.0,1970.0,1970s
+22124,Executioners from Shaolin,6.744,39,Released,1977-02-16,0,98,0,zh,5.103,Action,Shaw Brothers,Hong Kong,Mandarin,1977.0,1970.0,1970s
+52809,Brothers Till We Die,6.9,38,Released,1977-08-18,0,95,0,it,1.891,"Thriller, Action, Crime","Dania Film, Medusa Distribuzione",Italy,Italian,1977.0,1970.0,1970s
+107327,Figures in a Landscape,6.2,38,Released,1970-11-12,0,110,0,en,4.102,"Thriller, Action","Cinema Center 100 Productions, Cinecrest",United Kingdom,English,1970.0,1970.0,1970s
+62852,Zero Woman: Red Handcuffs,6.303,38,Released,1974-05-21,0,88,0,ja,4.103,"Thriller, Action, Crime, Drama",Toei Company,Japan,Japanese,1974.0,1970.0,1970s
+42267,White Line Fever,6.132,38,Released,1975-07-16,0,90,0,en,5.23,"Romance, Action, Crime, Drama","White Line Fever Syndicate, International Cinemedia Center, Columbia Pictures","Canada, United States of America",English,1975.0,1970.0,1970s
+94809,Violent Naples,6.797,37,Released,1976-08-07,0,95,0,it,4.102,"Thriller, Action, Crime",Paneuropean Production Pictures,"Italy, France",Italian,1976.0,1970.0,1970s
+38361,"At Home Among Strangers, a Stranger Among His Own",6.959,37,Released,1974-11-11,0,97,0,ru,3.855,"Action, Drama, Western",Mosfilm,Soviet Union,Russian,1974.0,1970.0,1970s
+42531,Wild Rovers,6.581,37,Released,1971-06-23,0,136,0,en,3.364,"Action, Western",Metro-Goldwyn-Mayer,United States of America,English,1971.0,1970.0,1970s
+54182,Dirty Ho,7.194,36,Released,1979-08-04,0,103,0,cn,6.77,"Action, Comedy",Shaw Brothers,Hong Kong,Cantonese,1979.0,1970.0,1970s
+18758,To Kill with Intrigue,5.486,36,Released,1977-07-22,0,106,0,zh,6.185,"Action, Drama",Lo Wei Motion Picture Co.,"Hong Kong, South Korea","Cantonese, Mandarin",1977.0,1970.0,1970s
+25266,Fear Is the Key,5.8,36,Released,1972-12-26,0,103,0,en,5.4,"Action, Crime, Drama, Thriller","Paramount, Anglo-EMI",United Kingdom,English,1972.0,1970.0,1970s
+32303,Mitchell,3.167,36,Released,1975-09-10,0,97,0,en,4.003,"Crime, Drama, Action","Allied Artists Pictures, Essex Enterprises, Lorimar Productions",United States of America,English,1975.0,1970.0,1970s
+47634,The Bullet Train,6.556,36,Released,1975-07-05,0,152,0,ja,8.957,"Action, Crime, Drama, Thriller",Toei Company,Japan,Japanese,1975.0,1970.0,1970s
+38654,When Eight Bells Toll,5.7,36,Released,1971-03-09,0,94,0,en,8.61,"Action, Thriller, Adventure","Winkast Film Productions, Jerry Gershwin-Elliott Kastner",United Kingdom,English,1971.0,1970.0,1970s
+39901,Knockabout,6.75,36,Released,1979-04-12,0,92,0,cn,5.716,"Action, Comedy, Crime",Orange Sky Golden Harvest,Hong Kong,Cantonese,1979.0,1970.0,1970s
+2036,Avalanche Express,4.569,36,Released,1979-09-27,0,85,0,en,4.188,"Action, Thriller",Lorimar Productions,"Ireland, United States of America","English, Russian",1979.0,1970.0,1970s
+71851,Graveyard of Honor,6.792,36,Released,1975-02-15,0,94,0,ja,6.159,"Crime, Drama, Action, Thriller",Toei Company,Japan,Japanese,1975.0,1970.0,1970s
+29039,The Arena,5.528,36,Released,1974-03-13,0,82,0,en,6.105,"Action, Adventure","Rover Film, New World Pictures, San Jacinto Productions, Dany Film","Italy, United States of America",English,1974.0,1970.0,1970s
+18735,Magnificent Bodyguards,6.278,36,Released,1978-04-27,0,101,0,zh,6.366,Action,Lo Wei Motion Picture Co.,Hong Kong,"Mandarin, German, Russian",1978.0,1970.0,1970s
+65320,Rulers of the City,6.431,36,Released,1976-12-03,0,85,0,it,5.062,"Action, Comedy, Crime","Divina-Film, Seven Star Film, Cineproduzioni Daunia 70","Italy, Germany",Italian,1976.0,1970.0,1970s
+62715,Assassination on the Tiber,6.2,35,Released,1979-10-12,0,92,0,it,5.129,"Comedy, Crime, Action",Cinemaster,Italy,Italian,1979.0,1970.0,1970s
+40813,The Street Fighter's Last Revenge,5.714,35,Released,1974-11-22,0,83,0,ja,5.746,"Action, Crime",Toei Company,Japan,"English, Japanese",1974.0,1970.0,1970s
+52914,Hit Squad,6.314,35,Released,1976-10-29,0,105,0,it,4.41,"Comedy, Action",Cinemaster,Italy,Italian,1976.0,1970.0,1970s
+29737,Greased Lightning,6.371,35,Released,1977-07-01,0,96,0,en,5.337,"Action, Comedy, Drama",Third World Cinema,United States of America,English,1977.0,1970.0,1970s
+90092,Street Law,6.8,35,Released,1974-09-17,0,105,0,it,3.411,"Action, Thriller",Capital Film,Italy,Italian,1974.0,1970.0,1970s
+28735,Deathsport,4.286,35,Released,1978-04-01,0,82,0,en,5.161,"Action, Thriller, Science Fiction",New World Pictures,United States of America,English,1978.0,1970.0,1970s
+102961,Seven,5.8,34,Released,1979-09-07,0,100,0,en,6.282,"Action, Drama",,United States of America,English,1979.0,1970.0,1970s
+60269,Mad Dog Morgan,6.086,34,Released,1976-07-09,0,102,0,en,5.684,"Action, Crime, Drama, Western","Mad Dog, Krystal Motion Picture Productions",Australia,English,1976.0,1970.0,1970s
+53155,Free Hand for a Tough Cop,6.5,34,Released,1976-08-27,0,90,0,it,5.903,"Action, Crime",Variety Film Production,Italy,Italian,1976.0,1970.0,1970s
+84209,Busting,6.059,34,Released,1974-02-27,0,92,0,en,5.544,"Crime, Drama, Action",Chartoff-Winkler Productions,United States of America,English,1974.0,1970.0,1970s
+79989,Bride of the Incredible Hulk,6.9,34,Released,1978-09-22,0,95,0,en,5.332,"Science Fiction, Action, Drama, TV Movie",Universal Television,United States of America,English,1978.0,1970.0,1970s
+76294,Raining in the Mountain,6.985,34,Released,1979-07-11,0,120,0,zh,5.585,"Action, Adventure, Drama",Lo & Hu Company Productions Ltd.,"Hong Kong, South Korea, Taiwan",Mandarin,1979.0,1970.0,1970s
+45817,The Kremlin Letter,5.971,34,Released,1970-02-01,0,120,6095000,en,7.778,"Drama, Action, Thriller",20th Century Fox,United States of America,"Russian, English",1970.0,1970.0,1970s
+5465,The Million Game,6.9,34,Released,1970-10-18,0,96,0,de,2.37,"Action, Drama, Thriller",WDR,Germany,German,1970.0,1970.0,1970s
+64912,Battles Without Honor and Humanity: Final Episode,7.353,34,Released,1974-06-29,0,100,0,ja,5.739,"Action, Drama, Crime",Toei Company,Japan,Japanese,1974.0,1970.0,1970s
+21613,Street Mobster,6.794,34,Released,1972-05-06,0,92,0,ja,8.448,"Crime, Action, Thriller",Toei Company,Japan,Japanese,1972.0,1970.0,1970s
+47313,Sister Street Fighter,6.5,34,Released,1974-08-31,0,86,0,ja,5.398,"Action, Crime","Toei Company, New Line Cinema",Japan,Japanese,1974.0,1970.0,1970s
+127475,The Revengers,5.682,33,Released,1972-06-21,0,106,0,en,6.86,"Action, Western, Crime","Cinema Center Films, Estudios Churubusco Azteca, National General Pictures","Mexico, United States of America",English,1972.0,1970.0,1970s
+46278,Iphigenia,6.955,33,Released,1977-09-10,0,127,0,el,3.58,"Action, Drama",Greek Film Centre,Greece,Greek,1977.0,1970.0,1970s
+46736,Mad Monkey Kung Fu,6.7,33,Released,1979-10-05,0,116,0,cn,4.065,Action,Shaw Brothers,Hong Kong,"Cantonese, Mandarin, Portuguese",1979.0,1970.0,1970s
+37582,Sleeping Dogs,5.7,33,Released,1977-10-06,0,107,308205,en,4.898,"Action, Thriller, Drama","New Zealand Film Commission, Aardvark Films, Broadbank Investments",New Zealand,English,1977.0,1970.0,1970s
+3162,Blackenstein,3.121,33,Released,1973-08-03,0,87,0,en,2.537,"Science Fiction, Action, Horror",Frisco Productions Limited,United States of America,English,1973.0,1970.0,1970s
+21537,Not Scared to Die,5.8,33,Released,1973-01-12,0,87,0,cn,4.271,"Action, Drama, History",Great Earth Film Company,Hong Kong,Cantonese,1973.0,1970.0,1970s
+92272,The Organization,5.97,33,Released,1971-10-20,0,106,0,en,6.331,"Drama, Action, Thriller, Crime",The Mirisch Company,United States of America,English,1971.0,1970.0,1970s
+165282,Wolf Guy,6.045,33,Released,1975-04-04,0,86,0,ja,3.527,"Crime, Horror, Action",Toei Company,Japan,Japanese,1975.0,1970.0,1970s
+213955,The Green Hornet,6.8,33,Released,1974-03-21,0,90,0,en,3.94,"Action, Comedy",Constantin Film,,"German, English",1974.0,1970.0,1970s
+91618,Terminal Island,5.545,33,Released,1973-06-22,0,88,0,en,5.269,"Action, Drama, Thriller",Dimension Pictures,United States of America,English,1973.0,1970.0,1970s
+78076,Hell Up In Harlem,5.409,33,Released,1973-12-01,0,94,0,en,5.699,"Action, Thriller",American International Pictures,United States of America,English,1973.0,1970.0,1970s
+5742,"Cherry, Harry & Raquel!",5.8,33,Released,1970-04-22,0,71,90000,en,5.11,"Action, Comedy","Panamint Film, Eve Productions",United States of America,"English, Swedish",1970.0,1970.0,1970s
+34792,Petey Wheatstraw,5.455,33,Released,1977-11-01,0,99,0,en,3.029,"Fantasy, Action, Comedy, Horror",Comedian Intl Enterprise Productions (C.I.E.),United States of America,English,1977.0,1970.0,1970s
+29352,Super Stooges vs the Wonder Women,5.9,33,Released,1974-04-11,0,105,0,it,4.999,"Science Fiction, Action, Adventure, Comedy, Fantasy","Shaw Brothers, Cinematográfica Pelimex, A Erre Cinematografica","Hong Kong, Italy, Mexico",Italian,1974.0,1970.0,1970s
+54864,The Young Tiger,6.2,32,Released,1973-09-06,0,88,0,zh,4.456,Action,South Sea Film Co.,Hong Kong,Mandarin,1973.0,1970.0,1970s
+38152,The Spikes Gang,6.719,32,Released,1974-04-11,0,96,0,en,5.498,"Western, Action","Duo Productions, The Mirisch Company, Sanford Productions (III), United Artists",United States of America,English,1974.0,1970.0,1970s
+42450,Macon County Line,6.047,32,Released,1974-08-08,18000000,89,225000,en,5.927,"Drama, Action",Max Baer Productions,United States of America,English,1974.0,1970.0,1970s
+38082,Love and Bullets,6.047,32,Released,1979-04-05,0,103,8000000,en,4.307,"Crime, Drama, Action","ITC Entertainment, Sir Lew Grade (ITC)",United Kingdom,English,1979.0,1970.0,1970s
+76519,La Menace,5.8,32,Released,1977-09-28,0,117,0,fr,9.495,"Action, Crime, Thriller","Les Productions du Daunou, Viaduc Productions, Canafox Films, Citeca Productions, L.C.J. Editions & Productions",France,French,1977.0,1970.0,1970s
+62762,The Chinese Boxer,6.438,32,Released,1970-11-26,0,90,0,zh,5.285,Action,Shaw Brothers,Hong Kong,Mandarin,1970.0,1970.0,1970s
+127091,"Shoot First, Die Later",6.75,32,Released,1974-07-12,0,94,0,it,4.377,"Action, Crime, Thriller","Cinemaster, Mara Films, Mount Street Film","France, Italy",Italian,1974.0,1970.0,1970s
+14937,Stone,5.903,31,Released,1974-01-02,0,103,0,en,6.974,"Action, Crime, Thriller",Hedon Productions,Australia,English,1974.0,1970.0,1970s
+25639,Xenogenesis,4.9,31,Released,1978-01-01,0,12,0,en,2.161,"Science Fiction, Action",Xenogen Production,United States of America,,1978.0,1970.0,1970s
+34546,Shogun's Samurai,7.1,31,Released,1978-01-21,0,130,0,ja,4.402,"Action, Drama, Adventure",Toei Company,Japan,Japanese,1978.0,1970.0,1970s
+64316,Warriors Two,7.2,31,Released,1978-12-28,0,95,0,cn,8.386,"Action, Drama",Orange Sky Golden Harvest,Hong Kong,Cantonese,1978.0,1970.0,1970s
+85673,TNT Jackson,4.903,31,Released,1974-06-08,0,72,0,en,4.884,"Action, Thriller","New World Pictures, HPS Productions","Philippines, United States of America","English, Tagalog",1974.0,1970.0,1970s
+64363,Blood Brothers,6.3,31,Released,1973-02-24,0,118,0,zh,5.404,"Action, Drama",Shaw Brothers,Hong Kong,Mandarin,1973.0,1970.0,1970s
+86256,Tarkan and the Blood of the Vikings,5.4,31,Released,1971-11-01,0,86,0,tr,3.737,"Adventure, Fantasy, History, Action","Arzu Film, Mimeray (Afiş), Acar Film (Seslendirme), Tuna Film, Ören Film",Turkey,Turkish,1971.0,1970.0,1970s
+55628,The Last Remake of Beau Geste,5.3,31,Released,1977-06-15,0,85,0,en,6.732,"Adventure, Action, Comedy",Universal Pictures,United States of America,English,1977.0,1970.0,1970s
+120100,The Crook,7.2,31,Released,1970-11-20,0,120,0,fr,4.01,"Action, Thriller, Crime","Les Films 13, Les Films Ariane, Les Productions Artistes Associés, PEA","France, Italy",French,1970.0,1970.0,1970s
+24444,Zatoichi Meets the One-Armed Swordsman,6.6,31,Released,1971-01-13,0,94,0,ja,4.5,"Adventure, Action, Drama","Katsu Production, Orange Sky Golden Harvest, Dainichi-Eihai, Daiei Film","Hong Kong, Japan","Mandarin, Japanese",1971.0,1970.0,1970s
+116445,Wonder Women,4.383,30,Released,1973-04-25,0,82,110000,en,2.919,"Action, Horror, Science Fiction, Thriller","American National Enterprises, General Film Corporation","Philippines, United States of America","English, Tagalog",1973.0,1970.0,1970s
+59352,The Man Who Stole the Sun,7.2,30,Released,1979-10-06,0,147,0,ja,7.553,"Comedy, Crime, Thriller, Action, Science Fiction","Kitty Films, Tristone Entertainment",Japan,Japanese,1979.0,1970.0,1970s
+44697,Take a Hard Ride,5.34,30,Released,1975-10-29,0,103,0,en,5.572,"Action, Western","Bernsen-Ludwig-Bercovici Production, Cine Y Television, Euro International Film","Italy, Spain, United States of America",English,1975.0,1970.0,1970s
+50569,The Boxer from Shantung,6.5,30,Released,1972-02-11,0,134,520005,zh,6.611,"Action, Crime, Drama",Shaw Brothers,Hong Kong,Mandarin,1972.0,1970.0,1970s
+85126,Hickey & Boggs,5.533,30,Released,1972-10-04,0,111,0,en,2.813,"Crime, Action",Film Guarantors,United States of America,English,1972.0,1970.0,1970s
+62071,The Flying Guillotine,6.7,30,Released,1975-02-18,0,105,0,zh,4.971,Action,Shaw Brothers,Hong Kong,Mandarin,1975.0,1970.0,1970s
+38020,Planet of Dinosaurs,3.8,30,Released,1977-11-18,0,84,0,en,3.596,"Science Fiction, Thriller, Action",Deathbeast Productions,United States of America,English,1977.0,1970.0,1970s
+7008,The Wilby Conspiracy,6.4,30,Released,1975-02-01,0,105,0,en,6.097,"Action, Adventure, Drama, Thriller","Baum/Dantine Productions, Optimus Productions",United Kingdom,English,1975.0,1970.0,1970s
+1732,The Prisoner of Zenda,5.717,30,Released,1979-08-17,0,108,0,en,3.941,"Action, Adventure, Comedy",Universal Pictures,United States of America,"English, Spanish, German",1979.0,1970.0,1970s
+63172,The Year 01,6.7,30,Released,1973-02-22,0,90,0,fr,4.635,"Comedy, Action","UZ Productions, Artédis",France,French,1973.0,1970.0,1970s
+42242,Swashbuckler,6.117,30,Released,1976-07-29,0,101,0,en,7.105,"Adventure, Action, Comedy",Universal Pictures,United States of America,English,1976.0,1970.0,1970s
+3541,The Mad Dog Killer,5.85,30,Released,1977-10-29,0,95,0,it,4.716,"Action, Thriller, Crime","Supercine, Rewind Film","Spain, Italy",Italian,1977.0,1970.0,1970s
+19946,A Man Called Blade,6.6,30,Released,1977-08-13,0,96,0,it,5.852,"Western, Action","Devon Film, Intes Corporation",Italy,Italian,1977.0,1970.0,1970s
+71056,Troubleshooters,6.5,30,Released,1971-04-07,0,104,0,fr,3.016,"Action, Comedy, Crime",Gaumont,France,French,1971.0,1970.0,1970s
+161460,You Can't Win 'Em All,5.9,30,Released,1970-07-23,0,97,0,en,5.644,"War, Adventure, Comedy, Action","SRO Pictures, Columbia Pictures","Turkey, United Kingdom, United States of America",English,1970.0,1970.0,1970s
+90351,Sympathy for the Underdog,7.0,29,Released,1971-01-12,0,93,0,ja,4.725,"Drama, Action, Crime",Toei Company,Japan,Japanese,1971.0,1970.0,1970s
+79645,The Grissom Gang,6.517,29,Released,1971-05-28,0,128,0,en,8.93,"Drama, Action, Thriller, Crime","ABC Pictures, The Associates & Aldrich Company, Cinerama Releasing Corporation",United States of America,English,1971.0,1970.0,1970s
+54283,Zatoichi Goes to the Fire Festival,6.4,29,Released,1970-08-12,0,96,0,ja,4.358,"Adventure, Action, Drama","Katsu Production, Dainichi-Eihai, Daiei Film",Japan,Japanese,1970.0,1970.0,1970s
+29416,Horror of the Blood Monsters,3.1,29,Released,1970-02-01,0,85,0,en,3.793,"Action, Horror, Science Fiction","Independent International Pictures (I-I), Tal Productions",United States of America,English,1970.0,1970.0,1970s
+48297,Invincible Shaolin,6.276,29,Released,1978-11-19,0,106,0,zh,6.4,"Action, Drama",Shaw Brothers,Hong Kong,"Cantonese, Mandarin",1978.0,1970.0,1970s
+84285,Von Richthofen and Brown,6.143,28,Released,1971-06-30,0,97,0,en,5.522,"War, Drama, Action",,"Ireland, United States of America",English,1971.0,1970.0,1970s
+20628,Skin Game,6.6,28,Released,1971-09-30,0,102,0,en,3.845,"Action, Comedy, Western","Cherokee Productions, Warner Bros. Pictures",United States of America,English,1971.0,1970.0,1970s
+59902,Bobbie Jo and the Outlaw,4.321,28,Released,1976-03-01,0,89,300000,en,5.7,"Action, Drama, Crime",American International Pictures,United States of America,English,1976.0,1970.0,1970s
+39979,The Big Racket,6.75,28,Released,1976-08-12,0,100,0,it,6.091,"Action, Thriller, Crime",Cinemaster,Italy,Italian,1976.0,1970.0,1970s
+53102,The California Kid,6.25,28,Released,1974-09-25,0,74,0,en,4.822,"Action, Thriller, TV Movie","Universal Television, American Broadcasting Company (ABC)",United States of America,English,1974.0,1970.0,1970s
+42486,Napoleon and Samantha,6.107,28,Released,1972-07-05,0,92,0,en,7.028,"Action, Adventure, Drama, Family",Walt Disney Productions,United States of America,English,1972.0,1970.0,1970s
+161620,Wonder Woman,5.036,28,Released,1974-03-12,0,75,0,en,4.351,"Action, Adventure, Fantasy, TV Movie",Warner Bros. Television,United States of America,English,1974.0,1970.0,1970s
+17128,Hanzo the Razor: The Snare,6.2,28,Released,1973-08-11,0,89,0,ja,4.179,"History, Action, Drama","Katsu Production, TOHO",Japan,Japanese,1973.0,1970.0,1970s
+28489,Syndicate Sadists,5.8,28,Released,1975-08-16,0,90,0,it,5.935,"Action, Crime, Drama","Dania Film, Medusa Distribuzione",Italy,Italian,1975.0,1970.0,1970s
+21949,Trouble Man,6.321,28,Released,1972-11-01,0,99,0,en,9.1,"Crime, Action, Thriller",20th Century Fox,United States of America,English,1972.0,1970.0,1970s
+45736,Shaolin Temple,5.911,28,Released,1976-12-22,0,126,0,zh,5.898,"Action, Adventure","Shaw Brothers, Chang's Film Company",Hong Kong,Mandarin,1976.0,1970.0,1970s
+72639,The Marseille Contract,6.0,28,Released,1974-09-04,0,91,2000000,en,4.153,"Crime, Thriller, Action","Productions et Éditions Cinématographiques Françaises, Kettledrum Films","France, United Kingdom","English, French",1974.0,1970.0,1970s
+26875,The Magic Blade,6.6,28,Released,1976-07-10,0,97,0,zh,4.132,Action,Shaw Brothers,Hong Kong,Mandarin,1976.0,1970.0,1970s
+140648,City on Fire,5.0,28,Released,1979-07-11,0,106,0,en,4.829,Action,"Astral Films, Canadian Film Development Corporation (CFDC)","Canada, United States of America",English,1979.0,1970.0,1970s
+34459,"Sheba, Baby",5.8,28,Released,1975-03-26,0,90,0,en,4.034,"Action, Drama, Thriller","American International Pictures, Mid-America Pictures",United States of America,English,1975.0,1970.0,1970s
+51429,Female Yakuza Tale,6.1,27,Released,1973-06-06,0,86,0,ja,1.995,"Action, Crime, Drama",Toei Company,Japan,Japanese,1973.0,1970.0,1970s
+64651,Stray Cat Rock: Sex Hunter,6.333,27,Released,1970-09-01,0,86,0,ja,3.962,"Action, Thriller",Nikkatsu Corporation,Japan,Japanese,1970.0,1970.0,1970s
+42326,Silver Saddle,6.4,27,Released,1978-04-20,0,100,0,it,6.178,"Action, Western",Rizzoli Film,Italy,Italian,1978.0,1970.0,1970s
+17129,Hanzo the Razor: Who's Got the Gold?,5.8,27,Released,1974-02-09,0,84,0,ja,4.691,"Action, Drama","TOHO, Katsu Production",Japan,Japanese,1974.0,1970.0,1970s
+72412,Brass Target,6.0,27,Released,1978-12-22,0,111,0,en,3.79,Action,Metro-Goldwyn-Mayer,United States of America,"English, French, German",1978.0,1970.0,1970s
+44914,The Butterfly Murders,6.538,26,Released,1979-07-20,0,88,0,cn,1.962,"Mystery, Fantasy, Thriller, Horror, Action",Seasonal Film Corporation,Hong Kong,Cantonese,1979.0,1970.0,1970s
+56095,The Invincible Armour,6.615,26,Released,1977-06-29,1191146,90,0,zh,9.129,"Thriller, Action",Lai Wah Film Company,"Hong Kong, Taiwan",Mandarin,1977.0,1970.0,1970s
+56259,Werewolves on Wheels,4.885,26,Released,1971-08-11,0,85,265000,en,3.998,"Action, Horror",South Street Films,United States of America,English,1971.0,1970.0,1970s
+64576,Stray Cat Rock: Delinquent Girl Boss,5.865,26,Released,1970-05-02,0,81,0,ja,5.168,"Drama, Crime, Thriller, Action, Music","Nikkatsu Corporation, Horipro",Japan,Japanese,1970.0,1970.0,1970s
+66759,The Battle Wizard,5.8,26,Released,1977-09-09,0,77,0,zh,3.19,"Action, Fantasy",Shaw Brothers,Hong Kong,Mandarin,1977.0,1970.0,1970s
+96460,Violent City,6.0,25,Released,1975-08-13,0,86,0,it,2.647,"Crime, Action",Flaminia Produzioni Cinematografiche,Italy,Italian,1975.0,1970.0,1970s
+192871,The Fate of Lee Khan,6.58,25,Released,1973-12-06,0,105,0,zh,6.756,"Action, Adventure",Orange Sky Golden Harvest,"Hong Kong, Taiwan",Mandarin,1973.0,1970.0,1970s
+30489,The Fighting Fists of Shanghai Joe,4.7,25,Released,1973-12-28,0,92,0,it,3.483,"Western, Action","Compagnia Cinematografica Champion, C.B.A. Produttori e Distributori Associati",Italy,Italian,1973.0,1970.0,1970s
+37994,Ecstasy of the Angels,5.4,25,Released,1972-03-11,0,89,0,ja,5.172,"Action, Drama, Romance","Wakamatsu Production, Art Theatre Guild",Japan,Japanese,1972.0,1970.0,1970s
+13513,Kid with the Golden Arm,6.78,25,Released,1979-11-02,0,86,0,zh,7.855,"Action, Drama",Shaw Brothers,Hong Kong,Mandarin,1979.0,1970.0,1970s
+47050,Street Warriors,6.74,25,Released,1977-12-23,0,103,0,es,3.117,"Action, Drama, Crime","Films Zodíaco, Profilmes",Spain,Spanish,1977.0,1970.0,1970s
+68635,Women in Cellblock 9,4.5,25,Released,1978-03-17,0,75,0,de,29.593,"Drama, Action, Crime",Elite Film,Switzerland,"English, German",1978.0,1970.0,1970s
+438561,Spider-Man,6.3,25,Released,1978-07-22,0,24,0,ja,3.094,"Action, Adventure, Science Fiction","Marvel Productions, Toei Company",Japan,Japanese,1978.0,1970.0,1970s
+84658,Bonnie's Kids,5.64,25,Released,1973-02-08,0,105,0,en,2.917,"Action, Drama, Crime","Tommy J. Productions, General Film Corporation",United States of America,English,1973.0,1970.0,1970s
+79194,God's Gun,5.1,25,Released,1976-02-01,0,97,0,it,5.432,"Action, Western","Dunamis Cinematografica, Rovi, The Irwin Yablans Company, Golan-Globus Productions, Cannon Group","Israel, Italy",Italian,1976.0,1970.0,1970s
+36261,The Heroic Ones,6.52,25,Released,1970-08-14,0,121,0,zh,5.728,"Action, Drama, History",Shaw Brothers,Hong Kong,Mandarin,1970.0,1970.0,1970s
+55729,Santo and Blue Demon vs. Dracula and the Wolf Man,5.66,25,Released,1973-07-26,0,90,0,es,2.757,"Action, Adventure, Horror",Cinematográfica Calderón S.A.,Mexico,Spanish,1973.0,1970.0,1970s
+54284,Zatoichi at Large,6.3,25,Released,1972-01-15,0,88,0,ja,3.577,"Adventure, Action, Drama","TOHO, Katsu Production",Japan,Japanese,1972.0,1970.0,1970s
+53321,Fury of the Dragon,5.2,25,Released,1976-10-14,0,89,0,en,2.163,"Action, Adventure, Crime",,United States of America,English,1976.0,1970.0,1970s
+28736,Hot Lead & Cold Feet,6.1,24,Released,1978-07-05,0,90,0,en,6.824,"Action, Comedy, Family, Western",Walt Disney Productions,United States of America,English,1978.0,1970.0,1970s
+41383,Five Shaolin Masters,7.5,24,Released,1974-12-25,0,110,0,zh,5.495,"Action, Drama","Chang's Film Company, Shaw Brothers","Hong Kong, Taiwan",Mandarin,1974.0,1970.0,1970s
+77403,Disco Godfather,5.729,24,Released,1979-09-04,0,93,0,en,3.803,"Action, Comedy, Crime",Generation International,United States of America,English,1979.0,1970.0,1970s
+89552,Bohachi Bushido: Code of the Forgotten Eight,7.0,24,Released,1973-02-03,0,81,0,ja,8.452,Action,Toei Company,Japan,Japanese,1973.0,1970.0,1970s
+104974,Captain Apache,4.354,24,Released,1971-10-27,0,94,0,en,4.919,"Action, Western","Benmar Productions, Scotia International","Spain, United Kingdom",English,1971.0,1970.0,1970s
+140966,Pirates of the 20th Century,6.0,24,Released,1979-12-10,0,83,0,ru,3.078,"Adventure, Action",Gorky Film Studios,Soviet Union,Russian,1979.0,1970.0,1970s
+39771,The Lady in Red,5.652,23,Released,1979-07-01,0,93,0,en,7.246,"Action, Thriller, Crime, Romance",New World Pictures,United States of America,English,1979.0,1970.0,1970s
+70490,Massacre Mafia Style,5.792,23,Released,1974-12-19,0,82,0,en,2.716,"Action, Crime, Drama, Thriller",,United States of America,"Italian, English",1974.0,1970.0,1970s
+104246,The Tiger Is Still Alive: Sandokan to the Rescue,6.0,23,Released,1977-12-22,0,130,0,it,3.831,"Action, Adventure",,,Italian,1977.0,1970.0,1970s
+104335,The Black Corsair,5.565,23,Released,1976-12-22,0,126,0,it,5.298,"Action, Adventure",Rizzoli Film,Italy,Italian,1976.0,1970.0,1970s
+132001,Street Warriors II,5.6,23,Released,1979-01-01,0,100,0,es,5.988,"Crime, Drama, Action","Prozesa, Films Zodíaco",Spain,Spanish,1979.0,1970.0,1970s
+5656,Black Snake,5.283,23,Released,1973-03-28,0,82,300000,en,3.803,"Adventure, Action, Thriller",New Deal Productions,United States of America,English,1973.0,1970.0,1970s
+55781,Terrifying Girls' High School: Lynch Law Classroom,6.1,23,Released,1973-03-31,0,89,0,ja,4.859,"Action, Crime, Thriller",Toei Company,Japan,Japanese,1973.0,1970.0,1970s
+71298,Muqaddar Ka Sikandar,6.2,23,Released,1978-10-27,0,189,0,hi,3.062,"Romance, Drama, Action",,India,"Hindi, Urdu",1978.0,1970.0,1970s
+54307,Zatoichi's Conspiracy,6.7,23,Released,1973-04-21,0,88,0,ja,3.377,"Action, Drama","TOHO, Katsu Production",Japan,Japanese,1973.0,1970.0,1970s
+54306,Zatoichi in Desperation,6.3,23,Released,1972-09-02,0,92,0,ja,4.8,"Adventure, Action, Drama","TOHO, Katsu Production",Japan,Japanese,1972.0,1970.0,1970s
+63438,Treasure of Matecumbe,6.4,23,Released,1976-07-01,0,117,0,en,4.427,"Action, Adventure, Family, Western",Walt Disney Productions,United States of America,English,1976.0,1970.0,1970s
+106155,A Special Cop in Action,6.283,23,Released,1976-11-27,0,98,0,it,4.237,"Thriller, Action, Crime",New Film Production,Italy,Italian,1976.0,1970.0,1970s
+63340,Three the Hard Way,6.239,23,Released,1974-06-26,0,89,0,en,6.391,Action,Allied Artists Pictures,United States of America,English,1974.0,1970.0,1970s
+103236,Zanjeer,6.7,23,Released,1973-05-11,0,146,0,hi,3.211,Action,Prakash Mehra Productions,India,Hindi,1973.0,1970.0,1970s
+87774,Bucktown,5.652,23,Released,1975-07-02,0,94,0,en,3.535,Action,"Plitt Theaters, American International Pictures, Essaness Pictures",United States of America,English,1975.0,1970.0,1970s
+72455,Walking Tall Part II,5.5,23,Released,1975-09-28,0,109,0,en,6.388,"Action, Adventure, Drama, Crime","Bing Crosby Productions, Fuqua Industries, Wometco Enterprises",United States of America,English,1975.0,1970.0,1970s
+42551,Sky Riders,6.136,22,Released,1976-03-26,0,91,0,en,3.665,"Action, Adventure",20th Century Fox,United States of America,"Greek, English",1976.0,1970.0,1970s
+3214,Santo and Blue Demon vs. Dr. Frankenstein,6.114,22,Released,1974-10-31,0,95,0,es,2.013,"Horror, Action",Cinematográfica Calderón S.A.,Mexico,Spanish,1974.0,1970.0,1970s
+113105,The War of the Robots,3.0,22,Released,1978-04-26,0,99,0,it,4.79,"Action, Science Fiction","Nais Film, Koala Cinematografica",Italy,Italian,1978.0,1970.0,1970s
+59402,Shaolin Mantis,6.5,22,Released,1978-06-28,0,96,0,zh,6.352,"Action, Drama, History",Shaw Brothers,Hong Kong,Mandarin,1978.0,1970.0,1970s
+102712,"Superbug, the Craziest Car in the World",6.8,22,Released,1975-03-14,0,96,0,de,1.378,"Comedy, Action",Barbara Fim GmbH (München),Germany,German,1975.0,1970.0,1970s
+85255,… tick… tick… tick…,6.591,22,Released,1970-01-09,0,100,0,en,1.481,"Drama, Action",Metro-Goldwyn-Mayer,United States of America,English,1970.0,1970.0,1970s
+29582,The Odd Angry Shot,5.9,22,Released,1979-03-01,0,92,600000,en,4.492,"War, Action, Comedy","New South Wales Film Corp., Australian Film Commission, Samson Productions Pty. Ltd.",Australia,English,1979.0,1970.0,1970s
+73990,G.I. Samurai,6.205,22,Released,1979-09-17,0,139,0,ja,4.835,"Action, Science Fiction, War",KADOKAWA,Japan,Japanese,1979.0,1970.0,1970s
+26569,The 7 Grandmasters,6.4,22,Released,1978-11-01,0,89,0,zh,3.47,Action,Hong Hwa International Films (H.K.) Ltd.,Taiwan,Mandarin,1978.0,1970.0,1970s
+78035,Enter the Fat Dragon,6.591,22,Released,1978-07-13,0,103,0,cn,4.871,"Action, Comedy",H.K. Fong Ming Motion Picture Company,Hong Kong,"English, Mandarin, Cantonese",1978.0,1970.0,1970s
+31251,Angels' Brigade,2.8,22,Released,1979-02-01,0,97,0,en,1.831,"Action, Comedy",Greydon Clark Productions,United States of America,English,1979.0,1970.0,1970s
+85837,Detroit 9000,5.3,22,Released,1973-08-01,0,106,0,en,5.238,"Drama, Action, Crime",Holly Hill Productions,United States of America,"English, German",1973.0,1970.0,1970s
+3701,Gang War in Milan,6.5,22,Released,1973-02-21,0,90,0,it,1.976,"Action, Crime, Thriller",Telemondial,Italy,Italian,1973.0,1970.0,1970s
+58447,Three Giant Men,4.091,22,Released,1973-01-01,0,81,0,tr,3.637,Action,Yerli Film,Turkey,Turkish,1973.0,1970.0,1970s
+46957,Intimate Confessions of a Chinese Courtesan,6.045,22,Released,1972-07-09,0,97,0,zh,6.879,"Action, Drama",Shaw Brothers,Hong Kong,Mandarin,1972.0,1970.0,1970s
+65448,Penitentiary,5.386,22,Released,1979-12-01,0,99,0,en,3.851,"Action, Drama, Crime",,United States of America,English,1979.0,1970.0,1970s
+94752,The Doll Squad,4.524,21,Released,1973-09-19,0,101,0,en,4.318,"Action, Thriller",Dinero Productions,United States of America,English,1973.0,1970.0,1970s
+114609,Death Rage,5.5,21,Released,1976-10-22,0,98,0,it,3.746,"Thriller, Action, Crime",Giovine,Italy,"English, Italian",1976.0,1970.0,1970s
+74619,Mazinger Z vs. Devilman,5.6,21,Released,1973-07-18,0,43,0,ja,6.798,"Animation, Adventure, Action","Toei Animation, Dynamic Planning",Japan,Japanese,1973.0,1970.0,1970s
+22396,"China 9, Liberty 37",5.0,21,Released,1978-08-04,0,105,0,it,4.396,"Action, Western","Aspa, Compagnia Europea Cinematografica","Italy, Spain","English, Italian",1978.0,1970.0,1970s
+2139,Cleopatra Jones and the Casino of Gold,5.81,21,Released,1975-07-11,0,94,0,en,2.456,"Action, Adventure, Drama","Shaw Brothers, Harbor Productions, Warner Bros. Pictures","Hong Kong, United States of America","Mandarin, English",1975.0,1970.0,1970s
+95565,The Muthers,4.762,21,Released,1976-11-01,0,83,0,en,2.887,"Drama, Action",Dimension Pictures,Philippines,"English, Spanish",1976.0,1970.0,1970s
+74379,Kidnap Syndicate,6.9,21,Released,1975-08-27,0,100,0,it,3.356,"Crime, Action",Cinemaster,Italy,Italian,1975.0,1970.0,1970s
+37571,Death Machines,4.8,21,Released,1976-09-14,0,93,0,en,2.916,Action,"Crown International Pictures, MPI",United States of America,English,1976.0,1970.0,1970s
+65594,"Crown of Russian Empire, or the Elusives Again",7.19,21,Released,1970-10-09,0,134,0,ru,2.669,"Action, Adventure, Family",Mosfilm,Soviet Union,Russian,1970.0,1970.0,1970s
+405821,Battal Gazi Destanı,6.175,21,Released,1971-12-01,0,97,0,tr,2.53,"Action, War, History","Uğur Film, Acar Film (Film Hazırlık), Acar Film (Seslendirme), Fanatik Video (DVD)",Turkey,Turkish,1971.0,1970.0,1970s
+83723,The Deadly Tower,6.4,21,Released,1975-10-18,0,100,0,en,2.486,"Drama, Thriller, Action, TV Movie",MGM Television,United States of America,English,1975.0,1970.0,1970s
+54858,The Crippled Masters,5.381,21,Released,1979-12-31,0,90,0,zh,3.873,Action,"First Distributors, New Line Cinema","Hong Kong, Taiwan","English, Mandarin",1979.0,1970.0,1970s
+77156,The House of the Dead,4.429,21,Released,1978-11-22,0,80,0,en,3.649,"Horror, Action, Thriller",Myriad Cinema International,United States of America,English,1978.0,1970.0,1970s
+108016,Trishul,6.3,20,Released,1978-05-05,0,167,0,hi,4.895,"Action, Drama, Family",Trimurti Films Pvt. Ltd.,India,Hindi,1978.0,1970.0,1970s
+64578,Yakuza Graveyard,6.4,20,Released,1976-10-30,0,97,0,ja,4.618,"Action, Crime, Drama",Toei Company,Japan,Japanese,1976.0,1970.0,1970s
+20528,Incident at Blood Pass,6.8,20,Released,1970-04-21,0,118,0,ja,1.959,"Action, Drama","TOHO, Mifune Productions",Japan,Japanese,1970.0,1970.0,1970s
+64721,Stray Cat Rock: Wild Jumbo,5.8,20,Released,1970-08-01,0,84,0,ja,4.042,"Thriller, Action, Crime, Drama","Nikkatsu Corporation, Horipro",Japan,Japanese,1970.0,1970.0,1970s
+139321,The Duel,7.0,20,Released,1971-04-21,0,103,0,zh,3.612,"Action, Drama, Crime",Shaw Brothers,Hong Kong,Mandarin,1971.0,1970.0,1970s
+83980,The Trial of Billy Jack,6.2,20,Released,1974-11-13,0,170,7,en,2.994,"Action, Drama, Music, Thriller",Taylor-Laughlin Productions,United States of America,English,1974.0,1970.0,1970s
+45398,The McKenzie Break,6.375,20,Released,1970-10-28,0,108,0,en,3.318,"Action, War",Levy-Gardner-Laven,"Ireland, United Kingdom",English,1970.0,1970.0,1970s
+88642,The Iron Super Man,5.2,20,Released,1975-07-19,0,84,0,zh,1.892,"Action, Comedy, Fantasy, Science Fiction",,"Japan, Hong Kong, Taiwan",Mandarin,1975.0,1970.0,1970s
+22092,The Swinging Cheerleaders,6.2,20,Released,1974-09-25,0,91,150000,en,3.847,"Action, Comedy",Centaur Pictures Inc.,United States of America,English,1974.0,1970.0,1970s
+28358,Bloody Friday,5.5,20,Released,1972-04-28,3500000,94,100000,de,2.693,"Crime, Action, Thriller","Divina-Film, Cineproduzioni Daunia 70, Lisa Film","Germany, Italy",German,1972.0,1970.0,1970s
+87036,Killer Clans,6.2,20,Released,1976-03-20,0,97,0,zh,4.948,"Action, Drama",Shaw Brothers,Hong Kong,Mandarin,1976.0,1970.0,1970s
+34658,Odd Couple,6.825,20,Released,1979-08-09,0,97,0,cn,5.143,"Action, Comedy",Gar Bo Films Company,Hong Kong,Cantonese,1979.0,1970.0,1970s
+46619,Yaadon Ki Baaraat,7.825,20,Released,1973-02-18,0,164,0,hi,2.689,"Music, Action, Drama",,India,Hindi,1973.0,1970.0,1970s
+48364,The Man in the Glass Booth,6.0,20,Released,1975-01-27,0,117,0,en,4.135,"Action, Drama, Thriller","The Ely Landau Organization Inc., Cinévision Ltée, The American Film Theatre",United States of America,"German, English",1975.0,1970.0,1970s
+48361,Golgo 13: Assignment Kowloon,5.3,20,Released,1977-09-15,0,93,0,ja,4.8,"Action, Adventure, Crime","Toei Company, Ga Lun Motion Pictures Co.","Hong Kong, Japan",Japanese,1977.0,1970.0,1970s
+105859,Manhunt in the City,5.8,20,Released,1975-05-08,0,90,0,it,3.213,"Action, Thriller, Crime",Aquila Cinematografica,Italy,Italian,1975.0,1970.0,1970s
+88950,'Gator Bait,5.474,19,Released,1974-10-12,0,88,0,en,5.564,"Action, Thriller",Sebastian Films Limited,United States of America,English,1974.0,1970.0,1970s
+29119,The Female Bunch,5.026,19,Released,1971-09-01,0,86,0,en,2.971,"Action, Western, Crime, Drama","Mardi Rustam Films, Dalia Productions",United States of America,English,1971.0,1970.0,1970s
+89651,Loaded Guns,4.921,19,Released,1975-01-18,0,96,0,it,4.57,"Action, Comedy, Crime",Cineproduzioni Daunia 70,Italy,Italian,1975.0,1970.0,1970s
+39881,The Iron-Fisted Monk,6.211,19,Released,1977-08-25,0,93,0,cn,8.352,"Action, Comedy, Drama",Orange Sky Golden Harvest,Hong Kong,Cantonese,1977.0,1970.0,1970s
+62919,The World of the Dead,5.9,19,Released,1970-10-01,0,90,0,es,1.493,Action,Cinematográfica Sotomayor,Mexico,Spanish,1970.0,1970.0,1970s
+11765,The Riddle of the Sands,6.1,19,Released,1979-10-02,0,103,0,en,2.048,"Action, Drama",The Rank Organisation,United Kingdom,English,1979.0,1970.0,1970s
+40486,The Lady Hermit,6.5,19,Released,1971-01-22,0,105,0,cn,2.408,Action,Shaw Brothers,Hong Kong,Mandarin,1971.0,1970.0,1970s
+74623,"Grendizer, Getter Robo G, Great Mazinger: Decisive Battle! The Great Sea Monster",6.1,19,Released,1976-07-18,0,31,0,ja,4.515,"Action, Adventure, Animation","Dynamic Planning, Toei Animation",Japan,Japanese,1976.0,1970.0,1970s
+87358,Hornets' Nest,5.737,19,Released,1970-09-08,0,110,0,en,4.268,"War, Drama, Action","Produzioni Associate Delphos, Triangle Productions","Italy, United States of America","Italian, English, German",1970.0,1970.0,1970s
+55783,Girl Boss Guerilla,6.1,19,Released,1972-08-12,0,84,0,ja,3.134,Action,Toei Company,Japan,Japanese,1972.0,1970.0,1970s
+98134,Nightmare in Badham County,6.3,19,Released,1976-11-05,0,100,0,en,3.2,"Drama, Action, TV Movie, Crime, Thriller","ABC Circle Films, American Broadcasting Company (ABC)",United States of America,English,1976.0,1970.0,1970s
+66013,Death Duel,6.5,19,Released,1977-07-06,0,90,0,zh,5.829,Action,Shaw Brothers,"China, Hong Kong",Mandarin,1977.0,1970.0,1970s
+40029,The Bamboo House of Dolls,5.105,19,Released,1973-12-21,0,110,0,zh,9.479,"Action, Drama, Horror, War",Shaw Brothers,"Hong Kong, South Korea","Cantonese, Mandarin, Danish, Japanese",1973.0,1970.0,1970s
+42544,The Stranger and the Gunfighter,5.4,19,Released,1974-01-01,0,107,0,en,4.992,"Action, Western","Champion Films, Compagnia Cinematografica Champion, Harbor Productions, Midega Film, Shaw Brothers","Hong Kong, Italy, Spain","English, Italian, Spanish",1974.0,1970.0,1970s
+91888,Doberman Cop,6.579,19,Released,1977-07-02,0,90,0,ja,4.516,"Crime, Action",Toei Company,Japan,Japanese,1977.0,1970.0,1970s
+92788,Roy Colt and Winchester Jack,4.7,19,Released,1970-08-13,0,85,0,it,2.586,"Western, Action","Tigielle 33, Produzioni Atlas Consorziate",Italy,Italian,1970.0,1970.0,1970s
+83876,The Avenging Eagle,6.8,18,Released,1978-09-13,0,90,0,zh,4.644,"Action, Adventure",Shaw Brothers,Hong Kong,Mandarin,1978.0,1970.0,1970s
+187897,The Deadly Duo,5.6,18,Released,1971-12-22,0,94,0,zh,3.228,Action,Shaw Brothers,Hong Kong,Cantonese,1971.0,1970.0,1970s
+323444,The Great Adventure of Zorro,6.8,18,Released,1976-02-12,0,90,0,es,2.126,"Action, Adventure, Family",Cinévision,Mexico,Spanish,1976.0,1970.0,1970s
+26615,Challenge of the Masters,6.0,18,Released,1976-05-07,0,95,0,zh,6.314,"Action, Drama",Shaw Brothers,Hong Kong,"Cantonese, Mandarin",1976.0,1970.0,1970s
+62330,The Spook Who Sat by the Door,6.444,18,Released,1973-09-21,0,102,0,en,3.223,"Action, Drama, Crime, War","Bokari, United Artists",United States of America,English,1973.0,1970.0,1970s
+68742,Fist of Fury 2,5.8,18,Released,1977-09-13,0,104,0,zh,6.814,Action,,Taiwan,Mandarin,1977.0,1970.0,1970s
+96265,Cannon for Cordoba,5.8,18,Released,1970-10-01,0,97,0,en,5.031,"Action, Adventure, Western",The Mirisch Company,United States of America,"English, Spanish",1970.0,1970.0,1970s
+119136,Stray Cat Rock: Beat '71,5.9,18,Released,1971-01-03,0,87,0,ja,3.51,"Thriller, Action, Crime, Drama","Nikkatsu Corporation, Horipro",Japan,Japanese,1971.0,1970.0,1970s
+22020,Black Shampoo,4.6,18,Released,1976-03-05,0,82,0,en,4.203,"Action, Comedy, Crime, Drama, Thriller",World Amusement Company,United States of America,English,1976.0,1970.0,1970s
+93754,Shatter,5.8,18,Released,1974-12-06,0,90,0,en,1.712,"Action, Thriller","Hammer Film Productions, Shaw Brothers","Hong Kong, United Kingdom",English,1974.0,1970.0,1970s
+166890,The Return of the Incredible Hulk,5.8,18,Released,1977-11-27,0,95,0,en,5.467,"TV Movie, Action, Drama, Science Fiction","CBS, Universal Television",United States of America,English,1977.0,1970.0,1970s
+20508,The Executioner,6.444,18,Released,1974-08-10,0,87,0,ja,2.154,Action,Toei Company,Japan,Japanese,1974.0,1970.0,1970s
+42268,11 Harrowhouse,5.667,18,Released,1974-09-26,0,94,0,en,5.221,"Drama, Action, Comedy, Crime","Elliott Kastner Productions, 20th Century Fox","United Kingdom, United States of America",English,1974.0,1970.0,1970s
+162042,Riding with Death,2.7,18,Released,1976-01-01,0,97,0,en,2.282,"Science Fiction, TV Movie, Action, Thriller",,United States of America,English,1976.0,1970.0,1970s
+64885,The Shadow Whip,6.3,18,Released,1971-08-06,0,78,0,zh,4.715,"Action, Drama",Shaw Brothers,Hong Kong,Mandarin,1971.0,1970.0,1970s
+30673,Victory at Entebbe,5.167,18,Released,1976-12-13,0,119,0,en,3.902,"Action, Drama, History, TV Movie",David L. Wolper Productions,United States of America,English,1976.0,1970.0,1970s
+50632,Sister Street Fighter: Hanging by a Thread,6.4,18,Released,1974-12-07,0,85,0,ja,5.443,"Action, Crime",Toei Company,Japan,Japanese,1974.0,1970.0,1970s
+91872,Cops vs. Thugs,6.2,18,Released,1975-04-26,0,100,0,ja,3.849,"Drama, Action, Crime",Toei Company,Japan,Japanese,1975.0,1970.0,1970s
+58954,The Web of Death,6.222,18,Released,1976-10-28,0,87,0,zh,3.793,"Action, Drama",Shaw Brothers,Hong Kong,Mandarin,1976.0,1970.0,1970s
+50372,C.C. and Company,5.556,18,Released,1970-10-14,0,94,0,en,4.182,"Action, Comedy, Drama","Namanco Productions, Rogallan Productions, Embassy Pictures Corporation",United States of America,English,1970.0,1970.0,1970s
+64719,Stray Cat Rock: Machine Animal,6.0,17,Released,1970-11-22,0,82,0,ja,2.746,"Thriller, Action, Crime, Drama",Nikkatsu Corporation,Japan,Japanese,1970.0,1970.0,1970s
+84324,The Super Cops,6.206,17,Released,1974-03-20,0,90,0,en,1.995,"Action, Comedy, Crime, Drama, Thriller","Winger, St. Regis Films, Tom Ward Enterprises, Metro-Goldwyn-Mayer",United States of America,English,1974.0,1970.0,1970s
+405188,Tarkan: The Golden Medallion,5.6,17,Released,1973-10-01,0,82,0,tr,0.934,"Action, Adventure, Fantasy, History",Arzu Film,Turkey,Turkish,1973.0,1970.0,1970s
+55762,Sweeney!,7.2,17,Released,1977-01-14,0,97,209595,en,2.966,"Action, Crime, Drama, Thriller",Euston Films,United Kingdom,English,1977.0,1970.0,1970s
+103314,Hit!,5.7,17,Released,1973-09-18,0,135,0,en,6.391,"Drama, Action, Crime",Paramount,United States of America,English,1973.0,1970.0,1970s
+139324,Evel Knievel,4.9,17,Released,1971-09-10,0,88,450000,en,2.958,"Action, Drama",,United States of America,English,1971.0,1970.0,1970s
+38978,Ned Kelly,4.5,17,Released,1970-07-01,0,106,0,en,3.915,"Drama, Action, Western",Woodfall Film Productions,United Kingdom,English,1970.0,1970.0,1970s
+68863,The Heroin Busters,6.2,17,Released,1977-08-13,0,94,0,it,4.441,"Action, Thriller",Cinemaster,Italy,Italian,1977.0,1970.0,1970s
+81772,Concorde Affair,6.6,17,Released,1979-03-23,0,96,0,it,3.32,"Action, Crime, Thriller, Drama","National Cinematografica, Dania Film",Italy,Italian,1979.0,1970.0,1970s
+161374,Tarantulas: The Deadly Cargo,5.4,17,Released,1977-12-28,0,100,0,en,3.309,"Adventure, Horror, Thriller, TV Movie, Action",Alan Landsburg Productions,United States of America,English,1977.0,1970.0,1970s
+96144,Vengeance!,6.3,17,Released,1970-05-14,0,98,0,zh,4.223,"Action, Drama",Shaw Brothers,Hong Kong,Mandarin,1970.0,1970.0,1970s
+92722,Truck Stop Women,4.875,17,Released,1974-05-15,0,88,0,en,3.405,"Action, Drama, Crime",L-T Films,United States of America,English,1974.0,1970.0,1970s
+70959,The Fall of Ako Castle,6.8,17,Released,1978-10-28,0,159,0,ja,4.907,"Action, Drama",Toei Company,Japan,Japanese,1978.0,1970.0,1970s
+66160,Flying Guillotine II,5.941,17,Released,1978-01-19,0,88,0,zh,4.295,Action,Shaw Brothers,Hong Kong,Mandarin,1978.0,1970.0,1970s
+45232,Eat My Dust,5.882,17,Released,1976-04-01,0,89,0,en,3.282,Action,New World Pictures,United States of America,English,1976.0,1970.0,1970s
+72114,The Groundstar Conspiracy,6.235,17,Released,1972-06-12,0,95,0,en,2.908,"Action, Mystery, Thriller","Universal Pictures, Hal Roach Studios","Canada, United States of America",English,1972.0,1970.0,1970s
+184980,Battal Gazi'nin Oğlu,5.4,17,Released,1974-10-01,0,70,0,tr,1.821,Action,Uğur Film,Turkey,Turkish,1974.0,1970.0,1970s
+40067,Dragon's Claws,6.3,16,Released,1979-01-01,0,92,0,en,5.394,Action,,Hong Kong,Mandarin,1979.0,1970.0,1970s
+81470,The Guy From Harlem,3.0,16,Released,1977-09-01,0,86,0,en,1.102,Action,International Cinema Inc.,United States of America,English,1977.0,1970.0,1970s
+158828,An American Hippie in Israel,4.6,16,Released,1972-01-01,0,95,0,he,1.831,"Action, Comedy, Science Fiction",Box Office Spectaculars,Israel,"English, Hebrew",1972.0,1970.0,1970s
+116490,Lionman,5.5,16,Released,1975-01-01,0,84,0,tr,2.674,"Action, Adventure, War, History",Uğur Film,Turkey,Turkish,1975.0,1970.0,1970s
+118887,Sunburn,5.1,16,Released,1979-08-10,0,99,0,en,2.759,"Action, Comedy, Crime","Hemdale, Fawcett-Majors Productions","United Kingdom, United States of America","English, German",1979.0,1970.0,1970s
+86647,Blue Rita,4.4,16,Released,1977-07-08,0,75,0,de,4.483,"Action, Thriller",Elite Film,"France, Switzerland",German,1977.0,1970.0,1970s
+4989,Shamus,6.75,16,Released,1973-01-31,0,106,0,en,3.473,"Action, Comedy, Crime, Drama, Mystery",Columbia Pictures,United States of America,English,1973.0,1970.0,1970s
+65194,7-Man Army,6.0,16,Released,1976-04-16,0,100,0,zh,2.926,"War, Action, Drama","Chang's Film Company, Shaw Brothers",Hong Kong,"Mandarin, Japanese",1976.0,1970.0,1970s
+88631,Disciples of Shaolin,6.6,16,Released,1975-06-28,0,106,0,zh,5.021,Action,Shaw Brothers,"Hong Kong, Taiwan",Mandarin,1975.0,1970.0,1970s
+68865,The Amazons,4.625,16,Released,1973-12-15,0,100,0,it,3.599,"Action, Adventure","Films Montana, Les Films La Boétie, Monteluce Film","France, Italy, Spain",Italian,1973.0,1970.0,1970s
+68659,The Horsemen,7.0,16,Released,1971-08-16,0,109,0,en,4.787,"Action, Adventure, Drama",Columbia Pictures,United States of America,English,1971.0,1970.0,1970s
+70385,The Last Samurai,7.8,16,Released,1974-09-20,0,159,0,ja,1.992,"Drama, Action",Shochiku,Japan,Japanese,1974.0,1970.0,1970s
+18568,The Master Touch,5.6,16,Released,1972-12-08,0,112,0,it,2.172,"Thriller, Action, Crime","Verona Produzione, Paramount-Orion Filmproduktion","Italy, Germany",English,1972.0,1970.0,1970s
+84363,I Escaped from Devil's Island,4.438,16,Released,1973-09-01,0,87,0,en,4.497,"Action, Adventure","The Corman Company, Estudios Churubusco Azteca","Mexico, United States of America",English,1973.0,1970.0,1970s
+62925,Santo and Blue Demon Against the Monsters,6.2,16,Released,1970-05-14,0,85,0,es,3.242,"Fantasy, Action, Adventure, Science Fiction, Horror",Cinematográfica Sotomayor,Mexico,Spanish,1970.0,1970.0,1970s
+91847,Sister Street Fighter: Fifth Level Fist,5.7,15,Released,1976-05-29,0,76,0,ja,4.956,"Action, Crime",Toei Company,Japan,"English, Japanese",1976.0,1970.0,1970s
+93018,Vigilante Force,5.2,15,Released,1976-09-09,0,89,0,en,2.898,"Action, Adventure","United Artists, Chateau Productions",United States of America,English,1976.0,1970.0,1970s
+111637,Against a Crooked Sky,5.067,15,Released,1975-12-01,0,89,0,en,2.575,"Action, Western, Family","Feature Films for Families, Film Production Associates III",United States of America,English,1975.0,1970.0,1970s
+85780,Death Promise,5.2,15,Released,1977-08-01,0,95,0,en,1.731,"Action, Crime","Howard Mahler Films, Boston Film Corporation",United States of America,English,1977.0,1970.0,1970s
+89652,Colt 38 Special Squad,7.0,15,Released,1976-07-24,0,103,0,it,3.442,"Action, Drama, Thriller","European Inc., Rewind Film",Italy,Italian,1976.0,1970.0,1970s
+84062,Darktown Strutters,5.033,15,Released,1975-10-07,0,90,0,en,3.488,"Action, Comedy",New World Pictures,United States of America,English,1975.0,1970.0,1970s
+90071,Lady Whirlwind,6.2,15,Released,1972-08-22,0,88,0,zh,3.012,"Action, Drama",Orange Sky Golden Harvest,Hong Kong,Mandarin,1972.0,1970.0,1970s
+102119,The Noah,5.833,15,Released,1975-01-01,0,107,200000,en,2.142,"Action, Science Fiction",,,English,1975.0,1970.0,1970s
+41604,Grayeagle,5.6,15,Released,1977-12-28,0,104,0,en,3.874,"Action, Western",Charles B. Pierce Film Productions,United States of America,English,1977.0,1970.0,1970s
+21621,The 14 Amazons,6.7,15,Released,1972-07-27,0,123,0,zh,7.576,"Action, Adventure",Shaw Brothers,Hong Kong,Mandarin,1972.0,1970.0,1970s
+114721,The Mark of Zorro,5.9,15,Released,1974-10-29,0,78,0,en,4.119,"Western, Action, Adventure, TV Movie","20th Century Fox Television, Thompson-Paul Productions",United States of America,English,1974.0,1970.0,1970s
+86194,Drum,5.3,15,Released,1976-07-30,0,100,0,en,5.389,"History, Action, Thriller, Drama","United Artists, Dino De Laurentiis Company",United States of America,English,1976.0,1970.0,1970s
+394253,Space Pirate Captain Harlock: Mystery Of The Arcadia,7.3,15,Released,1978-07-22,0,34,0,ja,3.217,"Action, Adventure, Animation, Science Fiction","Toei Animation, Studio Nue",Japan,Japanese,1978.0,1970.0,1970s
+159237,Brigade Miscellaneous on Alert,7.9,15,Released,1971-07-26,0,95,0,ro,2.449,"Comedy, Action",Studioul Cinematografic București,Romania,Romanian,1971.0,1970.0,1970s
+48267,The American Soldier,6.133,15,Released,1970-10-09,0,80,0,de,2.415,"Action, Drama",Antiteater-X-Film,Germany,German,1970.0,1970.0,1970s
+55782,Delinquent Girl Boss: Worthless to Confess,6.7,15,Released,1971-04-28,0,86,0,ja,1.523,"Action, Crime",Toei Company,Japan,Japanese,1971.0,1970.0,1970s
+66055,Shoot the Living and Pray for the Dead,5.4,15,Released,1971-08-13,0,95,0,it,2.452,"Action, Western",Castor Films,Italy,Italian,1971.0,1970.0,1970s
+38760,Mr. No Legs,5.9,15,Released,1978-05-01,0,90,0,en,1.157,"Drama, Action",Cinema Artists Production,United States of America,English,1978.0,1970.0,1970s
+69846,Manhunt,6.7,15,Released,1976-02-11,0,151,0,ja,4.543,"Action, Crime, Drama",Daiei Film,Japan,Japanese,1976.0,1970.0,1970s
+155397,The Incredible Kung Fu Master,6.767,15,Released,1979-01-26,0,89,0,cn,3.514,"Action, Comedy",First Films,Hong Kong,Cantonese,1979.0,1970.0,1970s
+56535,Slaughter,5.6,15,Released,1972-08-16,0,91,0,en,3.75,"Action, Crime, Drama","American International Pictures, Slaughter","United States of America, Mexico",English,1972.0,1970.0,1970s
+34465,Death Dimension,4.8,15,Released,1978-07-01,0,88,0,en,4.728,"Action, Science Fiction",Harry Hope/Spectacular Film Productions,United States of America,English,1978.0,1970.0,1970s
+31861,Wandering Ginza Butterfly,6.6,15,Released,1972-04-01,0,86,0,ja,1.938,"Action, Thriller",Toei Company,Japan,Japanese,1972.0,1970.0,1970s
+199655,With Clean Hands,7.3,15,Released,1972-10-29,0,95,0,ro,1.237,"Thriller, Action, Crime","Bavaria Film International, România Film, Studioul Cinematografic București","Romania, Germany",Romanian,1972.0,1970.0,1970s
+75839,Snuff Bottle Connection,5.6,14,Released,1977-01-01,0,91,0,zh,3.97,Action,Fortuna Film Co.,"Hong Kong, Taiwan",Mandarin,1977.0,1970.0,1970s
+81937,Dynamite Brothers,4.1,14,Released,1974-05-01,0,90,0,en,1.926,"Action, Comedy","Cinémation, Larein Management Productions Inc.",United States of America,English,1974.0,1970.0,1970s
+85311,UFO Robot Grendizer vs. Great Mazinger,5.929,14,Released,1976-03-20,0,24,0,ja,6.705,"Animation, Action, Adventure, Science Fiction","Dynamic Planning, Toei Animation",Japan,Japanese,1976.0,1970.0,1970s
+43672,The Water Margin,6.6,14,Released,1972-03-17,0,125,0,zh,4.755,"Action, Drama",Shaw Brothers,Hong Kong,Mandarin,1972.0,1970.0,1970s
+129579,Arizona Colt Returns,6.143,14,Released,1970-08-14,0,90,0,it,3.604,"Action, Western","Astro C.C., General Sanjuro 29, Devon Film","Italy, Spain",Italian,1970.0,1970.0,1970s
+61040,The Deadly Breaking Sword,5.393,14,Released,1979-12-04,0,101,0,zh,2.058,"Action, Drama",Shaw Brothers,Hong Kong,Mandarin,1979.0,1970.0,1970s
+117871,"Zindy, the Swamp Boy",5.1,14,Released,1973-05-03,0,85,0,es,3.562,"Drama, Action, Adventure","Productora Fílmica Real, Eagle 6",Mexico,Spanish,1973.0,1970.0,1970s
+107010,The Bod Squad,6.1,14,Released,1974-06-21,0,99,0,zh,3.335,"Action, Comedy",Shaw Brothers,"Hong Kong, Germany","Mandarin, German",1974.0,1970.0,1970s
+59405,Ten Tigers of Kwangtung,6.0,14,Released,1979-12-25,0,90,0,zh,2.082,Action,Shaw Brothers,Hong Kong,Mandarin,1979.0,1970.0,1970s
+151850,Cantonen Iron Kung Fu,6.9,14,Released,1979-09-13,0,0,0,cn,2.307,Action,Goldig Films (H.K.) Ltd.,Hong Kong,Cantonese,1979.0,1970.0,1970s
+47561,Firepower,5.1,14,Released,1979-04-27,0,104,0,en,5.474,"Action, Adventure","Scimitar Productions, ITC Entertainment",United Kingdom,English,1979.0,1970.0,1970s
+67883,Street People,4.75,14,Released,1976-03-30,0,101,0,it,5.282,"Drama, Action, Crime",Aetos Produzioni Cinematografiche,Italy,"English, Italian",1976.0,1970.0,1970s
+106139,Convoy Busters,5.643,14,Released,1978-12-23,0,101,0,it,2.801,"Action, Thriller, Crime",Atlas,Italy,"French, Italian",1978.0,1970.0,1970s
+73749,The Brave Archer,6.3,14,Released,1977-07-30,0,127,0,zh,4.454,"Action, Drama",Shaw Brothers,Hong Kong,Mandarin,1977.0,1970.0,1970s
+75162,Hurricane,4.7,14,Released,1979-04-12,0,120,0,en,1.983,"Drama, Action, Romance",,United States of America,English,1979.0,1970.0,1970s
+90121,Death Force,4.8,14,Released,1978-09-01,0,110,0,en,2.65,Action,Cosa Nueva,"Philippines, United States of America",English,1978.0,1970.0,1970s
+405187,Tarkan and the Armless Hero,6.1,14,Released,1973-10-31,0,84,0,tr,2.656,"Action, Fantasy, Adventure, History",Arzu Film,Turkey,Turkish,1973.0,1970.0,1970s
+58875,Bandits vs. Samurai Squadron,6.25,14,Released,1978-07-01,0,163,0,ja,2.524,"Action, Adventure, Drama",Shochiku,Japan,Japanese,1978.0,1970.0,1970s
+107828,The Dragon Missile,5.786,14,Released,1976-04-24,0,82,0,zh,2.877,Action,Shaw Brothers,Hong Kong,Mandarin,1976.0,1970.0,1970s
+38394,Family Enforcer,6.929,14,Released,1976-10-29,0,85,0,en,2.066,"Crime, Action, Drama",,United States of America,,1976.0,1970.0,1970s
+74839,Star Odyssey,2.2,14,Released,1979-10-26,0,103,0,it,2.542,"Science Fiction, Adventure, Action",Nais Film,Italy,Italian,1979.0,1970.0,1970s
+95096,Highway Racer,5.9,14,Released,1977-10-19,0,96,0,it,3.97,"Crime, Action",Cleminternazionale Cinematografica,Italy,Italian,1977.0,1970.0,1970s
+54321,Blind Fist Of Bruce,5.9,14,Released,1979-07-13,0,92,0,cn,6.68,Action,Kam Bo Motion Picture Co.,Hong Kong,"Cantonese, Mandarin",1979.0,1970.0,1970s
+44005,The Great Texas Dynamite Chase,5.036,14,Released,1976-07-01,0,90,0,en,3.166,"Action, Drama",New World Pictures,United States of America,English,1976.0,1970.0,1970s
+52825,Pursuit,5.5,14,Released,1972-12-12,0,73,0,en,2.739,"Action, Thriller, TV Movie",20th Century Fox Television,United States of America,English,1972.0,1970.0,1970s
+65156,The North Avenue Irregulars,6.4,14,Released,1979-02-09,0,100,0,en,2.752,"Family, Action, Comedy, Crime",Walt Disney Productions,United States of America,German,1979.0,1970.0,1970s

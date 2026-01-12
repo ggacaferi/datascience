@@ -1,0 +1,105 @@
+id,title,vote_average,vote_count,status,release_date,revenue,runtime,budget,original_language,popularity,genres,production_companies,production_countries,spoken_languages,year,decade,decade_label
+25670,Foreign Correspondent,6.967,331,Released,1940-08-16,2500000,120,1600000,en,12.212,"Thriller, Mystery, Action, War","Walter Wanger Productions, United Artists",United States of America,"English, French, Latvian, German, Italian",1940.0,1940.0,1940s
+32093,The Mark of Zorro,7.025,183,Released,1940-11-08,2500000,94,1600000,en,9.562,"Action, Adventure, Drama, Romance",20th Century Fox,United States of America,"English, Spanish",1940.0,1940.0,1940s
+39853,The Cat Concerto,7.52,149,Released,1947-04-26,2500000,8,1600000,en,6.454,"Animation, Comedy, Family, Action, Music","MGM Cartoon Studio, Quimby-Hanna/Barbera",United States of America,No Language,1947.0,1940.0,1940s
+41609,The Three Musketeers,6.7,126,Released,1948-10-19,2500000,125,4474000,en,12.923,"Action, Adventure, Drama, Romance","Loew's Incorporated, Metro-Goldwyn-Mayer",United States of America,English,1948.0,1940.0,1940s
+15497,Twelve O'Clock High,7.1,120,Released,1949-12-21,3225000,132,1600000,en,11.697,"War, Action, Drama",20th Century Fox,United States of America,English,1949.0,1940.0,1940s
+26201,The Sea Hawk,7.2,108,Released,1940-08-10,2000000,127,1700000,en,8.311,"Action, Adventure, Romance, History",Warner Bros. Pictures,United States of America,English,1940.0,1940.0,1940s
+22356,Angel and the Badman,6.4,103,Released,1947-02-15,2500000,100,1600000,en,12.409,"Western, Romance, Adventure, Action",John Wayne Productions,United States of America,English,1947.0,1940.0,1940s
+18706,Sherlock Holmes and the Secret Weapon,6.312,101,Released,1942-12-25,2500000,68,1600000,en,8.042,"Action, Adventure, Crime, Mystery, Thriller",Universal Pictures,United States of America,English,1942.0,1940.0,1940s
+39314,Mighty Joe Young,6.394,94,Released,1949-07-27,1950000,94,1800000,en,10.923,"Adventure, Fantasy, Drama, Action, Science Fiction","Argosy Pictures, RKO Radio Pictures",United States of America,"English, Swahili",1949.0,1940.0,1940s
+23033,Jungle Book,6.237,93,Released,1942-04-03,2500000,106,1600000,en,10.173,"Adventure, Action, Fantasy, Family",Alexander Korda Films,United States of America,English,1942.0,1940.0,1940s
+14710,The Westerner,6.967,90,Released,1940-09-18,2500000,100,1600000,en,6.792,"Action, Western, Romance",Samuel Goldwyn Productions,United States of America,English,1940.0,1940.0,1940s
+22613,The Outlaw,5.488,83,Released,1943-02-05,5075000,116,3400000,en,10.115,"Action, Adventure, Western","Howard Hughes Productions, RKO Radio Pictures",United States of America,"English, Spanish",1943.0,1940.0,1940s
+40045,Tarzan's New York Adventure,6.4,83,Released,1942-05-01,2500000,71,1600000,en,8.538,"Action, Adventure",Metro-Goldwyn-Mayer,United States of America,English,1942.0,1940.0,1940s
+95414,Superman,6.8,82,Released,1941-09-26,2500000,10,50000,en,5.799,"Action, Animation",Fleischer Studios,United States of America,English,1941.0,1940.0,1940s
+43490,"Objective, Burma!",6.9,77,Released,1945-02-17,2500000,142,1600000,en,8.044,"Action, Drama, War",Warner Bros. Pictures,United States of America,"English, Japanese",1945.0,1940.0,1940s
+31623,Battleground,6.669,77,Released,1949-11-09,2500000,118,1600000,en,10.653,"Action, Adventure, Drama, War","Loew's Incorporated, Metro-Goldwyn-Mayer",United States of America,"Czech, French, English, German",1949.0,1940.0,1940s
+29882,The Black Swan,6.411,73,Released,1942-12-04,5727000,87,1493800,en,12.6,"Action, Adventure, Drama, Romance",20th Century Fox,United States of America,"Spanish, English",1942.0,1940.0,1940s
+55872,Tarzan and the Amazons,6.4,69,Released,1945-04-29,2500000,76,1600000,en,7.238,"Action, Adventure, Romance","Sol Lesser Productions, RKO Radio Pictures",United States of America,English,1945.0,1940.0,1940s
+11021,Titanic,6.174,66,Released,1943-11-10,2500000,85,1600000,de,14.382,"Action, Drama, History",Tobis Filmkunst,Germany,"Russian, German",1943.0,1940.0,1940s
+40214,Tarzan's Secret Treasure,5.817,62,Released,1941-12-01,2500000,81,1600000,en,7.449,"Action, Adventure",Metro-Goldwyn-Mayer,United States of America,"English, Italian",1941.0,1940.0,1940s
+44383,Sherlock Holmes in Washington,6.777,56,Released,1943-03-24,2500000,71,1600000,en,5.404,"Action, Crime, Mystery, Thriller, War",Universal Pictures,United States of America,English,1943.0,1940.0,1940s
+40164,Quiet Please!,7.036,56,Released,1945-12-22,2500000,7,1600000,en,2.699,"Animation, Comedy, Action, Family",MGM Cartoon Studio,United States of America,English,1945.0,1940.0,1940s
+29966,Blood on the Moon,6.083,54,Released,1948-11-11,88,88,1600000,en,8.336,"Action, Romance, Western",RKO Radio Pictures,United States of America,English,1948.0,1940.0,1940s
+125249,Batman,6.407,54,Released,1943-07-16,2500000,260,1600000,en,8.077,"Action, Adventure, Crime, Science Fiction, Thriller, War",Columbia Pictures,United States of America,English,1943.0,1940.0,1940s
+70136,Tarzan and the Mermaids,5.99,52,Released,1948-05-15,2500000,68,1600000,en,4.41,"Action, Adventure",Sol Lesser Productions,United States of America,English,1948.0,1940.0,1940s
+19096,Back to Bataan,6.294,51,Released,1945-05-30,2500000,95,1600000,en,7.744,"Drama, Action, War",RKO Radio Pictures,United States of America,English,1945.0,1940.0,1940s
+44399,Blood and Sand,6.663,49,Released,1941-05-30,2500000,125,1600000,en,8.255,"Drama, Romance, Action",20th Century Fox,United States of America,English,1941.0,1940.0,1940s
+39896,The Yankee Doodle Mouse,6.9,49,Released,1943-06-26,2500000,8,1600000,en,2.774,"Animation, Music, Family, Comedy, Action","Metro-Goldwyn-Mayer, MGM Cartoon Studio, Quimby-Hanna/Barbera, Loew's Incorporated",United States of America,"English, French",1943.0,1940.0,1940s
+15807,Air Force,6.357,49,Released,1943-03-20,2500000,124,1600000,en,5.989,"Action, Drama, War, Adventure",Warner Bros. Pictures,United States of America,"Japanese, English",1943.0,1940.0,1940s
+37036,All Through the Night,7.135,48,Released,1942-01-10,2500000,107,1600000,en,4.166,"Action, Comedy, Crime, Thriller, War",Warner Bros. Pictures,United States of America,"German, English",1942.0,1940.0,1940s
+64897,Stormy Waters,7.0,47,Released,1941-11-27,2500000,91,1600000,fr,5.592,"Action, Drama, Romance","Maítrise Artisanale de l'Industrie Cinematographique (MAIC), Sedis",France,French,1941.0,1940.0,1940s
+45965,Sanshiro Sugata Part Two,6.223,47,Released,1945-05-03,2500000,83,1600000,ja,5.032,"Action, Drama, Adventure",TOHO,Japan,Japanese,1945.0,1940.0,1940s
+55860,Tarzan Triumphs,6.1,46,Released,1943-01-20,2500000,76,1600000,en,7.364,"Action, Adventure, War",Sol Lesser Productions,United States of America,English,1943.0,1940.0,1940s
+63617,Reap the Wild Wind,6.5,45,Released,1942-03-26,2500000,119,1600000,en,9.287,"Adventure, Drama, Romance, Action",Paramount,United States of America,English,1942.0,1940.0,1940s
+22994,The Fighting Seabees,6.3,43,Released,1944-01-27,2500000,100,1500000,en,5.737,"Drama, Action, War",Republic Pictures,United States of America,English,1944.0,1940.0,1940s
+60488,Arabian Nights,5.893,42,Released,1942-12-25,3453416,86,904765,en,4.556,"Action, Adventure, Comedy","Walter Wanger Productions, Universal Pictures",United States of America,English,1942.0,1940.0,1940s
+36814,The Street with No Name,6.262,42,Released,1948-07-14,2500000,91,1600000,en,5.163,"Drama, Action, Thriller, Crime",20th Century Fox,United States of America,English,1948.0,1940.0,1940s
+29372,Flying Tigers,6.345,42,Released,1942-10-08,2500000,102,1600000,en,6.07,"War, Action, Drama, History",Republic Pictures,"Mexico, United States of America",English,1942.0,1940.0,1940s
+184129,Return of the Bad Men,6.317,41,Released,1948-07-17,2500000,90,1600000,en,4.121,"Drama, Western, Action",RKO Radio Pictures,United States of America,English,1948.0,1940.0,1940s
+71129,The Mechanical Monsters,6.805,41,Released,1941-11-28,2500000,10,1600000,en,3.069,"Action, Animation",Fleischer Studios,United States of America,English,1941.0,1940.0,1940s
+55871,Tarzan's Desert Mystery,6.0,40,Released,1943-12-26,2500000,70,1600000,en,3.369,"Action, Adventure",Sol Lesser Productions,United States of America,English,1943.0,1940.0,1940s
+30624,Road House,6.718,39,Released,1948-09-22,2500000,95,1600000,en,4.844,"Drama, Action, Thriller, Romance",20th Century Fox,United States of America,English,1948.0,1940.0,1940s
+83792,Hare Tonic,6.8,37,Released,1945-11-10,2500000,8,1600000,en,3.234,"Animation, Action, Comedy, Family","Warner Bros. Pictures, Warner Bros. Cartoons",United States of America,"French, English",1945.0,1940.0,1940s
+42295,The House on 92nd Street,6.194,36,Released,1945-09-10,2500000,88,1600000,en,3.643,"Drama, Action, Thriller, Crime",20th Century Fox,United States of America,English,1945.0,1940.0,1940s
+73737,The Big Noise,6.014,35,Released,1944-09-22,2500000,74,1600000,en,2.352,"Action, Adventure, Comedy",20th Century Fox,United States of America,English,1944.0,1940.0,1940s
+55873,Tarzan and the Leopard Woman,5.7,35,Released,1946-02-18,2500000,72,1600000,en,5.8,"Action, Adventure",Sol Lesser Productions,United States of America,English,1946.0,1940.0,1940s
+60646,The Man from Colorado,6.7,34,Released,1948-08-07,2500000,100,1600000,en,5.394,"Action, Drama, Western",Columbia Pictures,United States of America,English,1948.0,1940.0,1940s
+40718,Wake of the Red Witch,5.561,33,Released,1948-12-30,2500000,106,1600000,en,7.195,"Action, Drama",Republic Pictures,United States of America,English,1948.0,1940.0,1940s
+43499,Buffalo Bill,5.9,32,Released,1944-04-02,2500000,90,1600000,en,5.669,"Drama, Action, Western",20th Century Fox,United States of America,English,1944.0,1940.0,1940s
+34233,Adventures of Don Juan,6.5,32,Released,1948-12-24,4772000,110,3408000,en,7.647,"Action, Adventure, Romance",Warner Bros. Pictures,United States of America,English,1948.0,1940.0,1940s
+145931,Billion Dollar Limited,6.844,32,Released,1942-01-09,2500000,9,1600000,en,2.373,"Animation, Action",Fleischer Studios,United States of America,English,1942.0,1940.0,1940s
+72163,Along Came Jones,5.806,31,Released,1945-07-19,2500000,90,1600000,en,3.558,"Action, Comedy, Western, Romance",International Pictures (I),United States of America,"German, English",1945.0,1940.0,1940s
+93560,Batman and Robin,5.6,30,Released,1949-05-26,2500000,263,1600000,en,4.24,"Action, Science Fiction, Thriller",Sam Katzman Productions,United States of America,English,1949.0,1940.0,1940s
+44475,Ali Baba and the Forty Thieves,6.133,30,Released,1944-01-14,2500000,87,1600000,en,5.955,"Action, Adventure, Fantasy, Romance",Universal Pictures,United States of America,"English, Italian",1944.0,1940.0,1940s
+75888,Blood on the Sun,5.8,29,Released,1945-04-26,2500000,94,1600000,en,5.173,"Action, Drama, War","William Cagney Productions, United Artists",United States of America,"English, Japanese",1945.0,1940.0,1940s
+43506,Bataan,6.655,29,Released,1943-06-03,2500000,114,1600000,en,5.047,"Action, Drama, War","Loew's Incorporated, Metro-Goldwyn-Mayer",United States of America,English,1943.0,1940.0,1940s
+28115,Dillinger,6.111,27,Released,1945-04-25,2500000,70,1600000,en,4.527,"Drama, Action, Thriller, Crime",King Brothers Productions,United States of America,English,1945.0,1940.0,1940s
+70702,Dick Tracy Meets Gruesome,5.308,26,Released,1947-09-26,2500000,65,1600000,en,2.233,"Action, Crime, Mystery, Thriller",RKO Radio Pictures,United States of America,English,1947.0,1940.0,1940s
+145963,The Bulleteers,6.538,26,Released,1942-03-27,2500000,8,1600000,en,2.421,"Action, Animation, Fantasy","Fleischer Studios, Paramount, DC Comics",United States of America,English,1942.0,1940.0,1940s
+38346,Bowery at Midnight,5.269,26,Released,1942-10-30,2500000,62,1600000,en,3.266,"Crime, Horror, Action","Monogram Pictures, Banner Productions",United States of America,English,1942.0,1940.0,1940s
+94139,Lust for Gold,5.904,26,Released,1949-06-10,2500000,90,1600000,en,3.673,"Action, Western",Columbia Pictures,United States of America,English,1949.0,1940.0,1940s
+106355,Captain America,5.6,25,Released,1944-02-05,2500000,244,1600000,en,4.362,"Action, Adventure, Science Fiction",Republic Pictures,United States of America,English,1944.0,1940.0,1940s
+145967,Electric Earthquake,6.6,24,Released,1942-05-15,2500000,9,1600000,en,2.778,"Animation, Action",Fleischer Studios,United States of America,English,1942.0,1940.0,1940s
+17836,Virginia City,5.9,24,Released,1940-03-23,2372567,121,1179000,en,2.477,"Action, Drama, Romance, Western",Warner Bros. Pictures,United States of America,English,1940.0,1940.0,1940s
+32921,Captains of the Clouds,6.5,24,Released,1942-02-12,2500000,114,1600000,en,2.735,"Action, Drama, War",Warner Bros. Pictures,United States of America,English,1942.0,1940.0,1940s
+74999,A Hare Grows in Manhattan,6.1,24,Released,1947-03-22,2500000,8,1600000,en,1.976,"Animation, Action, Comedy","Warner Bros. Pictures, Warner Bros. Cartoons",United States of America,English,1947.0,1940.0,1940s
+44534,Captain from Castile,7.2,24,Released,1947-12-25,2500000,140,4500000,en,5.002,"Action, Romance, Adventure",20th Century Fox,United States of America,English,1947.0,1940.0,1940s
+61020,Adventures of Captain Marvel,6.167,24,Released,1941-03-28,2500000,216,1600000,en,2.512,"Fantasy, Action, Science Fiction, Family",Republic Pictures,United States of America,English,1941.0,1940.0,1940s
+15481,Rope of Sand,5.8,24,Released,1949-08-03,2500000,104,1600000,en,4.582,"Drama, Action, Thriller",Paramount,United States of America,"Afrikaans, English",1949.0,1940.0,1940s
+72638,The Fighting 69th,5.3,23,Released,1940-01-27,2500000,90,1600000,en,2.994,"Action, Drama, War",Warner Bros. Pictures,United States of America,English,1940.0,1940.0,1940s
+3592,One Million B.C.,5.848,23,Released,1940-04-05,2500000,80,1600000,en,4.37,"Fantasy, Action, Adventure, Science Fiction",Hal Roach Studios,United States of America,"English, French",1940.0,1940.0,1940s
+15401,Captain Kidd,6.087,23,Released,1945-11-22,2500000,89,1600000,en,5.66,"Action, Adventure, History","Captain Kidd Productions Inc., Benedict Bogeaus Production",United States of America,English,1945.0,1940.0,1940s
+55236,Desperate Journey,6.1,22,Released,1942-09-26,2500000,107,1600000,en,3.164,"Action, Drama, War, Adventure",Warner Bros. Pictures,United States of America,"German, English",1942.0,1940.0,1940s
+173747,Buckaroo Bugs,6.8,22,Released,1944-08-26,2500000,8,1600000,en,1.969,"Animation, Action, Comedy, Western","Warner Bros. Pictures, Leon Schlesinger Productions",United States of America,English,1944.0,1940.0,1940s
+43786,Wake Island,5.727,22,Released,1942-08-11,2500000,87,1600000,en,3.202,"Action, Drama, War",Paramount,United States of America,"English, Japanese",1942.0,1940.0,1940s
+146058,Eleventh Hour,6.2,21,Released,1942-11-20,2500000,8,1600000,en,1.975,"Animation, Action",Famous Studios,United States of America,English,1942.0,1940.0,1940s
+40685,In Old California,5.19,21,Released,1942-05-31,2500000,91,1600000,en,5.122,"Action, Romance, Western",Republic Pictures,United States of America,English,1942.0,1940.0,1940s
+68143,Dick Tracy vs. Cueball,5.119,21,Released,1946-11-22,2500000,62,1600000,en,2.962,"Action, Crime, Mystery",RKO Radio Pictures,United States of America,English,1946.0,1940.0,1940s
+112842,Dick Tracy,5.143,21,Released,1945-12-01,2500000,61,1600000,en,3.592,"Mystery, Action, Crime",RKO Radio Pictures,United States of America,English,1945.0,1940.0,1940s
+33478,Buck Privates Come Home,6.357,21,Released,1947-04-04,2365000,77,1167500,en,1.52,"Comedy, Romance, Action",Universal International Pictures,United States of America,English,1947.0,1940.0,1940s
+100605,December 7th,5.7,21,Released,1943-01-01,2500000,32,1600000,en,3.082,"History, War, Action","Navy Department, U.S. War Department",United States of America,English,1943.0,1940.0,1940s
+74012,Crash Dive,6.225,20,Released,1943-04-22,2500000,106,1600000,en,3.338,"War, Romance, Drama, Action, Adventure, Thriller",20th Century Fox,United States of America,"German, English",1943.0,1940.0,1940s
+122084,Easter Yeggs,6.1,20,Released,1947-06-28,2500000,7,1600000,en,1.641,"Animation, Action, Comedy","Warner Bros. Pictures, Warner Bros. Cartoons",United States of America,English,1947.0,1940.0,1940s
+37294,Station West,6.0,19,Released,1948-09-01,2500000,87,1600000,en,5.941,"Romance, Western, Action, Mystery",RKO Radio Pictures,United States of America,English,1948.0,1940.0,1940s
+146053,Showdown,6.6,19,Released,1942-10-16,2500000,8,1600000,en,1.713,"Animation, Action",Famous Studios,United States of America,,1942.0,1940.0,1940s
+146059,Destruction Inc.,6.7,19,Released,1942-12-25,2500000,9,1600000,en,3.028,"Action, Animation, Comedy","Paramount, Famous Studios",United States of America,English,1942.0,1940.0,1940s
+146072,The Underground World,6.6,18,Released,1943-06-18,2500000,8,1600000,en,2.032,"Animation, Action",Famous Studios,United States of America,English,1943.0,1940.0,1940s
+36704,In Society,6.2,18,Released,1944-08-16,2500000,75,1600000,en,3.349,"Comedy, Action, Crime, Music",Universal Pictures,United States of America,English,1944.0,1940.0,1940s
+43177,Son of Lassie,5.944,18,Released,1945-04-20,2500000,102,1600000,en,4.551,"Action, Drama, Family, Adventure",Metro-Goldwyn-Mayer,United States of America,English,1945.0,1940.0,1940s
+126712,Superman,5.583,18,Released,1948-07-15,2500000,244,1600000,en,3.735,"Action, Crime, Science Fiction",Sam Katzman Productions,United States of America,English,1948.0,1940.0,1940s
+49609,A Yank in the R.A.F.,5.667,18,Released,1941-09-26,2500000,98,1600000,en,3.943,"War, Action, Romance",20th Century Fox,United States of America,English,1941.0,1940.0,1940s
+18562,Gung Ho!,5.1,17,Released,1943-12-20,2500000,88,1600000,en,4.098,"Action, Adventure, Drama, War","Universal Pictures, Walter Wanger Productions",United States of America,English,1943.0,1940.0,1940s
+60542,Albuquerque,6.9,17,Released,1948-02-20,2500000,90,1600000,en,3.127,"Action, Romance, Western","Pine-Thomas Productions, Paramount",United States of America,English,1948.0,1940.0,1940s
+146074,Secret Agent,6.9,17,Released,1943-07-30,2500000,8,1600000,en,1.653,"Animation, Action",Famous Studios,United States of America,English,1943.0,1940.0,1940s
+146061,The Mummy Strikes,6.8,17,Released,1943-02-19,2500000,8,1600000,en,1.51,"Animation, Action",Famous Studios,United States of America,English,1943.0,1940.0,1940s
+92399,The Story of Dr. Wassell,6.147,17,Released,1944-07-04,2500000,140,1600000,en,3.479,"Action, Adventure, Drama, Romance, War",Paramount,United States of America,English,1944.0,1940.0,1940s
+68064,Flash Gordon Conquers the Universe,5.719,16,Released,1940-04-09,2500000,220,1600000,en,4.971,"Science Fiction, Action",Universal Pictures,United States of America,English,1940.0,1940.0,1940s
+43510,Guadalcanal Diary,5.719,16,Released,1943-10-27,2500000,93,1600000,en,3.617,"Action, War, Drama",20th Century Fox,United States of America,English,1943.0,1940.0,1940s
+89551,Bush Christmas,5.733,16,Released,1947-07-28,2500000,77,1600000,en,2.16,"Action, Adventure, Comedy, Family","Ralph Smart Productions, GB Instructional Films","Australia, United Kingdom",English,1947.0,1940.0,1940s
+18992,My Friend Flicka,6.0,15,Released,1943-05-26,2500000,89,1600000,en,2.203,"Action, Adventure, Drama, Family, Western",20th Century Fox,United States of America,English,1943.0,1940.0,1940s
+23395,The Red Pony,5.6,15,Released,1949-03-08,2500000,91,1600000,en,4.217,"Action, Drama, Western",Republic Pictures,United States of America,English,1949.0,1940.0,1940s
+128854,Hills of Home,6.7,15,Released,1948-11-25,2500000,97,1600000,en,2.588,"Family, Adventure, Action, Drama","Metro-Goldwyn-Mayer, Loew's Incorporated",United States of America,English,1948.0,1940.0,1940s
+61525,Air Raid Wardens,7.1,15,Released,1943-04-04,2500000,67,1600000,en,2.174,"Action, Adventure, Comedy, War",Metro-Goldwyn-Mayer,United States of America,"English, Italian",1943.0,1940.0,1940s
+44530,Son of Fury: The Story of Benjamin Blake,7.214,14,Released,1942-01-29,2500000,98,1600000,en,3.602,"Action, Drama, Romance",20th Century Fox,United States of America,"English, Italian",1942.0,1940.0,1940s

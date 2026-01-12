@@ -1,0 +1,6 @@
+Option,Unclassified %,Classified %,Improvement
+Original,38.1,61.9,0.0
+Option 1: Relaxed,11.7,88.3,26.4
+Option 2: Tiered,4.9,95.1,33.1
+Option 3: Percentile,32.1,67.9,6.0
+Option 4: Closest,0.0,100.0,38.0

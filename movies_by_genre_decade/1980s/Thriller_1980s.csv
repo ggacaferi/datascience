@@ -1,0 +1,655 @@
+id,title,vote_average,vote_count,status,release_date,revenue,runtime,budget,original_language,popularity,genres,production_companies,production_countries,spoken_languages,year,decade,decade_label
+694,The Shining,8.218,16205,Released,1980-05-23,44781695,144,19000000,en,45.252,"Horror, Thriller","Hawk Films, Peregrine, Producers Circle, Warner Bros. Pictures","United Kingdom, United States of America",English,1980.0,1980.0,1980s
+78,Blade Runner,7.931,12770,Released,1982-06-25,41722424,118,28000000,en,56.798,"Science Fiction, Drama, Thriller","Shaw Brothers, The Ladd Company, Warner Bros. Pictures","United States of America, Hong Kong, United Kingdom","English, German, Cantonese, Japanese, Hungarian",1982.0,1980.0,1980s
+218,The Terminator,7.646,11874,Released,1984-10-26,78371200,108,6400000,en,44.969,"Action, Thriller, Science Fiction","Orion Pictures, Pacific Western, Hemdale Film, Cinema 84, Euro Film Funding","United Kingdom, United States of America","English, Spanish",1984.0,1980.0,1980s
+562,Die Hard,7.775,10202,Released,1988-07-15,140767956,131,28000000,en,36.754,"Action, Thriller","Gordon Company, Silver Pictures, 20th Century Fox",United States of America,"English, German, Italian",1988.0,1980.0,1980s
+679,Aliens,7.933,8758,Released,1986-07-18,183316455,137,18500000,en,49.209,"Action, Thriller, Science Fiction","Brandywine Productions, SLM Production Group, 20th Century Fox",United States of America,English,1986.0,1980.0,1980s
+106,Predator,7.506,7265,Released,1987-06-12,98267558,107,15000000,en,57.562,"Science Fiction, Action, Adventure, Thriller","Silver Pictures, 20th Century Fox, Lawrence Gordon Productions, Davis Entertainment, Amercent Films, American Entertainment Partners L.P., Estudios Churubusco Azteca S.A.","Mexico, United States of America","English, Spanish",1987.0,1980.0,1980s
+1368,First Blood,7.5,5675,Released,1982-10-22,125212904,93,15000000,en,41.721,"Action, Adventure, Thriller, War","Carolco Pictures, Anabasis N.V., Elcajo Productions, Cinema 84",United States of America,English,1982.0,1980.0,1980s
+117,The Untouchables,7.77,5181,Released,1987-06-03,76270454,119,25000000,en,30.039,"Crime, Drama, History, Thriller",Paramount,United States of America,English,1987.0,1980.0,1980s
+5548,RoboCop,7.297,4559,Released,1987-07-17,53424681,102,13000000,en,38.935,"Action, Thriller, Science Fiction",Orion Pictures,United States of America,English,1987.0,1980.0,1980s
+941,Lethal Weapon,7.286,4164,Released,1987-03-06,120207127,110,15000000,en,27.89,"Adventure, Action, Comedy, Thriller, Crime","Silver Pictures, Warner Bros. Pictures",United States of America,English,1987.0,1980.0,1980s
+1369,Rambo: First Blood Part II,6.619,3512,Released,1985-05-21,300400432,96,44000000,en,52.373,"Action, Adventure, Thriller, War","Carolco Pictures, Estudios Churubusco Azteca, Anabasis N.V.","United States of America, Mexico","English, Vietnamese",1985.0,1980.0,1980s
+8810,Mad Max 2,7.387,3295,Released,1981-12-24,24600832,96,2000000,en,28.588,"Adventure, Action, Thriller, Science Fiction",Kennedy Miller Productions,Australia,English,1981.0,1980.0,1980s
+942,Lethal Weapon 2,7.006,3092,Released,1989-07-07,227853986,114,25000000,en,25.785,"Action, Adventure, Comedy, Crime, Thriller","Silver Pictures, Warner Bros. Pictures",United States of America,"English, Afrikaans",1989.0,1980.0,1980s
+793,Blue Velvet,7.629,2957,Released,1986-09-19,8618766,120,6000000,en,15.396,"Crime, Mystery, Thriller",DEG,United States of America,English,1986.0,1980.0,1980s
+1370,Rambo III,6.17,2868,Released,1988-05-24,189015611,102,63000000,en,46.671,"Action, Adventure, Thriller, War","TriStar Pictures, Carolco Pictures",United States of America,"English, Russian",1988.0,1980.0,1980s
+192,The Name of the Rose,7.47,2709,Released,1986-09-24,77200000,130,18000000,en,19.635,"Drama, Thriller, Mystery","Cristaldifilm, Les Films Ariane, ZDF, RAI, Constantin Film","France, Germany, Italy","German, English, Italian, Latin",1986.0,1980.0,1980s
+2756,The Abyss,7.3,2604,Released,1989-08-09,90000098,140,70000000,en,20.739,"Adventure, Action, Thriller, Science Fiction","Lightstorm Entertainment, Pacific Western, 20th Century Fox",United States of America,English,1989.0,1980.0,1980s
+10999,Commando,6.664,2525,Released,1985-10-03,57500000,90,10000000,en,28.564,"Action, Adventure, Thriller","SLM Production Group, Silver Pictures, 20th Century Fox",United States of America,English,1985.0,1980.0,1980s
+9003,Hellraiser,6.879,2247,Released,1987-09-11,14575193,93,1000000,en,19.038,"Horror, Thriller","New World Pictures, Cinemarque Entertainment, Film Futures, Rivdel Films","United Kingdom, United States of America",English,1987.0,1980.0,1980s
+865,The Running Man,6.53,2086,Released,1987-11-13,38122105,101,27000000,en,22.21,"Action, Science Fiction, Thriller","Braveworld Productions, Keith Barish Productions, TAFT Entertainment Pictures, HBO",United States of America,English,1987.0,1980.0,1980s
+1547,The Lost Boys,7.0,1795,Released,1987-07-31,32222567,97,8500000,en,36.706,"Horror, Comedy, Thriller",Warner Bros. Pictures,United States of America,English,1987.0,1980.0,1980s
+707,A View to a Kill,6.214,1779,Released,1985-05-24,152427960,131,30000000,en,23.951,"Adventure, Action, Thriller","Eon Productions, United Artists, Danjaq",United Kingdom,English,1985.0,1980.0,1980s
+700,Octopussy,6.325,1761,Released,1983-06-05,187500000,131,27500000,en,30.541,"Adventure, Action, Thriller",Eon Productions,United Kingdom,"German, English, Russian, Spanish",1983.0,1980.0,1980s
+154,Star Trek II: The Wrath of Khan,7.5,1737,Released,1982-06-04,96800000,113,12000000,en,18.646,"Action, Adventure, Science Fiction, Thriller",Paramount,United States of America,English,1982.0,1980.0,1980s
+11357,Halloween 4: The Return of Michael Myers,6.202,1732,Released,1988-10-21,17800000,88,5000000,en,23.297,"Horror, Thriller","Trancas International Films, Galaxy International Releasing",United States of America,English,1988.0,1980.0,1980s
+709,Licence to Kill,6.364,1728,Released,1989-06-13,156167015,133,32000000,en,28.11,"Adventure, Action, Thriller","Eon Productions, United Artists, Danjaq","United Kingdom, United States of America","English, Spanish",1989.0,1980.0,1980s
+9618,Tango & Cash,6.422,1710,Released,1989-12-22,63408614,104,55000000,en,24.659,"Action, Adventure, Comedy, Thriller","The Guber-Peters Company, Warner Bros. Pictures",United States of America,English,1989.0,1980.0,1980s
+699,For Your Eyes Only,6.516,1665,Released,1981-06-24,187412802,128,28000000,en,27.78,"Adventure, Action, Thriller","United Artists, Eon Productions, Danjaq","United Kingdom, United States of America","Greek, English, Italian",1981.0,1980.0,1980s
+860,WarGames,7.07,1647,Released,1983-06-03,124600000,114,12000000,en,21.873,"Thriller, Science Fiction, Drama","United Artists, Sherwood Productions",United States of America,English,1983.0,1980.0,1980s
+708,The Living Daylights,6.505,1580,Released,1987-06-29,191185897,130,40000000,en,20.543,"Action, Adventure, Thriller","United Artists, Eon Productions, Danjaq",United Kingdom,"English, Arabic, French, German, Russian, Czech, Slovak",1987.0,1980.0,1980s
+9874,Cobra,6.049,1568,Released,1986-05-22,49042224,87,25000000,en,29.641,"Action, Crime, Thriller","Cannon Group, Warner Bros. Pictures, Golan-Globus Productions",United States of America,English,1986.0,1980.0,1980s
+10072,A Nightmare on Elm Street 3: Dream Warriors,6.672,1560,Released,1987-02-27,44800000,96,4000000,en,17.767,"Horror, Thriller","New Line Cinema, Smart Egg Pictures, Heron Communications",United States of America,English,1987.0,1980.0,1980s
+15196,Clue,7.217,1519,Released,1985-12-13,14643997,94,15000000,en,25.961,"Comedy, Thriller, Crime, Mystery","Debra Hill Productions, Paramount, The Guber-Peters Company, PolyGram Filmed Entertainment",United States of America,"French, English",1985.0,1980.0,1980s
+9281,Witness,7.068,1469,Released,1985-02-08,68706993,112,12000000,en,18.957,"Crime, Drama, Romance, Thriller",Paramount,United States of America,"German, English",1985.0,1980.0,1980s
+11336,The Dead Zone,7.014,1458,Released,1983-10-21,20766616,103,10000000,en,19.547,"Thriller, Horror, Science Fiction","Lorimar Film Entertainment, Dino De Laurentiis Company","Canada, United States of America","English, Russian",1983.0,1980.0,1980s
+150,48 Hrs.,6.681,1315,Released,1982-12-07,78868508,96,12000000,en,18.281,"Thriller, Action, Comedy, Crime, Drama",Paramount,United States of America,English,1982.0,1980.0,1980s
+10998,Fatal Attraction,6.844,1300,Released,1987-09-18,320145693,119,14000000,en,29.901,"Drama, Thriller",Paramount,United States of America,English,1987.0,1980.0,1980s
+36670,Never Say Never Again,6.063,1288,Released,1983-10-07,160000000,134,36000000,en,22.607,"Adventure, Action, Thriller","TaliaFilm II Productions, Woodcote, PSO, Warner Bros. Pictures","United Kingdom, United States of America","English, French, Arabic, Spanish",1983.0,1980.0,1980s
+10843,After Hours,7.463,1272,Released,1985-08-16,10609321,97,4500000,en,18.834,"Comedy, Thriller, Drama","Double Play, Geffen Pictures",United States of America,English,1985.0,1980.0,1980s
+11644,Blow Out,7.341,1248,Released,1981-07-24,12000000,108,18000000,en,14.786,"Thriller, Mystery, Crime","Cinema 77, Filmways Pictures, Geria Productions",United States of America,English,1981.0,1980.0,1980s
+10222,Kickboxer,6.779,1247,Released,1989-04-20,14697005,97,1500000,en,15.945,"Action, Thriller, Drama","Kings Road Entertainment, Cannon Group",United States of America,English,1989.0,1980.0,1980s
+11368,Blood Simple,7.256,1244,Released,1984-09-07,4229114,97,1500000,en,16.161,"Crime, Drama, Thriller","River Road Productions, Foxton Entertainment, Circle Films",United States of America,English,1984.0,1980.0,1980s
+10131,A Nightmare on Elm Street 4: The Dream Master,5.839,1240,Released,1988-08-19,49400000,94,13000000,en,23.012,"Horror, Thriller","New Line Cinema, Heron Communications, Smart Egg Pictures",United States of America,English,1988.0,1980.0,1980s
+157,Star Trek III: The Search for Spock,6.6,1227,Released,1984-06-01,87000000,105,18000000,en,17.157,"Science Fiction, Action, Adventure, Thriller",Paramount,United States of America,"English, Russian",1984.0,1980.0,1980s
+6951,Turner & Hooch,6.349,1173,Released,1989-07-28,71079915,100,13000000,en,11.46,"Action, Comedy, Thriller, Crime, Family","Silver Screen Partners III, Touchstone Pictures",United States of America,English,1989.0,1980.0,1980s
+11454,Manhunter,7.0,1169,Released,1986-08-14,8620929,120,15000000,en,0.781,"Crime, Horror, Thriller","DEG, Red Dragon Productions S.A.",United States of America,English,1986.0,1980.0,1980s
+17692,Jaws 3-D,4.451,1148,Released,1983-07-22,87987055,99,20500000,en,26.602,"Thriller, Horror","MCA  Theatricals, Universal Pictures, Alan Landsburg Productions",United States of America,English,1983.0,1980.0,1980s
+10160,A Nightmare on Elm Street: The Dream Child,5.4,1105,Released,1989-08-11,22168359,89,6000000,en,33.453,"Horror, Thriller",New Line Cinema,United States of America,English,1989.0,1980.0,1980s
+11974,The 'Burbs,6.751,1090,Released,1989-02-17,49101993,102,18000000,en,24.746,"Comedy, Horror, Thriller",Imagine Entertainment,United States of America,English,1989.0,1980.0,1980s
+172,Star Trek V: The Final Frontier,5.7,1066,Released,1989-06-09,70200000,106,30000000,en,17.946,"Science Fiction, Action, Adventure, Thriller",Paramount,United States of America,English,1989.0,1980.0,1980s
+11361,Halloween 5: The Revenge of Michael Myers,5.359,1063,Released,1989-10-12,11642254,97,3000000,en,26.642,"Horror, Thriller","Magnum Pictures Inc., Magnum Pictures, Return of Myers, The Return of Myers, Trancas International Films, Galaxy International Releasing",United States of America,English,1989.0,1980.0,1980s
+10225,Friday the 13th Part VI: Jason Lives,6.207,1032,Released,1986-08-01,19472057,86,3000000,en,34.73,"Horror, Mystery, Thriller","Terror Films, Paramount, Sean S. Cunningham Films",United States of America,English,1986.0,1980.0,1980s
+9064,Hellbound: Hellraiser II,6.378,977,Released,1988-12-23,12090735,97,3000000,en,23.197,"Horror, Thriller","Film Futures, New World Pictures, Cinemarque Entertainment, King Video Productions","United Kingdom, United States of America",English,1988.0,1980.0,1980s
+10135,Road House,6.61,967,Released,1989-05-19,30050028,114,15000000,en,15.496,"Action, Thriller","United Artists, Star Partners II Ltd., Silver Pictures",United States of America,"English, Portuguese",1989.0,1980.0,1980s
+4105,Black Rain,6.578,964,Released,1989-09-22,134212055,125,30000000,en,19.34,"Drama, Action, Thriller","Pegasus Film Partners, Paramount, Jaffe-Lansing",United States of America,"English, Japanese",1989.0,1980.0,1980s
+580,Jaws: The Revenge,4.052,924,Released,1987-07-17,51881013,89,23000000,en,18.953,"Adventure, Thriller, Horror",Universal Pictures,United States of America,English,1987.0,1980.0,1980s
+10675,Frantic,6.693,906,Released,1988-02-19,17637950,120,20000000,en,18.755,"Thriller, Mystery",Warner Bros. Pictures,"United States of America, France","English, French",1988.0,1980.0,1980s
+10489,Cujo,6.103,898,Released,1983-08-10,21200000,93,5000000,en,27.168,"Horror, Thriller","Sunn Classic Pictures, TAFT Entertainment Pictures, Warner Bros. Pictures, PSO",United States of America,English,1983.0,1980.0,1980s
+10823,Children of the Corn,5.69,892,Released,1984-03-09,14568989,92,800000,en,22.323,"Horror, Thriller","Planet Productions, Angeles Entertainment Group, Cinema Group, Hal Roach Studios, Gatlin, Inverness Productions",United States of America,English,1984.0,1980.0,1980s
+4437,2010,6.6,831,Released,1984-12-06,40400657,116,28000000,en,28.619,"Thriller, Science Fiction",Metro-Goldwyn-Mayer,United States of America,"English, Russian",1984.0,1980.0,1980s
+11649,Masters of the Universe,5.656,799,Released,1987-08-07,17336370,106,22000000,en,18.644,"Action, Fantasy, Science Fiction, Adventure, Thriller","Pressman Film, Cannon Group, Golan-Globus Productions",United States of America,English,1987.0,1980.0,1980s
+10650,Sudden Impact,6.548,798,Released,1983-12-08,150000000,117,22000000,en,14.934,"Thriller, Crime, Action","Warner Bros. Pictures, Malpaso Productions",United States of America,English,1983.0,1980.0,1980s
+11033,Dressed to Kill,6.932,797,Released,1980-07-25,31899000,105,6500000,en,18.558,"Thriller, Mystery","Filmways Pictures, Cinema 77 Films",United States of America,English,1980.0,1980.0,1980s
+9542,The Hitcher,6.921,796,Released,1986-01-17,5844868,98,6000000,en,22.505,"Horror, Action, Thriller",Feldman/Meeker Productions,United States of America,English,1986.0,1980.0,1980s
+9540,Dead Ringers,7.1,771,Released,1988-09-23,8038508,115,13000000,en,12.408,"Thriller, Horror","Morgan Creek, Mantle Clinic II, Téléfilm Canada, 20th Century Fox","Canada, United States of America",English,1988.0,1980.0,1980s
+9056,Police Story,7.511,765,Released,1985-12-14,113164,100,0,cn,18.473,"Action, Crime, Thriller","Golden Way Films Ltd., Paragon Films Ltd., Orange Sky Golden Harvest",Hong Kong,Cantonese,1985.0,1980.0,1980s
+10651,The Dead Pool,6.261,742,Released,1988-07-13,37903295,91,20000000,en,18.393,"Action, Crime, Thriller","Malpaso Productions, Warner Bros. Pictures",United States of America,English,1988.0,1980.0,1980s
+29161,Phenomena,6.8,729,Released,1985-01-25,0,116,3800000,en,19.47,"Horror, Thriller",DACFILM Rome,"Italy, Switzerland","Danish, Italian, German",1985.0,1980.0,1980s
+2099,Raw Deal,5.805,709,Released,1986-06-06,16209459,106,8500000,en,20.093,"Action, Crime, Thriller","DEG, Famous Films (II), International Film Corporation","Netherlands, United States of America",English,1986.0,1980.0,1980s
+1880,Red Dawn,6.272,691,Released,1984-08-10,38376497,114,17000000,en,300.738,"Action, Thriller, War, Drama","Valkyrie Films, United Artists, Metro-Goldwyn-Mayer",United States of America,"English, Russian, Spanish",1984.0,1980.0,1980s
+11507,Body Double,6.733,690,Released,1984-10-25,8801940,114,10000000,en,20.662,"Crime, Mystery, Thriller","Delphi II Productions, Columbia Pictures",United States of America,English,1984.0,1980.0,1980s
+10835,The Killer,7.625,673,Released,1989-07-06,2350174,110,0,cn,17.123,"Action, Crime, Drama, Thriller","Film Workshop, Golden Princess Film Production Limited, Long Shong Pictures, Magnum Films Limited, Mandarin Film Lab Limited, Salon Films Thailand Co. Ltd., International Subtitle Company",Hong Kong,"Cantonese, Mandarin, Japanese",1989.0,1980.0,1980s
+10493,Dead Calm,6.54,654,Released,1989-04-07,7825000,96,10400000,en,14.906,"Thriller, Horror","Kennedy Miller Productions, Warner Bros. Pictures",Australia,English,1989.0,1980.0,1980s
+10134,Cyborg,5.6,627,Released,1989-04-07,10166459,86,500000,en,19.405,"Science Fiction, Action, Thriller, Adventure","Cannon Group, Golan-Globus Productions",United States of America,English,1989.0,1980.0,1980s
+10692,Henry: Portrait of a Serial Killer,6.7,615,Released,1986-09-24,0,83,111000,en,15.747,"Crime, Horror, Thriller",Maljack Productions,United States of America,English,1986.0,1980.0,1980s
+11495,Firestarter,6.292,609,Released,1984-05-11,17080167,114,15000000,en,15.883,"Horror, Thriller, Science Fiction","Dino De Laurentiis Company, Universal Pictures, Metro-Goldwyn-Mayer",United States of America,English,1984.0,1980.0,1980s
+9395,Above the Law,6.087,608,Released,1988-04-08,18869631,99,7500000,en,19.184,"Action, Thriller",Warner Bros. Pictures,"Hong Kong, United States of America","English, Spanish",1988.0,1980.0,1980s
+10083,No Way Out,6.901,596,Released,1987-08-14,35509515,114,15000000,en,13.326,Thriller,Orion Pictures,United States of America,"Russian, English",1987.0,1980.0,1980s
+11133,Poltergeist II: The Other Side,6.003,585,Released,1986-05-23,40996665,91,19000000,en,14.493,"Horror, Thriller",Metro-Goldwyn-Mayer,United States of America,English,1986.0,1980.0,1980s
+11542,Altered States,6.681,573,Released,1980-12-25,19853892,102,15000000,en,13.71,"Horror, Science Fiction, Thriller",Warner Bros. Pictures,United States of America,"English, Spanish",1980.0,1980.0,1980s
+10552,Cat's Eye,6.776,569,Released,1985-04-12,13100000,94,7000000,en,16.87,"Horror, Thriller","International Film Corporation, Dino De Laurentiis Company, Famous Films","Netherlands, United States of America",English,1985.0,1980.0,1980s
+11524,Thief,7.138,564,Released,1981-03-27,11492915,123,5500000,en,15.586,"Crime, Thriller, Action","Mann/Caan Productions, United Artists",United States of America,English,1981.0,1980.0,1980s
+10576,Psycho II,6.4,562,Released,1983-06-03,34725000,113,5000000,en,12.044,"Horror, Mystery, Thriller","Universal Pictures, Oak",United States of America,"English, Italian",1983.0,1980.0,1980s
+9846,To Live and Die in L.A.,7.098,558,Released,1985-11-01,17307019,116,0,en,19.856,"Crime, Thriller, Action","United Artists, SLM Production Group, New Century Productions",United States of America,"English, Spanish",1985.0,1980.0,1980s
+12150,Sea of Love,6.605,553,Released,1989-09-15,110879513,113,19000000,en,12.452,"Crime, Drama, Romance, Mystery, Thriller",Universal Pictures,United States of America,English,1989.0,1980.0,1980s
+16395,Inferno,6.7,538,Released,1980-02-07,0,107,3000000,it,12.23,"Horror, Thriller",Produzioni Intersound,Italy,Italian,1980.0,1980.0,1980s
+8740,The Vanishing,7.465,536,Released,1988-10-27,0,106,0,nl,18.318,"Thriller, Mystery",MGS Film,"France, Germany, Netherlands","English, Dutch, French",1988.0,1980.0,1980s
+29702,Tenebre,6.8,527,Released,1982-10-28,0,101,0,it,13.25,"Horror, Mystery, Thriller",Sigma Cinematografica Roma,Italy,Italian,1982.0,1980.0,1980s
+8867,The Punisher,5.731,517,Released,1989-10-05,0,89,9000000,en,23.251,"Action, Thriller","New World Pictures, Marvel Entertainment","Australia, United States of America",English,1989.0,1980.0,1980s
+11954,Lifeforce,6.254,511,Released,1985-06-21,11603545,102,25000000,en,23.009,"Science Fiction, Horror, Thriller","Golan-Globus Productions, Easedram, London-Cannon Films, Cannon Group, TriStar Pictures",United Kingdom,English,1985.0,1980.0,1980s
+14412,Body Heat,7.024,509,Released,1981-08-28,24058838,113,9000000,en,20.117,"Crime, Thriller, Romance",The Ladd Company,United States of America,English,1981.0,1980.0,1980s
+11893,Runaway Train,6.991,496,Released,1985-11-15,7936012,111,9000000,en,15.823,"Action, Thriller, Drama, Adventure","Golan-Globus Productions, Northbrook Films, Cannon Group",United States of America,English,1985.0,1980.0,1980s
+10176,The Quiet Earth,6.616,489,Released,1985-09-08,0,91,1000000,en,10.558,"Drama, Science Fiction, Thriller","Cinepro, Mr. Yellowbeard Productions Limited & Company",New Zealand,English,1985.0,1980.0,1980s
+10724,Firefox,5.997,486,Released,1982-06-18,70687344,136,18000000,en,16.603,"Science Fiction, Action, Adventure, Thriller","Malpaso Productions, Warner Bros. Pictures",United States of America,"Russian, English",1982.0,1980.0,1980s
+10768,Omen III: The Final Conflict,5.826,485,Released,1981-03-20,20471382,108,5000000,en,15.264,"Horror, Mystery, Thriller","20th Century Fox, Harvey Bernhard Productions, Mace Neufeld Productions",United States of America,English,1981.0,1980.0,1980s
+1672,The Professional,7.277,462,Released,1981-10-21,0,108,0,fr,11.227,"Action, Adventure, Thriller","Cerito Films, Les Films Ariane",France,French,1981.0,1980.0,1980s
+10753,Police Story 2,7.007,460,Released,1988-08-13,0,122,0,cn,24.763,"Action, Crime, Thriller","Golden Way Films Ltd., Paragon Films Ltd., Orange Sky Golden Harvest",Hong Kong,Cantonese,1988.0,1980.0,1980s
+27958,Cruising,6.565,457,Released,1980-02-15,0,102,0,en,12.297,"Crime, Mystery, Thriller","CiP - Europaische Treuhand AG, Lorimar Film Entertainment, United Artists","Germany, United States of America",English,1980.0,1980.0,1980s
+6217,Cat People,6.063,453,Released,1982-04-02,0,118,18000000,en,14.204,"Thriller, Horror","Universal Pictures, RKO Pictures LLC",United States of America,English,1982.0,1980.0,1980s
+10396,Tequila Sunrise,6.049,449,Released,1988-12-02,105900000,115,23000000,en,17.297,"Crime, Romance, Thriller","Cinema City Films, The Mount Company, Warner Bros. Pictures",United States of America,"English, Spanish",1988.0,1980.0,1980s
+14372,Leviathan,5.9,444,Released,1989-03-17,15704614,98,25000000,en,16.015,"Adventure, Horror, Action, Thriller, Science Fiction","Gordon Company, Filmauro, Metro-Goldwyn-Mayer","Italy, United States of America",English,1989.0,1980.0,1980s
+11027,The Postman Always Rings Twice,6.533,443,Released,1981-03-20,12376625,122,12000000,en,14.425,"Crime, Romance, Drama, Thriller","CIP Filmproduktion GmbH, Lorimar Film Entertainment, Northstar International","Germany, United States of America",English,1981.0,1980.0,1980s
+11503,The Serpent and the Rainbow,6.382,429,Released,1988-02-05,19595031,98,7000000,en,12.598,"Horror, Thriller",Universal Pictures,United States of America,"French, English, Spanish",1988.0,1980.0,1980s
+10306,Poltergeist III,5.175,426,Released,1988-06-10,14144000,98,10500000,en,14.616,"Horror, Thriller",Metro-Goldwyn-Mayer,United States of America,English,1988.0,1980.0,1980s
+15379,Missing in Action,5.8,422,Released,1984-11-16,22812411,101,2550000,en,16.657,"Action, Adventure, Thriller, War","Cannon Group, Golan-Globus Productions",United States of America,"English, Vietnamese",1984.0,1980.0,1980s
+20115,Opera,6.8,415,Released,1987-12-19,0,107,8000000,it,14.361,"Thriller, Horror, Mystery","ADC Films, RAI, Cecchi Gori Group Tiger Cinematografica",Italy,Italian,1987.0,1980.0,1980s
+39874,My Bloody Valentine,6.475,415,Released,1981-02-11,5672031,90,2200000,en,16.119,"Horror, Thriller, Mystery","Secret Films, Famous Players, Canadian Film Development Corporation (CFDC)",Canada,English,1981.0,1980.0,1980s
+6341,Blue Thunder,6.1,413,Released,1983-02-05,42313354,110,22000000,en,20.066,"Drama, Action, Thriller","Rastar Productions, Columbia Pictures",United States of America,English,1983.0,1980.0,1980s
+24740,The Entity,6.535,411,Released,1982-09-30,13277558,125,9000000,en,14.965,"Horror, Mystery, Thriller",American Cinema Productions,United States of America,English,1982.0,1980.0,1980s
+19124,Blind Fury,6.541,407,Released,1989-08-17,2692037,86,0,en,12.872,"Action, Thriller","Interscope Communications, TriStar Pictures, Daniel Grodnik Productions",United States of America,"English, Vietnamese",1989.0,1980.0,1980s
+10656,Subway,6.533,392,Released,1985-04-10,390659,104,2000000,fr,13.597,"Action, Thriller","Gaumont, Les Films du Loup, TSF Productions, TF1 Films Production",France,French,1985.0,1980.0,1980s
+4193,Evil Under the Sun,6.876,378,Released,1982-03-05,6110804,117,10000000,en,14.356,"Thriller, Crime, Mystery, Drama","EMI Films, G.W. Films, Titan Productions, Agatha Christie Limited",United Kingdom,"French, English, German",1982.0,1980.0,1980s
+12521,Shocker,5.552,375,Released,1989-03-23,16554699,109,5000000,en,18.677,"Horror, Thriller","Alive Films, Universal Pictures, Carolco Pictures",United States of America,English,1989.0,1980.0,1980s
+36599,Prom Night,5.671,373,Released,1980-07-18,14796236,92,1500000,en,30.056,"Horror, Mystery, Thriller","Simcom Limited, Guardian Trust Company, Prom Night Productions",Canada,English,1980.0,1980.0,1980s
+9873,F/X,6.425,368,Released,1986-02-07,20603715,109,10000000,en,11.826,"Action, Thriller",Orion Pictures,United States of America,English,1986.0,1980.0,1980s
+21610,Nighthawks,6.4,367,Released,1981-03-17,19905359,99,5000000,en,19.703,"Action, Crime, Thriller","Martin Poll Productions, The Production Company, Universal Pictures",United States of America,"English, French, German, Italian",1981.0,1980.0,1980s
+19236,Santa Sangre,7.072,367,Released,1989-11-24,0,123,787000,en,17.076,"Drama, Horror, Thriller","Productora Fílmica Real, Produzioni Intersound","Italy, Mexico","English, Spanish",1989.0,1980.0,1980s
+16113,The Delta Force,5.8,363,Released,1986-02-14,17768900,129,0,en,18.548,"Action, Thriller, Adventure","Cannon Group, Golan-Globus Productions","Israel, United States of America","English, Arabic, Greek, Hebrew",1986.0,1980.0,1980s
+11018,Year of the Dragon,6.848,356,Released,1985-08-16,18707466,134,24000000,en,13.363,"Action, Crime, Thriller","Dino De Laurentiis Company, Metro-Goldwyn-Mayer",United States of America,"Mandarin, English, Polish, Vietnamese",1985.0,1980.0,1980s
+12476,The Hidden,6.9,355,Released,1987-10-30,9747988,96,5000000,en,12.167,"Horror, Science Fiction, Thriller","Third Elm Street Venture, Heron Communications, Mega Entertainment, New Line Cinema",United States of America,"English, Portuguese",1987.0,1980.0,1980s
+10606,The Philadelphia Experiment,6.099,340,Released,1984-08-03,0,102,21000000,en,14.152,"Science Fiction, Adventure, Thriller","New Pictures Group, New World Pictures, Cinema Group Ventures",United States of America,English,1984.0,1980.0,1980s
+12622,Violent Cop,7.219,336,Released,1989-08-12,0,103,0,ja,12.068,"Crime, Thriller, Action","Bandaï Media Department, Shochiku-Fuji Company",Japan,Japanese,1989.0,1980.0,1980s
+15600,Missing,7.25,335,Released,1982-02-12,14000000,123,0,en,11.078,"Drama, Mystery, Thriller",Universal Pictures,"Mexico, United States of America","English, Spanish",1982.0,1980.0,1980s
+12662,Psycho III,5.557,334,Released,1986-04-02,14481606,93,8400000,en,11.995,"Horror, Thriller, Mystery",Universal Pictures,United States of America,English,1986.0,1980.0,1980s
+10945,Jumpin' Jack Flash,6.114,321,Released,1986-04-23,29844101,100,18000000,en,13.223,"Romance, Comedy, Thriller","Lawrence Gordon Productions, Silver Pictures, 20th Century Fox",United States of America,English,1986.0,1980.0,1980s
+27414,"Silent Night, Deadly Night",5.9,320,Released,1984-11-09,2491460,79,1065000,en,9.661,"Thriller, Horror",Slayride,United States of America,English,1984.0,1980.0,1980s
+11082,The Seventh Sign,6.03,314,Released,1988-04-01,18875011,97,0,en,13.03,"Horror, Drama, Thriller","ML Delphi Premier Productions, TriStar Pictures, Interscope Communications",United States of America,English,1988.0,1980.0,1980s
+6106,Salvador,7.0,306,Released,1986-04-23,1500000,123,4500000,en,9.389,"Drama, War, Thriller",Hemdale Film,"United Kingdom, United States of America","Spanish, English",1986.0,1980.0,1980s
+15158,Phantasm II,6.289,305,Released,1988-07-08,7282851,97,3000000,en,12.518,"Action, Horror, Science Fiction, Thriller","Spacegate Productions, Starway International Inc., Universal Pictures",United States of America,English,1988.0,1980.0,1980s
+11564,Class of 1984,6.446,300,Released,1982-08-20,0,98,4300000,en,13.865,"Action, Crime, Drama, Thriller","Guerilla High Productions, PSO, United Film Distribution Company (UFDC)",Canada,"English, Italian",1982.0,1980.0,1980s
+11707,Tightrope,6.051,297,Released,1984-08-17,48143579,115,0,en,14.173,"Mystery, Thriller, Crime","Malpaso Productions, Warner Bros. Pictures",United States of America,English,1984.0,1980.0,1980s
+22171,Ms .45,6.636,297,Released,1981-04-24,0,81,62000,en,17.011,"Crime, Thriller, Action",Navaron Films,United States of America,English,1981.0,1980.0,1980s
+14807,The Long Good Friday,7.131,294,Released,1980-11-01,0,114,0,en,17.419,"Mystery, Crime, Thriller, Drama","Calendar Productions, HandMade Films, Black Lion Films",United Kingdom,"French, English",1980.0,1980.0,1980s
+18912,Angst,7.097,294,Released,1983-01-01,0,75,472000,de,13.329,"Crime, Drama, Horror, Thriller",Gerald Kargl,Austria,German,1983.0,1980.0,1980s
+11851,The Presidio,5.813,294,Released,1988-06-10,20324096,97,0,en,12.649,"Action, Crime, Mystery, Thriller",Paramount,United States of America,English,1988.0,1980.0,1980s
+12502,Silkwood,6.946,287,Released,1983-12-14,35600000,131,10000000,en,14.423,"Drama, Thriller",ABC Pictures,United States of America,English,1983.0,1980.0,1980s
+25155,The Stepfather,6.493,283,Released,1987-01-23,0,89,0,en,14.516,"Horror, Thriller",ITC Entertainment,"United Kingdom, United States of America, Canada",English,1987.0,1980.0,1980s
+33518,Alligator,5.922,276,Released,1980-07-02,0,91,1500000,en,10.542,"Horror, Science Fiction, Thriller",Alligator Inc,United States of America,English,1980.0,1980.0,1980s
+10128,Alien Nation,6.039,269,Released,1988-10-07,32155047,91,16000000,en,8.887,"Science Fiction, Crime, Thriller","American Entertainment Partners II L.P., 20th Century Fox",United States of America,English,1988.0,1980.0,1980s
+11607,DeepStar Six,5.442,267,Released,1989-01-13,8143225,105,8000000,en,10.627,"Action, Horror, Thriller, Science Fiction","TriStar Pictures, Carolco Pictures",United States of America,English,1989.0,1980.0,1980s
+12528,Southern Comfort,6.931,267,Released,1981-09-21,0,105,0,en,13.857,"Thriller, Action","Cinema Group Ventures, Phoenix (II)",United States of America,"French, English",1981.0,1980.0,1980s
+26719,House of Games,6.846,266,Released,1987-10-11,2585639,102,0,en,6.968,"Crime, Drama, Mystery, Thriller",Filmhaus,United States of America,English,1987.0,1980.0,1980s
+29787,Monkey Shines,6.148,260,Released,1988-07-29,5344577,113,7000000,en,9.472,"Thriller, Drama, Horror, Science Fiction","Orion Pictures, Metro-Goldwyn-Mayer",United States of America,English,1988.0,1980.0,1980s
+8289,Gorky Park,6.331,255,Released,1983-12-15,15856028,128,0,en,13.176,"Thriller, Crime, Drama","Orion Pictures, Eagle Associates",United States of America,English,1983.0,1980.0,1980s
+11338,Into the Night,6.518,249,Released,1985-02-22,6700000,115,11400000,en,16.545,"Thriller, Comedy",Universal Pictures,United States of America,English,1985.0,1980.0,1980s
+30874,The New York Ripper,6.297,245,Released,1982-03-04,0,93,0,it,13.122,"Horror, Thriller, Mystery",Fulvia Film,Italy,"Spanish, Italian",1982.0,1980.0,1980s
+4043,Law of Desire,7.289,244,Released,1987-02-07,0,102,0,es,12.679,"Comedy, Drama, Thriller","Laurenfilm, El Deseo",Spain,Spanish,1987.0,1980.0,1980s
+47955,White Dog,6.678,239,Released,1982-07-07,46509,90,8000000,en,11.685,"Drama, Horror, Thriller",Paramount,United States of America,English,1982.0,1980.0,1980s
+21309,River's Edge,6.546,239,Released,1986-08-27,0,100,19000000,en,15.351,"Thriller, Drama, Crime","Island, Metro-Goldwyn-Mayer, Hemdale Film Corporation",United States of America,English,1986.0,1980.0,1980s
+13633,Bad Boys,7.0,233,Released,1983-03-25,9190819,123,0,en,14.026,"Crime, Drama, Thriller",EMI Films,United States of America,English,1983.0,1980.0,1980s
+13715,At Close Range,6.9,232,Released,1986-04-18,2347000,111,6500000,en,12.628,"Crime, Drama, Thriller","Hemdale Film Corporation, Cinema 84",United States of America,English,1986.0,1980.0,1980s
+12235,Jagged Edge,6.296,230,Released,1985-10-04,40500000,108,15000000,en,14.685,Thriller,"Delphi IV Productions, Columbia Pictures",United States of America,English,1985.0,1980.0,1980s
+31150,Intruder,6.322,228,Released,1989-01-27,0,88,130000,en,12.491,"Horror, Thriller","Beyond Infinity, Full Moon Features, Phantom Productions, Empire Pictures",United States of America,English,1989.0,1980.0,1980s
+18305,A Better Tomorrow II,7.055,226,Released,1987-12-17,0,105,150000,zh,12.156,"Action, Crime, Thriller","Film Workshop, Cinema City Co., Ltd.",Hong Kong,"Cantonese, English",1987.0,1980.0,1980s
+40969,Terror Train,5.812,222,Released,1980-10-03,0,97,3500000,en,9.443,"Horror, Thriller","Sandy Howard Productions, Astral Bellevue Pathé, Triple T Productions, 20th Century Fox","Canada, United States of America",English,1980.0,1980.0,1980s
+15050,Brainstorm,6.224,219,Released,1983-09-30,10219460,106,18000000,en,9.442,"Science Fiction, Thriller",Metro-Goldwyn-Mayer,United States of America,English,1983.0,1980.0,1980s
+24739,Miracle Mile,6.995,213,Released,1988-05-19,1145404,88,3700000,en,12.071,"Romance, Drama, Science Fiction, Thriller, Comedy","Miracle Mile Productions Inc., Hemdale Film",United States of America,English,1988.0,1980.0,1980s
+17590,Deathtrap,6.599,213,Released,1982-03-19,0,116,0,en,9.81,"Comedy, Mystery, Thriller",Warner Bros. Pictures,United States of America,English,1982.0,1980.0,1980s
+27418,Next of Kin,5.8,212,Released,1989-10-20,15942628,108,12000000,en,10.13,"Adventure, Action, Thriller","Lorimar Film Entertainment, Warner Bros. Pictures",United States of America,English,1989.0,1980.0,1980s
+9507,Runaway,5.5,212,Released,1984-12-14,6770587,100,8000000,en,13.503,"Science Fiction, Crime, Thriller",TriStar Pictures,United States of America,English,1984.0,1980.0,1980s
+10551,Family Business,5.624,210,Released,1989-12-06,12195695,110,0,en,16.027,"Crime, Action, Comedy, Drama, Thriller","TriStar Pictures, Gordon Company, Regency International Pictures, The A. Milchan Investment Group",United States of America,English,1989.0,1980.0,1980s
+8047,Matador,6.665,209,Released,1986-03-07,0,105,0,es,6.794,"Drama, Thriller","Compañía Iberoamericana de TV, TVE",Spain,Spanish,1986.0,1980.0,1980s
+10002,Mona Lisa,6.876,206,Released,1986-06-13,5794184,105,0,en,8.6,"Crime, Drama, Romance, Thriller","HandMade Films, Palace Productions, Film4 Productions",United Kingdom,English,1986.0,1980.0,1980s
+9717,Shoot to Kill,6.532,204,Released,1988-02-12,29300000,109,0,en,14.075,"Action, Thriller","Century Park Pictures, Silver Screen Partners III, Touchstone Pictures",United States of America,English,1988.0,1980.0,1980s
+14550,The Dream Team,6.108,199,Released,1989-04-07,28890240,113,0,en,9.207,"Comedy, Crime, Thriller","Universal Pictures, Imagine Entertainment",United States of America,English,1989.0,1980.0,1980s
+12623,Suspect,6.538,199,Released,1987-10-23,18782400,121,0,en,14.899,"Crime, Drama, Thriller","ML Delphi Premier Productions, TriStar Pictures",United States of America,English,1987.0,1980.0,1980s
+4485,Diva,6.753,198,Released,1981-03-11,0,117,0,fr,10.903,"Action, Drama, Thriller","France 2, Greenwich Film Production, Les Films Galaxie",France,"English, French, Italian",1981.0,1980.0,1980s
+27214,Amityville 3-D,4.534,193,Released,1983-11-18,6333135,93,0,en,11.746,"Horror, Thriller","DEG, Orion Pictures",United States of America,English,1983.0,1980.0,1980s
+10889,Gloria,6.832,193,Released,1980-10-01,4059673,123,0,en,11.516,"Crime, Drama, Thriller",Columbia Pictures,United States of America,"English, Spanish",1980.0,1980.0,1980s
+44247,The Prowler,5.94,192,Released,1981-11-06,0,89,1000000,en,8.539,"Horror, Thriller, Mystery",Graduation,United States of America,English,1981.0,1980.0,1980s
+10725,Wolfen,5.94,191,Released,1981-07-24,10626725,115,17000000,en,11.945,"Horror, Thriller","King-Hitzig Productions, Orion Pictures",United States of America,English,1981.0,1980.0,1980s
+10863,Eye of the Needle,6.599,191,Released,1981-07-24,18000000,108,0,en,11.555,"Drama, Thriller","Kings Road Entertainment, Juniper Films","United Kingdom, United States of America","English, German",1981.0,1980.0,1980s
+18289,Godzilla vs. Biollante,7.28,189,Released,1989-12-16,7000000,105,5000000,ja,10.736,"Action, Science Fiction, Thriller",Toho Pictures,Japan,"English, Japanese",1989.0,1980.0,1980s
+5062,The Inquisitor,7.548,188,Released,1981-09-23,0,84,0,fr,7.819,"Crime, Drama, Thriller","TF1 Films Production, Les Films Ariane",France,French,1981.0,1980.0,1980s
+31606,The Package,6.085,188,Released,1989-01-25,0,108,0,en,9.078,"Crime, Thriller, Action",Orion Pictures,United States of America,English,1989.0,1980.0,1980s
+15658,Flowers in the Attic,6.225,182,Released,1987-11-20,15151736,93,0,en,18.753,"Drama, Mystery, Thriller, Horror",Fries Entertainment Films,United States of America,English,1987.0,1980.0,1980s
+40229,The House on Sorority Row,5.8,180,Released,1983-01-21,10604986,91,425000,en,9.255,"Horror, Mystery, Thriller","VAE Productions, Artists Releasing Corporation (ARC), Film Ventures International",United States of America,English,1983.0,1980.0,1980s
+19345,Black Widow,6.137,179,Released,1987-02-06,25205460,102,10500000,en,8.96,Thriller,"American Entertainment Partners L.P., Amercent Films, 20th Century Fox",United States of America,English,1987.0,1980.0,1980s
+29794,Howling II: Stirba - Werewolf Bitch,4.972,178,Released,1985-08-28,0,91,0,en,10.609,"Thriller, Horror","Cinema '84/Greenberg Brothers Partnership, Hemdale","United Kingdom, United States of America",English,1985.0,1980.0,1980s
+6028,The Mirror Crack'd,6.169,177,Released,1980-09-19,11000000,105,0,en,13.087,"Crime, Thriller, Mystery","G.W. Films, EMI Films, Agatha Christie Limited",United Kingdom,"English, German",1980.0,1980.0,1980s
+18587,10 to Midnight,6.189,177,Released,1983-03-11,7175592,102,4520000,en,14.267,"Crime, Drama, Thriller","Y & M Productions, Cannon Group, Golan-Globus Productions, City Film",United States of America,English,1983.0,1980.0,1980s
+421467,The Return of Godzilla,7.234,177,Released,1984-12-15,11000000,103,6000000,ja,12.562,"Science Fiction, Action, Thriller",Toho Pictures,Japan,"English, Japanese, Russian",1984.0,1980.0,1980s
+12504,The Outsider,7.0,176,Released,1983-10-26,0,100,0,fr,6.225,"Action, Crime, Drama, Thriller",Les Films Ariane,France,French,1983.0,1980.0,1980s
+9748,D.O.A.,6.29,173,Released,1988-03-18,12706478,96,0,en,10.315,"Mystery, Thriller","Touchstone Pictures, Bigelow Productions",United States of America,English,1988.0,1980.0,1980s
+37936,Happy Birthday to Me,6.061,172,Released,1981-05-15,0,110,0,en,15.833,"Drama, Horror, Thriller, Mystery","Famous Players, Canadian Film Development Corporation (CFDC), The Birthday Film Company",Canada,English,1981.0,1980.0,1980s
+22160,Against All Odds,5.675,169,Released,1984-03-02,0,128,0,en,20.052,"Crime, Drama, Romance, Thriller","Columbia Pictures, New Visions, Columbia-Delphi Productions",United States of America,"English, Spanish",1984.0,1980.0,1980s
+19621,The Hit,6.405,168,Released,1984-09-12,876775,98,0,en,7.821,"Drama, Thriller, Crime, Action","Recorded Picture Company, Central, Zenith Entertainment",United Kingdom,"English, Spanish",1984.0,1980.0,1980s
+25318,Escape from Sobibor,7.256,168,Released,1987-04-12,0,143,0,en,13.103,"Drama, Thriller, TV Movie, War","Zenith Entertainment, CFS Avala Film, Rule","United Kingdom, Yugoslavia",English,1987.0,1980.0,1980s
+19761,Saturn 3,5.3,167,Released,1980-02-15,0,87,0,en,12.232,"Science Fiction, Thriller","Transcontinental Film Productions (London), ITC Entertainment",United Kingdom,English,1980.0,1980.0,1980s
+40095,Dead Heat,6.108,166,Released,1988-05-06,3588626,86,5000000,en,14.626,"Action, Horror, Science Fiction, Thriller, Comedy","New World Pictures, Helpern / Meltzer",United States of America,English,1988.0,1980.0,1980s
+17994,Witchboard,5.799,162,Released,1986-12-31,7369373,98,2000000,en,11.456,"Horror, Mystery, Thriller","Paragon Arts International, Blue Rider Pictures","United Kingdom, United States of America",English,1986.0,1980.0,1980s
+2093,Amsterdamned,6.264,159,Released,1988-02-11,0,114,98003,nl,9.336,"Action, Horror, Thriller",First Floor Features,Netherlands,"Mandarin, English, Spanish, Dutch",1988.0,1980.0,1980s
+26554,Class of Nuke 'Em High,5.618,158,Released,1986-12-12,0,86,2000000,en,8.686,"Horror, Comedy, Science Fiction, Thriller",Troma Entertainment,United States of America,"English, Italian",1986.0,1980.0,1980s
+31650,Someone to Watch Over Me,5.9,158,Released,1987-10-09,10278549,103,17000000,en,13.136,"Drama, Romance, Thriller",Columbia Pictures,United States of America,English,1987.0,1980.0,1980s
+12239,The Osterman Weekend,5.649,154,Released,1983-10-14,6486797,103,0,en,7.636,"Action, Drama, Thriller","Osterman Weekend Associates, Davis-Panzer Productions, 20th Century Fox",United States of America,English,1983.0,1980.0,1980s
+29140,The 4th Man,6.7,151,Released,1983-03-23,0,102,0,nl,8.46,"Thriller, Mystery","Verenigde Nederlandsche Filmcompagnie (VNF), Rob Houwer Film Holland",Netherlands,Dutch,1983.0,1980.0,1980s
+28774,Communion,5.2,151,Released,1989-11-10,1919653,103,5000000,en,13.52,"Drama, Horror, Science Fiction, Thriller","The Picture Property Company, Allied Vision, Pheasantry Films","United Kingdom, United States of America",English,1989.0,1980.0,1980s
+26789,No Mercy,5.817,150,Released,1986-12-19,12303904,106,14000000,en,29.212,"Action, Crime, Thriller","TriStar Pictures, Delphi IV Productions, Delphi V Productions",United States of America,"French, English",1986.0,1980.0,1980s
+4918,The Fourth Protocol,6.178,149,Released,1987-02-24,12423831,119,6000000,en,10.394,"Action, Thriller",The Rank Organisation,United Kingdom,English,1987.0,1980.0,1980s
+39256,Godzilla 1985,6.6,148,Released,1985-07-26,4116395,87,700000,ja,11.917,"Action, Science Fiction, Thriller, Horror",Toho Pictures,"United States of America, Japan","English, Russian",1985.0,1980.0,1980s
+40814,Crimes of Passion,6.321,145,Released,1984-10-19,0,107,0,en,14.261,"Crime, Drama, Thriller","New World Pictures, China Blue Productions, Planet Productions",United States of America,English,1984.0,1980.0,1980s
+12633,The Star Chamber,5.962,145,Released,1983-08-05,5555305,105,8000000,en,8.766,"Drama, Thriller","Frank Yablans Presentations, 20th Century Fox",United States of America,English,1983.0,1980.0,1980s
+11417,The Lift,5.833,143,Released,1983-05-11,0,95,350000,nl,7.182,"Horror, Science Fiction, Thriller, Fantasy","Sigma Film Productions, First Floor Features",Netherlands,Dutch,1983.0,1980.0,1980s
+5424,Anthropophagous,5.486,142,Released,1980-08-07,0,92,0,it,10.325,"Horror, Thriller","Filmirage, Produzioni Cinematografiche Massaccesi (PCM) International",Italy,"German, Italian",1980.0,1980.0,1980s
+27230,Christmas Evil,5.4,141,Released,1980-11-01,0,100,750000,en,14.961,"Horror, Thriller","Cinevid Productions, Pressman Film",United States of America,English,1980.0,1980.0,1980s
+43089,Roadgames,6.507,141,Released,1981-02-27,100000,101,1750000,en,15.014,"Horror, Mystery, Thriller","Essaness Pictures, The Australian Film Commission, Film Victoria, West Australian Film Council, Greater Union Organisation (GUO), Quest Productions",Australia,English,1981.0,1980.0,1980s
+47957,Madman,5.025,140,Released,1981-10-30,0,88,0,en,9.519,"Horror, Thriller",The Legend Lives Company,United States of America,English,1981.0,1980.0,1980s
+20287,Extreme Prejudice,6.111,135,Released,1987-04-24,0,101,0,en,10.27,"Western, Action, Thriller, Crime","TriStar Pictures, Carolco Pictures",United States of America,"Spanish, English",1987.0,1980.0,1980s
+32076,The Believers,5.951,134,Released,1987-06-09,18753438,114,0,en,11.856,"Horror, Mystery, Thriller",Orion Pictures,United States of America,"English, Spanish",1987.0,1980.0,1980s
+18763,Heart of Dragon,6.787,134,Released,1985-09-14,0,91,0,cn,10.082,"Action, Comedy, Crime, Drama, Thriller","Paragon Films Ltd., Bo Ho Films, Orange Sky Golden Harvest",Hong Kong,Cantonese,1985.0,1980.0,1980s
+27590,Gotcha!,5.827,133,Released,1985-05-03,8800000,101,0,en,9.663,"Action, Comedy, Thriller",Universal Pictures,United States of America,"German, English, French, Russian",1985.0,1980.0,1980s
+26578,The Falcon and the Snowman,6.5,132,Released,1985-01-25,0,132,0,en,11.202,"Thriller, Drama, Crime","Orion Pictures, Hemdale Film","United Kingdom, United States of America",English,1985.0,1980.0,1980s
+33055,Murphy's Law,6.046,130,Released,1986-04-18,9947631,100,6000000,en,10.177,"Action, Mystery, Thriller","Cannon Group, Golan-Globus Productions",United States of America,English,1986.0,1980.0,1980s
+32047,Prince of the City,7.065,130,Released,1981-08-19,8124257,167,8600000,en,8.924,"Drama, Thriller, Crime","Orion Pictures, Warner Bros. Pictures",United States of America,"English, Spanish, Italian",1981.0,1980.0,1980s
+24634,Ghost Story,6.0,129,Released,1981-12-18,0,110,0,en,8.83,"Horror, Drama, Thriller",Universal Pictures,United States of America,English,1981.0,1980.0,1980s
+2263,Music Box,7.133,128,Released,1989-12-22,6263883,124,0,en,14.46,"Crime, Drama, Thriller","TriStar Pictures, Carolco Pictures",United States of America,"Spanish, Hungarian, English",1989.0,1980.0,1980s
+38084,The Horror Show,5.335,127,Released,1989-04-28,1738897,95,0,en,10.59,"Horror, Thriller",Sean S. Cunningham Films,United States of America,"English, Spanish",1989.0,1980.0,1980s
+31593,Cutter's Way,6.5,127,Released,1981-03-19,0,105,3000000,en,10.542,"Drama, Mystery, Thriller, Crime","United Artists, Gurian Entertainment",United States of America,English,1981.0,1980.0,1980s
+40952,Alone in the Dark,5.961,127,Released,1982-11-12,0,93,1000000,en,6.349,"Horror, Thriller","Masada Productions, New Line Cinema",United States of America,English,1982.0,1980.0,1980s
+61218,Christmas Present,7.296,125,Released,1986-10-04,0,101,0,it,4.25,"Drama, Thriller",Duea Film,Italy,Italian,1986.0,1980.0,1980s
+41966,Pin,6.8,125,Released,1988-11-25,0,103,0,en,9.061,"Horror, Thriller","Malofilm Communications Inc., Image Organization, Lance Entertainment",Canada,English,1988.0,1980.0,1980s
+33214,Bad Timing,6.698,124,Released,1980-03-02,0,123,0,en,7.834,"Drama, Mystery, Thriller","Recorded Picture Company, The Rank Organisation",United Kingdom,"French, English, German, Czech",1980.0,1980.0,1980s
+21970,The Watcher in the Woods,6.004,124,Released,1980-04-17,5000000,83,9000000,en,8.726,"Fantasy, Horror, Thriller",Walt Disney Productions,"United Kingdom, United States of America",English,1980.0,1980.0,1980s
+18910,The Ninth Configuration,6.561,123,Released,1980-02-29,0,118,0,en,14.23,"Drama, Thriller, Comedy, Mystery, Horror",Ninth Configuration,United States of America,English,1980.0,1980.0,1980s
+42120,City on Fire,7.093,123,Released,1987-02-13,0,105,0,cn,10.374,"Crime, Thriller, Action, Drama","Cinema City Co., Ltd.",Hong Kong,Cantonese,1987.0,1980.0,1980s
+42149,The Hand,5.988,122,Released,1981-04-24,566736,104,6500000,en,9.157,"Horror, Thriller","Warner Bros. Pictures, Orion Pictures",United States of America,English,1981.0,1980.0,1980s
+32059,The January Man,5.0,122,Released,1989-01-13,0,97,0,en,7.595,"Crime, Mystery, Thriller, Comedy",Metro-Goldwyn-Mayer,United States of America,English,1989.0,1980.0,1980s
+31703,Death Ship,5.339,121,Released,1980-03-07,0,91,0,en,13.161,"Adventure, Horror, Mystery, Thriller","Astral Bellevue Pathé, Bloodstar Productions, Lamitas","Canada, United Kingdom","German, English",1980.0,1980.0,1980s
+42160,The Stunt Man,6.7,121,Released,1980-06-27,0,131,0,en,8.377,"Action, Comedy, Drama, Thriller","Simon Productions, 20th Century Fox",United States of America,English,1980.0,1980.0,1980s
+150273,The Return,6.0,120,Released,1980-03-31,0,86,0,en,5.92,"Mystery, Thriller, Science Fiction",,United States of America,English,1980.0,1980.0,1980s
+29185,An Innocent Man,6.109,118,Released,1989-10-06,20047604,113,0,en,10.806,"Crime, Drama, Thriller","Touchstone Pictures, Interscope Communications, Silver Screen Partners IV",United States of America,English,1989.0,1980.0,1980s
+1380,Gleaming the Cube,5.897,117,Released,1989-01-13,2777280,101,10000000,en,8.98,"Crime, Thriller, Action","20th Century Fox, Gladden Entertainment, The Rank Organisation",United States of America,"English, Portuguese, Vietnamese",1989.0,1980.0,1980s
+5922,The Hunter,5.978,116,Released,1980-08-01,0,93,0,en,10.356,"Action, Thriller, Comedy","Paramount, Rastar Productions",United States of America,English,1980.0,1980.0,1980s
+20681,The Dogs of War,5.677,116,Released,1980-12-17,0,118,0,en,10.821,"Thriller, Action, Adventure",Juniper Films,United Kingdom,English,1980.0,1980.0,1980s
+16082,White Nights,6.696,115,Released,1985-11-22,42160849,136,0,en,9.145,"Drama, Thriller",Columbia Pictures,United States of America,"English, French, Russian",1985.0,1980.0,1980s
+31945,The Sicilian,5.1,113,Released,1987-10-07,5406879,116,9000000,en,7.145,"Drama, Crime, Thriller","Gladden Entertainment, 20th Century Fox",United States of America,English,1987.0,1980.0,1980s
+28679,House on the Edge of the Park,5.875,112,Released,1980-11-06,0,91,0,it,10.465,"Horror, Thriller",F.D. Cinematografica,Italy,"English, Italian",1980.0,1980.0,1980s
+42002,Anguish,6.314,110,Released,1987-11-10,0,86,0,es,7.001,"Crime, Horror, Thriller","Samba P.C., Luna Films, Pepon Coromina",Spain,"English, Spanish",1987.0,1980.0,1980s
+67740,"Butcher, Baker, Nightmare Maker",6.87,108,Released,1981-11-20,0,96,0,en,10.451,"Thriller, Horror","Royal American Pictures, S2D Associates",United States of America,English,1981.0,1980.0,1980s
+20858,8 Million Ways to Die,5.4,108,Released,1986-04-25,1305114,115,18000000,en,14.873,"Thriller, Crime",PSO,United States of America,"English, Spanish",1986.0,1980.0,1980s
+24825,The Octagon,5.057,106,Released,1980-08-14,18971000,104,4000000,en,10.587,"Adventure, Action, Thriller",American Cinema Productions,United States of America,English,1980.0,1980.0,1980s
+39982,Just Before Dawn,6.0,106,Released,1981-10-14,0,90,0,en,5.932,"Horror, Thriller",Oakland Productions,United States of America,English,1981.0,1980.0,1980s
+48309,Prison,5.8,105,Released,1987-12-08,354704,102,4000000,en,7.386,"Crime, Horror, Thriller",Empire Pictures,United States of America,English,1987.0,1980.0,1980s
+49365,Lady in White,6.129,105,Released,1988-04-22,0,113,4700000,en,10.947,"Mystery, Horror, Thriller",New Sky Communications Inc.,United States of America,English,1988.0,1980.0,1980s
+31618,Betrayed,6.019,104,Released,1988-08-26,0,127,19000000,en,11.474,"Crime, Drama, Romance, Thriller","CST Telecommunications, United Artists, Winkler Films","Japan, United States of America",English,1988.0,1980.0,1980s
+39074,The Bedroom Window,6.428,104,Released,1987-01-16,12640385,114,8300000,en,14.503,"Drama, Thriller",DEG,United States of America,English,1987.0,1980.0,1980s
+21874,Looker,6.005,103,Released,1981-10-30,3282232,94,0,en,11.405,"Science Fiction, Thriller","The Ladd Company, Warner Bros. Pictures",United States of America,English,1981.0,1980.0,1980s
+4639,Best Seller,6.1,101,Released,1987-09-25,4278150,95,0,en,11.107,"Action, Crime, Drama, Thriller","Orion Pictures, Hemdale Film",United States of America,English,1987.0,1980.0,1980s
+2989,Roar,5.861,101,Released,1981-11-12,2000000,102,17000000,en,13.817,"Adventure, Comedy, Thriller",American Filmworks,United States of America,English,1981.0,1980.0,1980s
+41244,A Better Tomorrow III: Love and Death in Saigon,6.5,100,Released,1989-10-20,0,114,152000,cn,12.649,"War, Action, Thriller","Golden Princess Film Production Ltd., Film Workshop",Hong Kong,"Cantonese, English, Portuguese, Vietnamese",1989.0,1980.0,1980s
+31701,Cop,6.2,99,Released,1988-02-05,0,110,0,en,8.636,"Crime, Drama, Mystery, Thriller","Harris-Woods Productions, Atlantic Entertainment Group",United States of America,English,1988.0,1980.0,1980s
+40451,The Mutilator,5.102,98,Released,1985-01-04,0,86,0,en,6.033,"Horror, Mystery, Thriller",OK Productions,United States of America,English,1985.0,1980.0,1980s
+62131,Link,6.179,98,Released,1986-02-26,1720450,103,0,en,11.4,"Horror, Thriller","Thorn EMI Screen Entertainment, Cannon Group",United Kingdom,English,1986.0,1980.0,1980s
+4281,Appointment with Death,6.036,98,Released,1988-04-15,960040,102,0,en,14.501,"Thriller, Crime, Mystery, Drama","GG Studio, Golan-Globus Productions, Cannon Group","Israel, United Kingdom, United States of America",English,1988.0,1980.0,1980s
+31583,Kill Me Again,5.934,98,Released,1989-10-27,0,94,4000000,en,9.946,"Drama, Action, Thriller, Crime","Propaganda Films, PolyGram Filmed Entertainment, Metro-Goldwyn-Mayer",United States of America,English,1989.0,1980.0,1980s
+26725,Nomads,4.907,97,Released,1986-03-07,0,89,2278264,en,10.27,"Drama, Fantasy, Thriller",Cinema 7,United States of America,"English, French",1986.0,1980.0,1980s
+31074,The Wave,6.938,97,Released,1981-10-04,0,44,0,en,5.121,"Drama, Thriller, TV Movie",TAT Communications Company,United States of America,English,1981.0,1980.0,1980s
+6320,Police,5.948,97,Released,1985-09-04,0,113,0,fr,6.117,"Romance, Crime, Thriller","Gaumont, TF1 Films Production",France,French,1985.0,1980.0,1980s
+67087,Curtains,5.361,97,Released,1983-03-04,0,89,0,en,8.023,"Crime, Horror, Thriller","Curtains Productions, Simcom Limited",Canada,English,1983.0,1980.0,1980s
+47916,Red Dawn,7.922,96,Released,1989-02-10,0,96,0,es,9.227,"Drama, Thriller, History",Cinematográfica Sol S.A.,Mexico,Spanish,1989.0,1980.0,1980s
+18588,52 Pick-Up,5.927,96,Released,1986-11-07,5186646,110,0,en,10.148,"Crime, Drama, Thriller","Cannon Group, Golan-Globus Productions",United States of America,"English, Italian",1986.0,1980.0,1980s
+70199,Dead of Winter,5.941,94,Released,1987-02-06,2413427,100,0,en,7.978,"Thriller, Horror",Metro-Goldwyn-Mayer,United States of America,English,1987.0,1980.0,1980s
+32048,Still of the Night,5.793,94,Released,1982-11-19,0,91,10000000,en,10.077,"Thriller, Drama, Horror","United Artists, Metro-Goldwyn-Mayer",United States of America,English,1982.0,1980.0,1980s
+31924,The Morning After,5.986,94,Released,1986-12-25,25147055,102,0,en,8.842,"Crime, Mystery, Romance, Thriller","American Filmworks, Lorimar Productions, Warner Bros. Pictures",United States of America,"French, English",1986.0,1980.0,1980s
+12505,Little Nikita,5.876,93,Released,1988-03-17,0,98,0,en,10.628,"Drama, Action, Thriller",Columbia Pictures,United States of America,English,1988.0,1980.0,1980s
+31679,Eyewitness,5.593,91,Released,1981-02-13,0,103,8500000,en,10.615,Thriller,20th Century Fox,United States of America,English,1981.0,1980.0,1980s
+39991,A Blade in the Dark,5.67,91,Released,1983-08-06,0,110,0,it,6.54,"Horror, Mystery, Thriller","Nuova Dania Cinematografica, National Cinematografica",Italy,"English, Italian",1983.0,1980.0,1980s
+59797,Bad Dreams,5.7,90,Released,1988-04-08,9797098,86,4000000,en,8.871,"Horror, Thriller","No Frills Film Production, 20th Century Fox",United States of America,English,1988.0,1980.0,1980s
+46885,Visiting Hours,5.527,90,Released,1982-05-21,13258670,105,0,en,6.903,"Horror, Thriller","Canadian Film Development Corporation (CFDC), Filmplan International, Victor Solnicki Productions, 20th Century Fox",Canada,English,1982.0,1980.0,1980s
+1803,Angel,5.904,89,Released,1984-04-19,0,89,3000000,en,14.612,"Action, Crime, Thriller","Adams Apple Film Company, New World Pictures",United States of America,English,1984.0,1980.0,1980s
+79319,Incubus,5.784,88,Released,1982-08-27,0,93,0,en,6.291,"Horror, Thriller",Mark Films Ltd.,"Canada, United States of America",English,1982.0,1980.0,1980s
+41952,Criminal Law,5.443,88,Released,1989-04-28,9974446,114,5000000,en,7.613,"Drama, Thriller, Romance","Hemdale Film Corporation, Northwood Productions",Canada,English,1989.0,1980.0,1980s
+31600,Target,5.9,87,Released,1985-11-08,0,117,0,en,5.628,"Action, Thriller","CBS Productions, CBS Entertainment Productions",United States of America,"English, French, German",1985.0,1980.0,1980s
+30194,The Manhattan Project,6.192,86,Released,1986-06-13,3900000,118,18000000,en,10.033,"Science Fiction, Thriller","Gladden Entertainment, 20th Century Fox",United States of America,English,1986.0,1980.0,1980s
+14664,Sharky's Machine,6.012,85,Released,1981-12-18,35610100,122,17500000,en,7.509,"Crime, Drama, Action, Thriller","Deliverance Productions, Warner Bros. Pictures",United States of America,English,1981.0,1980.0,1980s
+53426,The Evil That Men Do,5.794,85,Released,1984-03-14,0,90,0,en,10.352,"Action, Adventure, Crime, Thriller","Zuleika Farms, Capricorn, Producciones Cabo S.A., ITC Entertainment","Mexico, United Kingdom, United States of America","English, Spanish",1984.0,1980.0,1980s
+31652,The Mean Season,6.253,85,Released,1985-02-15,0,103,0,en,6.428,"Mystery, Thriller","David Foster Productions, Turman-Foster Company",United States of America,English,1985.0,1980.0,1980s
+30666,Stepfather 2,5.385,84,Released,1989-11-03,1519796,93,1500000,en,6.747,"Horror, Thriller","Part II Productions, Millimeter Films, ITC Entertainment","United States of America, United Kingdom",English,1989.0,1980.0,1980s
+40353,"I, Madman",5.916,83,Released,1989-04-07,151203,89,0,en,9.57,"Horror, Thriller","Trans World Entertainment (TWE), Sarliu/Diamant",United States of America,English,1989.0,1980.0,1980s
+4925,Dead Bang,6.344,80,Released,1989-03-24,8125592,105,0,en,6.151,"Action, Thriller, Crime","Lorimar Film Entertainment, Warner Bros. Pictures",United States of America,English,1989.0,1980.0,1980s
+46364,Inseminoid,4.019,80,Released,1981-01-23,0,93,2000000,en,11.057,"Thriller, Horror, Science Fiction",Jupiter Film Productions,United Kingdom,English,1981.0,1980.0,1980s
+32020,Foxes,5.893,80,Released,1980-02-29,4400000,106,0,en,12.166,"Drama, Thriller",Casablanca Filmworks,United States of America,English,1980.0,1980.0,1980s
+40461,Ænigma,5.19,79,Released,1987-10-25,0,90,0,it,8.866,"Horror, Mystery, Romance, Thriller","Sutjeska Film, A.M. Trading International S.r.l., Imperial Entertainment","Italy, Yugoslavia","English, Italian",1987.0,1980.0,1980s
+47038,The Pit,5.665,79,Released,1981-10-23,0,97,1000000,en,8.596,"Horror, Mystery, Thriller, Comedy",Amulet Pictures,Canada,English,1981.0,1980.0,1980s
+8692,Invasion of the Flesh Hunters,5.487,79,Released,1980-08-04,0,96,0,it,6.548,"Horror, Crime, Thriller","New Fida, Edmondo Amati presents, José Frade, Image Entertainment","Italy, Spain, United States of America","Spanish, Italian",1980.0,1980.0,1980s
+19400,Gwendoline,4.917,79,Released,1984-02-08,1337274,88,0,en,11.741,"Adventure, Fantasy, Thriller","Parafrance Films, G.P.F.I., Les Films de l'Alma",France,"French, English",1984.0,1980.0,1980s
+63360,The Initiation,5.595,79,Released,1984-12-07,0,97,0,en,7.156,"Horror, Mystery, Thriller","Jock Gaynor Productions, Initiation Associates, Bruce Lansbury Productions",United States of America,English,1984.0,1980.0,1980s
+37929,Fortress,6.91,78,Released,1985-11-24,0,88,0,en,7.065,"Drama, Horror, Thriller",Crawford Productions,Australia,English,1985.0,1980.0,1980s
+20307,Renegades,5.2,77,Released,1989-06-02,9015164,106,16000000,en,5.596,"Action, Crime, Thriller","Morgan Creek, Universal Pictures",United States of America,English,1989.0,1980.0,1980s
+22323,The Boys Next Door,6.214,77,Released,1986-03-14,0,91,0,en,8.922,"Crime, Drama, Thriller",Republic Entertainment International,United States of America,English,1986.0,1980.0,1980s
+56705,Crawlspace,5.421,76,Released,1986-05-21,0,80,0,en,4.958,"Horror, Thriller",Empire Pictures,United States of America,"Portuguese, German, English",1986.0,1980.0,1980s
+33851,A Prayer for the Dying,5.753,75,Released,1987-09-11,1432687,107,6000000,en,7.055,"Crime, Drama, Action, Thriller",Samuel Goldwyn Company,United Kingdom,English,1987.0,1980.0,1980s
+38950,Hero and the Terror,5.547,75,Released,1988-08-26,0,96,0,en,12.458,"Drama, Action, Thriller, Crime, Romance","Golan-Globus Productions, Cannon Group",United States of America,English,1988.0,1980.0,1980s
+7988,The Island,5.182,74,Released,1980-06-13,15700000,114,22000000,en,7.328,"Thriller, Horror, Mystery","Universal Pictures, Zanuck/Brown Productions",United States of America,English,1980.0,1980.0,1980s
+69165,New Year's Evil,4.696,74,Released,1980-12-26,0,86,500000,en,5.051,"Horror, Thriller",Cannon Group,United States of America,English,1980.0,1980.0,1980s
+38560,Sunset,5.7,73,Released,1988-04-29,4594452,107,16000000,en,8.173,"Crime, Mystery, Thriller, Western","ML Delphi Premier Productions, Cecchi Gori Group Tiger Cinematografica, Hudson Hawk Films Ltd., TriStar Pictures","Italy, United States of America","Spanish, English",1988.0,1980.0,1980s
+48686,Assassination,5.671,73,Released,1987-01-09,0,105,0,en,10.139,"Drama, Action, Thriller","Cannon Group, Golan-Globus Productions",United States of America,English,1987.0,1980.0,1980s
+74646,Nightmare Beach,5.534,73,Released,1989-09-01,0,90,0,en,7.658,"Horror, Thriller","Elpico Cinematografica, Laguna Films, Overseas FilmGroup",Italy,English,1989.0,1980.0,1980s
+19664,The Sea Wolves,5.842,73,Released,1980-07-03,220181,120,12000000,en,12.533,"War, Action, Thriller","Lorimar Productions, Richmond Light Horse Productions, Varius Entertainment Trading A.G.",United States of America,English,1980.0,1980.0,1980s
+44326,Extremities,6.097,72,Released,1986-08-22,13418091,89,0,en,8.852,"Thriller, Drama",Atlantic Entertainment Group,United States of America,English,1986.0,1980.0,1980s
+18680,Fear City,5.556,72,Released,1984-07-18,0,95,0,en,10.697,"Drama, Crime, Mystery, Thriller","Castle Hill Productions, Rebecca Productions, Zupnik-Curtis Enterprises, 20th Century Fox",United States of America,English,1984.0,1980.0,1980s
+28054,Suburbia,6.681,72,Released,1984-04-13,0,94,0,en,6.514,"Drama, Music, Thriller",New World Pictures,United States of America,English,1984.0,1980.0,1980s
+4898,Cop au Vin,6.19,71,Released,1985-04-10,0,110,0,fr,6.193,"Crime, Drama, Mystery, Thriller",MK2 Films,France,French,1985.0,1980.0,1980s
+25497,Stormy Monday,5.866,71,Released,1988-05-01,1791328,93,0,en,6.87,Thriller,"Atlantic Entertainment Group, Film4 Productions","United Kingdom, United States of America","English, Polish",1988.0,1980.0,1980s
+35201,The Holcroft Covenant,5.465,71,Released,1985-09-20,0,112,0,en,8.117,"Action, Thriller",Thorn EMI Screen Entertainment,United Kingdom,"German, Czech, English, Hungarian",1985.0,1980.0,1980s
+28327,Delirium: Photo of Gioia,5.443,70,Released,1987-04-02,0,94,0,it,7.9,"Horror, Mystery, Thriller","Dania Film, Devon Film, National Cinematografica, Filmes International",Italy,Italian,1987.0,1980.0,1980s
+38558,Shakedown,5.6,70,Released,1988-05-06,0,93,6000000,en,8.403,"Action, Crime, Drama, Thriller","Shapiro-Glickenhaus Entertainment, Blue Jean Cop, Universal Pictures",United States of America,English,1988.0,1980.0,1980s
+4288,The Final Terror,5.116,70,Released,1983-05-01,0,82,0,en,6.303,"Horror, Thriller",,United States of America,English,1983.0,1980.0,1980s
+63590,Hospital Massacre,5.2,69,Released,1981-10-16,0,89,0,en,7.778,"Horror, Thriller","Golan-Globus Productions, Cannon Group",United States of America,English,1981.0,1980.0,1980s
+33172,Watchers,5.4,69,Released,1988-12-02,940173,91,0,en,8.447,"Horror, Science Fiction, Thriller","Canadian Entertainment Investors No. 2 and Company, Universal Pictures, Rose & Ruby Productions, Carolco Pictures, Centaur Films, Concorde Pictures","Canada, United States of America",English,1988.0,1980.0,1980s
+40087,Cheerleader Camp,4.841,69,Released,1988-06-01,0,89,0,en,5.474,"Comedy, Horror, Thriller","Prism Entertainment, Daiei Film","Japan, United States of America",English,1988.0,1980.0,1980s
+163706,Chronicle of a Death Foretold,7.391,69,Released,1987-05-08,0,109,0,it,7.06,"Crime, Drama, Thriller","Les Films Ariane, France 3 Cinéma, Italmedia Film, Soprofilms, RAI","Italy, France, Colombia",Italian,1987.0,1980.0,1980s
+59201,Kinjite: Forbidden Subjects,5.449,69,Released,1989-02-03,3416846,97,5000000,en,11.208,"Action, Drama, Thriller",Golan-Globus Productions,United States of America,English,1989.0,1980.0,1980s
+30789,Venom,5.652,68,Released,1981-11-28,0,93,0,en,8.783,"Horror, Thriller","Morison Film Group, Venom Productions Limited",United Kingdom,English,1981.0,1980.0,1980s
+63460,Vice Squad,6.221,68,Released,1982-01-22,0,97,0,en,6.318,"Thriller, Crime, Action, Mystery","Dynamic, Hemdale Film, Embassy Pictures, AVCO Embassy Pictures","United States of America, United Kingdom",English,1982.0,1980.0,1980s
+54287,Hangar 18,4.949,68,Released,1980-07-01,6000000,97,0,en,7.503,"Action, Science Fiction, Thriller",Sunn Classic Pictures,United States of America,English,1980.0,1980.0,1980s
+41959,Jack's Back,5.246,67,Released,1988-05-06,0,97,0,en,7.212,"Horror, Thriller, Mystery, Crime","Cinema Group, Palisades Entertainment",United States of America,English,1988.0,1980.0,1980s
+26172,Messenger of Death,5.858,67,Released,1988-09-16,0,91,0,en,8.265,"Action, Crime, Thriller","Golan-Globus Productions, Cannon Group",United States of America,English,1988.0,1980.0,1980s
+53653,Prison on Fire,7.1,66,Released,1987-11-13,0,101,0,cn,8.637,"Drama, Thriller, Crime",Cinema City Company Limited,Hong Kong,Cantonese,1987.0,1980.0,1980s
+118732,For a Cop's Hide,5.9,64,Released,1981-09-09,0,105,0,fr,7.021,"Thriller, Action, Romance, Crime",Adel Productions,France,French,1981.0,1980.0,1980s
+33592,White of the Eye,5.742,64,Released,1987-06-19,0,111,0,en,8.297,"Horror, Thriller",Mrs. White's Productions,United Kingdom,English,1987.0,1980.0,1980s
+51259,The Prize of Peril,6.46,62,Released,1983-01-25,0,100,0,fr,5.684,"Action, Drama, Science Fiction, Thriller","Avala Film, Top n°1, Swabie Production, TF1 Films Production","France, Yugoslavia",French,1983.0,1980.0,1980s
+52657,Avenging Force,5.266,62,Released,1986-09-13,0,104,0,en,7.169,"Action, Drama, Thriller","Golan-Globus Productions, Cannon Group",United States of America,English,1986.0,1980.0,1980s
+29565,The Night of the Hunted,5.7,62,Released,1980-08-20,0,87,0,fr,11.786,"Horror, Thriller",Impex Films,France,French,1980.0,1980.0,1980s
+60631,Street Smart,5.918,61,Released,1987-03-20,0,97,0,en,6.569,"Thriller, Crime, Drama","Golan-Globus Productions, Cannon Group","United States of America, Canada",English,1987.0,1980.0,1980s
+40037,Evil Dead Trap,5.918,61,Released,1988-05-14,0,100,0,ja,8.459,"Horror, Thriller","Directors Company, Japan Home Video",Japan,Japanese,1988.0,1980.0,1980s
+40034,Fade to Black,5.615,61,Released,1980-10-14,0,102,0,en,5.873,"Drama, Horror, Thriller, Comedy","Leisure Investment Company, Movie Ventures",United States of America,English,1980.0,1980.0,1980s
+25028,The Dead Next Door,4.869,61,Released,1989-11-10,0,84,75000,en,5.195,"Horror, Action, Thriller",Suburban Tempe Company,United States of America,English,1989.0,1980.0,1980s
+27342,Malone,6.041,61,Released,1987-05-01,0,92,0,en,13.321,"Action, Thriller",Orion Pictures,United States of America,English,1987.0,1980.0,1980s
+68352,The Hound of the Baskervilles,7.008,60,Released,1988-08-31,0,105,0,en,5.252,"Drama, Comedy, Thriller, Mystery, TV Movie",Granada Television,United Kingdom,English,1988.0,1980.0,1980s
+87710,The Nest,4.975,60,Released,1988-05-13,0,89,0,en,5.56,"Thriller, Science Fiction, Horror",Concorde Pictures,United States of America,English,1988.0,1980.0,1980s
+36778,Spellbinder,5.95,60,Released,1988-09-23,1938049,99,0,en,5.395,"Horror, Thriller, Mystery",Metro-Goldwyn-Mayer,United States of America,English,1988.0,1980.0,1980s
+5752,Killer Workout,4.89,59,Released,1987-04-16,0,84,0,en,5.676,"Horror, Thriller",Shapiro Entertainment,United States of America,English,1987.0,1980.0,1980s
+28820,Devil Fish,3.212,59,Released,1984-09-07,0,90,0,it,4.156,"Action, Horror, Thriller","Les Films du Griffon, National Cinematografica, Nuova Dania Cinematografica, Filmes International","France, Italy",Italian,1984.0,1980.0,1980s
+34028,Warning Sign,6.051,59,Released,1985-08-23,1918117,99,707990,en,6.641,"Drama, Science Fiction, Thriller","20th Century Fox, SLM Production Group",United States of America,English,1985.0,1980.0,1980s
+62558,Nothing Underneath,5.61,59,Released,1985-11-07,0,90,0,it,4.183,"Thriller, Mystery, Horror, Crime",Faso Film,Italy,"Italian, English",1985.0,1980.0,1980s
+54118,Night School,5.729,59,Released,1981-01-07,0,88,0,en,5.622,"Horror, Mystery, Thriller","Resource Films, Paramount, Lorimar Film Entertainment, Fiducial Resource Industrial",United States of America,English,1981.0,1980.0,1980s
+35632,Laser Mission,4.1,58,Released,1989-11-01,0,84,0,en,5.662,"Thriller, Action, Adventure","Karat Film, Karat Film International, Interfilm L.A., IMV Vertieb Media, Azimuth","Germany, Namibia, South Africa",English,1989.0,1980.0,1980s
+48490,The New Barbarians,4.328,58,Released,1983-06-10,0,91,0,en,6.473,"Science Fiction, Action, Thriller","Deaf International, Fulvia Film","Italy, United States of America",Italian,1983.0,1980.0,1980s
+329303,The Sign of Four,7.202,58,Released,1987-03-07,0,103,0,en,4.82,"TV Movie, Adventure, Crime, Mystery, Thriller",Granada Television,United Kingdom,English,1987.0,1980.0,1980s
+49712,Man on Fire,5.789,57,Released,1987-09-04,0,93,0,en,9.037,"Drama, Thriller","Sept Films Cinéma, Cima Produzioni, Embassy International Pictures","France, Italy","English, Italian",1987.0,1980.0,1980s
+47942,When Time Ran Out...,5.36,57,Released,1980-03-28,3763988,121,20000000,en,6.29,"Action, Adventure, Drama, Thriller","International Cinema, Warner Bros. Pictures",United States of America,English,1980.0,1980.0,1980s
+28307,Hammett,6.079,57,Released,1982-06-09,0,98,0,en,6.001,"Drama, Thriller",American Zoetrope,United States of America,"Cantonese, English",1982.0,1980.0,1980s
+86404,La Balance,6.3,57,Released,1982-11-10,0,103,0,fr,4.309,"Drama, Thriller","Les Films Ariane, Films A2, Acteurs Auteurs Associés (AAA)",France,French,1982.0,1980.0,1980s
+41263,The Brotherhood of Justice,5.818,56,Released,1986-05-18,0,93,0,en,5.484,"Thriller, TV Movie, Action, Drama, Crime","Phoenix Entertainment Group, The Guber-Peters Company",United States of America,English,1986.0,1980.0,1980s
+66635,Brothers in Arms,6.946,56,Released,1989-03-15,0,122,0,fr,3.043,"Thriller, Action","Alexandre Films, France 3 Cinéma, Société Générale de Gestion Cinématographique (SGGC)",France,French,1989.0,1980.0,1980s
+20847,The Needle,7.036,56,Released,1988-09-16,0,81,0,ru,5.107,"Drama, Thriller, Mystery",Kazakhfilm Studios,Soviet Union,"Russian, Uzbek",1988.0,1980.0,1980s
+26179,Oh Heavenly Dog,5.4,54,Released,1980-07-11,0,103,0,en,3.344,"Comedy, Thriller, Crime, Mystery, Fantasy","Mulberry Square Productions, 20th Century Fox",United States of America,English,1980.0,1980.0,1980s
+15468,"Espion, lève-toi",7.491,54,Released,1982-01-27,0,98,0,fr,5.054,"Thriller, Drama","Cathala Productions, TF1 Films Production","France, Switzerland","French, German",1982.0,1980.0,1980s
+79649,Eyes of a Stranger,5.934,53,Released,1981-02-11,1118634,84,800000,en,4.002,"Horror, Thriller",Georgetown Productions Inc.,United States of America,English,1981.0,1980.0,1980s
+62574,"No Thanks, Coffee Makes Me Nervous",6.4,52,Released,1982-11-12,0,109,0,it,3.532,"Comedy, Thriller",Yarno Cinematografica,Italy,Italian,1982.0,1980.0,1980s
+32065,Forced Vengeance,5.6,52,Released,1982-07-30,6660333,90,0,en,7.652,"Action, Adventure, Thriller, Drama","SLM Production Group, Metro-Goldwyn-Mayer",United States of America,English,1982.0,1980.0,1980s
+40078,Breeders,4.817,52,Released,1986-05-02,0,77,0,en,5.034,"Horror, Thriller, Science Fiction","Tycin Entertainment, Beyond Infinity, Entertainment Concepts",United States of America,English,1986.0,1980.0,1980s
+25290,Year of the Jellyfish,5.7,51,Released,1984-11-14,0,110,0,fr,6.427,"Thriller, Drama, Romance","France 3 Cinéma, Parafrance",France,French,1984.0,1980.0,1980s
+41963,Masquerade,5.431,51,Released,1988-03-11,0,91,0,en,5.456,"Drama, Romance, Thriller",Metro-Goldwyn-Mayer,United States of America,"French, English",1988.0,1980.0,1980s
+56497,Three Men to Destroy,6.118,51,Released,1980-10-31,0,93,0,fr,7.648,"Thriller, Action, Crime","Union Générale Cinématographique (UGC), Adel Productions, France 2",France,French,1980.0,1980.0,1980s
+18614,Interrogation,7.16,50,Released,1989-12-13,0,118,0,pl,3.78,"Drama, Thriller","Zespół Filmowy ""X""",Poland,Polish,1989.0,1980.0,1980s
+30877,Cut and Run,5.7,50,Released,1985-08-08,373530,90,0,it,7.904,"Adventure, Horror, Thriller",Racing Pictures,Italy,"English, Italian",1985.0,1980.0,1980s
+38617,Off Limits,5.67,50,Released,1988-03-11,7242035,102,12000000,en,4.88,"Action, Crime, Drama, Mystery, Thriller","American Entertainment Partners L.P., 20th Century Fox",United States of America,English,1988.0,1980.0,1980s
+40145,Murder-Rock: Dancing Death,5.44,50,Released,1984-04-20,0,93,0,it,6.668,"Mystery, Thriller, Horror",Scena Film,Italy,Italian,1984.0,1980.0,1980s
+39918,Bloody Moon,4.97,50,Released,1981-03-27,0,90,0,de,5.062,"Horror, Mystery, Thriller","Rapid Film, Lisa Film, Metro-Film","Spain, Germany",English,1981.0,1980.0,1980s
+91683,Edge of Sanity,5.224,49,Released,1989-04-14,0,91,0,en,6.216,"Horror, Thriller","August Entertainment, Allied Vision, Hungarofilm, Allied Cine Group Pic II","France, Hungary, United Kingdom, United States of America","English, German",1989.0,1980.0,1980s
+30872,The Devil's Honey,5.4,49,Released,1986-08-21,0,83,0,it,12.436,"Thriller, Drama","Balcázar, Selvaggia Film","Italy, Spain","English, Italian, Spanish",1986.0,1980.0,1980s
+84422,Don't Open Till Christmas,4.844,48,Released,1984-12-07,0,86,0,en,4.294,"Thriller, Horror, Mystery",Spectacular Trading International,United Kingdom,English,1984.0,1980.0,1980s
+27244,The Dungeonmaster,5.1,48,Released,1984-08-24,0,73,0,en,7.232,"Horror, Fantasy, Thriller, Science Fiction, Mystery","Ragewar Productions, Empire Pictures",United States of America,English,1984.0,1980.0,1980s
+32079,Cohen and Tate,6.458,48,Released,1989-01-27,64227,86,0,en,7.396,"Crime, Thriller","Tate Productions, Nelson Entertainment, New Galactic",United States of America,English,1989.0,1980.0,1980s
+71881,Five Corners,5.617,47,Released,1987-09-11,969205,90,5500000,en,8.932,"Drama, Crime, Thriller","HandMade Films, Cineplex-Odeon Films","United Kingdom, United States of America",English,1987.0,1980.0,1980s
+38849,Android,5.245,47,Released,1982-10-15,0,80,0,en,3.75,"Science Fiction, Thriller",New World Pictures,United States of America,English,1982.0,1980.0,1980s
+69152,Escape from the Bronx,4.66,47,Released,1983-08-15,0,89,0,it,4.31,"Science Fiction, Action, Thriller","Fulvia Film, New Line Cinema",Italy,Italian,1983.0,1980.0,1980s
+33766,Smooth Talk,6.3,46,Released,1985-11-17,0,92,0,en,6.486,"Drama, Thriller","Palmyra Films, American Playhouse, Goldcrest, Nepenthe Productions","United States of America, United Kingdom",English,1985.0,1980.0,1980s
+69870,The Sender,5.522,46,Released,1982-10-22,0,91,0,en,5.673,"Horror, Thriller","Kingsmere Productions Ltd., Paramount",United Kingdom,English,1982.0,1980.0,1980s
+18406,Chained Heat,5.283,46,Released,1983-05-27,6149983,99,1250000,en,18.899,"Action, Crime, Drama, Thriller","Heat GBR, Intercontinental, Jensen Farley Pictures, TAT Filmproduktion","Germany, United States of America",English,1983.0,1980.0,1980s
+28574,Violence in a Women's Prison,5.744,45,Released,1982-09-09,0,99,0,it,12.485,"Action, Thriller","Les Films Jacques Leitienne, Beatrice Film","France, Italy","German, Italian",1982.0,1980.0,1980s
+40026,Night Shadows,5.1,45,Released,1984-08-24,0,99,2500000,en,6.367,"Horror, Science Fiction, Thriller","Laurelwood Productions, Inc., Film Ventures International, Artists Releasing Corporation (ARC)",United States of America,English,1984.0,1980.0,1980s
+60760,Masques,7.0,45,Released,1987-02-11,0,100,0,fr,4.712,"Crime, Drama, Mystery, Thriller","Films A2, MK2 Films",France,French,1987.0,1980.0,1980s
+30996,Splatter University,4.411,45,Released,1984-07-13,0,77,0,en,3.094,"Horror, Mystery, Thriller",Aquifilm,United States of America,English,1984.0,1980.0,1980s
+69158,Grandmother's House,5.5,45,Released,1988-12-16,0,90,0,en,6.893,"Horror, Thriller",Omega Entertainment,United States of America,English,1988.0,1980.0,1980s
+204611,The McPherson Tape,5.6,44,Released,1989-01-01,0,63,6500,en,6.862,"Horror, Science Fiction, Thriller","Indiesyndicate Productions, Vidatron Entertainment Group",United States of America,English,1989.0,1980.0,1980s
+5333,Apartment Zero,6.727,44,Released,1989-09-02,670774,124,4000000,en,3.158,"Thriller, Drama","Producers Representative Organization, The Summit Company","Argentina, United Kingdom","English, Spanish",1989.0,1980.0,1980s
+29611,Sole Survivor,5.955,44,Released,1984-03-16,0,85,350000,en,4.994,"Horror, Thriller","Moviestore Entertainment, Grand National Pictures",United States of America,English,1984.0,1980.0,1980s
+66212,Righting Wrongs,7.659,44,Released,1986-11-27,0,102,0,cn,8.206,"Action, Thriller, Crime","Bo Ho Films, Paragon Films Ltd., Orange Sky Golden Harvest",Hong Kong,"English, Cantonese",1986.0,1980.0,1980s
+4023,A Thousand Billion Dollars,6.773,44,Released,1982-02-09,0,132,0,fr,5.971,Thriller,,France,French,1982.0,1980.0,1980s
+25964,L.A. Takedown,5.614,44,Released,1989-08-27,0,97,0,en,3.766,"Action, Crime, Drama, Thriller","World International Network (WIN), Ajar Inc., Compañía Iberoamericana de TV, Movies Film Productions",United States of America,English,1989.0,1980.0,1980s
+67394,Savage Beach,4.43,43,Released,1989-10-01,0,92,0,en,14.892,"Action, Thriller",Malibu Bay Films,United States of America,"English, Japanese",1989.0,1980.0,1980s
+67642,Evils of the Night,3.5,43,Released,1985-10-10,0,84,0,en,3.968,"Horror, Science Fiction, Thriller, Mystery",Mars Productions,United States of America,English,1985.0,1980.0,1980s
+29600,Mountaintop Motel Massacre,4.5,43,Released,1983-07-15,0,96,0,en,7.057,"Horror, Thriller",New World Pictures,United States of America,English,1983.0,1980.0,1980s
+49237,Fair Game,5.884,43,Released,1986-07-24,0,90,0,en,5.809,"Action, Horror, Thriller","Southern Films International, The Australian Film Commission",Australia,English,1986.0,1980.0,1980s
+60591,The Chain Reaction,5.558,43,Released,1980-09-25,0,92,0,en,6.02,"Action, Science Fiction, Thriller",Palm Beach Pictures,Australia,English,1980.0,1980.0,1980s
+42033,Def-Con 4,4.372,43,Released,1985-03-15,0,88,0,en,5.4,"Horror, Science Fiction, Thriller, Action","Salter Street Films, New World Pictures",Canada,English,1985.0,1980.0,1980s
+41938,Physical Evidence,5.1,43,Released,1989-01-27,3560932,99,17000000,en,4.183,"Thriller, Crime",Columbia Pictures,United States of America,English,1989.0,1980.0,1980s
+74899,The Fan,5.864,43,Released,1981-05-15,3100000,95,10000000,en,5.887,"Drama, Horror, Thriller",Paramount,United States of America,English,1981.0,1980.0,1980s
+81463,Mad Foxes,4.767,42,Released,1981-01-02,161362,77,0,es,4.54,"Action, Crime, Thriller","Reflection Film, Balcázar","Switzerland, Spain",Spanish,1981.0,1980.0,1980s
+42023,Heat,5.9,42,Released,1986-10-16,2793214,101,0,en,3.913,"Action, Thriller","Elliott Kastner Productions, New Century Productions",United States of America,English,1986.0,1980.0,1980s
+99749,Rampage,5.963,41,Released,1987-09-01,796368,97,7500000,en,3.623,"Crime, Drama, Thriller",DEG,United States of America,English,1987.0,1980.0,1980s
+38425,Fantasy Mission Force,4.817,41,Released,1983-02-13,0,90,0,zh,6.544,"Action, Adventure, Comedy, Crime, Thriller","Cheung Ming Film, Chang Chiang Film (Taiwan) Co.","Taiwan, Hong Kong","Mandarin, Cantonese",1983.0,1980.0,1980s
+56669,Hider in the House,6.024,41,Released,1989-05-13,0,104,0,en,4.652,"Horror, Thriller",Precision Films,United States of America,English,1989.0,1980.0,1980s
+71373,Black Rainbow,5.866,41,Released,1989-12-05,0,103,7000000,en,6.782,"Mystery, Thriller, Horror",Goldcrest,United Kingdom,English,1989.0,1980.0,1980s
+57744,The Kiss,5.675,40,Released,1988-10-14,0,101,6000000,en,4.547,"Thriller, Horror, Drama, Fantasy","Trilogy Entertainment Group, TriStar Pictures","Canada, United States of America",English,1988.0,1980.0,1980s
+47489,The Moon in the Gutter,5.988,40,Released,1983-05-18,0,138,0,fr,7.549,"Drama, Thriller, Crime","Gaumont, S.F.P.C., TF1 Films Production","France, Italy",French,1983.0,1980.0,1980s
+42347,For Queen & Country,5.163,40,Released,1988-05-17,191051,105,3500000,en,4.36,"Action, Drama, Thriller","Working Title Films, Zenith Entertainment","United Kingdom, United States of America",English,1988.0,1980.0,1980s
+60041,White Mischief,5.975,40,Released,1987-11-10,0,107,5300000,en,8.515,"Crime, Drama, Romance, Thriller","Goldcrest, Nelson Entertainment, Power Tower Investments, Umbrella Films",United Kingdom,English,1987.0,1980.0,1980s
+67390,Avenging Angel,5.15,40,Released,1985-01-11,0,93,0,en,7.007,"Action, Thriller",New World Pictures,United States of America,English,1985.0,1980.0,1980s
+66192,After Midnight,5.438,40,Released,1989-11-03,0,90,3000000,en,7.071,"Thriller, Horror",High Bar Productions,United States of America,English,1989.0,1980.0,1980s
+47825,Flashpoint,6.205,39,Released,1984-04-19,0,94,0,en,5.02,"Action, Drama, Mystery, Thriller","HBO, Silver Screen Partners",United States of America,English,1984.0,1980.0,1980s
+40102,Don't Answer the Phone!,4.679,39,Released,1980-02-29,0,94,0,en,3.451,"Horror, Thriller","Scorpion, Crown International Pictures",United States of America,English,1980.0,1980.0,1980s
+75889,The House on Carroll Street,5.718,39,Released,1988-03-04,459824,101,14000000,en,6.897,"Drama, Thriller",Orion Pictures,United States of America,English,1988.0,1980.0,1980s
+54132,The Dorm That Dripped Blood,5.313,39,Released,1982-04-02,0,88,90000,en,5.98,"Horror, Mystery, Thriller",Jeff Obrow Productions,United States of America,English,1982.0,1980.0,1980s
+68964,Hide And Go Shriek,5.09,39,Released,1988-11-01,0,90,0,en,4.47,"Horror, Thriller",New Star Entertainment,United States of America,English,1988.0,1980.0,1980s
+4228,The French Revolution,7.4,39,Released,1989-05-10,0,319,0,fr,10.402,"Drama, War, History, Thriller","Films A2, Laura Films","United Kingdom, France, Italy, Germany, Canada","English, French, German",1989.0,1980.0,1980s
+39996,Contraband,6.276,38,Released,1980-08-08,0,97,0,it,6.298,"Drama, Action, Thriller, Crime","CMR International, Primex Italiana",Italy,Italian,1980.0,1980.0,1980s
+69343,Exterminator 2,4.158,38,Released,1984-09-14,0,89,0,en,4.701,"Action, Crime, Thriller","Cannon Group, Golan-Globus Productions",United States of America,English,1984.0,1980.0,1980s
+40352,Warriors of the Year 2072,5.368,38,Released,1984-01-28,0,94,0,it,5.482,"Action, Science Fiction, Thriller",Regency Productions,Italy,"English, Italian",1984.0,1980.0,1980s
+31603,The Formula,5.513,38,Released,1980-12-19,8894289,117,0,en,3.895,"Thriller, Mystery, Crime","CIP Filmproduktion GmbH, Metro-Goldwyn-Mayer","Germany, United States of America","German, Spanish, English, Portuguese",1980.0,1980.0,1980s
+55035,The Hatter's Ghost,6.184,38,Released,1982-05-26,0,120,0,fr,4.647,"Crime, Mystery, Thriller","Films A2, S.F.P.C.",France,French,1982.0,1980.0,1980s
+19322,Who Dares Wins,6.0,38,Released,1982-08-26,0,125,0,en,10.39,"Action, Thriller","Varius Entertainment Trading A.G., Richmond Light Horse Productions","Switzerland, United Kingdom",English,1982.0,1980.0,1980s
+50269,Snack Bar Budapest,4.681,37,Released,1988-09-22,0,98,0,it,6.215,"Fantasy, Drama, Comedy, Crime, Thriller",Reteitalia,Italy,Italian,1988.0,1980.0,1980s
+72574,Death Valley,5.25,37,Released,1982-05-07,0,87,0,en,4.578,"Crime, Horror, Thriller",,United States of America,"English, Portuguese",1982.0,1980.0,1980s
+28975,Taffin,5.581,37,Released,1988-02-26,0,96,0,en,5.317,"Action, Thriller","Metro-Goldwyn-Mayer, United British Artists (UBA), Rafford Films","Ireland, United Kingdom, United States of America",English,1988.0,1980.0,1980s
+25005,Eddie and the Cruisers II: Eddie Lives!,6.5,37,Released,1989-08-18,0,104,0,en,4.482,"Drama, Thriller, Music",,"Canada, United States of America",English,1989.0,1980.0,1980s
+14157,Impulse,5.0,37,Released,1984-09-28,0,91,0,en,5.095,"Horror, Mystery, Science Fiction, Thriller",,United States of America,English,1984.0,1980.0,1980s
+6105,Dead Man's Folly,6.0,37,Released,1986-01-08,0,90,0,en,7.112,"Crime, Thriller, Mystery, TV Movie",Warner Bros. Television,United States of America,English,1986.0,1980.0,1980s
+54752,Firstborn,5.892,37,Released,1984-10-26,6250994,103,0,en,4.895,"Drama, Thriller","Jaffe-Lansing, Witt/Thomas Productions",United States of America,English,1984.0,1980.0,1980s
+80624,The Godsend,5.486,36,Released,1980-01-25,0,90,0,en,4.335,"Horror, Thriller","Cannon Group, Golan-Globus Productions",United Kingdom,English,1980.0,1980.0,1980s
+70929,The Seventh Target,5.972,36,Released,1984-12-19,0,108,0,fr,3.27,"Thriller, Drama, Romance",Gaumont International,France,French,1984.0,1980.0,1980s
+28850,Endgame,5.028,36,Released,1983-11-05,0,98,0,it,4.549,"Science Fiction, Action, Thriller",,Italy,Italian,1983.0,1980.0,1980s
+78146,Tough Guys Don't Dance,4.597,36,Released,1987-09-18,858250,110,5000000,en,4.819,"Drama, Comedy, Crime, Mystery, Thriller","Golan-Globus Productions, Cannon Group, American Zoetrope",United States of America,English,1987.0,1980.0,1980s
+48482,Thief of Hearts,5.347,36,Released,1984-10-19,10364904,100,9000000,en,6.177,"Crime, Drama, Thriller",Paramount,United States of America,English,1984.0,1980.0,1980s
+65572,Heart of Midnight,5.829,36,Released,1988-11-10,0,93,5000000,en,3.802,"Thriller, Drama, Horror","AG Productions, Virgin Vision",United States of America,English,1988.0,1980.0,1980s
+13762,The Private Eyes,6.257,36,Released,1980-04-17,0,91,0,en,2.891,"Comedy, Crime, Thriller, Mystery, Horror",TriStar Pictures Productions,United States of America,"Spanish, English",1980.0,1980.0,1980s
+10672,Out of Order,5.9,35,Released,1984-05-04,0,90,0,de,3.177,Thriller,"Mutoskop, Dieter Geissler Filmproduktion, Laura Film, Maran Film",Germany,German,1984.0,1980.0,1980s
+67530,The Lords of Discipline,6.314,35,Released,1983-02-18,11787127,102,0,en,5.09,"Drama, Thriller",Paramount,United States of America,English,1983.0,1980.0,1980s
+26156,Hiding Out,5.429,35,Released,1987-11-06,0,98,0,en,3.333,"Action, Adventure, Comedy, Drama, Family, Thriller","DEG, Evenmore Entertainment, Locomotion Pictures",United States of America,English,1987.0,1980.0,1980s
+60794,El crack,7.0,35,Released,1981-03-26,0,121,0,es,2.646,"Drama, Thriller","Acuarius Films, Nickel Odeon",Spain,"English, Spanish",1981.0,1980.0,1980s
+74401,Kill the Referee,5.643,35,Released,1984-02-22,0,82,0,fr,2.941,"Thriller, Drama","R.T.Z. Production, TF1 Films Production, Lira Eléphant",France,French,1984.0,1980.0,1980s
+42014,Siesta,5.2,35,Released,1987-11-11,700000,97,0,en,5.043,"Drama, Mystery, Thriller","Lorimar Motion Pictures, Siren Pictures",United States of America,English,1987.0,1980.0,1980s
+85137,Girls School Screamers,5.603,34,Released,1986-03-07,0,80,0,en,3.409,"Thriller, Mystery, Horror",,United States of America,English,1986.0,1980.0,1980s
+85189,Ghostkeeper,5.379,34,Released,1981-12-01,0,87,750000,en,4.284,"Horror, Thriller",Badland Pictures,Canada,English,1981.0,1980.0,1980s
+124393,The Other Hell,4.721,34,Released,1981-01-22,0,88,0,it,3.924,"Horror, Thriller",Cinemec Produzione,Italy,Italian,1981.0,1980.0,1980s
+84997,They're Playing with Fire,5.338,34,Released,1984-04-01,0,96,0,en,6.236,"Crime, Horror, Thriller",Hickmar Productions,United States of America,English,1984.0,1980.0,1980s
+50551,Timestalkers,5.265,34,Released,1987-03-10,0,83,0,en,3.614,"Science Fiction, Western, TV Movie, Adventure, Thriller","Fries Entertainment, Newland/Raynor Productions Inc.",United States of America,English,1987.0,1980.0,1980s
+31263,Boggy Creek II: And the Legend Continues,2.221,34,Released,1984-02-13,0,94,0,en,3.071,"Thriller, Horror, Drama, Mystery",Arista Films,United States of America,English,1984.0,1980.0,1980s
+103761,Ten Little Indians,4.9,34,Released,1989-11-29,0,98,0,en,5.647,"Crime, Thriller, Mystery","Breton Film Productions, Cannon Group",United Kingdom,English,1989.0,1980.0,1980s
+77146,Deep Water,6.1,33,Released,1981-12-16,0,95,0,fr,11.69,"Drama, Thriller","Eléfilm, Gaumont, Hamster Productions, France 3",France,French,1981.0,1980.0,1980s
+70903,Mata Hari,3.742,33,Released,1985-09-05,0,108,0,en,6.674,"Drama, Action, Thriller, Romance","Cannon Group, Golan-Globus Productions",United States of America,English,1985.0,1980.0,1980s
+104308,The Spider Labyrinth,6.7,33,Released,1988-08-25,0,86,0,it,3.417,"Horror, Thriller","Splendida, Reteitalia",Italy,Italian,1988.0,1980.0,1980s
+25720,The Whistle Blower,5.938,32,Released,1986-11-21,0,100,0,en,4.752,"Action, Thriller","U.K. Productions Entity, Portreeve",United Kingdom,"Russian, English",1986.0,1980.0,1980s
+89921,White Fire,4.547,32,Released,1984-07-05,0,98,0,en,4.946,"Drama, Action, Thriller","A. F. M., Film Centre International, Les Films JMP","France, Turkey, United Kingdom",English,1984.0,1980.0,1980s
+29627,Defence of the Realm,6.5,32,Released,1986-09-06,750000,96,0,en,5.72,"Action, Thriller","Enigma Productions, The Rank Organisation, National Film Finance Corporation (NFFC)",United Kingdom,English,1986.0,1980.0,1980s
+88377,Robo Vampire,4.875,32,Released,1988-01-01,0,90,2500000,en,5.464,"Horror, Action, Thriller, Crime",Filmark International Ltd,"Philippines, Hong Kong",English,1988.0,1980.0,1980s
+97975,Special Effects,4.871,31,Released,1984-11-16,0,106,0,en,2.738,"Drama, Horror, Thriller","Larry Cohen Productions, Hemdale Film, New Line Cinema",United States of America,English,1984.0,1980.0,1980s
+78691,Slam Dance,5.048,31,Released,1987-10-02,406881,99,0,en,2.921,"Mystery, Thriller","Sho Films, Island Pictures, Zenith Entertainment","United Kingdom, United States of America",English,1987.0,1980.0,1980s
+71200,Snake Eater,4.839,31,Released,1989-02-22,0,94,0,en,3.369,"Action, Thriller",Cinépix Film Properties (CFP),Canada,"English, Spanish",1989.0,1980.0,1980s
+52331,The Man from Majorca,6.806,31,Released,1984-10-12,1769000,107,58960,sv,2.05,"Thriller, Crime, Action","Drakfilm, Svenska Filminstitutet, SF Studios, SVT, Filmhuset","Denmark, Sweden",Swedish,1984.0,1980.0,1980s
+30652,Out of the Dark,5.5,30,Released,1988-06-02,0,89,1600000,en,4.211,"Comedy, Horror, Thriller","Zeta Entertainment, CineTel Films",United States of America,English,1988.0,1980.0,1980s
+86938,S.O.S. Titanic,6.0,30,Released,1980-02-29,0,144,7000000,en,7.607,"History, Drama, Thriller, TV Movie","Argonaut Films, EMI Films","United Kingdom, United States of America",English,1980.0,1980.0,1980s
+87533,Bulletproof,5.2,30,Released,1988-04-20,807947,94,5000000,en,2.86,"Action, Thriller",Bulletproof Productions,United States of America,English,1988.0,1980.0,1980s
+85512,Jaws of Satan,4.917,30,Released,1981-07-24,0,92,0,en,3.428,"Horror, Mystery, Thriller",,United States of America,English,1981.0,1980.0,1980s
+27864,The Lathe of Heaven,6.717,30,Released,1980-01-09,0,105,0,en,2.543,"Drama, Fantasy, Science Fiction, Thriller, TV Movie","Thirteen, Taurus Film",United States of America,English,1980.0,1980.0,1980s
+37191,"I, the Jury",5.6,29,Released,1982-04-22,0,111,0,en,7.104,"Crime, Thriller, Mystery",20th Century Fox,United States of America,English,1982.0,1980.0,1980s
+32665,The Jigsaw Man,4.554,29,Released,1984-08-24,0,94,0,en,5.26,Thriller,Evangrove,United Kingdom,English,1984.0,1980.0,1980s
+40071,Darlings!,5.8,29,Released,1984-02-08,0,101,0,nl,2.431,"Comedy, Thriller",Meteor Film Productions,Netherlands,Dutch,1984.0,1980.0,1980s
+24745,Sweeney Todd: The Demon Barber of Fleet Street,8.0,29,Released,1982-09-12,0,140,0,en,5.761,"Music, Drama, Thriller",RKO/Nederlander Productions,United States of America,English,1982.0,1980.0,1980s
+28614,The First Deadly Sin,5.8,29,Released,1980-10-03,0,112,0,en,5.39,"Crime, Drama, Mystery, Thriller","Artanis Productions Inc., Filmways Pictures",United States of America,English,1980.0,1980.0,1980s
+42084,Cal,6.054,28,Released,1984-08-24,0,102,0,en,5.164,"Drama, Thriller, Romance",,"Ireland, United Kingdom",English,1984.0,1980.0,1980s
+84996,Scream for Help,5.375,28,Released,1984-07-03,0,90,0,en,2.652,"Horror, Mystery, Crime, Thriller","Miracle, Torremodo Ltd., Videoform","United Kingdom, United States of America",English,1984.0,1980.0,1980s
+102059,Collision Course,4.1,28,Released,1989-04-22,0,100,13000000,en,3.977,"Action, Comedy, Crime, Thriller","De Laurentiis Entertainment Group, Interscope Communications",United States of America,"English, German, Japanese",1989.0,1980.0,1980s
+27984,Far from Home,5.661,28,Released,1989-06-30,11859,86,0,en,6.767,Thriller,"Lightning Pictures, Planet Productions",United States of America,English,1989.0,1980.0,1980s
+53357,Descent Into Hell,4.714,28,Released,1986-11-06,0,88,0,fr,6.062,"Crime, Drama, Thriller","Images Investissements, Investimage, Partner´s Productions, Sofica Créations, La Cinq",France,French,1986.0,1980.0,1980s
+30038,The Seduction,5.554,28,Released,1982-01-22,4888270,104,0,en,4.468,Thriller,The Romantic Venture,United States of America,English,1982.0,1980.0,1980s
+96051,Motherland Hotel,7.0,28,Released,1987-10-23,0,101,0,tr,2.716,"Crime, Drama, Thriller","Alfa Film, Odak Film",Turkey,Turkish,1987.0,1980.0,1980s
+90941,Primal Rage,5.196,28,Released,1988-12-01,0,92,0,en,3.108,"Horror, Science Fiction, Thriller","Overseas FilmGroup, El Pico S.A.",Italy,English,1988.0,1980.0,1980s
+222323,Lords of the Deep,2.741,27,Released,1989-06-02,0,77,0,en,5.563,"Science Fiction, Thriller, Adventure",New Concorde,United States of America,English,1989.0,1980.0,1980s
+84628,The Survivor,5.296,27,Released,1981-07-09,0,98,0,en,3.752,"Horror, Mystery, Thriller","Crystal Films, Pact Productions, Tuesday Films",Australia,English,1981.0,1980.0,1980s
+35834,Eddie Macon's Run,5.9,27,Released,1983-03-23,1262691,94,0,en,6.138,"Drama, Action, Thriller, Crime",Universal Pictures,United States of America,English,1983.0,1980.0,1980s
+32088,The Little Drummer Girl,5.315,27,Released,1984-10-19,0,130,0,en,3.679,Thriller,"Pan Arts, Bavaria Film, Warner Bros. Pictures",United States of America,English,1984.0,1980.0,1980s
+15203,Strangler vs Strangler,6.9,27,Released,1984-06-18,0,93,0,sh,2.144,"Comedy, Thriller, Horror",Centar film,Yugoslavia,Serbian,1984.0,1980.0,1980s
+40070,Seeding of a Ghost,6.167,27,Released,1983-12-29,0,87,0,cn,6.42,"Horror, Thriller",Shaw Brothers,Hong Kong,"Cantonese, Mandarin",1983.0,1980.0,1980s
+74304,Aaahh Belinda,7.444,27,Released,1986-04-02,0,100,0,tr,3.315,"Comedy, Fantasy, Thriller",Gülşah Film,Turkey,Turkish,1986.0,1980.0,1980s
+4628,Enigma,5.926,27,Released,1982-10-15,0,122,0,en,7.573,"Drama, Action, Thriller","Goldcrest, Warner Bros. Pictures","France, United Kingdom","German, English",1982.0,1980.0,1980s
+77674,Goku: Midnight Eye,6.407,27,Released,1989-01-27,0,50,0,ja,3.247,"Animation, Action, Thriller","Toei Animation, Madhouse, Sound Box, Sound Box",Japan,Japanese,1989.0,1980.0,1980s
+46088,Dangerous Moves,6.0,27,Released,1984-04-15,0,110,0,fr,2.825,"Drama, Thriller","Ministère de la culture, Michael Arthur Films, La Cécilia","France, Liechtenstein, Switzerland",French,1984.0,1980.0,1980s
+42552,Bloodfist,4.259,27,Released,1989-09-22,0,85,0,en,5.821,"Action, Thriller",New Horizons Picture,"Philippines, United States of America",English,1989.0,1980.0,1980s
+45226,The Pursuit of D.B. Cooper,5.5,26,Released,1981-11-13,0,100,0,en,5.448,"Adventure, Crime, Thriller",Universal Pictures,United States of America,English,1981.0,1980.0,1980s
+85170,Memorial Valley Massacre,3.942,26,Released,1989-09-27,0,93,0,en,4.204,"Horror, Thriller",,United States of America,English,1989.0,1980.0,1980s
+56821,Lassiter,5.111,26,Released,1984-02-17,17500000,100,0,en,2.933,"Crime, Drama, Thriller, Action",Orange Sky Golden Harvest,United States of America,English,1984.0,1980.0,1980s
+126954,The Rosary Murders,5.442,26,Released,1987-08-28,1730337,105,0,en,3.019,"Crime, Mystery, Thriller",,United States of America,English,1987.0,1980.0,1980s
+109213,The Zero Boys,4.904,26,Released,1986-07-24,0,89,0,en,2.54,"Horror, Action, Thriller",Omega Entertainment,United States of America,English,1986.0,1980.0,1980s
+80047,Rowing with the Wind,5.635,26,Released,1988-09-19,0,126,0,es,4.071,"Horror, Drama, Romance, Thriller",,Spain,English,1988.0,1980.0,1980s
+121518,I Saw What You Did,5.423,26,Released,1988-05-20,0,93,0,en,5.068,"Horror, Thriller, Drama, TV Movie",Universal Television,United States of America,English,1988.0,1980.0,1980s
+110327,The Caller,6.115,26,Released,1987-05-01,0,97,0,en,3.453,"Mystery, Science Fiction, Thriller, Horror","Empire Pictures, Altar Productions",United States of America,English,1987.0,1980.0,1980s
+100269,Enemy Territory,6.1,25,Released,1987-05-22,197791,89,0,en,2.627,"Action, Crime, Drama, Thriller",Empire Pictures,United States of America,English,1987.0,1980.0,1980s
+92469,Treasure of the Amazon,4.54,25,Released,1985-05-30,0,104,0,en,7.123,"Action, Thriller, Adventure","Real Internacional, Star World Productions","Mexico, United States of America","Spanish, English",1985.0,1980.0,1980s
+66135,The Cry of the Owl,5.4,25,Released,1987-10-28,0,102,0,fr,3.207,"Drama, Romance, Thriller","TF1, Civite Casa Films, Italfrance Films","France, Italy",French,1987.0,1980.0,1980s
+43428,Time for Revenge,6.88,25,Released,1981-07-30,0,112,0,es,1.931,"Crime, Drama, Thriller",Aries Cinematográfica Argentina,Argentina,Spanish,1981.0,1980.0,1980s
+103960,Born American,4.04,25,Released,1986-01-14,0,97,0,en,3.324,"Drama, Action, Thriller","Cinema Group Ventures, Larmark Productions Inc., Man & Gun Film Production, Videogramm","Finland, United States of America",English,1986.0,1980.0,1980s
+71503,Cries in the Night,5.34,25,Released,1980-10-03,0,93,0,en,6.686,"Horror, Thriller","The Incident at North Hampton Productions, Canadian Film Development Corporation (CFDC)",Canada,English,1980.0,1980.0,1980s
+40169,Siege,6.38,25,Released,1983-06-10,0,84,0,en,2.71,"Thriller, Action, Crime",Salter Street Films,Canada,English,1983.0,1980.0,1980s
+81573,Cyclone,4.2,25,Released,1987-06-05,0,89,0,en,4.35,"Action, Thriller",CineTel Films,United States of America,English,1987.0,1980.0,1980s
+47410,Trapped,5.08,25,Released,1982-05-28,0,95,2000000,en,4.485,"Crime, Adventure, Thriller, Horror, Action","Verdict Productions Inc., Manson International","Canada, United States of America",English,1982.0,1980.0,1980s
+87905,Tenement,5.72,24,Released,1985-09-20,0,94,0,en,1.819,"Action, Thriller, Crime",Laurel Films,United States of America,English,1985.0,1980.0,1980s
+35888,Cat Chaser,4.826,24,Released,1989-09-13,0,90,0,en,3.277,"Action, Thriller","Vestron Pictures, Whiskers Productions Inc.",United States of America,English,1989.0,1980.0,1980s
+24830,They Call Me Bruce?,5.1,24,Released,1982-11-10,16894678,85,0,en,8.148,"Action, Comedy, Thriller",,United States of America,English,1982.0,1980.0,1980s
+87151,The Naked Face,5.6,24,Released,1984-06-01,0,103,0,en,2.661,"Thriller, Action, Mystery","Cannon Group, Golan-Globus Productions",United States of America,English,1984.0,1980.0,1980s
+41875,Gotham,5.7,24,Released,1988-08-21,0,98,0,en,3.155,"Crime, Mystery, Thriller, TV Movie","Phoenix Entertainment Group, Showtime Networks",United States of America,English,1988.0,1980.0,1980s
+104287,Dangerous Encounters of the First Kind,7.063,24,Released,1980-12-04,0,95,0,cn,3.512,"Action, Crime, Thriller",Fotocine Film Production Limited,Hong Kong,"English, Cantonese",1980.0,1980.0,1980s
+50433,The Alcove,5.4,24,Released,1985-01-21,0,88,0,it,7.058,"Drama, Romance, Thriller","M.A.D. Film, Filmirage, Golden Hawk Entertainment",Italy,Italian,1985.0,1980.0,1980s
+28892,Etoile,5.63,23,Released,1989-03-17,0,101,0,it,6.501,"Fantasy, Mystery, Romance, Thriller","Reteitalia, Gruppo Bema",Italy,"English, Italian",1989.0,1980.0,1980s
+28734,Hellhole,4.913,23,Released,1985-03-15,0,96,0,en,5.331,"Horror, Action, Drama, Thriller","Hellhole Productions, Arkoff International",United States of America,English,1985.0,1980.0,1980s
+53355,Nightmare at Noon,4.783,23,Released,1988-06-29,0,96,0,en,3.837,"Action, Horror, Thriller",Omega Entertainment,"United Kingdom, United States of America",English,1988.0,1980.0,1980s
+83078,Blue City,4.739,23,Released,1986-05-02,0,83,0,en,2.817,"Drama, Action, Thriller, Crime",Paramount,United States of America,English,1986.0,1980.0,1980s
+89315,Terror Express,5.6,23,Released,1980-01-10,0,80,0,it,3.476,Thriller,Rinascita Cinematografica,Italy,Italian,1980.0,1980.0,1980s
+87462,Relentless,5.348,23,Released,1989-08-30,0,92,0,en,5.764,"Mystery, Thriller, Horror, Crime","Out of the Dark Productions, CineTel Films",United States of America,English,1989.0,1980.0,1980s
+67392,Angel III: The Final Chapter,4.957,23,Released,1988-11-10,0,100,0,en,7.491,"Action, Thriller",New World Pictures,United States of America,"English, French",1988.0,1980.0,1980s
+66592,Charlie Chan and the Curse of the Dragon Queen,5.543,23,Released,1981-02-13,0,97,0,en,4.34,"Comedy, Mystery, Thriller",American Cinema Productions,United States of America,"German, Italian, English",1981.0,1980.0,1980s
+84071,Night Game,4.0,23,Released,1989-09-15,337812,95,0,en,4.112,"Horror, Drama, Thriller, Crime","Epic Productions, Metro-Goldwyn-Mayer",United States of America,English,1989.0,1980.0,1980s
+148866,The Cat,6.7,22,Released,1988-01-21,0,118,0,de,1.453,"Thriller, Crime","Bavaria Film, ZDF",Germany,German,1988.0,1980.0,1980s
+55728,Plain Clothes,6.1,22,Released,1988-04-15,289323,98,7500000,en,5.747,"Comedy, Thriller, Mystery, Romance, Action","Sierra Alta Productions, Paramount",United States of America,English,1988.0,1980.0,1980s
+33310,Smash Palace,6.0,22,Released,1981-05-01,0,108,0,en,2.331,"Drama, Thriller","New Zealand Film Commission, Aardvark Films, Moviescripts",New Zealand,English,1981.0,1980.0,1980s
+91561,Deadline,5.548,22,Released,1980-01-01,0,90,0,en,1.322,"Horror, Mystery, Thriller, Drama, Action","Horror Picture Films, Canadian Film Development Corporation (CFDC)","Canada, United States of America",English,1980.0,1980.0,1980s
+265626,Last Days of the Victim,7.068,22,Released,1982-04-08,0,92,0,es,1.771,"Drama, Thriller",Aries Cinematográfica Argentina,Argentina,Spanish,1982.0,1980.0,1980s
+32039,The Killing Time,4.5,22,Released,1987-10-23,500283,94,0,en,5.909,"Action, Thriller, Mystery, Romance","New World Pictures, Tapestry Films",United States of America,English,1987.0,1980.0,1980s
+81475,Julie Darling,6.795,22,Released,1983-03-01,0,100,2000000,en,2.773,"Drama, Horror, Thriller","TAT Filmproduktion, Cinequity Corporation","Germany, Canada","English, French",1983.0,1980.0,1980s
+278018,Oru CBI Diary Kurippu,6.5,22,Released,1988-02-17,0,132,0,ml,2.311,"Thriller, Crime",,India,Malayalam,1988.0,1980.0,1980s
+85171,Too Beautiful to Die,4.8,22,Released,1988-11-24,0,95,0,it,4.903,"Horror, Mystery, Thriller","Gruppo Bema, Reteitalia",Italy,"English, Italian",1988.0,1980.0,1980s
+47493,To Kill a Priest,6.091,22,Released,1988-09-07,0,117,0,en,4.229,"Drama, Thriller, History","Sofica Valor, France 3 Cinéma, J.P. Productions, Columbia Pictures","France, United States of America",English,1988.0,1980.0,1980s
+85005,Formula for a Murder,5.4,22,Released,1985-08-10,0,96,0,it,1.535,"Thriller, Horror",Fulvia Film,Italy,Italian,1985.0,1980.0,1980s
+31043,Mike's Murder,5.568,22,Released,1984-03-09,1059966,109,6300000,en,3.417,"Drama, Mystery, Thriller","The Ladd Company, Skyewiay, Warner Bros. Pictures",United States of America,English,1984.0,1980.0,1980s
+46743,Out of Bounds,5.477,22,Released,1986-07-25,5099316,93,0,en,3.972,"Drama, Action, Crime, Thriller","Fries Entertainment, Delphi V Productions, Fogbound Productions, Columbia Pictures",United States of America,English,1986.0,1980.0,1980s
+80788,Beautiful Teacher in Torture Hell,5.571,21,Released,1985-12-14,0,67,0,ja,35.691,"Drama, Thriller",Nikkatsu Corporation,Japan,Japanese,1985.0,1980.0,1980s
+103424,Witchtrap,5.19,21,Released,1989-04-21,0,92,420000,en,3.634,"Action, Horror, Thriller","Mentone Pictures, Cinema Plus, GCO Pictures",United States of America,English,1989.0,1980.0,1980s
+157286,The Salamander,5.6,21,Released,1981-01-01,0,103,0,en,6.454,Thriller,"Opera Film Produzione, ITC Entertainment","Italy, United Kingdom, United States of America",English,1981.0,1980.0,1980s
+64220,Heads or Tails,6.932,21,Released,1980-08-30,0,105,0,fr,2.961,"Drama, Crime, Thriller",,France,French,1980.0,1980.0,1980s
+109161,The Squeeze,4.905,21,Released,1987-07-10,2228951,101,0,en,4.137,"Action, Comedy, Crime, Romance, Thriller",TriStar Pictures,United States of America,English,1987.0,1980.0,1980s
+79257,Mother Lode,5.9,21,Released,1982-08-06,0,103,0,en,2.576,"Action, Adventure, Thriller",Agamemnon Films,United States of America,English,1982.0,1980.0,1980s
+83857,Windows,5.2,21,Released,1980-01-18,0,96,0,en,2.751,"Horror, Drama, Thriller",Mike Lobell Productions,United States of America,English,1980.0,1980.0,1980s
+98486,"Sister, Sister",4.5,21,Released,1987-09-13,743445,91,4000000,en,2.068,"Romance, Thriller, Drama, Mystery",New World Entertainment,United States of America,English,1987.0,1980.0,1980s
+104259,The Big Heat,6.5,21,Released,1988-09-22,0,98,0,cn,4.893,"Action, Thriller, Crime",Film Workshop,Hong Kong,"Cantonese, Malay",1988.0,1980.0,1980s
+100819,Visions of Ecstasy,5.238,21,Released,1989-01-01,0,20,0,en,2.511,"Horror, Thriller",Axel Films Ltd.,United Kingdom,No Language,1989.0,1980.0,1980s
+85163,Destroyer,5.238,21,Released,1988-04-01,0,94,0,en,3.229,"Horror, Thriller","Weskirk, Wind River Productions, Skouras Pictures, Back East Money",United States of America,English,1988.0,1980.0,1980s
+47749,Hangmen,4.429,21,Released,1987-11-01,0,90,0,en,5.602,"Action, Thriller, Adventure",,United States of America,English,1987.0,1980.0,1980s
+85188,The Demon,4.4,21,Released,1981-03-01,0,94,0,en,1.637,"Thriller, Horror, Mystery","Gold Key Entertainment, Hollard Productions, Percival Rubens Films",South Africa,English,1981.0,1980.0,1980s
+10880,The Noah's Ark Principle,5.0,21,Released,1984-02-24,0,100,600000,de,5.332,"Science Fiction, Thriller","Centropolis Film Productions, Maran Film, Solaris Film, Süddeutscher Rundfunk, Hochschule für Fernsehen und Film München",Germany,German,1984.0,1980.0,1980s
+46971,Wild Geese II,4.595,21,Released,1985-10-18,0,125,0,en,4.366,"Action, Thriller","Frontier Films, Thorn EMI Screen Entertainment","Australia, United Kingdom",English,1985.0,1980.0,1980s
+85186,Demented,3.6,20,Released,1980-06-01,0,87,0,en,3.616,"Crime, Horror, Thriller","Intercontinental Releasing Corporation (IRC), Four Features Partners",United States of America,,1980.0,1980.0,1980s
+123075,The Bad Seed,6.65,20,Released,1985-02-07,0,100,0,en,3.321,"Drama, Thriller, Horror, Crime, TV Movie",,,English,1985.0,1980.0,1980s
+108079,The Monster of Florence,5.0,20,Released,1986-04-09,0,92,0,it,4.127,"Horror, Crime, Thriller",Titanus,Italy,"English, Italian",1986.0,1980.0,1980s
+78522,Prime Evil,4.65,20,Released,1988-08-01,0,83,0,en,6.916,"Horror, Thriller, Mystery",Crown International Pictures,United States of America,English,1988.0,1980.0,1980s
+47888,Rollover,5.16,20,Released,1981-10-11,10217873,116,0,en,4.981,"Drama, Mystery, Romance, Thriller","IPC Films, Orion Pictures, Warner Bros. Pictures",United States of America,"French, English",1981.0,1980.0,1980s
+40042,Thou Shalt Not Kill... Except,5.1,20,Released,1985-10-13,0,84,20,en,2.571,"Crime, Action, Thriller, Adventure, Horror",Renaissance Pictures,United States of America,English,1985.0,1980.0,1980s
+169247,The Possessed,5.375,20,Released,1988-02-24,0,116,0,fr,4.108,"Drama, History, Thriller","Gaumont, Gaumont Production, Films A2, Les Films du Losange, CNC",France,French,1988.0,1980.0,1980s
+110901,Kagero-za,6.5,20,Released,1981-08-21,0,139,0,ja,10.277,"Fantasy, Thriller, Romance, History",Cinema Placet,Japan,Japanese,1981.0,1980.0,1980s
+60854,El crack dos,6.775,20,Released,1983-08-01,0,110,0,es,4.925,"Drama, Thriller","Lolafilms, Nickel Odeon",Spain,Spanish,1983.0,1980.0,1980s
+26447,3:15 the Moment of Truth,5.8,20,Released,1986-01-31,0,86,0,en,2.379,"Action, Crime, Thriller","Romax, Wescom",United States of America,English,1986.0,1980.0,1980s
+77670,Kansas,5.175,20,Released,1988-09-23,0,110,0,en,3.282,"Drama, Thriller, Crime, Romance",Trans World Entertainment (TWE),United States of America,English,1988.0,1980.0,1980s
+27737,Rolling Vengeance,6.0,20,Released,1987-10-02,0,92,0,en,4.589,"Thriller, Action, Drama",Apollo Pictures,Canada,English,1987.0,1980.0,1980s
+95152,Last Rites,4.7,20,Released,1988-11-18,426965,103,0,en,7.597,"Romance, Thriller, Horror, Crime, Mystery, Drama",Metro-Goldwyn-Mayer,United States of America,English,1988.0,1980.0,1980s
+77700,The North Star,6.737,19,Released,1982-03-31,0,124,0,fr,3.654,"Crime, Drama, Thriller","Sara Films, Films A2",France,French,1982.0,1980.0,1980s
+27817,Orion's Belt,5.947,19,Released,1985-02-08,0,98,0,no,2.979,"Action, Adventure, Thriller",Filmeffekt AS,Norway,"English, Norwegian",1985.0,1980.0,1980s
+47201,High Risk,5.7,19,Released,1981-05-01,0,94,0,en,4.841,"Action, Thriller, Adventure","City Enterprise, Hemdale Film","United Kingdom, United States of America, Mexico","Spanish, English",1981.0,1980.0,1980s
+78218,Blood Sisters,4.421,19,Released,1987-12-01,0,86,0,en,2.946,"Horror, Thriller",Reeltime Distributing Corporation,United States of America,English,1987.0,1980.0,1980s
+29191,You'll Die at Midnight,5.4,19,Released,1986-05-03,0,88,0,it,2.416,"Horror, Thriller, Mystery","Reteitalia, Dania Film",Italy,Italian,1986.0,1980.0,1980s
+45507,Casino Raiders,6.1,19,Released,1989-06-29,0,125,0,cn,4.076,"Action, Drama, Thriller",Win's Movie Productions,Hong Kong,"Cantonese, Mandarin, English, Japanese",1989.0,1980.0,1980s
+275729,The Stranger,6.263,19,Released,1987-12-04,0,89,0,en,1.947,Thriller,"Columbia Pictures, Michael Nolin, Tusitalia, Freeze Frame Films","Argentina, United States of America",English,1987.0,1980.0,1980s
+55401,The Deliberate Stranger,6.4,19,Released,1986-05-04,0,185,0,en,4.421,"Drama, Crime, Thriller, Horror, TV Movie",Lorimar Productions,United States of America,English,1986.0,1980.0,1980s
+119336,Wild Search,6.7,19,Released,1989-06-03,0,98,0,cn,5.065,"Crime, Thriller, Romance, Drama",Born Top Producers,Hong Kong,"Cantonese, Mandarin",1989.0,1980.0,1980s
+110928,Twisted Obsession,5.447,19,Released,1989-09-05,0,108,0,es,3.934,"Thriller, Mystery","French Productions, Iberoamericana Films Produccion, Sofica Valor","Spain, France","English, Spanish",1989.0,1980.0,1980s
+120328,Out Cold,5.737,19,Released,1989-03-03,0,88,0,en,4.916,"Comedy, Drama, Thriller","Hemdale, Braunstein and Hamady Productions",United States of America,English,1989.0,1980.0,1980s
+66163,Iron Angels,6.2,19,Released,1987-03-10,0,93,0,cn,4.25,"Action, Thriller, Crime, Adventure",Molesworth Limited Production,Hong Kong,Cantonese,1987.0,1980.0,1980s
+217434,Kisapmata,8.184,19,Released,1981-12-25,0,99,0,tl,2.267,"Crime, Drama, Thriller","Bancom Audiovision, Cinema Artists",Philippines,"English, Tagalog",1981.0,1980.0,1980s
+108083,Bizarre,4.684,19,Released,1987-01-16,0,98,0,it,16.215,"Drama, Thriller",Metro Film,Italy,Italian,1987.0,1980.0,1980s
+2371,Teheran '43,6.6,19,Released,1981-07-08,0,192,0,ru,4.335,"Action, Drama, Thriller","Méditerranée Cinéma, Mosfilm","France, Soviet Union, Spain, Switzerland","French, Russian",1981.0,1980.0,1980s
+234121,Two Female Spies with Flowered Panties,5.4,18,Released,1980-05-01,0,96,0,es,5.638,Thriller,"Triton, C.I.D.C. Altamira Fil Altamira Films, Estudio 8","Portugal, Spain",Spanish,1980.0,1980.0,1980s
+81887,Murder by Phone,5.3,18,Released,1982-12-01,0,90,0,en,3.146,"Science Fiction, Thriller, Horror, Mystery","Coco Films I, Canadian Film Development Corporation (CFDC), Famous Players","United States of America, Canada",English,1982.0,1980.0,1980s
+225977,L'Addition,4.806,18,Released,1984-04-03,0,85,0,fr,1.763,"Drama, Thriller","Swanie Productions, TF1 Films Production, Union Générale Cinématographique (UGC)",France,French,1984.0,1980.0,1980s
+31235,Shaan,6.8,18,Released,1980-12-12,0,181,0,hi,5.394,"Action, Crime, Drama, Romance, Thriller",,India,Hindi,1980.0,1980.0,1980s
+30706,Fatal Games,4.105,18,Released,1984-01-01,0,88,0,en,3.774,"Horror, Thriller",Impact Films,United States of America,English,1984.0,1980.0,1980s
+143310,Flower and Snake 4: White Uniform Rope Slave,6.028,18,Released,1986-12-06,0,73,0,ja,75.407,"Thriller, Drama",Nikkatsu Corporation,Japan,Japanese,1986.0,1980.0,1980s
+40088,Curfew,5.389,18,Released,1989-04-25,0,82,0,en,3.15,"Horror, Thriller",York Image Productions,United States of America,English,1989.0,1980.0,1980s
+111816,Bay Coven,4.1,17,Released,1987-10-25,0,95,0,en,3.512,"Horror, Thriller, TV Movie","The Guber-Peters Company, Phoenix Entertainment Group, Jerlor Productions Inc.",United States of America,English,1987.0,1980.0,1980s
+108101,Arabella: Black Angel,5.6,17,Released,1989-09-08,0,86,0,it,6.51,"Thriller, Crime, Horror",Arpa International,Italy,Italian,1989.0,1980.0,1980s
+28214,They Were Eleven,6.9,17,Released,1986-11-01,0,91,0,ja,4.655,"Animation, Romance, Science Fiction, Thriller","Victor Entertainment, Kitty Films",Japan,Japanese,1986.0,1980.0,1980s
+85009,Too Scared to Scream,5.4,17,Released,1984-09-28,0,100,0,en,3.839,"Crime, Mystery, Thriller","Moviestore Entertainment, 21st Century Film Corporation, Doorman",,"German, English",1984.0,1980.0,1980s
+39932,Hunter's Blood,5.588,17,Released,1986-09-26,0,101,0,en,2.481,"Horror, Action, Thriller","Cineventure Productions London, Hunters Blood Limited",United States of America,English,1986.0,1980.0,1980s
+139008,Grave Robbers,5.0,17,Released,1989-11-01,0,88,0,es,3.201,"Horror, Mystery, Thriller",Producciones Torrente,Mexico,Spanish,1989.0,1980.0,1980s
+105737,False as Water,5.471,17,Released,1985-11-08,0,103,0,sv,1.937,"Drama, Thriller","SF Studios, Svenska Ord, FilmTeknik",Sweden,Swedish,1985.0,1980.0,1980s
+55910,Agatha Christie's Seven Dials Mystery,6.5,17,Released,1981-03-08,0,133,0,en,6.999,"Drama, Mystery, Thriller, TV Movie",LWT,United Kingdom,English,1981.0,1980.0,1980s
+12607,Kamikaze 1989,5.8,17,Released,1982-07-16,0,106,0,de,4.017,"Science Fiction, Thriller","Trio Film, Oase Film Essen, Regina Ziegler Filmproduktion",Germany,German,1982.0,1980.0,1980s
+36503,I'm the King of the Castle,7.0,17,Released,1989-02-22,0,85,0,fr,1.769,"Drama, Thriller, Romance","AAA Production, Images Investissements",France,French,1989.0,1980.0,1980s
+119540,Toy Soldiers,4.324,17,Released,1984-11-01,0,91,0,en,3.934,"Drama, Action, Thriller","Toy Soldiers Associates, Producciones Rodas S.A. de C.V.","Mexico, United States of America","German, English",1984.0,1980.0,1980s
+240860,Medium,5.4,17,Released,1985-10-03,0,98,0,pl,1.586,"Horror, Mystery, Thriller",Film Polski,Poland,Polish,1985.0,1980.0,1980s
+28322,Madness,4.8,17,Released,1980-03-20,0,89,0,it,3.486,"Thriller, Action, Crime",Midia Cinematografica,Italy,Italian,1980.0,1980.0,1980s
+86269,Mutant Hunt,3.882,17,Released,1987-06-01,0,76,0,en,2.499,"Action, Thriller, Science Fiction, Horror",Beyond Infinity,United States of America,English,1987.0,1980.0,1980s
+81466,The Oracle,4.265,17,Released,1985-05-01,0,94,0,en,2.286,"Horror, Crime, Thriller, Mystery",,United States of America,English,1985.0,1980.0,1980s
+37629,Angel Cop,5.971,16,Released,1989-09-01,0,180,0,ja,5.374,"Thriller, Animation, Crime, Science Fiction, Horror",Japan Home Video,Japan,Japanese,1989.0,1980.0,1980s
+143519,Fingered,5.5,16,Released,1986-08-19,0,25,0,en,2.064,"Crime, Horror, Thriller",Deathtrip Films,United States of America,English,1986.0,1980.0,1980s
+83913,The Carrier,5.0,16,Released,1988-08-01,0,99,0,en,1.767,"Drama, Horror, Thriller","Swan productions, Overseas FilmGroup",United States of America,English,1988.0,1980.0,1980s
+49823,The Lightship,5.1,16,Released,1985-12-14,0,89,0,en,3.101,Thriller,,United States of America,English,1985.0,1980.0,1980s
+18149,Vandanam,7.2,16,Released,1989-01-01,0,180,0,ml,3.559,"Comedy, Thriller",Shirdi Sai Creations,India,Malayalam,1989.0,1980.0,1980s
+52695,In the Line of Duty 3,6.8,16,Released,1988-09-28,0,84,0,cn,7.989,"Action, Thriller, Crime",D & B Films,Hong Kong,Cantonese,1988.0,1980.0,1980s
+5751,Sledgehammer,3.875,16,Released,1983-07-12,0,87,40000,en,2.149,"Horror, Thriller",,United States of America,English,1983.0,1980.0,1980s
+135940,Terror at London Bridge,5.125,16,Released,1985-11-22,0,100,0,en,2.921,"Horror, Thriller, TV Movie",,United States of America,English,1985.0,1980.0,1980s
+85676,Firecracker,5.375,16,Released,1981-05-01,0,77,0,en,2.371,"Action, Thriller","New World Pictures, Premiere Productions","Philippines, United States of America",English,1981.0,1980.0,1980s
+31292,Code Name Coq Rouge,6.688,16,Released,1989-08-25,0,87,0,sv,3.035,"Thriller, Action","Sandrews, Svenska Filminstitutet, Spice Filmproduktion, SVT, Sonet Film",Sweden,"Arabic, English, French, Hebrew, Swedish",1989.0,1980.0,1980s
+178448,El caso Almería,6.156,16,Released,1984-01-26,0,110,0,es,2.231,"Drama, Thriller",,Spain,,1984.0,1980.0,1980s
+28318,Hitcher in the Dark,4.7,16,Released,1989-01-01,0,95,0,it,3.32,"Crime, Horror, Thriller",Filmirage,"Italy, United States of America","Italian, English",1989.0,1980.0,1980s
+71841,Dangerously Close,4.781,16,Released,1986-05-09,2390525,95,0,en,4.819,"Action, Crime, Thriller","Cannon Group, Golan-Globus Productions",United States of America,English,1986.0,1980.0,1980s
+144835,Slow Burn,5.438,16,Released,1986-06-29,0,92,0,en,3.125,"Drama, Thriller, TV Movie","Universal Pay Television, Castles Burning Productions Inc., MCA Pay Television",United States of America,English,1986.0,1980.0,1980s
+89535,Night Visitor,4.6,16,Released,1989-05-12,0,93,0,en,3.001,"Horror, Thriller","Premiere Pictures Corporation, United Artists",United States of America,English,1989.0,1980.0,1980s
+89710,Dogs of Hell,4.2,16,Released,1982-05-12,0,89,0,en,2.274,"Horror, Thriller",E.O. Corporation,United States of America,English,1982.0,1980.0,1980s
+46251,Red Surf,3.238,16,Released,1989-12-01,0,104,0,en,2.909,"Action, Drama, Thriller",Arrowhead Entertainment,United States of America,English,1989.0,1980.0,1980s
+41962,A Taxing Woman's Return,6.313,16,Released,1988-01-15,0,127,0,ja,2.388,"Comedy, Mystery, Thriller, Drama",Itami Productions,Japan,Japanese,1988.0,1980.0,1980s
+84984,The House of the Yellow Carpet,5.438,16,Released,1983-09-09,0,89,0,it,2.341,"Thriller, Horror","RPA Cinematografica, RAI",Italy,Italian,1983.0,1980.0,1980s
+187801,Murder Weapon,4.688,16,Released,1989-11-07,0,81,0,en,2.061,"Horror, Thriller","Filmtrust, Cinema Home Video Productions",United States of America,English,1989.0,1980.0,1980s
+106280,Dark Tower,3.8,16,Released,1987-10-29,0,91,0,en,4.019,"Horror, Thriller, Mystery",Fries Distribution Company,"Spain, United Kingdom, United States of America","English, Spanish",1987.0,1980.0,1980s
+106760,Angel Guts: Red Vertigo,6.375,16,Released,1988-05-07,0,74,0,ja,3.077,"Drama, Horror, Thriller",Nikkatsu Corporation,Japan,Japanese,1988.0,1980.0,1980s
+106630,Night Zoo,7.4,16,Released,1987-05-01,0,115,0,fr,1.299,"Thriller, Crime, Drama","Cinema Plus, La Societe Generale du Cinema du Quebec, les productions duc, les productions Oz, ONF | NFB, Téléfilm Canada",Canada,French,1987.0,1980.0,1980s
+105910,On the Run,7.0,15,Released,1988-11-15,0,88,0,cn,5.596,"Crime, Thriller","Mobile Film Production Ltd., Paragon Films Ltd., Bo Ho Films, Orange Sky Golden Harvest",Hong Kong,Cantonese,1988.0,1980.0,1980s
+85798,Wild Thing,5.633,15,Released,1987-04-17,0,92,0,en,2.916,"Thriller, Action",,United States of America,English,1987.0,1980.0,1980s
+23715,Karz,7.7,15,Released,1980-06-11,0,159,0,hi,1.953,"Action, Thriller",Mukta Arts Ltd,India,Hindi,1980.0,1980.0,1980s
+179798,Defiance,6.467,15,Released,1980-03-14,0,103,0,en,3.351,"Thriller, Action, Crime",Necta,United States of America,English,1980.0,1980.0,1980s
+110976,Necromancer,4.267,15,Released,1988-02-24,0,88,0,en,2.346,"Thriller, Horror","Bonaire Films, Spectrum Entertainment",United States of America,English,1988.0,1980.0,1980s
+41950,Call Me,4.333,15,Released,1988-05-20,0,96,0,en,10.193,"Thriller, Drama","Martel Media, Vestron Pictures",United States of America,English,1988.0,1980.0,1980s
+85162,Deadly Dreams,5.2,15,Released,1988-10-26,0,79,0,en,3.835,"Horror, Thriller","Pacific Trust, Concorde Pictures",United States of America,Spanish,1988.0,1980.0,1980s
+232791,Mirch Masala,8.1,15,Released,1987-02-18,0,121,0,hi,3.87,"Drama, Thriller",National Film Development Corporation of India,"India, United Kingdom",Hindi,1987.0,1980.0,1980s
+21158,A Stranger is Watching,4.8,15,Released,1982-10-28,0,92,0,en,3.24,"Drama, Horror, Thriller","Heron Communications, Metro-Goldwyn-Mayer, United Artists",United States of America,English,1982.0,1980.0,1980s
+226630,Blackout,5.467,15,Released,1985-07-28,0,100,0,en,1.824,"Thriller, Crime, TV Movie, Horror","HBO Films, Roger Gimbel Productions, Peregrine Entertainment Ltd., Lee Rock Industries Ltd., Alexander Smith & Parks Inc.",,English,1985.0,1980.0,1980s
+104980,Hunting Ground,5.7,15,Released,1983-01-01,0,105,0,es,2.773,"Crime, Horror, Thriller","Paraguas Films S.A., Anem Films, Estela Films, Kalender Films International",Spain,Spanish,1983.0,1980.0,1980s
+54535,The Heist,5.0,15,Released,1989-09-16,0,97,0,en,2.797,"Action, Thriller, TV Movie","Chris/Rose Productions, Paramount, HBO Films, HBO",United States of America,"German, English",1989.0,1980.0,1980s
+48313,Tag: The Assassination Game,5.3,15,Released,1982-04-20,0,90,0,en,2.074,Thriller,The Antria Group (TAG),United States of America,English,1982.0,1980.0,1980s
+131476,Sweet Bunch,6.067,15,Released,1983-10-08,0,152,0,el,0.907,"Thriller, Crime, Drama","Greek Film Centre, Afoi Vergeti",Greece,Greek,1983.0,1980.0,1980s
+30918,Blood Link,5.1,15,Released,1982-10-15,0,98,0,en,3.667,"Horror, Thriller",Zadar Film,"Germany, Italy, United States of America",English,1982.0,1980.0,1980s
+65300,Endangered Species,5.0,15,Released,1982-09-10,0,97,0,en,3.213,"Thriller, Drama, Mystery","Metro-Goldwyn-Mayer, Alive Enterprises",United States of America,English,1982.0,1980.0,1980s
+47890,Sphinx,5.667,15,Released,1981-02-11,2022771,118,14000000,en,5.27,"Adventure, Mystery, Thriller","Orion Pictures, S & L Films, Warner Bros. Pictures","Netherlands, United States of America",English,1981.0,1980.0,1980s
+45774,Midnight Crossing,4.567,15,Released,1988-05-13,1328001,97,0,en,3.755,"Mystery, Thriller","Vestron Pictures, Team Effort, Limelite Studios",United States of America,English,1988.0,1980.0,1980s
+31700,Cold Steel,5.2,15,Released,1987-12-11,0,91,0,en,3.063,"Action, Drama, Thriller",CineTel Films,United States of America,"English, Spanish",1987.0,1980.0,1980s
+68050,Copkiller,6.0,15,Released,1983-03-15,0,117,0,it,3.419,"Crime, Thriller","Aura Film, Cooperativa Jean Vigo, RAI",Italy,English,1983.0,1980.0,1980s
+249786,Cover Up,5.467,15,Released,1983-08-24,0,103,0,fr,1.698,"Crime, Romance, Thriller","Films A2, T. Films",France,French,1983.0,1980.0,1980s
+80965,Blind Date,4.3,14,Released,1984-06-01,0,95,0,en,3.432,"Horror, Thriller",Omega Entertainment,"Greece, United States of America",English,1984.0,1980.0,1980s
+128152,Dracula's Widow,4.3,14,Released,1988-07-02,0,86,0,en,3.073,"Horror, Thriller",DEG,United States of America,English,1988.0,1980.0,1980s
+28035,Lurkers,3.6,14,Released,1988-03-01,0,90,0,en,1.974,"Horror, Thriller, Mystery",Crown International Pictures,United States of America,English,1988.0,1980.0,1980s
+85140,Knife Under the Throat,4.3,14,Released,1986-06-18,0,85,0,fr,20.891,"Horror, Thriller, Drama",,France,,1986.0,1980.0,1980s
+393748,Porno: Situación límite,3.6,14,Released,1982-05-01,0,95,0,es,3.189,"Thriller, Crime",,Spain,Spanish,1982.0,1980.0,1980s
+63056,Hotel Colonial,5.4,14,Released,1987-01-08,0,92,0,en,3.649,"Adventure, Thriller",Hemdale,"Italy, Mexico, United States of America",English,1987.0,1980.0,1980s
+144209,Killing American Style,4.071,14,Released,1988-12-01,0,101,0,en,3.872,"Action, Crime, Thriller",Hollywood Royal Pictures,United States of America,English,1988.0,1980.0,1980s
+107104,Beyond the Rising Moon,4.6,14,Released,1988-05-14,0,84,0,en,3.165,"Thriller, Science Fiction",Eagle Films,United States of America,English,1988.0,1980.0,1980s
+105836,Escape from Hell,5.0,14,Released,1980-03-27,0,93,0,it,42.312,"Adventure, Crime, Thriller","SNPC - Società Nazionale Produzioni Cinematografiche, Arturo González Producciones Cinematográficas","Italy, Spain",Italian,1980.0,1980.0,1980s
+73120,Red Heat,3.857,14,Released,1985-05-28,0,104,0,en,3.809,Thriller,"TAT Film, Aida United","Austria, Germany, United States of America",English,1985.0,1980.0,1980s
+86689,Headhunter,4.25,14,Released,1989-10-01,0,92,0,en,5.012,"Horror, Thriller","Gibraltar Entertainment, Turkey Films","South Africa, United States of America","English, Spanish",1989.0,1980.0,1980s
+58398,Savage Dawn,4.214,14,Released,1986-05-22,0,102,0,en,3.152,"Action, Thriller",Mag Enterprises,United States of America,English,1986.0,1980.0,1980s
+168498,The Burning Train,6.4,14,Released,1980-03-20,0,142,0,hi,1.143,"Action, Thriller",United Producers,India,Hindi,1980.0,1980.0,1980s
+168940,Deadly Force,5.071,14,Released,1983-07-08,0,95,0,en,3.442,"Action, Crime, Drama, Thriller","Hemdale, Transpacific Media Productions, Force",United States of America,"English, Spanish",1983.0,1980.0,1980s
+94116,The Return of the Man from U.N.C.L.E.: The Fifteen Years Later Affair,5.643,14,Released,1983-04-05,0,96,2200000,en,6.476,"Action, Crime, Thriller, TV Movie",,United States of America,English,1983.0,1980.0,1980s
+69169,Tattoo,5.5,14,Released,1981-10-09,0,103,0,en,2.784,"Thriller, Drama, Horror",,Germany,English,1981.0,1980.0,1980s
+77625,Moving Target,6.393,14,Released,1988-02-08,0,100,0,en,3.127,"Thriller, Crime, Drama, Romance, TV Movie","Bateman Company Productions, Lewis B. Chesler Productions, Finnegan/Pinchuk Productions",United States of America,English,1988.0,1980.0,1980s

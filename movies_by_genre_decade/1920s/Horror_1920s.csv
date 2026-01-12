@@ -1,0 +1,38 @@
+id,title,vote_average,vote_count,status,release_date,revenue,runtime,budget,original_language,popularity,genres,production_companies,production_countries,spoken_languages,year,decade,decade_label
+653,Nosferatu,7.7,1759,Released,1922-02-16,19054,94,0,de,21.105,"Fantasy, Horror","Prana-Film GmbH, Jofa-Atelier Berlin-Johannisthal",Germany,No Language,1922.0,1920.0,1920s
+234,The Cabinet of Dr. Caligari,8.0,1373,Released,1920-02-27,8811,78,18000,de,13.887,"Drama, Horror, Thriller, Crime",Decla Film Gesellschaft Holz & Co.,Germany,No Language,1920.0,1920.0,1920s
+57283,Häxan,7.613,320,Released,1922-09-18,0,105,220000,sv,12.817,"Documentary, Horror, History","Aljosha Production Company, SF Studios",Sweden,No Language,1922.0,1920.0,1920s
+10728,Faust,7.9,302,Released,1926-10-13,0,116,0,de,9.709,"Drama, Fantasy, Horror",UFA,Germany,No Language,1926.0,1920.0,1920s
+964,The Phantom of the Opera,7.097,299,Released,1925-09-22,2000000,107,0,en,10.02,"Drama, Horror",Universal Pictures,United States of America,No Language,1925.0,1920.0,1920s
+58129,The Phantom Carriage,7.85,270,Released,1921-01-01,0,107,0,sv,14.897,"Drama, Fantasy, Horror",SF Studios,Sweden,No Language,1921.0,1920.0,1920s
+88018,The Skeleton Dance,7.3,228,Released,1929-08-29,0,5,0,en,12.749,"Horror, Animation, Family, Music, Comedy",Walt Disney Productions,United States of America,No Language,1929.0,1920.0,1920s
+2972,The Golem: How He Came into the World,6.989,176,Released,1920-10-28,0,85,0,de,8.412,"Fantasy, Horror",Projektions-AG Union,Germany,No Language,1920.0,1920.0,1920s
+27517,The Man Who Laughs,7.3,169,Released,1928-04-27,0,110,0,en,10.34,"Drama, Horror, Mystery",Universal Pictures,United States of America,No Language,1928.0,1920.0,1920s
+27503,The Unknown,7.497,148,Released,1927-05-29,0,50,217000,en,7.51,"Drama, Horror, Romance, Thriller",Metro-Goldwyn-Mayer,United States of America,No Language,1927.0,1920.0,1920s
+3016,Dr. Jekyll and Mr. Hyde,6.879,120,Released,1920-03-18,0,79,0,en,8.395,"Drama, Horror, Science Fiction",Famous Players-Lasky Corporation,United States of America,No Language,1920.0,1920.0,1920s
+94525,A Page of Madness,7.445,119,Released,1926-09-24,0,71,0,ja,8.513,"Horror, Drama","Shin Kankaku-ha Eiga Renmei Productions, Kinugasa Productions, National Film Art",Japan,No Language,1926.0,1920.0,1920s
+28189,The Fall of the House of Usher,7.127,110,Released,1928-10-04,0,63,0,fr,5.971,"Drama, Horror",Films Jean Epstein,France,No Language,1928.0,1920.0,1920s
+51359,The Haunted House,6.635,104,Released,1921-02-21,0,19,0,en,5.702,"Comedy, Horror",Joseph M. Schenck Productions,United States of America,No Language,1921.0,1920.0,1920s
+18987,The Hunchback of Notre Dame,6.466,104,Released,1923-09-06,0,113,1250000,en,7.391,"Romance, Drama, Horror",Universal Pictures,United States of America,No Language,1923.0,1920.0,1920s
+77022,The Haunted House,6.56,75,Released,1929-12-02,0,7,0,en,4.787,"Animation, Comedy, Family, Horror, Music",Walt Disney Productions,United States of America,English,1929.0,1920.0,1920s
+2974,The Hands of Orlac,6.849,73,Released,1924-09-24,0,98,0,de,7.082,"Horror, Thriller",Pan-Film KG Wien,Austria,No Language,1924.0,1920.0,1920s
+76804,The Cat and the Canary,6.758,62,Released,1927-09-09,325550,80,0,en,3.959,"Horror, Comedy, Mystery",Universal Pictures,United States of America,No Language,1927.0,1920.0,1920s
+27522,Waxworks,6.4,55,Released,1924-11-13,0,83,0,de,3.02,"Fantasy, Drama, Horror",Neptune-Film A.G.,Germany,No Language,1924.0,1920.0,1920s
+27509,The Penalty,7.011,44,Released,1920-08-15,0,90,89000,en,3.482,"Crime, Drama, Horror","Goldwyn Pictures Corporation, Eminent Authors Pictures Inc",United States of America,No Language,1920.0,1920.0,1920s
+106394,The Fall of the House of Usher,7.0,40,Released,1928-12-31,0,13,0,en,2.899,Horror,,United States of America,No Language,1928.0,1920.0,1920s
+84943,Genuine: The Tragedy of a Vampire,5.6,36,Released,1920-09-02,0,88,0,de,3.356,Horror,Decla-Bioscop,Germany,No Language,1920.0,1920.0,1920s
+16591,Hell's Bells,6.329,35,Released,1929-10-29,0,6,4483,en,3.113,"Animation, Horror","Walt Disney Productions, Columbia Pictures",United States of America,No Language,1929.0,1920.0,1920s
+84956,Warning Shadows,6.5,31,Released,1923-10-16,0,90,0,de,3.008,"Thriller, Fantasy, Drama, Horror",Pan Film,Germany,No Language,1923.0,1920.0,1920s
+96951,Salomé,6.0,25,Released,1922-12-31,0,74,350000,en,2.51,"Drama, Fantasy, Horror",Nazimova Productions,United States of America,No Language,1922.0,1920.0,1920s
+64852,London After Midnight,6.457,23,Released,1927-12-03,1000000,69,151666,en,2.766,"Horror, Drama",Metro-Goldwyn-Mayer,United States of America,"English, No Language",1927.0,1920.0,1920s
+29466,The Magician,6.587,23,Released,1926-10-24,0,83,0,en,2.619,"Drama, Horror",Metro-Goldwyn Pictures Corporation,United States of America,English,1926.0,1920.0,1920s
+27501,The Bat,6.3,20,Released,1926-03-14,0,86,0,en,2.156,"Comedy, Horror, Mystery",Roland West Productions,United States of America,No Language,1926.0,1920.0,1920s
+27519,The Student of Prague,6.5,20,Released,1926-10-19,0,133,0,de,1.128,"Horror, Drama",Sokal-Film GmbH,Germany,No Language,1926.0,1920.0,1920s
+113623,Maciste in Hell,6.6,18,Released,1925-10-19,0,95,0,it,3.443,"Fantasy, Horror, Drama",Societa Anonima Stefano Pittaluga,Italy,No Language,1925.0,1920.0,1920s
+176272,Au Secours!,6.556,18,Released,1924-06-17,0,23,0,fr,1.001,"Comedy, Horror","Unione Cinematografica Italiana, Films Abel Gance",France,No Language,1924.0,1920.0,1920s
+84712,The Last Warning,6.3,17,Released,1928-12-25,0,89,0,en,1.823,"Horror, Mystery, Thriller",Universal Pictures,United States of America,English,1928.0,1920.0,1920s
+150196,The Telltale Heart,6.529,17,Released,1928-01-01,0,24,0,en,1.255,"Drama, Horror",Klein & Shamroy,United States of America,No Language,1928.0,1920.0,1920s
+27502,The Monster,5.719,16,Released,1925-03-16,0,95,0,en,2.154,"Comedy, Horror, Science Fiction",Metro-Goldwyn Pictures Corporation,United States of America,"English, No Language",1925.0,1920.0,1920s
+150531,There It Is,6.8,16,Released,1928-01-01,0,19,0,en,0.935,"Horror, Comedy, Animation, Mystery",Bowers Comedy Corporation,United States of America,No Language,1928.0,1920.0,1920s
+175525,Danse macabre,6.1,16,Released,1922-03-08,0,8,0,en,1.986,"Drama, Horror, Music",Visual Symphony Productions,United States of America,No Language,1922.0,1920.0,1920s
+2969,A Daughter Of Destiny,6.833,15,Released,1928-01-25,0,108,0,de,1.709,"Drama, Fantasy, Science Fiction, Horror",Ama-Film,Germany,No Language,1928.0,1920.0,1920s

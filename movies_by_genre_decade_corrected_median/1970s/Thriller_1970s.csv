@@ -1,0 +1,644 @@
+id,title,vote_average,vote_count,status,release_date,revenue,runtime,budget,original_language,popularity,genres,production_companies,production_countries,spoken_languages,year,decade,decade_label
+578,Jaws,7.659,9541,Released,1975-06-20,470653000,124,7000000,en,34.492,"Horror, Thriller, Adventure","Zanuck/Brown Productions, Universal Pictures",United States of America,English,1975.0,1970.0,1970s
+948,Halloween,7.562,4987,Released,1978-10-24,70274000,91,325000,en,56.727,"Horror, Thriller","Compass International Pictures, Falcon International Productions",United States of America,English,1978.0,1970.0,1970s
+9659,Mad Max,6.685,3903,Released,1979-04-12,100000000,91,350000,en,30.001,"Adventure, Action, Thriller, Science Fiction","Kennedy Miller Productions, Crossroads, Mad Max Films, American International Pictures",Australia,English,1979.0,1970.0,1970s
+829,Chinatown,7.917,3436,Released,1974-06-20,30000000,130,6000000,en,34.601,"Crime, Drama, Mystery, Thriller","Paramount, Long Road Productions, Penthouse, Robert Evans Company",United States of America,"Spanish, Cantonese, English",1974.0,1970.0,1970s
+7340,Carrie,7.3,3415,Released,1976-11-03,25878153,98,1800000,en,25.558,"Horror, Thriller",United Artists,United States of America,English,1976.0,1970.0,1970s
+968,Dog Day Afternoon,7.836,2675,Released,1975-09-21,46665856,125,1800000,en,18.585,"Crime, Drama, Thriller","Artists Entertainment Complex, Warner Bros. Pictures",United States of America,English,1975.0,1970.0,1970s
+10734,Escape from Alcatraz,7.526,2529,Released,1979-06-22,43004381,113,8000000,en,23.501,"Drama, Thriller","Paramount, Malpaso Productions",United States of America,English,1979.0,1970.0,1970s
+984,Dirty Harry,7.461,2201,Released,1971-12-22,35976000,102,4000000,en,19.126,"Action, Crime, Thriller","Warner Bros. Pictures, Malpaso Productions",United States of America,"Spanish, English",1971.0,1970.0,1970s
+11474,The Warriors,7.675,1922,Released,1979-02-09,22490039,94,4000000,en,30.244,"Action, Thriller",Paramount,United States of America,English,1979.0,1970.0,1970s
+681,Diamonds Are Forever,6.39,1878,Released,1971-12-14,116019547,120,7200000,en,33.045,"Adventure, Action, Thriller","United Artists, Eon Productions, Danjaq","United Kingdom, United States of America","English, German",1971.0,1970.0,1970s
+253,Live and Let Die,6.484,1826,Released,1973-06-27,126377836,121,7000000,en,25.922,"Adventure, Action, Thriller","United Artists, Eon Productions, Danjaq",United Kingdom,"English, Hungarian",1973.0,1970.0,1970s
+682,The Man with the Golden Gun,6.438,1819,Released,1974-12-01,97572000,125,7000000,en,30.703,"Adventure, Action, Thriller","United Artists, Eon Productions, Danjaq","United Kingdom, United States of America","Thai, Cantonese, English",1974.0,1970.0,1970s
+794,The Omen,7.398,1815,Released,1976-06-25,60922980,111,2800000,en,22.227,"Horror, Thriller","Mace Neufeld Productions, 20th Century Fox, Harvey Bernhard Productions, Twentieth Century-Fox Productions",United States of America,"English, Italian, Latin",1976.0,1970.0,1970s
+698,Moonraker,6.153,1775,Released,1979-06-26,210308099,126,34000000,en,26.572,"Action, Adventure, Thriller, Science Fiction","United Artists, Eon Productions, Danjaq, Les Productions Artistes Associés",United Kingdom,"English, Italian",1979.0,1970.0,1970s
+691,The Spy Who Loved Me,6.8,1764,Released,1977-07-07,185438673,125,13000000,en,28.088,"Adventure, Action, Thriller","Eon Productions, Danjaq","United Kingdom, United States of America","English, Italian, Arabic",1977.0,1970.0,1970s
+579,Jaws 2,5.964,1710,Released,1978-06-16,187884007,116,20000000,en,24.336,"Horror, Thriller",Universal Pictures,United States of America,English,1978.0,1970.0,1970s
+839,Duel,7.425,1666,Released,1971-11-13,15008927,89,450000,en,24.37,"Action, Thriller, TV Movie","Universal Television, American Broadcasting Company (ABC)",United States of America,English,1971.0,1970.0,1970s
+1051,The French Connection,7.539,1630,Released,1971-10-09,41158757,104,1800000,en,15.084,"Action, Crime, Thriller","D'Antoni Productions, Schine-Moore Productions, 20th Century Fox",United States of America,"English, French",1971.0,1970.0,1970s
+891,All the President's Men,7.664,1623,Released,1976-04-09,70600000,138,8500000,en,18.079,"Drama, History, Mystery, Thriller",Wildwood Enterprises,United States of America,"Spanish, English",1976.0,1970.0,1970s
+10669,Deliverance,7.314,1421,Released,1972-08-18,46122355,109,2000000,en,17.338,"Drama, Adventure, Thriller","Warner Bros. Pictures, Elmer Enterprises",United States of America,English,1972.0,1970.0,1970s
+20126,Deep Red,7.768,1314,Released,1975-03-07,2864091,127,2552781,it,15.459,"Horror, Mystery, Thriller","Seda Spettacoli, Rizzoli Film",Italy,Italian,1975.0,1970.0,1970s
+4176,Murder on the Orient Express,7.137,1268,Released,1974-11-22,35700000,128,1400000,en,19.557,"Drama, Thriller, Mystery","EMI Films, G.W. Films, Paramount, Agatha Christie Limited","United Kingdom, United States of America","Swedish, English, French, German, Turkish, Italian",1974.0,1970.0,1970s
+12101,Soylent Green,6.9,1134,Released,1973-04-18,3600000,97,2552781,en,20.513,"Science Fiction, Thriller",Metro-Goldwyn-Mayer,United States of America,"English, Spanish",1973.0,1970.0,1970s
+11963,Three Days of the Condor,7.292,1019,Released,1975-09-24,41509797,117,7800000,en,17.625,"Thriller, Mystery","Dino De Laurentiis Company, Paramount, Tom Ward Enterprises, Wildwood Enterprises",United States of America,"English, French",1975.0,1970.0,1970s
+11482,The Tenant,7.661,992,Released,1976-05-26,5100000,126,2552781,en,13.316,"Thriller, Horror, Mystery","Marianne Productions, Paramount",France,"English, French",1976.0,1970.0,1970s
+10518,Marathon Man,7.214,950,Released,1976-10-08,21709020,125,6500000,en,13.542,Thriller,Paramount,United States of America,"English, Yiddish, Spanish, Italian, German, French",1976.0,1970.0,1970s
+17814,Assault on Precinct 13,7.281,948,Released,1976-11-05,15008927,91,150000,en,15.916,"Thriller, Action, Crime","Overseas FilmGroup, The CKK Corporation",United States of America,English,1976.0,1970.0,1970s
+931,Don't Look Now,6.932,904,Released,1973-01-18,15008927,110,1500000,en,14.484,"Thriller, Drama, Horror","Eldorado Films, Casey Productions","Italy, United Kingdom","Italian, English",1973.0,1970.0,1970s
+11713,Fist of Fury,7.3,838,Released,1972-03-22,15008927,108,100000,zh,20.214,"Drama, Action, Thriller",Orange Sky Golden Harvest,Hong Kong,Mandarin,1972.0,1970.0,1970s
+994,Straw Dogs,7.137,835,Released,1971-12-23,3251794,116,2200000,en,15.299,"Drama, Thriller",ABC Pictures,"United Kingdom, United States of America",English,1971.0,1970.0,1970s
+5919,The Towering Inferno,7.018,821,Released,1974-12-14,116000000,165,14000000,en,19.487,"Action, Drama, Thriller","Warner Bros. Pictures, 20th Century Fox, Irwin Allen Productions",United States of America,English,1974.0,1970.0,1970s
+573,Frenzy,7.1,803,Released,1972-05-25,12600000,116,3500000,en,12.411,"Crime, Thriller, Horror, Comedy","Universal Pictures, Alfred J. Hitchcock Productions",United Kingdom,"English, French, Italian",1972.0,1970.0,1970s
+551,The Poseidon Adventure,7.104,791,Released,1972-12-13,84563118,117,5000000,en,23.588,"Adventure, Thriller, Action","Kent Productions, 20th Century Fox",United States of America,English,1972.0,1970.0,1970s
+6037,Murder by Death,7.2,725,Released,1976-06-23,32511047,94,2552781,en,13.718,"Comedy, Crime, Mystery, Thriller",Rastar Productions,United States of America,English,1976.0,1970.0,1970s
+26451,Investigation of a Citizen Above Suspicion,8.19,689,Released,1970-10-16,15008927,111,2552781,it,13.04,"Drama, Thriller",Vera Film,Italy,Italian,1970.0,1970.0,1970s
+20345,The Bird with the Crystal Plumage,7.2,668,Released,1970-02-27,15008927,96,500000,it,14.68,"Horror, Mystery, Thriller","Seda Spettacoli, CCC Filmkunst","Germany, Italy",Italian,1970.0,1970.0,1970s
+16938,Black Christmas,6.923,667,Released,1974-10-11,4053000,98,620000,en,16.175,"Horror, Mystery, Thriller","August Films, Film Funding Ltd. of Canada, Vision IV, Canadian Film Development Corporation (CFDC), Famous Players",Canada,English,1974.0,1970.0,1970s
+11586,Exorcist II: The Heretic,4.514,623,Released,1977-06-17,30749142,118,14000000,en,29.943,"Drama, Horror, Thriller",Warner Bros. Pictures,United States of America,English,1977.0,1970.0,1970s
+10514,The Andromeda Strain,7.042,613,Released,1971-03-12,12376563,131,6500000,en,12.571,"Science Fiction, Thriller",Universal Pictures,United States of America,English,1971.0,1970.0,1970s
+10766,Damien: Omen II,6.428,607,Released,1978-06-09,26518355,107,6800000,en,18.538,"Horror, Thriller","Mace Neufeld Productions, 20th Century Fox, Harvey Bernhard Productions",United States of America,English,1978.0,1970.0,1970s
+13333,Game of Death,6.401,606,Released,1978-03-23,15008927,101,850000,cn,17.712,"Drama, Action, Thriller","Orange Sky Golden Harvest, Concord Productions, Columbia Pictures","United States of America, Hong Kong","Cantonese, English",1978.0,1970.0,1970s
+15516,The Last House on the Left,5.94,604,Released,1972-08-30,15008927,84,90000,en,22.071,"Horror, Thriller","Lobster Enterprises, Sean S. Cunningham Films, The Night Co.",United States of America,English,1972.0,1970.0,1970s
+11657,Le Cercle Rouge,7.6,559,Released,1970-10-19,15008927,140,2552781,fr,15.114,"Thriller, Crime","Euro International Film, Les Films Corona, Selenia Cinematografica","France, Italy",French,1970.0,1970.0,1970s
+993,Sleuth,7.68,546,Released,1972-12-10,5750000,138,3500000,en,9.879,"Mystery, Thriller, Crime, Comedy",Palomar Pictures International,United Kingdom,"Italian, English",1972.0,1970.0,1970s
+25239,Day of the Woman,5.914,515,Released,1978-11-02,15008927,101,650000,en,22.599,"Horror, Thriller",Barquel Creations,United States of America,English,1978.0,1970.0,1970s
+5916,The Getaway,7.079,495,Released,1972-09-20,36734619,123,3352254,en,12.592,"Action, Crime, Thriller","Foster-Brower Productions, First Artists, Solar Productions",United States of America,"English, Spanish",1972.0,1970.0,1970s
+4909,The Day of the Jackal,7.497,481,Released,1973-05-15,16056255,143,2552781,en,16.748,"Action, Thriller","Universal Productions France S.A., Warwick Productions, Warwick Film Productions, Universal Pictures","France, United Kingdom","French, Italian, English",1973.0,1970.0,1970s
+17689,The Gauntlet,6.564,460,Released,1977-12-17,26414658,109,5500000,en,15.763,"Drama, Action, Crime, Thriller","Malpaso Productions, Warner Bros. Pictures",United States of America,English,1977.0,1970.0,1970s
+38985,Sorcerer,7.41,437,Released,1977-06-24,9000000,121,22000000,en,20.925,"Thriller, Adventure, Drama","Paramount, Universal Pictures, Film Properties International N.V.",United States of America,"German, English, Spanish, French",1977.0,1970.0,1970s
+9652,The Passenger,7.342,435,Released,1975-02-28,15008927,126,2552781,it,9.357,"Thriller, Drama, Romance","Les Films Concordia, CIPI Cinematografica S.A., Metro-Goldwyn-Mayer","Italy, France, United States of America, Spain","Spanish, German, English",1975.0,1970.0,1970s
+8333,The Taking of Pelham One Two Three,7.42,433,Released,1974-10-02,15008927,104,2552781,en,12.043,"Crime, Thriller, Action","Palladium, Palomar Pictures International",United States of America,English,1974.0,1970.0,1970s
+15393,Play Misty for Me,6.6,428,Released,1971-10-01,10600000,102,725000,en,11.98,"Drama, Thriller","Universal Pictures, Malpaso Productions",United States of America,English,1971.0,1970.0,1970s
+1485,Get Carter,7.017,420,Released,1971-02-03,15008927,112,1814462,en,14.266,"Crime, Thriller","Metro-Goldwyn-Mayer, Metro-Goldwyn-Mayer British Studios",United Kingdom,English,1971.0,1970.0,1970s
+988,The China Syndrome,7.133,406,Released,1979-03-16,51718367,122,5900000,en,12.714,"Drama, Thriller","Columbia Pictures, IPC Films",United States of America,English,1979.0,1970.0,1970s
+5854,Family Plot,6.753,400,Released,1976-04-09,7900000,120,2000000,en,10.677,"Comedy, Crime, Thriller","Universal Pictures, Alfred J. Hitchcock Productions",United States of America,English,1976.0,1970.0,1970s
+11935,Capricorn One,6.76,400,Released,1977-12-10,12000000,123,5000000,en,18.556,"Drama, Action, Thriller, Science Fiction","Associated General Films, ITC Entertainment","United Kingdom, United States of America",English,1977.0,1970.0,1970s
+31906,The Beguiled,7.059,398,Released,1971-03-31,15008927,105,2552781,en,10.873,"Drama, Thriller, War","Malpaso Productions, Universal Pictures",United States of America,English,1971.0,1970.0,1970s
+4923,Zardoz,5.9,390,Released,1974-02-06,1800000,105,1570000,en,13.359,"Fantasy, Action, Thriller, Science Fiction","John Boorman Productions, 20th Century Fox","Ireland, United States of America",English,1974.0,1970.0,1970s
+10711,French Connection II,6.784,372,Released,1975-05-18,12484444,119,4300000,en,13.768,"Action, Crime, Drama, Thriller",20th Century Fox,United States of America,"English, French",1975.0,1970.0,1970s
+2153,The Driver,7.139,371,Released,1978-06-08,15008927,91,4000000,en,11.69,"Crime, Thriller, Action","20th Century Fox, EMI Films","United Kingdom, United States of America",English,1978.0,1970.0,1970s
+466,Klute,6.766,368,Released,1971-06-23,12512637,114,2500000,en,13.328,"Thriller, Mystery, Crime","Gus Productions, Warner Bros. Pictures",United States of America,English,1971.0,1970.0,1970s
+27431,The Cat o' Nine Tails,6.7,367,Released,1971-02-12,1204739,112,1000000,it,14.492,"Horror, Mystery, Thriller","Labrador Films, Seda Spettacoli, Terra-Filmkunst, Titanus","Germany, France, Italy",Italian,1971.0,1970.0,1970s
+11223,Coma,6.7,362,Released,1978-01-06,15008927,113,4500000,en,15.861,"Thriller, Mystery, Science Fiction",Metro-Goldwyn-Mayer,United States of America,English,1978.0,1970.0,1970s
+12707,Orca,6.138,356,Released,1977-07-22,14717854,95,17500000,en,17.71,"Adventure, Horror, Thriller","Dino de Laurentiis Cinematografica, Paramount",United States of America,English,1977.0,1970.0,1970s
+10671,Airport,6.379,339,Released,1970-05-29,100489151,137,10000000,en,14.059,"Action, Drama, Thriller",Ross Hunter Productions,United States of America,"Italian, English",1970.0,1970.0,1970s
+22307,Sisters,6.7,332,Released,1972-11-18,1000000,93,500000,en,12.543,"Thriller, Horror, Mystery","Pressman-Williams, American International Pictures",United States of America,"English, French",1972.0,1970.0,1970s
+30689,Four Flies on Grey Velvet,6.52,329,Released,1971-12-17,15008927,104,2552781,it,10.966,"Thriller, Mystery, Horror","Universal Productions France S.A., Seda Spettacoli","France, Italy",Italian,1971.0,1970.0,1970s
+5486,A Bay of Blood,6.656,323,Released,1971-09-08,15008927,85,2552781,it,16.543,"Horror, Thriller",Nuova Linea Cinematografica,Italy,Italian,1971.0,1970.0,1970s
+29425,The Crazies,6.0,320,Released,1973-03-16,15008927,103,275000,en,12.474,"Thriller, Science Fiction, Action, Horror",Pittsburgh Films,United States of America,English,1973.0,1970.0,1970s
+20850,Ilsa: She Wolf of the SS,6.139,319,Released,1975-10-01,15008927,96,2552781,en,16.847,"Thriller, Horror, War","Aeteas Filmproduktions, Cinépix Film Properties (CFP)","Canada, United States of America","German, English",1975.0,1970.0,1970s
+12611,The Fury,6.284,319,Released,1978-03-10,24000000,118,5500000,en,11.252,"Horror, Science Fiction, Thriller","Frank Yablans Presentations, 20th Century Fox",United States of America,English,1978.0,1970.0,1970s
+11583,The First Great Train Robbery,6.648,315,Released,1978-12-14,15008927,110,6000000,en,20.457,"Thriller, Adventure, Drama, Crime","United Artists, Starling Films",United Kingdom,English,1978.0,1970.0,1970s
+482,Shaft,6.486,315,Released,1971-06-25,12121618,100,4000000,en,15.058,"Action, Crime, Thriller","Shaft Productions, Metro-Goldwyn-Mayer",United States of America,English,1971.0,1970.0,1970s
+57447,The House with Laughing Windows,7.232,304,Released,1976-08-20,15008927,110,2552781,it,9.047,"Mystery, Thriller, Horror",A.M.A. Film,Italy,Italian,1976.0,1970.0,1970s
+11222,The American Friend,7.2,303,Released,1977-06-24,15008927,125,2552781,de,12.15,"Drama, Thriller","Road Movies, Les Films du Losange, Bavaria Film, Filmverlag der Autoren, Wim Wenders Productions, WDR, Wim Wenders Stiftung","Germany, France","German, English, French",1977.0,1970.0,1970s
+12535,High Anxiety,6.4,298,Released,1977-12-25,31063038,94,4015000,en,10.828,"Comedy, Mystery, Thriller",Crossbow Productions,United States of America,English,1977.0,1970.0,1970s
+24750,Time After Time,6.856,296,Released,1979-08-31,15008927,112,2552781,en,17.858,"Adventure, Drama, Comedy, Science Fiction, Thriller",Orion Pictures,United States of America,English,1979.0,1970.0,1970s
+11123,Earthquake,6.106,289,Released,1974-11-15,79666653,123,7000000,en,15.528,"Action, Drama, Thriller","Universal Pictures, The Filmakers Group",United States of America,English,1974.0,1970.0,1970s
+11558,Silver Streak,6.704,287,Released,1976-12-03,51079064,114,6500000,en,14.558,"Comedy, Crime, Romance, Thriller","Frank Yablans Presentations, Miller-Milkis Productions, 20th Century Fox",United States of America,English,1976.0,1970.0,1970s
+11372,The Eagle Has Landed,6.64,282,Released,1976-12-24,15008927,135,6000000,en,17.627,"Adventure, Drama, Action, Thriller, War","Associated General Films, ITC Entertainment",United Kingdom,English,1976.0,1970.0,1970s
+19971,The Little Girl Who Lives Down the Lane,7.027,282,Released,1976-12-25,15008927,91,2552781,en,11.871,"Drama, Mystery, Thriller","Braun Entertainment Group, Filmel, L.C.L. Industries","Canada, France",English,1976.0,1970.0,1970s
+10640,Futureworld,5.917,277,Released,1976-08-13,4200000,108,2500000,en,16.17,"Action, Adventure, Science Fiction, Thriller",American International Pictures,United States of America,English,1976.0,1970.0,1970s
+12223,The Stepford Wives,6.615,273,Released,1975-02-12,15008927,117,2552781,en,14.277,"Horror, Mystery, Science Fiction, Thriller","Fadsin Cinema Associates, Palomar Pictures International",United States of America,English,1975.0,1970.0,1970s
+17365,The Parallax View,6.7,259,Released,1974-06-14,15008927,102,2552781,en,13.51,"Crime, Drama, Thriller","Doubleday Productions, Gus, Harbor Productions, Paramount",United States of America,English,1974.0,1970.0,1970s
+7227,Airport '77,5.583,258,Released,1977-03-11,30000000,114,6000000,en,13.879,"Action, Adventure, Drama, Thriller","Universal Pictures, Jennings Lang Productions",United States of America,English,1977.0,1970.0,1970s
+4780,Obsession,6.589,247,Released,1976-08-01,4468000,99,1400000,en,10.372,"Thriller, Mystery, Drama","Yellowbird Productions, Columbia Pictures",United States of America,English,1976.0,1970.0,1970s
+26405,Wake in Fright,7.3,246,Released,1971-07-21,50394,109,2552781,en,16.51,"Drama, Thriller","NLT, Group W, United Artists","Australia, United Kingdom, United States of America",English,1971.0,1970.0,1970s
+19403,The Mechanic,6.76,246,Released,1972-10-06,15008927,100,2552781,en,12.794,"Action, Crime, Thriller","Carlino Productions, Winkler Films, United Artists",United States of America,English,1972.0,1970.0,1970s
+40180,Fear Over the City,7.242,231,Released,1975-04-09,15008927,125,2552781,fr,8.269,"Action, Crime, Drama, Thriller","Mondial Televisione Film, Cerito Films","France, Italy",French,1975.0,1970.0,1970s
+27932,Airport 1975,5.646,230,Released,1974-10-18,47000000,107,3000000,en,18.787,"Action, Thriller, Drama",Universal Pictures,United States of America,English,1974.0,1970.0,1970s
+34193,Magic,6.83,229,Released,1978-11-08,15008927,107,7000000,en,12.554,"Drama, Horror, Thriller","Joseph E. Levine Productions, 20th Century Fox",United States of America,English,1978.0,1970.0,1970s
+5482,Rabid Dogs,7.576,224,Released,1974-01-01,15008927,96,2552781,it,9.368,"Crime, Thriller, Drama","Spera Cinematografica, International Media Films",Italy,Italian,1974.0,1970.0,1970s
+32040,The Killing of a Chinese Bookie,7.1,224,Released,1976-02-15,15008927,135,2552781,en,13.166,"Thriller, Crime, Drama",Faces Distribution,United States of America,English,1976.0,1970.0,1970s
+13549,Burnt Offerings,6.5,219,Released,1976-10-18,15008927,116,2552781,en,11.439,"Horror, Thriller, Mystery","United Artists, PEA, Dan Curtis Productions","Italy, United States of America",English,1976.0,1970.0,1970s
+45964,When a Stranger Calls,6.1,216,Released,1979-10-26,15008927,97,2552781,en,11.968,"Horror, Thriller, Drama, Crime, Mystery","Melvin Simon Productions, Columbia Pictures",United States of America,English,1979.0,1970.0,1970s
+27331,Charley Varrick,7.334,214,Released,1973-09-19,15008927,111,2552781,en,11.011,"Crime, Thriller",Universal Pictures,United States of America,English,1973.0,1970.0,1970s
+43751,Who Can Kill a Child?,7.075,212,Released,1976-04-26,15008927,112,2552781,es,9.606,"Drama, Horror, Thriller",Penta Films,Spain,"German, Spanish, English",1976.0,1970.0,1970s
+42741,Un Flic,6.638,210,Released,1972-10-01,15008927,100,2552781,fr,10.028,"Crime, Thriller","Oceania Film, Euro International Film","France, Italy",French,1972.0,1970.0,1970s
+2912,The Butcher,7.1,207,Released,1970-02-27,15008927,93,2552781,fr,7.3,"Thriller, Drama, Mystery","Les Films La Boétie, Euro International Film","France, Italy",French,1970.0,1970.0,1970s
+22021,Coffy,6.659,207,Released,1973-06-13,4000000,90,500000,en,14.642,"Action, Thriller, Crime","American International Pictures, Papazian-Hirsch Entertainment International",United States of America,English,1973.0,1970.0,1970s
+20416,The Deep,6.111,199,Released,1977-06-17,100000000,123,9000000,en,12.189,"Mystery, Thriller, Adventure","EMI Films, Casablanca Filmworks, Columbia Pictures",United States of America,"French, English",1977.0,1970.0,1970s
+15659,Foul Play,6.3,195,Released,1978-07-14,45000000,116,5000000,en,10.605,"Comedy, Mystery, Thriller","Paramount, Miller-Milkis Productions, Shelburne Associates",United States of America,English,1978.0,1970.0,1970s
+27703,The Psychic,6.948,194,Released,1977-08-10,15008927,97,2552781,it,10.934,"Mystery, Thriller, Horror",Cinecompany,Italy,Italian,1977.0,1970.0,1970s
+14801,Colossus: The Forbin Project,6.9,193,Released,1970-04-08,15008927,100,2552781,en,10.084,"Science Fiction, Thriller",Universal Pictures,United States of America,"English, Italian, Russian",1970.0,1970.0,1970s
+58925,Mr. Klein,7.274,188,Released,1976-09-23,15008927,123,2552781,fr,9.663,"Crime, Drama, Mystery, Thriller, History","Adel Productions, Lira Films, Nova Films, Mondial Televisione Film","France, Italy",French,1976.0,1970.0,1970s
+32037,The Cassandra Crossing,6.238,181,Released,1976-12-18,15300000,129,6000000,en,11.519,"Action, Thriller","International Cine Productions, Associated General Films, ITC Entertainment","Germany, Italy, United Kingdom, United States of America","German, French, English, Swedish, Italian",1976.0,1970.0,1970s
+29143,Eyes of Laura Mars,5.845,177,Released,1978-08-02,20000000,104,7000000,en,14.496,"Drama, Mystery, Thriller, Horror",Columbia Pictures,United States of America,English,1978.0,1970.0,1970s
+21948,Rolling Thunder,6.828,174,Released,1977-10-14,15008927,99,5000000,en,12.445,"Action, Crime, Drama, Thriller",American International Pictures,United States of America,English,1977.0,1970.0,1970s
+26234,10 Rillington Place,7.3,170,Released,1971-02-10,15008927,106,2552781,en,7.437,"Crime, Drama, Thriller","Columbia Pictures, Filmways Pictures, Genesis Productions Ltd.",United Kingdom,English,1971.0,1970.0,1970s
+15018,Thriller: A Cruel Picture,6.5,170,Released,1973-05-01,15008927,106,2552781,sv,11.003,"Action, Thriller, Crime, Drama","BAV Film, United Producers",Sweden,Swedish,1973.0,1970.0,1970s
+48197,The Town That Dreaded Sundown,5.858,166,Released,1976-12-24,15008927,86,400000,en,8.723,"Horror, Mystery, Thriller, Crime","American International Pictures, Charles B. Pierce Film Productions",United States of America,English,1976.0,1970.0,1970s
+21489,The Odessa File,6.616,164,Released,1974-10-17,15008927,130,2552781,en,11.745,"Drama, Thriller","John Woolf Productions, Columbia Pictures","Germany, United Kingdom","English, German, Spanish",1974.0,1970.0,1970s
+72277,The Last Wave,6.748,163,Released,1977-12-15,1258000,106,810000,en,10.448,"Mystery, Drama, Thriller","Australian Film Commission, McElroy & McElroy, Derek Power, South Australian Film Corporation, Last Wave Productions",Australia,"English, Italian",1977.0,1970.0,1970s
+8043,Breakheart Pass,6.571,161,Released,1975-12-09,15008927,95,2552781,en,11.06,"Thriller, Western, Mystery","United Artists, Jerry Gershwin Productions, Elliott Kastner Productions",United States of America,English,1975.0,1970.0,1970s
+31624,Torso,6.5,157,Released,1973-01-04,15008927,93,2552781,it,7.649,"Horror, Mystery, Thriller",Compagnia Cinematografica Champion,Italy,Italian,1973.0,1970.0,1970s
+11623,The Medusa Touch,6.837,156,Released,1978-04-13,15008927,109,2552781,en,11.361,"Horror, Thriller, Science Fiction, Mystery","Coatesgold, ITC Entertainment","France, United Kingdom",English,1978.0,1970.0,1970s
+25680,The Friends of Eddie Coyle,7.294,155,Released,1973-06-26,15008927,102,2552781,en,10.899,"Crime, Drama, Thriller",Paramount,United States of America,English,1973.0,1970.0,1970s
+29723,The Concorde... Airport '79,4.797,155,Released,1979-08-17,13015688,123,14000000,en,11.182,"Action, Drama, Thriller","Universal Pictures, Jennings Lang Productions",United States of America,"English, French, Spanish",1979.0,1970.0,1970s
+39995,Long Weekend,6.1,152,Released,1979-03-29,15008927,92,2552781,en,9.835,"Horror, Mystery, Thriller","Victorian Film, Dugong Films, Australian Film Commission",Australia,English,1979.0,1970.0,1970s
+46878,The Swarm,4.941,152,Released,1978-07-14,7700000,116,21000000,en,13.313,"Thriller, Science Fiction",Warner Bros. Pictures,United States of America,English,1978.0,1970.0,1970s
+26513,Punishment Park,7.26,150,Released,1971-05-09,15008927,88,95000,en,9.71,"Drama, Thriller","Churchill Films, Françoise Films, Chartwell",United States of America,English,1971.0,1970.0,1970s
+46175,Daughters of Darkness,6.299,149,Released,1971-10-02,15008927,100,2552781,en,13.819,"Drama, Horror, Thriller","Showking Films, Maya Films, Ciné Vog Films, Roxy Film","Belgium, France, Germany",English,1971.0,1970.0,1970s
+38783,Trilogy of Terror,6.247,146,Released,1975-03-04,15008927,72,2552781,en,13.848,"Horror, Thriller, TV Movie","Dan Curtis Productions, ABC Circle Films",United States of America,English,1975.0,1970.0,1970s
+30941,The Anderson Tapes,6.12,137,Released,1971-06-17,15008927,99,3000000,en,9.432,"Action, Crime, Drama, Thriller","Robert M. Weitman Productions, Columbia Pictures",United States of America,English,1971.0,1970.0,1970s
+633,Soldier of Orange,7.082,134,Released,1977-09-22,15008927,148,2552781,nl,8.637,"Drama, Thriller, War","Excelsior Films, Rob Houwer Film Holland","Belgium, Netherlands","Dutch, English, German",1977.0,1970.0,1970s
+68053,Slap the Monster on Page One,7.5,134,Released,1972-10-19,15008927,82,2552781,it,5.224,"Drama, Thriller","Labrador Films, Juppiter Generale Cinematografica, UTI Produzioni Associate","France, Italy",Italian,1972.0,1970.0,1970s
+63025,A Lizard in a Woman's Skin,6.639,133,Released,1971-02-18,15008927,104,2552781,it,8.816,"Mystery, Thriller, Horror","Les Films Corona, International Apollo Films, Atlántida Films, American International Pictures","France, Italy, Spain, United Kingdom","English, Italian",1971.0,1970.0,1970s
+71138,Female Prisoner #701: Scorpion,7.065,131,Released,1972-08-25,15008927,87,2552781,ja,10.25,"Crime, Thriller, Action",Toei Company,Japan,Japanese,1972.0,1970.0,1970s
+10670,Rollercoaster,5.953,128,Released,1977-06-10,15008927,119,2552781,en,6.691,"Action, Thriller",Universal Pictures,United States of America,English,1977.0,1970.0,1970s
+25264,I... For Icarus,7.665,127,Released,1979-12-19,15008927,129,2552781,fr,10.606,"Thriller, Drama, Crime, Mystery","Antenne 2, SFP, V Films",France,French,1979.0,1970.0,1970s
+40160,Meteor,5.071,126,Released,1979-10-19,12600000,107,16000000,en,14.411,"Action, Thriller, Adventure, Science Fiction","Palladium, American International Pictures, Meteor Joint Venture",United States of America,"English, French, Russian",1979.0,1970.0,1970s
+50374,Black Sunday,6.7,126,Released,1977-03-11,15769322,143,8000000,en,8.475,"Action, Drama, Thriller","Paramount, Robert Evans Company",United States of America,English,1977.0,1970.0,1970s
+1835,"Farewell, My Lovely",6.588,125,Released,1975-08-08,2000000,95,2500000,en,12.928,"Crime, Mystery, Thriller","E.K., ITC Entertainment",United States of America,English,1975.0,1970.0,1970s
+55784,Grizzly,5.012,122,Released,1976-05-21,15008927,91,750000,en,7.577,"Horror, Adventure, Thriller","Joda Productions, Montoro Productions Ltd., Film Ventures International",United States of America,English,1976.0,1970.0,1970s
+11053,Flatfoot in Hong Kong,6.164,122,Released,1975-06-26,15008927,108,2552781,it,7.155,"Action, Comedy, Thriller, Drama",Mondial Televisione Film,Italy,"Cantonese, Mandarin, English, Italian, Thai",1975.0,1970.0,1970s
+31428,Someone's Watching Me!,6.197,119,Released,1978-11-29,15008927,97,2552781,en,7.819,"Thriller, Mystery, Horror, TV Movie",Warner Bros. Television,United States of America,English,1978.0,1970.0,1970s
+6591,What Have You Done to Solange?,6.8,119,Released,1972-03-09,15008927,107,2552781,it,8.968,"Mystery, Thriller, Horror","Italian International Film, Clodio Cinematografica, Rialto Film Preben-Philipsen, Rialto Film","Germany, Italy, United Kingdom",Italian,1972.0,1970.0,1970s
+34374,Murder by Decree,6.381,118,Released,1979-02-01,15008927,124,2552781,en,9.938,"Crime, Mystery, Thriller","Canadian Film Development Corporation (CFDC), Famous Players, Highlight","Canada, United Kingdom","English, French",1979.0,1970.0,1970s
+30901,All the Colors of the Dark,6.538,118,Released,1972-02-28,15008927,94,2552781,it,9.31,"Thriller, Horror, Mystery","Astro C.C., Lea Cinematografica, National Cinematografica","Italy, Spain","Spanish, Italian",1972.0,1970.0,1970s
+26331,The Last of Sheila,6.991,117,Released,1973-06-14,2200000,123,2552781,en,12.026,"Crime, Drama, Mystery, Thriller",Warner Bros. Pictures,United States of America,"French, English",1973.0,1970.0,1970s
+25338,The Silent Partner,7.051,117,Released,1978-09-07,15008927,102,2552781,en,9.448,"Drama, Thriller","Tiberius Entertainment, Carolco Pictures","Canada, United States of America",English,1978.0,1970.0,1970s
+17599,The Hindenburg,6.287,115,Released,1975-12-25,15008927,125,15000000,en,9.525,"History, Thriller, Drama","The Filmakers Group, Universal Pictures",United States of America,English,1975.0,1970.0,1970s
+49126,Audrey Rose,5.522,114,Released,1977-04-06,15008927,113,2552781,en,10.907,"Drama, Horror, Thriller","Sterobcar Productions, United Artists",United States of America,English,1977.0,1970.0,1970s
+31943,Emperor of the North,6.6,114,Released,1973-05-23,15008927,118,2552781,en,15.139,"Adventure, Drama, Action, Thriller","Inter Hemisphere, 20th Century Fox",United States of America,English,1973.0,1970.0,1970s
+32051,Race with the Devil,6.323,113,Released,1975-06-01,15008927,88,2552781,en,12.763,"Action, Horror, Thriller","Saber Productions, 20th Century Fox",United States of America,English,1975.0,1970.0,1970s
+29449,Images,6.873,110,Released,1972-12-18,15008927,101,2552781,en,6.872,"Thriller, Drama, Mystery, Horror","Hemdale Film, Columbia Pictures, Lions Gate Films","United States of America, United Kingdom","French, English",1972.0,1970.0,1970s
+41482,Lone Wolf and Cub: Baby Cart in the Land of Demons,7.3,106,Released,1973-08-11,15008927,89,2552781,ja,8.336,"Action, Crime, Drama, Thriller","TOHO, Katsu Production",Japan,Japanese,1973.0,1970.0,1970s
+28051,Five Dolls for an August Moon,5.618,106,Released,1970-03-14,15008927,82,2552781,it,8.576,"Mystery, Thriller, Horror",Produzioni Atlas Consorziate,Italy,Italian,1970.0,1970.0,1970s
+32080,The Seven-Ups,6.352,105,Released,1973-12-14,15008927,103,2552781,en,11.572,"Action, Thriller, Drama, Crime","Philip D'Antoni Productions Inc., 20th Century Fox",United States of America,"English, Spanish",1973.0,1970.0,1970s
+5481,Shock,6.276,105,Released,1977-08-12,15008927,95,2552781,it,6.17,"Horror, Thriller",Laser Films,Italy,"English, Italian",1977.0,1970.0,1970s
+15360,The Night Stalker,6.8,104,Released,1972-01-11,15008927,74,2552781,en,9.895,"Mystery, Horror, Thriller, TV Movie",ABC Circle Films,United States of America,English,1972.0,1970.0,1970s
+69872,Your Vice Is a Locked Room and Only I Have the Key,6.403,103,Released,1972-08-04,15008927,97,2552781,it,8.51,"Horror, Mystery, Thriller",Lea Film,Italy,Italian,1972.0,1970.0,1970s
+32620,The Drowning Pool,6.4,103,Released,1975-07-18,2600000,109,2700000,en,8.147,"Thriller, Mystery","First Artists, Coleytown, Turman-Foster Company, David Foster Productions",United States of America,English,1975.0,1970.0,1970s
+51213,The Body of My Enemy,6.539,102,Released,1976-10-13,13300000,120,2552781,fr,6.932,"Crime, Drama, Mystery, Thriller","Andrea Films, Cerito Films",France,French,1976.0,1970.0,1970s
+34184,The Burglars,7.094,101,Released,1971-10-27,33000000,120,2552781,fr,7.337,"Action, Crime, Thriller","Columbia Films S.A., Vides Cinematografica","France, Italy",French,1971.0,1970.0,1970s
+48131,The Shout,5.91,100,Released,1978-06-16,15008927,86,2552781,en,8.886,"Horror, Drama, Thriller, Mystery","The Rank Organisation, Jeremy Thomas Productions, National Film Finance Corporation (NFFC), National Film Trustee Company, Recorded Picture Company",United Kingdom,English,1978.0,1970.0,1970s
+18818,Lady Snowblood 2: Love Song of Vengeance,6.32,100,Released,1974-06-15,15008927,89,2552781,ja,8.617,"Action, Drama, Thriller","TOHO, Toho Film (Eiga) Co. Ltd.",Japan,Japanese,1974.0,1970.0,1970s
+11512,Hunter Will Get You,6.823,99,Released,1976-02-01,15008927,110,2552781,fr,7.947,"Action, Crime, Thriller",Cerito Films,France,French,1976.0,1970.0,1970s
+39859,See No Evil,6.4,99,Released,1971-09-02,15008927,89,2552781,en,7.307,"Crime, Thriller, Mystery, Horror","Genesis Productions Ltd., Filmways Pictures, Columbia Pictures",United Kingdom,English,1971.0,1970.0,1970s
+47474,The Serpent's Egg,6.194,98,Released,1977-10-28,15008927,120,2552781,en,7.364,"Thriller, Drama, Mystery","ZDF, Bavaria Film, Dino De Laurentiis Company, Rialto Film Preben-Philipsen","Germany, United States of America","German, English",1977.0,1970.0,1970s
+8425,The Watchmaker of St. Paul,6.959,97,Released,1974-01-16,15008927,105,2552781,fr,7.43,"Thriller, Drama, Crime",Lira Films,France,French,1974.0,1970.0,1970s
+10237,The Honeymoon Killers,6.68,97,Released,1970-02-04,15008927,108,2552781,en,7.913,"Crime, Drama, Romance, Thriller","Roxanne Company, American International Pictures, Cinerama Releasing Corporation",United States of America,English,1970.0,1970.0,1970s
+31604,The Killer Elite,5.799,97,Released,1975-12-19,1000000,122,2552781,en,14.219,"Crime, Action, Thriller","United Artists, Persky-Bright Productions, Baum/Dantine Productions, Exeter Associates, Arthur Lewis Productions",United States of America,"English, Mandarin",1975.0,1970.0,1970s
+29805,Juggernaut,5.974,96,Released,1974-09-25,3400000,109,2552781,en,16.302,"Thriller, Action","David V. Picker Productions, Two Roads Productions",United Kingdom,English,1974.0,1970.0,1970s
+40130,The Red Queen Kills Seven Times,6.837,95,Released,1972-08-18,15008927,100,2552781,it,11.325,"Horror, Mystery, Thriller","Traian Boeru, Phoenix Cinematografica, Romano Film, Cannon Group","Germany, Italy",Italian,1972.0,1970.0,1970s
+28715,Madhouse,6.126,95,Released,1974-05-22,15008927,92,2552781,en,9.669,"Crime, Horror, Mystery, Thriller","Amicus Productions, American International Pictures","United Kingdom, United States of America",English,1974.0,1970.0,1970s
+49096,Empire of Passion,7.0,95,Released,1978-09-06,15008927,105,2552781,ja,13.714,"Drama, Romance, Thriller, Horror, Mystery","TOHO-TOWA, Argos Films, Oshima Productions, TOHO","France, Japan",Japanese,1978.0,1970.0,1970s
+50236,Almost Human,7.0,95,Released,1974-08-08,15008927,99,2552781,it,6.506,"Crime, Thriller",Dania Film,Italy,Italian,1974.0,1970.0,1970s
+51992,And Soon the Darkness,6.4,92,Released,1970-09-10,15008927,99,2552781,en,7.421,"Horror, Mystery, Thriller",EMI Films,"France, United Kingdom","French, English",1970.0,1970.0,1970s
+22090,Telefon,6.592,92,Released,1977-12-16,15008927,102,2552781,en,8.151,"Thriller, Action, Crime",Metro-Goldwyn-Mayer,United States of America,English,1977.0,1970.0,1970s
+3476,That Most Important Thing: Love,7.17,91,Released,1975-02-12,15008927,113,2552781,fr,7.249,"Drama, Romance, Thriller","Albina Productions S.a.r.l., TIT Filmproduktion","France, Germany, Italy",French,1975.0,1970.0,1970s
+58694,The French Detective,6.783,90,Released,1975-12-10,15008927,87,2552781,fr,8.108,"Crime, Drama, Thriller","Mondex Films, Les Films Ariane",France,French,1975.0,1970.0,1970s
+21376,A Force of One,4.9,88,Released,1979-06-01,20166000,90,3500000,en,7.53,"Action, Adventure, Crime, Drama, Thriller",American Cinema Productions,United States of America,English,1979.0,1970.0,1970s
+42738,Scorpio,6.217,87,Released,1973-04-11,15008927,110,2552781,en,7.829,"Action, Drama, Thriller","The Mirisch Company, Scimitar Productions, United Artists",United States of America,"English, French, German",1973.0,1970.0,1970s
+39931,Mark of the Devil,6.115,87,Released,1970-02-19,15008927,96,2552781,de,8.678,"Horror, Drama, History, Thriller","Atlas International Film, Aquila Film Enterprises, HIFI Stereo 70 Kg",Germany,German,1970.0,1970.0,1970s
+62382,The Mattei Affair,7.488,86,Released,1972-01-26,15008927,110,2552781,it,5.408,"Crime, Drama, History, Thriller","Vides Cinematografica, Verona Produzione",Italy,Italian,1972.0,1970.0,1970s
+42476,Ben,5.919,86,Released,1972-06-23,15008927,94,2552781,en,8.871,"Horror, Thriller",Bing Crosby Productions,United States of America,English,1972.0,1970.0,1970s
+39988,Late Night Trains,6.047,85,Released,1975-04-09,15008927,94,2552781,it,7.183,"Horror, Thriller","European Incorporation, Rewind Film","Austria, Germany, Italy",Italian,1975.0,1970.0,1970s
+91487,State of Siege,7.22,84,Released,1972-12-30,8000000,122,2552781,fr,7.803,"Drama, Thriller","Dieter Geissler Filmproduktion, Reggane Films, Unidis, Euro International Film","France, Germany, Italy","English, French",1972.0,1970.0,1970s
+28050,Hatchet for the Honeymoon,6.47,84,Released,1970-06-02,15008927,83,2552781,it,5.209,"Horror, Mystery, Thriller","Pan Latina Films, Mercury Films, Películas Ibarra y Cía.","France, Italy, Spain",Italian,1970.0,1970.0,1970s
+29578,The Seven-Per-Cent Solution,6.175,83,Released,1976-10-24,15008927,113,2552781,en,10.338,"Mystery, Thriller","Herbert Ross Productions, Universal Pictures, Alex Winitsky / Arlene Sellers Productions","United Kingdom, United States of America","English, Italian",1976.0,1970.0,1970s
+70967,Last Known Address,7.5,83,Released,1970-02-25,15008927,102,2552781,fr,7.928,"Thriller, Crime","Rizzoli Film, Cité Films, Simar Films, Valoria Films","France, Italy",French,1970.0,1970.0,1970s
+40043,Island of Death,4.645,83,Released,1976-04-26,15008927,106,2552781,el,6.621,"Horror, Thriller",Omega Pictures,Greece,"English, Greek",1976.0,1970.0,1970s
+39844,Deranged,5.675,83,Released,1974-02-02,15008927,83,200000,en,9.773,"Crime, Horror, Thriller","American International Pictures, Karr International Pictures","Canada, United States of America",English,1974.0,1970.0,1970s
+31671,Breakout,6.3,82,Released,1975-05-21,16000000,96,1000000,en,8.037,"Action, Adventure, Thriller",Columbia Pictures,United States of America,"English, Spanish",1975.0,1970.0,1970s
+65317,The Perfume of the Lady in Black,6.506,81,Released,1974-03-29,15008927,103,2552781,it,6.269,"Horror, Mystery, Thriller",Euro International Film,Italy,"English, Italian",1974.0,1970.0,1970s
+62789,Illustrious Corpses,7.0,80,Released,1976-02-12,15008927,115,2552781,it,7.595,"Crime, Mystery, Thriller","Les Productions Artistes Associés, PEA","Italy, France",Italian,1976.0,1970.0,1970s
+129564,Property Is No Longer a Theft,7.138,80,Released,1973-10-03,15008927,121,2552781,it,5.269,"Comedy, Thriller","Labrador Films, Quasars Film Company","France, Italy",Italian,1973.0,1970.0,1970s
+69517,Death of a Corrupt Man,6.6,79,Released,1977-12-07,15008927,120,2552781,fr,8.059,"Thriller, Crime, Drama",Adel Productions,France,French,1977.0,1970.0,1970s
+26332,Electra Glide in Blue,6.854,79,Released,1973-05-17,15008927,114,2552781,en,6.127,"Thriller, Crime, Drama, Mystery","Guercio-Hitzig, United Artists",United States of America,English,1973.0,1970.0,1970s
+27396,Brannigan,5.741,79,Released,1975-03-21,15008927,111,2552781,en,6.369,"Action, Crime, Drama, Thriller","Levy-Gardner-Laven, Wellborn","United Kingdom, United States of America",English,1975.0,1970.0,1970s
+27889,Rider on the Rain,6.429,78,Released,1970-01-21,15008927,120,2552781,fr,19.576,"Thriller, Crime","Greenwich Film Production, Medusa Produzione","France, Italy",French,1970.0,1970.0,1970s
+54523,Hitch Hike,6.864,77,Released,1977-04-30,15008927,104,2552781,it,16.018,"Crime, Drama, Thriller","Medusa Distribuzione, Explorer Film '58",Italy,"English, Italian",1977.0,1970.0,1970s
+32627,The MacKintosh Man,6.045,77,Released,1973-11-08,15008927,99,2552781,en,9.695,Thriller,"Newman-Foreman Company, Warner Bros. Pictures",United Kingdom,English,1973.0,1970.0,1970s
+6883,Two-Minute Warning,6.158,76,Released,1976-11-12,15008927,115,2552781,en,7.013,"Action, Thriller","Universal Pictures, Filmways Pictures",United States of America,English,1976.0,1970.0,1970s
+17212,Patrick,6.217,76,Released,1978-10-01,15008927,112,2552781,en,5.541,"Horror, Science Fiction, Thriller","Filmways Australasian, Australian International Film Corp. (AIFC)",Australia,English,1978.0,1970.0,1970s
+57084,Satanic Pandemonium,6.421,76,Released,1975-06-26,15008927,89,2552781,es,25.641,"Horror, Mystery, Thriller","Compañía Cinematográfica de Baja California, Hollywood Films, Promoción Turística Mexicana",Mexico,Spanish,1975.0,1970.0,1970s
+36226,Chinese Roulette,7.3,75,Released,1976-11-16,15008927,86,2552781,de,4.381,"Thriller, Drama","Albatros Filmproduktion, Les Films du Losange, Multicine","Germany, France","German, French",1976.0,1970.0,1970s
+32653,Flic Story,6.6,74,Released,1975-10-01,15008927,112,2552781,fr,8.993,"Thriller, Crime, Drama","Adel Productions, Lira Films, Mondial Televisione Film","France, Italy",French,1975.0,1970.0,1970s
+28797,"Black Mama, White Mama",5.377,73,Released,1973-01-19,1000000,87,200000,en,7.945,"Action, Crime, Thriller","Four Associates Ltd, American International Pictures","Philippines, United States of America",English,1973.0,1970.0,1970s
+26504,The Black Belly of the Tarantula,6.096,73,Released,1971-08-12,15008927,98,2552781,it,7.525,"Horror, Mystery, Thriller","P.A.C., Da Ma Produzione, Metro-Goldwyn-Mayer","France, Italy",Italian,1971.0,1970.0,1970s
+31948,Gray Lady Down,6.453,73,Released,1978-03-10,5438927,111,2552781,en,7.213,"Thriller, Drama, Action","Universal Pictures, The Mirisch Company",United States of America,"English, Hungarian, Norwegian",1978.0,1970.0,1970s
+32050,The Black Windmill,6.2,72,Released,1974-05-17,15008927,106,2552781,en,5.572,"Thriller, Action, Crime",Universal Pictures,United Kingdom,English,1974.0,1970.0,1970s
+29852,"Silent Night, Bloody Night",5.063,72,Released,1972-11-01,15008927,85,2552781,en,6.637,"Thriller, Horror, Mystery","Zora Investments Associates, Armor Films Inc., Jeffrey Konvitz Productions, Cannon Group",United States of America,English,1972.0,1970.0,1970s
+42216,Who Is Killing the Great Chefs of Europe?,5.972,72,Released,1978-09-13,15008927,112,2552781,en,4.603,"Comedy, Thriller, Mystery","Geria Productions, Aldrich Company, Bavaria Film, Lorimar Productions, Warner Bros. Pictures","France, Germany, Italy, United States of America","Spanish, Italian, English",1978.0,1970.0,1970s
+36879,The Beast in Heat,5.118,72,Released,1977-07-19,15008927,86,2552781,it,14.44,"Horror, Thriller, War","Eterna Film, Sonora Films",Italy,Italian,1977.0,1970.0,1970s
+57194,The Inheritor,6.4,69,Released,1973-03-22,15008927,112,2552781,fr,7.4,"Thriller, Drama, Action","Cinétel, Président Films","France, Italy","French, Italian",1973.0,1970.0,1970s
+28156,The Baby,6.029,69,Released,1973-03-01,15008927,84,2552781,en,7.106,"Horror, Thriller",Quintet Productions,United States of America,English,1973.0,1970.0,1970s
+34732,They Call Me Mister Tibbs!,5.659,69,Released,1970-07-10,15008927,108,2552781,en,6.387,"Drama, Action, Thriller","The Mirisch Company, United Artists",United States of America,English,1970.0,1970.0,1970s
+37455,Police Python 357,6.684,68,Released,1976-03-31,15008927,125,2552781,fr,7.734,"Action, Crime, Thriller","Albina Productions S.a.r.l., TIT Filmproduktion","France, Germany",French,1976.0,1970.0,1970s
+16825,The Case of the Scorpion's Tail,6.397,68,Released,1971-08-16,15008927,96,2552781,it,5.575,"Mystery, Thriller","Devon Film, Copercines","Italy, Spain",Italian,1971.0,1970.0,1970s
+42345,The Molly Maguires,6.3,68,Released,1970-02-08,2200000,120,11000000,en,9.901,"Drama, History, Thriller",Tamm Productions,United States of America,English,1970.0,1970.0,1970s
+340540,Erótica,6.485,67,Released,1979-08-23,15008927,82,2552781,en,4.591,"Thriller, Drama",Conacite Uno,Mexico,Spanish,1979.0,1970.0,1970s
+69578,What Have They Done to Your Daughters?,7.235,66,Released,1974-08-10,2468000,96,2552781,it,5.346,"Action, Crime, Thriller, Horror",Primex Italiana,Italy,Italian,1974.0,1970.0,1970s
+29167,The Case of the Bloody Iris,6.3,66,Released,1972-08-04,15008927,94,2552781,it,10.585,"Thriller, Horror","Galassia Cinematografica, Lea Film",Italy,Italian,1972.0,1970.0,1970s
+19108,Breaker! Breaker!,4.808,65,Released,1977-04-01,12000000,86,250000,en,6.684,"Action, Adventure, Crime, Thriller","Paragon Films, American International Pictures",United States of America,English,1977.0,1970.0,1970s
+42211,Killer Nun,4.8,65,Released,1979-05-09,15008927,89,2552781,it,9.206,"Drama, Horror, Thriller",CineSud,Italy,Italian,1979.0,1970.0,1970s
+71943,House of Dark Shadows,6.289,64,Released,1970-09-09,15008927,97,750000,en,8.574,"Drama, Horror, Thriller",Metro-Goldwyn-Mayer,United States of America,English,1970.0,1970.0,1970s
+64976,Day of the Animals,5.219,64,Released,1977-05-13,15008927,97,1200000,en,5.728,"Science Fiction, Horror, Thriller","Montoro Productions Ltd., Mid-America Pictures, Film Ventures International",United States of America,English,1977.0,1970.0,1970s
+31672,Violent City,6.1,64,Released,1970-09-17,15008927,103,2552781,it,6.671,"Action, Crime, Thriller","Unidis, Fono Roma, Jolly Film, Universal Pictures France","France, Italy",Italian,1970.0,1970.0,1970s
+58402,The Boss,6.839,62,Released,1973-02-01,15008927,109,2552781,it,5.592,"Drama, Action, Thriller, Crime",Cineproduzioni Daunia 70,Italy,Italian,1973.0,1970.0,1970s
+69576,Who Saw Her Die?,6.25,62,Released,1972-05-12,15008927,94,1000000,it,6.369,"Mystery, Thriller, Horror","Dieter Geissler Filmproduktion, Doria G. Film, Roas Produzioni","Germany, Italy","French, Italian",1972.0,1970.0,1970s
+42499,The Night Evelyn Came Out of the Grave,6.016,62,Released,1971-08-18,15008927,102,2552781,it,4.043,"Mystery, Horror, Thriller",Phoenix Cinematografica,Italy,Italian,1971.0,1970.0,1970s
+2813,Violette Nozière,6.782,62,Released,1978-05-24,15008927,124,2552781,fr,3.337,"Thriller, Drama, Crime, History","Filmel, Cinévidéo","France, Canada",French,1978.0,1970.0,1970s
+33104,Don,6.3,62,Released,1978-05-12,15008927,166,2552781,hi,6.793,"Action, Adventure, Comedy, Crime, Thriller",Narimanfilm,India,Hindi,1978.0,1970.0,1970s
+17200,Helter Skelter,6.918,61,Released,1976-04-01,15008927,184,2552781,en,6.838,"Crime, Drama, Thriller, TV Movie, Horror, History",Lorimar Productions,United States of America,"French, English",1976.0,1970.0,1970s
+6976,Whoever Slew Auntie Roo?,6.385,61,Released,1972-02-11,15008927,91,2552781,en,5.84,"Horror, Thriller","Hemdale, American International Pictures",United Kingdom,English,1972.0,1970.0,1970s
+40365,The Blood Spattered Bride,5.9,61,Released,1972-09-30,15008927,96,2552781,es,5.219,"Drama, Horror, Thriller",Morgana Films,Spain,English,1972.0,1970.0,1970s
+42526,The Nightcomers,5.656,61,Released,1972-02-15,15008927,96,2552781,en,8.904,"Drama, Horror, Thriller","Elliott Kastner-Jay Kanter-Alan Ladd Jnr Productions, Scimitar Productions, AVCO Embassy Pictures",United Kingdom,English,1972.0,1970.0,1970s
+26196,Cleopatra Jones,5.705,61,Released,1973-07-13,15008927,89,2552781,en,6.181,"Action, Crime, Thriller","Warner Bros. Pictures, William Tennant Productions",United States of America,English,1973.0,1970.0,1970s
+25699,Man on the Roof,7.148,61,Released,1976-10-01,1390687,110,483717,sv,5.437,"Thriller, Action, Crime","SF Studios, Svenska Filminstitutet",Sweden,Swedish,1976.0,1970.0,1970s
+53045,Hands of the Ripper,6.197,61,Released,1971-10-17,15008927,85,2552781,en,5.216,"Horror, Thriller",Hammer Film Productions,United Kingdom,English,1971.0,1970.0,1970s
+42358,Cold Sweat,5.692,60,Released,1970-12-18,15008927,94,2552781,en,10.672,"Thriller, Action","Belgique Ciné, Fair Film, Les Films Corona, Emerson Film Enterprises","Belgium, France, Italy","English, French, Italian",1970.0,1970.0,1970s
+32029,The Domino Principle,5.814,59,Released,1977-03-23,15008927,98,2552781,en,6.63,"Drama, Thriller","Associated General Films, ITC Entertainment, martin starger productions","United Kingdom, United States of America",English,1977.0,1970.0,1970s
+70627,Ransom,5.5,59,Released,1974-12-06,15008927,95,2552781,en,7.198,"Action, Drama, Thriller","Lion International, Rawley Film & Theatre, British Lion Films",United Kingdom,English,1974.0,1970.0,1970s
+22029,Black Caesar,5.924,59,Released,1973-02-07,15008927,94,2552781,en,9.029,"Action, Crime, Drama, Thriller","American International Pictures, Larco Productions",United States of America,English,1973.0,1970.0,1970s
+55689,Baba Yaga,5.492,59,Released,1973-09-20,15008927,89,2552781,it,7.315,"Horror, Mystery, Thriller","Productions Simone Allouche, 14 Luglio Cinematografica, Rewind Film","France, Italy",Italian,1973.0,1970.0,1970s
+7392,Ilsa: Harem Keeper of the Oil Sheiks,4.746,58,Released,1976-02-29,15008927,94,2552781,en,8.984,"Action, Horror, War, Thriller",Mount Everest Enterprises Ltd,Canada,English,1976.0,1970.0,1970s
+38446,Frightmare,6.298,57,Released,1974-11-05,15008927,88,2552781,en,4.05,"Horror, Thriller",Peter Walker (Heritage) Ltd.,United Kingdom,"German, English",1974.0,1970.0,1970s
+67822,Rituals,6.105,57,Released,1977-07-21,15008927,99,2552781,en,7.332,"Horror, Adventure, Thriller","Famous Players, Canadian Film Development Corporation (CFDC), Astral Bellevue Pathé, Canart Films","Canada, United States of America",English,1977.0,1970.0,1970s
+24097,Don't Look in the Basement,4.912,57,Released,1973-09-01,15008927,89,2552781,en,3.214,"Horror, Thriller","Camera 2 Productions, Century Films",United States of America,English,1973.0,1970.0,1970s
+11226,Strip Nude for Your Killer,5.429,56,Released,1975-08-24,15008927,98,2552781,it,6.689,"Horror, Thriller",Fral Spa,Italy,Italian,1975.0,1970.0,1970s
+4910,The Man Who Haunted Himself,6.223,56,Released,1970-09-17,15008927,88,525497,en,6.929,"Thriller, Drama",Excalibur Films,United Kingdom,English,1970.0,1970.0,1970s
+3699,Seven Blood-Stained Orchids,6.0,56,Released,1972-02-24,15008927,92,2552781,it,5.617,"Mystery, Thriller, Horror","Rialto Film Preben-Philipsen, Flora Film, National Cinematografica","Germany, Italy",Italian,1972.0,1970.0,1970s
+88953,The Ear,7.336,55,Released,1970-02-18,15008927,94,2552781,cs,3.115,"Thriller, Drama",Filmové studio Barrandov,Czechoslovakia,Czech,1970.0,1970.0,1970s
+4706,The Lady Vanishes,6.1,55,Released,1979-04-30,15008927,97,2552781,en,8.173,"Mystery, Thriller, Comedy, Romance","Hammer Film Productions, The Rank Organisation",United Kingdom,"German, French, English",1979.0,1970.0,1970s
+32053,The Ultimate Warrior,5.773,55,Released,1975-10-02,15008927,94,2552781,en,7.132,"Action, Science Fiction, Thriller",Warner Bros. Pictures,United States of America,"English, Italian",1975.0,1970.0,1970s
+40350,Fright,6.218,55,Released,1971-09-18,15008927,87,2552781,en,4.585,"Horror, Thriller",Fantale Films,United Kingdom,English,1971.0,1970.0,1970s
+27439,Slaughter Hotel,4.836,55,Released,1971-08-02,15008927,97,2552781,it,8.944,"Horror, Mystery, Thriller",Cineproduzioni Daunia 70,Italy,Italian,1971.0,1970.0,1970s
+35282,Female Prisoner Scorpion: Beast Stable,6.824,54,Released,1973-07-29,15008927,92,2552781,ja,11.884,"Drama, Crime, Thriller",Toei Company,Japan,Japanese,1973.0,1970.0,1970s
+62843,Witchhammer,7.648,54,Released,1970-01-23,15008927,103,2552781,cs,4.115,"Drama, Thriller",Filmové studio Barrandov,Czechoslovakia,Czech,1970.0,1970.0,1970s
+37923,Last Embrace,5.361,54,Released,1979-05-04,15008927,102,2552781,en,5.288,"Thriller, Mystery, Romance","United Artists, Taylor-Wigutow Productions",United States of America,English,1979.0,1970.0,1970s
+27084,Invasion of the Bee Girls,4.519,53,Released,1973-06-01,15008927,85,2552781,en,9.748,"Horror, Science Fiction, Thriller",Sequoia Pictures,United States of America,English,1973.0,1970.0,1970s
+75938,Twilight's Last Gleaming,6.4,53,Released,1977-02-09,15008927,146,2552781,en,7.566,Thriller,"Lorimar Productions, Bavaria Film, Geria Productions, Allied Artists Pictures",United States of America,"French, English",1977.0,1970.0,1970s
+10311,Martha,7.1,52,Released,1974-05-28,15008927,116,2552781,de,5.109,"Thriller, Drama, TV Movie","Pro-ject Filmproduktion, WDR",Germany,German,1974.0,1970.0,1970s
+52810,"The Cynic, the Rat & the Fist",6.8,52,Released,1977-02-03,15008927,100,2552781,it,5.154,"Action, Crime, Thriller","Dania Film, Medusa Distribuzione",Italy,Italian,1977.0,1970.0,1970s
+40474,Eyeball,5.8,52,Released,1975-01-24,15008927,91,2552781,it,3.785,"Horror, Mystery, Thriller","Estela Films, National Cinematografica, Pioneer","Italy, Spain","Italian, Spanish",1975.0,1970.0,1970s
+68636,Blacker Than the Night,6.912,51,Released,1975-12-25,15008927,96,2552781,es,3.825,"Drama, Thriller, Horror","Consejo Nacional para la cultura y las artes, Conacine",Mexico,Spanish,1975.0,1970.0,1970s
+42463,Wedding in Blood,6.42,51,Released,1973-04-12,15008927,95,2552781,fr,3.726,"Thriller, Drama, Crime","Italian International Film, Les Films La Boétie","France, Italy",French,1973.0,1970.0,1970s
+91255,Death Walks at Midnight,6.225,51,Released,1972-11-17,15008927,102,2552781,it,4.092,"Mystery, Thriller, Horror","Cinecompany, C.B. Films S.A.","Spain, Italy",Italian,1972.0,1970.0,1970s
+16271,Massacre at Central High,5.9,51,Released,1976-09-01,15008927,87,2552781,en,10.597,"Horror, Thriller",Evan,United States of America,English,1976.0,1970.0,1970s
+29336,The Week of the Killer,6.3,50,Released,1972-04-13,57696,98,2552781,es,3.136,"Drama, Horror, Thriller",Atlas International Film,Spain,Spanish,1972.0,1970.0,1970s
+42676,The Fifth Cord,6.56,50,Released,1971-08-17,15008927,93,2552781,it,5.233,"Mystery, Thriller, Horror","Dario, B.R.C. Produzione Film",Italy,Italian,1971.0,1970.0,1970s
+31690,Raid on Entebbe,5.93,50,Released,1976-12-26,15008927,145,2552781,en,8.972,"Drama, Thriller, TV Movie, History","Edgar J. Scherick Associates, 20th Century Fox Television, NBC",United States of America,"English, French, Hebrew",1976.0,1970.0,1970s
+96909,The Plumber,6.31,50,Released,1979-06-08,15008927,77,2552781,en,3.834,"TV Movie, Thriller, Comedy","South Australian Film Corporation, Australian Film Commission, Nine Network Australia",Australia,English,1979.0,1970.0,1970s
+92233,The Forbidden Photos of a Lady Above Suspicion,6.5,50,Released,1970-11-27,15008927,93,2552781,it,4.868,"Mystery, Thriller, Horror","PCM, Trébol Films C.C.","Spain, Italy",Italian,1970.0,1970.0,1970s
+29735,The Laughing Policeman,6.235,49,Released,1973-12-20,15008927,112,2552781,en,5.104,"Crime, Thriller",20th Century Fox,United States of America,English,1973.0,1970.0,1970s
+79393,Icy Breasts,5.867,49,Released,1974-08-28,15008927,102,2552781,fr,7.193,"Thriller, Drama, Mystery","Lira Films, Belstar Productions, Capitolina Produzioni Cinematografiche","France, Italy",French,1974.0,1970.0,1970s
+77029,Death Walks on High Heels,6.469,49,Released,1971-11-30,15008927,108,2552781,it,5.409,"Mystery, Thriller, Horror","Cinecompany, Atlántida Films","Spain, Italy",Italian,1971.0,1970.0,1970s
+44698,The Evil,5.74,48,Released,1978-05-05,15008927,89,2552781,en,4.216,"Thriller, Horror",Rangoon Productions,United States of America,English,1978.0,1970.0,1970s
+39925,Fear in the Night,5.9,48,Released,1972-07-09,15008927,94,2552781,en,7.349,"Mystery, Thriller",Hammer Film Productions,United Kingdom,English,1972.0,1970.0,1970s
+36275,Killer Fish,4.6,48,Released,1979-12-07,15008927,100,2552781,en,9.87,"Horror, Thriller","Fawcett-Majors Productions, Filmar do Brasil, ITC Entertainment","Brazil, Italy, United Kingdom, United States of America","English, Italian, Portuguese",1979.0,1970.0,1970s
+98027,Seven Deaths in the Cat's Eye,5.26,48,Released,1973-04-12,15008927,95,2552781,it,2.974,"Crime, Horror, Mystery, Thriller","Starkis-Falcon Films, Capitole Films, Roxy Films","Germany, France, Italy","German, English, Italian, French",1973.0,1970.0,1970s
+3479,Innocents with Dirty Hands,6.2,47,Released,1975-03-26,15008927,120,2552781,fr,2.855,"Thriller, Crime","Juppiter Generale Cinematografica, Les Films La Boétie, Terra-Filmkunst","France, Germany, Italy",French,1975.0,1970.0,1970s
+29482,The Bloodstained Butterfly,6.1,47,Released,1971-09-10,15008927,99,2552781,it,6.14,"Thriller, Mystery, Horror",Filmes Cinematografica,Italy,Italian,1971.0,1970.0,1970s
+5602,The Common Man,6.967,47,Released,1975-02-26,15008927,90,2552781,fr,4.2,"Drama, Thriller",Sofracima,France,French,1975.0,1970.0,1970s
+63435,Fingers,6.585,47,Released,1978-03-02,15008927,90,2552781,en,4.8,"Drama, Action, Thriller",Brut Productions,United States of America,English,1978.0,1970.0,1970s
+56787,Bad Ronald,6.402,46,Released,1974-10-23,15008927,74,2552781,en,4.6,"Drama, Horror, Thriller, TV Movie","Lorimar Productions, American Broadcasting Company (ABC)",United States of America,English,1974.0,1970.0,1970s
+42455,And Now the Screaming Starts!,5.957,46,Released,1973-04-27,15008927,91,2552781,en,3.192,"Horror, Thriller",Amicus Productions,United Kingdom,English,1973.0,1970.0,1970s
+31200,Agatha,6.38,46,Released,1979-02-09,7500000,99,3500000,en,6.697,"Drama, Mystery, Thriller","Sweetwall, First Artists, Warner Bros. Pictures",United Kingdom,English,1979.0,1970.0,1970s
+4990,Hustle,5.936,46,Released,1975-12-25,10390000,120,3050000,en,6.294,"Crime, Drama, Mystery, Thriller","Paramount, Churchill Service Company, RoBurt, Zeeuwse Maatschappij N.V.",United States of America,English,1975.0,1970.0,1970s
+31116,Zaat,2.804,46,Released,1971-01-01,15008927,100,2552781,en,2.279,"Thriller, Science Fiction, Horror",Barton Films,United States of America,English,1971.0,1970.0,1970s
+46691,Joe,6.38,46,Released,1970-07-15,19319254,107,106000,en,6.404,"Drama, Thriller, Crime",Cannon Group,United States of America,"English, German",1970.0,1970.0,1970s
+39885,The Transgressor,6.5,45,Released,1974-02-16,15008927,91,2552781,ja,13.055,"Drama, Thriller, Horror",Toei Company,Japan,Japanese,1974.0,1970.0,1970s
+80067,The Suspicious Death of a Minor,6.022,45,Released,1975-08-12,15008927,100,2552781,it,4.993,"Crime, Action, Comedy, Thriller, Horror",Dania Film,Italy,Italian,1975.0,1970.0,1970s
+82362,Footprints on the Moon,6.2,45,Released,1975-02-01,15008927,96,2552781,it,3.67,"Mystery, Thriller, Horror",Cinemarte,Italy,Italian,1975.0,1970.0,1970s
+94069,Spasmo,6.278,45,Released,1974-02-16,15008927,94,2552781,it,2.424,"Thriller, Mystery",Rewind Film,Italy,English,1974.0,1970.0,1970s
+65887,The Horse,6.956,45,Released,1970-02-22,15008927,80,2552781,fr,4.013,"Drama, Thriller","SNC, P.A.C., Gafer, Romana Film","Germany, France, Italy",French,1970.0,1970.0,1970s
+40821,Endless Night,6.0,45,Released,1972-10-05,15008927,99,2552781,en,4.114,"Mystery, Thriller, Drama","National Film Trustee Company, EMI Film Productions, British Lion Films, Individual Pictures",United Kingdom,English,1972.0,1970.0,1970s
+61689,Thirst,6.1,44,Released,1979-09-28,15008927,95,2552781,en,7.239,"Horror, Romance, Thriller","F.G. Film Productions, New South Wales Film Corp., Victorian Film",Australia,English,1979.0,1970.0,1970s
+30888,The Coming of Sin,6.0,44,Released,1978-06-01,15008927,91,2552781,es,9.377,"Thriller, Drama",José Frade,Spain,Spanish,1978.0,1970.0,1970s
+55379,Female Prisoner Scorpion: #701's Grudge Song,6.068,44,Released,1973-12-29,15008927,89,2552781,ja,12.096,"Drama, Crime, Thriller",Toei Company,Japan,Japanese,1973.0,1970.0,1970s
+5601,Shock Treatment,6.7,44,Released,1973-01-18,15008927,91,2552781,fr,4.754,"Thriller, Crime, Drama","Belstar Productions, A.J. Films","France, Italy",French,1973.0,1970.0,1970s
+4788,Revolver,6.8,43,Released,1973-09-27,15008927,110,2552781,it,6.34,"Action, Crime, Thriller","Mega Film, Dieter Geissler Filmproduktion, SNC","France, Germany, Italy",Italian,1973.0,1970.0,1970s
+28746,"Ilsa, the Tigress of Siberia",4.6,43,Released,1977-09-29,15008927,88,237000,en,9.074,"Horror, Thriller, War","Mount Everest Enterprises Ltd, Cinépix Film Properties (CFP)",Canada,English,1977.0,1970.0,1970s
+42470,The Day of the Dolphin,5.9,42,Released,1973-12-19,15008927,104,2552781,en,4.614,"Drama, Science Fiction, Thriller, Adventure",AVCO Embassy Pictures,United States of America,English,1973.0,1970.0,1970s
+22121,Truck Turner,6.548,42,Released,1974-06-26,15008927,91,2552781,en,4.482,"Drama, Action, Thriller","American International Pictures, Sequoia Pictures",United States of America,English,1974.0,1970.0,1970s
+38629,Bear Island,5.8,42,Released,1979-12-05,15008927,118,12200000,en,7.876,"Thriller, Action, Adventure, Mystery","Bear Island Films (U.K.) Limited, Canadian Film Development Corporation (CFDC), Selkirk Films, Columbia Pictures","Canada, United Kingdom",English,1979.0,1970.0,1970s
+77165,And God Said to Cain,6.5,41,Released,1970-02-05,15008927,101,2552781,it,4.264,"Thriller, Mystery, Western, Action","Produziones DC 7, D.C. 7 Produzione, Peter Carsten Produktion","Germany, Italy",Italian,1970.0,1970.0,1970s
+82465,Child's Play,6.0,41,Released,1972-12-12,15008927,100,2552781,en,4.732,"Drama, Mystery, Thriller",Paramount,United States of America,English,1972.0,1970.0,1970s
+46111,The Killer Meteors,4.89,41,Released,1976-08-21,15008927,104,2552781,zh,6.131,"Action, Thriller",Lo Wei Motion Picture Co.,"Taiwan, Hong Kong",Mandarin,1976.0,1970.0,1970s
+42178,Winter Kills,5.9,41,Released,1979-05-11,15008927,97,2552781,en,6.88,"Drama, Mystery, Thriller",Winter Gold Productions,United States of America,English,1979.0,1970.0,1970s
+39863,Star of David: Beauty Hunting,6.238,40,Released,1979-10-27,15008927,100,2552781,ja,13.926,"Horror, Thriller",Nikkatsu Corporation,Japan,Japanese,1979.0,1970.0,1970s
+56539,Friday Foster,5.938,40,Released,1975-12-25,15008927,90,2552781,en,6.561,"Action, Thriller",American International Pictures,United States of America,English,1975.0,1970.0,1970s
+29694,One of Our Dinosaurs Is Missing,5.7,40,Released,1975-07-09,15008927,94,2552781,en,4.702,"Action, Adventure, Comedy, Drama, Family, Mystery, Thriller",Walt Disney Productions,"United Kingdom, United States of America",English,1975.0,1970.0,1970s
+87514,Skyjacked,6.2,40,Released,1972-05-24,6550000,101,1700000,en,7.51,"Action, Drama, Thriller","Walter Seltzer Productions, Metro-Goldwyn-Mayer",United States of America,English,1972.0,1970.0,1970s
+63512,Murders in the Rue Morgue,5.225,40,Released,1971-07-21,15008927,87,2552781,en,6.24,"Crime, Horror, Thriller, Mystery, Romance",American International Pictures,"United Kingdom, United States of America",English,1971.0,1970.0,1970s
+6160,The Burned Barns,6.7,40,Released,1973-05-30,15008927,95,2552781,fr,4.349,"Thriller, Mystery, Drama","Oceania Film, Lira Films","France, Italy",French,1973.0,1970.0,1970s
+79830,Deadlock,6.2,39,Released,1970-10-15,15008927,90,2552781,en,7.98,"Thriller, Crime, Drama, Western",Roland Klick Production,"Germany, Israel",English,1970.0,1970.0,1970s
+37626,St. Ives,5.615,39,Released,1976-02-24,15008927,94,2552781,en,7.74,"Action, Crime, Thriller",Warner Bros. Pictures,United States of America,English,1976.0,1970.0,1970s
+70928,The Silent One,7.275,39,Released,1973-02-10,15008927,117,2552781,fr,5.608,"Drama, Thriller","Trianon Films, Gaumont International, Medusa Distribuzione","France, Italy",French,1973.0,1970.0,1970s
+71945,Night of Dark Shadows,5.91,39,Released,1971-08-04,15008927,95,900000,en,7.69,"Drama, Horror, Mystery, Thriller","Dan Curtis Productions, Metro-Goldwyn-Mayer",United States of America,English,1971.0,1970.0,1970s
+52608,Z.P.G.,6.0,39,Released,1972-05-25,15008927,97,2552781,en,4.581,"Science Fiction, Thriller","Sagittarius Productions, Paramount","Denmark, United States of America",English,1972.0,1970.0,1970s
+62001,Cuba,5.513,39,Released,1979-12-21,15008927,122,2552781,en,8.415,"Action, Drama, Romance, Thriller, Adventure, War",United Artists,United States of America,"German, English, Spanish, French",1979.0,1970.0,1970s
+40955,Blue Sunshine,5.59,39,Released,1977-11-01,15008927,94,550000,en,5.469,"Horror, Mystery, Thriller, Science Fiction","Ellanby Films, Cinema Shares International Distribution",United States of America,English,1977.0,1970.0,1970s
+47737,Gold,5.6,39,Released,1974-06-08,15008927,120,2552781,en,6.278,"Action, Adventure, Drama, Thriller, Romance","Killarney Film Studios, Avton Films",United Kingdom,English,1974.0,1970.0,1970s
+28488,Knife of Ice,6.1,39,Released,1972-08-24,15008927,91,2552781,it,2.592,"Mystery, Thriller, Crime",Munidal Film,"Spain, Italy","English, Italian",1972.0,1970.0,1970s
+32940,The Terminal Man,5.346,39,Released,1974-06-19,15008927,107,2552781,en,4.91,"Horror, Science Fiction, Thriller",Warner Bros. Pictures,United States of America,English,1974.0,1970.0,1970s
+29142,Executive Action,6.263,38,Released,1973-11-07,15008927,91,2552781,en,4.025,Thriller,Wakeford / Orloff,United States of America,English,1973.0,1970.0,1970s
+44607,The Serpent,6.2,38,Released,1973-04-07,15008927,113,2552781,fr,5.416,Thriller,"Rialto Film, Les Films La Boétie, Euro International Film","Germany, France, Italy","French, English, German",1973.0,1970.0,1970s
+52809,Brothers Till We Die,6.9,38,Released,1977-08-18,15008927,95,2552781,it,1.891,"Thriller, Action, Crime","Dania Film, Medusa Distribuzione",Italy,Italian,1977.0,1970.0,1970s
+107327,Figures in a Landscape,6.2,38,Released,1970-11-12,15008927,110,2552781,en,4.102,"Thriller, Action","Cinema Center 100 Productions, Cinecrest",United Kingdom,English,1970.0,1970.0,1970s
+39567,Jack the Ripper,5.816,38,Released,1976-09-23,15008927,92,2552781,de,3.734,"Drama, Thriller","Cinemec, Elite Film, Ascot Film","Germany, Switzerland",German,1976.0,1970.0,1970s
+94874,Savage Weekend,4.395,38,Released,1979-03-09,15008927,87,2552781,en,3.05,"Horror, Thriller","Upstate Murder Co., Cannon Group",United States of America,English,1979.0,1970.0,1970s
+62852,Zero Woman: Red Handcuffs,6.303,38,Released,1974-05-21,15008927,88,2552781,ja,4.103,"Thriller, Action, Crime, Drama",Toei Company,Japan,Japanese,1974.0,1970.0,1970s
+39889,The Candy Snatchers,6.539,38,Released,1973-06-01,15008927,95,250000,en,4.122,"Thriller, Crime",Marmot Productions,United States of America,English,1973.0,1970.0,1970s
+56383,"Lisa, Lisa",5.763,38,Released,1974-07-23,15008927,68,2552781,en,3.234,"Horror, Thriller",Frederick Productions,United States of America,English,1974.0,1970.0,1970s
+46359,Demons of the Mind,5.224,38,Released,1972-11-05,15008927,89,2552781,en,6.545,"Horror, Thriller","Hammer Film Productions, Anglo-EMI, Frank Godwin Productions",United Kingdom,English,1972.0,1970.0,1970s
+105079,A Quiet Place to Kill,6.592,38,Released,1970-02-20,15008927,94,2552781,it,3.79,"Drama, Thriller","Medusa Distribuzione, Tritone Cinematografica, Producciones Cinematográficas D.I.A., SNC","France, Italy, Spain",Italian,1970.0,1970.0,1970s
+28380,Silent Scream,5.716,37,Released,1979-11-23,15008927,87,2552781,en,4.921,"Horror, Thriller",American Cinema Releasing,United States of America,English,1979.0,1970.0,1970s
+72086,The Night Visitor,6.27,37,Released,1971-02-10,15008927,106,2552781,en,4.157,"Thriller, Mystery","Glazier, Hemisphere Pictures","Denmark, Sweden",English,1971.0,1970.0,1970s
+64528,Amuck!,5.9,37,Released,1972-03-21,15008927,98,2552781,it,4.098,"Mystery, Horror, Thriller",West Films,Italy,Italian,1972.0,1970.0,1970s
+20121,Killdozer,5.5,37,Released,1974-02-02,15008927,74,2552781,en,3.257,"TV Movie, Science Fiction, Thriller, Horror",Universal Television,United States of America,English,1974.0,1970.0,1970s
+94809,Violent Naples,6.797,37,Released,1976-08-07,15008927,95,2552781,it,4.102,"Thriller, Action, Crime",Paneuropean Production Pictures,"Italy, France",Italian,1976.0,1970.0,1970s
+27116,Bluebeard,5.3,37,Released,1972-09-01,15008927,125,2552781,en,7.427,"Mystery, Thriller, Horror","Barnabe, Gloria Films, Geiselgasteig Film","Germany, France, Italy",English,1972.0,1970.0,1970s
+59809,Lipstick,5.111,36,Released,1976-04-02,15008927,89,2552781,en,5.942,"Drama, Thriller","Dino De Laurentiis Company, Paramount",United States of America,English,1976.0,1970.0,1970s
+25266,Fear Is the Key,5.8,36,Released,1972-12-26,15008927,103,2552781,en,5.4,"Action, Crime, Drama, Thriller","Paramount, Anglo-EMI",United Kingdom,English,1972.0,1970.0,1970s
+47634,The Bullet Train,6.556,36,Released,1975-07-05,15008927,152,2552781,ja,8.957,"Action, Crime, Drama, Thriller",Toei Company,Japan,Japanese,1975.0,1970.0,1970s
+38654,When Eight Bells Toll,5.7,36,Released,1971-03-09,15008927,94,2552781,en,8.61,"Action, Thriller, Adventure","Winkast Film Productions, Jerry Gershwin-Elliott Kastner",United Kingdom,English,1971.0,1970.0,1970s
+42203,Despair,6.5,36,Released,1978-09-20,15008927,117,2552781,en,3.817,"Drama, Thriller",Bavaria Studios,Germany,English,1978.0,1970.0,1970s
+2036,Avalanche Express,4.569,36,Released,1979-09-27,15008927,85,2552781,en,4.188,"Action, Thriller",Lorimar Productions,"Ireland, United States of America","English, Russian",1979.0,1970.0,1970s
+71851,Graveyard of Honor,6.792,36,Released,1975-02-15,15008927,94,2552781,ja,6.159,"Crime, Drama, Action, Thriller",Toei Company,Japan,Japanese,1975.0,1970.0,1970s
+112355,What the Peeper Saw,5.778,36,Released,1972-10-14,15008927,89,2552781,it,25.797,"Horror, Drama, Thriller","Cemo Film, Corona Filmproduktion, Eguiluz Films","Italy, United Kingdom","English, Italian",1972.0,1970.0,1970s
+78267,Seven Deaths by Prescription,6.167,36,Released,1975-12-03,15008927,130,2552781,fr,3.601,"Drama, Thriller",Films 66,France,French,1975.0,1970.0,1970s
+52960,The Tamarind Seed,6.243,35,Released,1974-07-11,15008927,125,2552781,en,5.296,"Drama, Romance, Thriller","Lorimar Productions, Jewel Productions, AVCO Embassy Pictures, ITC Entertainment","United Kingdom, United States of America",English,1974.0,1970.0,1970s
+30341,Villain,6.257,35,Released,1971-05-26,15008927,98,2552781,en,5.0,"Crime, Drama, Thriller","Kastner/Ladd/Kanter, Metro-Goldwyn-Mayer, Anglo-EMI",United Kingdom,English,1971.0,1970.0,1970s
+29496,Cut-Throats Nine,6.714,35,Released,1972-07-10,15008927,91,2552781,es,4.401,"Crime, Thriller, Western, Horror","Films Triunfo S.A., American International Pictures","Italy, Spain",Spanish,1972.0,1970.0,1970s
+42530,What's the Matter with Helen?,5.9,35,Released,1971-06-30,15008927,101,2552781,en,3.838,"Thriller, Horror","Filmways Pictures, Raymax Productions",United States of America,English,1971.0,1970.0,1970s
+90092,Street Law,6.8,35,Released,1974-09-17,15008927,105,2552781,it,3.411,"Action, Thriller",Capital Film,Italy,Italian,1974.0,1970.0,1970s
+96049,The Bride,7.1,35,Released,1973-04-01,15008927,88,2552781,tr,1.637,"Drama, Thriller",Erman Film,Turkey,Turkish,1973.0,1970.0,1970s
+28735,Deathsport,4.286,35,Released,1978-04-01,15008927,82,2552781,en,5.161,"Action, Thriller, Science Fiction",New World Pictures,United States of America,English,1978.0,1970.0,1970s
+94376,The Cop,6.294,34,Released,1970-10-05,15008927,95,2552781,fr,3.22,"Drama, Crime, Thriller","Empire Films, Stéphan Films","France, Italy",French,1970.0,1970.0,1970s
+77128,Absolution,6.4,34,Released,1978-06-05,15008927,95,2552781,en,6.532,"Drama, Thriller, Mystery",Bulldog,United Kingdom,"English, Kongo, Latin",1978.0,1970.0,1970s
+86182,The Cat and the Canary,5.5,34,Released,1978-11-01,15008927,98,2552781,en,5.207,"Comedy, Horror, Mystery, Thriller",Grenadier Films,United Kingdom,English,1978.0,1970.0,1970s
+45817,The Kremlin Letter,5.971,34,Released,1970-02-01,15008927,120,6095000,en,7.778,"Drama, Action, Thriller",20th Century Fox,United States of America,"Russian, English",1970.0,1970.0,1970s
+39924,Exposé,5.1,34,Released,1976-03-01,15008927,84,2552781,en,4.779,"Thriller, Horror",Norfolk International Pictures,United Kingdom,English,1976.0,1970.0,1970s
+64725,The Dead Are Alive,5.941,34,Released,1972-05-25,15008927,105,2552781,it,5.743,"Horror, Mystery, Thriller","CCC Filmkunst, Mondial Televisione Film, Inex film","Germany, Italy, Yugoslavia",Italian,1972.0,1970.0,1970s
+5465,The Million Game,6.9,34,Released,1970-10-18,15008927,96,2552781,de,2.37,"Action, Drama, Thriller",WDR,Germany,German,1970.0,1970.0,1970s
+64834,Operation Ogre,6.868,34,Released,1979-09-28,15008927,101,2552781,es,4.864,"Drama, History, Thriller","Sabre Films, Vides Cinematografica","Italy, Spain","Basque, Spanish",1979.0,1970.0,1970s
+21613,Street Mobster,6.794,34,Released,1972-05-06,15008927,92,2552781,ja,8.448,"Crime, Action, Thriller",Toei Company,Japan,Japanese,1972.0,1970.0,1970s
+4266,The Breach,6.206,34,Released,1970-08-26,15008927,124,2552781,fr,3.535,Thriller,Ciné Vog Films,"Belgium, France, Italy",French,1970.0,1970.0,1970s
+91256,The Sister of Ursula,4.956,34,Released,1978-10-18,15008927,91,2552781,it,7.317,"Drama, Thriller, Horror",Supercine,Italy,Italian,1978.0,1970.0,1970s
+49354,Moon of the Wolf,4.6,33,Released,1972-09-26,15008927,75,2552781,en,4.909,"Horror, Mystery, Thriller, TV Movie",Filmways Television,United States of America,English,1972.0,1970.0,1970s
+69321,Pretty Maids All in a Row,5.8,33,Released,1971-04-28,15008927,91,2552781,en,5.648,"Comedy, Crime, Mystery, Thriller",Metro-Goldwyn-Mayer,United States of America,English,1971.0,1970.0,1970s
+4702,The Assassination of Trotsky,5.258,33,Released,1972-04-20,15008927,103,2500000,en,4.502,"Drama, History, Thriller","Dino de Laurentiis Cinematografica, Compagnia Internazionale Alessandra Cinematografica (CIAC), Cinétel, Josef Shaftel Productions","France, United Kingdom, Italy","English, Spanish",1972.0,1970.0,1970s
+77570,The Gypsy,6.439,33,Released,1975-12-05,15008927,103,2552781,fr,2.598,"Drama, Thriller","Mondial Televisione Film, Adel Productions, Lira Films","France, Italy",French,1975.0,1970.0,1970s
+37582,Sleeping Dogs,5.7,33,Released,1977-10-06,15008927,107,308205,en,4.898,"Action, Thriller, Drama","New Zealand Film Commission, Aardvark Films, Broadbank Investments",New Zealand,English,1977.0,1970.0,1970s
+40343,Death Weekend,6.136,33,Released,1976-09-17,15008927,87,500000,en,4.247,"Horror, Thriller","Quadrant Films, Canadian Film Development Corporation (CFDC), DAL Arts, Famous Players, American International Pictures",Canada,English,1976.0,1970.0,1970s
+92272,The Organization,5.97,33,Released,1971-10-20,15008927,106,2552781,en,6.331,"Drama, Action, Thriller, Crime",The Mirisch Company,United States of America,English,1971.0,1970.0,1970s
+91618,Terminal Island,5.545,33,Released,1973-06-22,15008927,88,2552781,en,5.269,"Action, Drama, Thriller",Dimension Pictures,United States of America,English,1973.0,1970.0,1970s
+78076,Hell Up In Harlem,5.409,33,Released,1973-12-01,15008927,94,2552781,en,5.699,"Action, Thriller",American International Pictures,United States of America,English,1973.0,1970.0,1970s
+29342,The Bees,4.773,33,Released,1978-11-01,15008927,92,2552781,en,3.567,"Thriller, Horror, Science Fiction","Panorama Films, A Bee One Productions, New World Pictures","Mexico, United States of America",English,1978.0,1970.0,1970s
+76412,The Track,7.3,33,Released,1975-05-14,15008927,92,2552781,fr,2.973,"Drama, Thriller","Productions et Éditions Cinématographiques Françaises, Filmel, Orphée Productions","France, Italy",French,1975.0,1970.0,1970s
+28485,Satan's Blood,6.3,32,Released,1978-08-12,594947,82,175000,es,2.526,"Horror, Thriller","Cinevisión, Almena Films",Spain,Spanish,1978.0,1970.0,1970s
+136922,The Police War,6.391,32,Released,1979-11-14,15008927,100,2552781,fr,3.106,Thriller,"Les Productions Jacques Roitfeld, Stéphan Films",France,French,1979.0,1970.0,1970s
+67302,Ants,4.625,32,Released,1977-12-02,15008927,95,2552781,en,4.719,"Drama, Horror, Thriller, TV Movie",Alan Landsburg Productions,United States of America,"Portuguese, English",1977.0,1970.0,1970s
+67657,Armageddon,5.938,32,Released,1977-03-16,15008927,95,2552781,fr,4.3,Thriller,Adel Productions,"France, Italy",French,1977.0,1970.0,1970s
+74809,Butterfly on the Shoulder,6.1,32,Released,1978-05-03,15008927,97,2552781,fr,4.102,"Drama, Thriller","Gaumont, Action Films, Cité Films",France,"Italian, French",1978.0,1970.0,1970s
+99438,The Killer Reserved Nine Seats,5.234,32,Released,1974-05-21,15008927,99,2552781,it,6.153,"Mystery, Thriller, Horror",Cinenove,Italy,Italian,1974.0,1970.0,1970s
+76519,La Menace,5.8,32,Released,1977-09-28,15008927,117,2552781,fr,9.495,"Action, Crime, Thriller","Les Productions du Daunou, Viaduc Productions, Canafox Films, Citeca Productions, L.C.J. Editions & Productions",France,French,1977.0,1970.0,1970s
+40387,Night Watch,6.422,32,Released,1973-11-08,15008927,99,2552781,en,4.941,"Mystery, Thriller","Brut Productions, Nightwatch Films","United Kingdom, United States of America",English,1973.0,1970.0,1970s
+49573,Flower & Snake,5.359,32,Released,1974-06-22,15008927,74,2552781,ja,21.061,"Thriller, Drama",Nikkatsu Corporation,Japan,Japanese,1974.0,1970.0,1970s
+52849,Bell from Hell,5.766,32,Released,1974-07-19,15008927,94,2552781,es,3.131,"Drama, Horror, Thriller","Hesperia Films, Les Films La Boétie","Spain, France",English,1974.0,1970.0,1970s
+127091,"Shoot First, Die Later",6.75,32,Released,1974-07-12,15008927,94,2552781,it,4.377,"Action, Crime, Thriller","Cinemaster, Mara Films, Mount Street Film","France, Italy",Italian,1974.0,1970.0,1970s
+3013,Bloodline,4.7,32,Released,1979-06-29,15008927,116,2552781,en,9.009,"Crime, Thriller","NF Geria III-Produktion München, Paramount, Bavaria Film","Germany, United States of America",English,1979.0,1970.0,1970s
+47459,Dorian Gray,5.3,32,Released,1970-04-24,15008927,97,2552781,de,5.138,"Drama, Horror, Thriller","Sargon Film, Towers of London, Terra-Filmkunst","Italy, Germany, United Kingdom","Italian, English",1970.0,1970.0,1970s
+99261,The Bloodstained Shadow,6.161,31,Released,1978-06-02,15008927,109,2552781,it,5.379,"Horror, Mystery, Thriller",Produzioni Atlas Consorziate,Italy,Italian,1978.0,1970.0,1970s
+14937,Stone,5.903,31,Released,1974-01-02,15008927,103,2552781,en,6.974,"Action, Crime, Thriller",Hedon Productions,Australia,English,1974.0,1970.0,1970s
+64630,Oasis of Fear,5.677,31,Released,1971-08-18,15008927,90,2552781,it,4.557,"Crime, Thriller","Les Films Concordia, Compagnia Cinematografica Champion",Italy,Italian,1971.0,1970.0,1970s
+84898,Dead of Night,6.323,31,Released,1977-03-29,15008927,76,2552781,en,3.15,"Horror, Thriller, Science Fiction, Mystery, TV Movie",Dan Curtis Productions,United States of America,English,1977.0,1970.0,1970s
+40528,Giallo in Venice,5.532,31,Released,1979-12-31,15008927,91,2552781,it,11.197,"Crime, Thriller, Mystery, Horror","Elea Cinematografica, Stefano Film",Italy,Italian,1979.0,1970.0,1970s
+39342,Fight for Your Life,6.032,31,Released,1977-10-03,15008927,82,2552781,en,2.719,"Thriller, Crime, Drama",Fightin' Family Productions,United States of America,English,1977.0,1970.0,1970s
+85673,TNT Jackson,4.903,31,Released,1974-06-08,15008927,72,2552781,en,4.884,"Action, Thriller","New World Pictures, HPS Productions","Philippines, United States of America","English, Tagalog",1974.0,1970.0,1970s
+24777,Private Parts,5.79,31,Released,1972-09-01,15008927,87,2552781,en,4.128,"Comedy, Horror, Mystery, Thriller","Penelope Productions Inc., Metro-Goldwyn-Mayer",United States of America,English,1972.0,1970.0,1970s
+77765,The Klansman,5.7,31,Released,1974-10-25,15008927,112,5000000,en,4.361,"Crime, Drama, Thriller","Atlanta Productions, Paramount",United States of America,English,1974.0,1970.0,1970s
+120100,The Crook,7.2,31,Released,1970-11-20,15008927,120,2552781,fr,4.01,"Action, Thriller, Crime","Les Films 13, Les Films Ariane, Les Productions Artistes Associés, PEA","France, Italy",French,1970.0,1970.0,1970s
+27392,Blue Eyes of the Broken Doll,5.5,31,Released,1974-08-05,15008927,89,2552781,es,3.34,"Horror, Mystery, Thriller",Profilmes,Spain,Spanish,1974.0,1970.0,1970s
+29955,Black Cobra,4.129,31,Released,1976-08-04,15008927,98,2552781,it,6.758,"Drama, Thriller",Matra Cinematografica,Italy,English,1976.0,1970.0,1970s
+116445,Wonder Women,4.383,30,Released,1973-04-25,15008927,82,110000,en,2.919,"Action, Horror, Science Fiction, Thriller","American National Enterprises, General Film Corporation","Philippines, United States of America","English, Tagalog",1973.0,1970.0,1970s
+59352,The Man Who Stole the Sun,7.2,30,Released,1979-10-06,15008927,147,2552781,ja,7.553,"Comedy, Crime, Thriller, Action, Science Fiction","Kitty Films, Tristone Entertainment",Japan,Japanese,1979.0,1970.0,1970s
+81471,Tintorera: Killer Shark,3.931,30,Released,1977-04-07,15008927,85,2552781,es,3.464,"Drama, Thriller, Horror","Productora Fílmica Real, Conacite Uno, Hemdale","Mexico, United Kingdom","English, Spanish",1977.0,1970.0,1970s
+34991,Gumshoe,6.387,30,Released,1971-12-01,15008927,88,2552781,en,4.131,"Drama, Comedy, Crime, Mystery, Thriller","Memorial Enterprises, Columbia Pictures",United Kingdom,English,1971.0,1970.0,1970s
+38020,Planet of Dinosaurs,3.8,30,Released,1977-11-18,15008927,84,2552781,en,3.596,"Science Fiction, Thriller, Action",Deathbeast Productions,United States of America,English,1977.0,1970.0,1970s
+7008,The Wilby Conspiracy,6.4,30,Released,1975-02-01,15008927,105,2552781,en,6.097,"Action, Adventure, Drama, Thriller","Baum/Dantine Productions, Optimus Productions",United Kingdom,English,1975.0,1970.0,1970s
+3541,The Mad Dog Killer,5.85,30,Released,1977-10-29,15008927,95,2552781,it,4.716,"Action, Thriller, Crime","Supercine, Rewind Film","Spain, Italy",Italian,1977.0,1970.0,1970s
+61540,The Pyjama Girl Case,5.7,30,Released,1977-12-31,15008927,104,2552781,it,5.806,"Mystery, Thriller","Producciones Internacionales Cinematográficas Asociadas (PICASA), Zodiac Produzioni","Italy, Spain",Italian,1977.0,1970.0,1970s
+60287,The Thirty Nine Steps,6.6,30,Released,1978-11-04,15008927,102,2552781,en,5.031,"Mystery, Thriller","Norfolk International Pictures, The Rank Organisation",United Kingdom,English,1978.0,1970.0,1970s
+28298,Eugenie de Sade,5.31,29,Released,1973-04-05,15008927,91,2552781,fr,2.703,"Drama, Thriller",Prodif Ets.,"France, Liechtenstein","French, German",1973.0,1970.0,1970s
+64978,Rebellion in Patagonia,7.31,29,Released,1974-06-13,15008927,103,2552781,es,1.828,"Drama, History, Thriller",Aries Cinematográfica Argentina,Argentina,"English, German, Spanish",1974.0,1970.0,1970s
+42586,Darling Lili,5.655,29,Released,1970-06-18,15008927,136,2552781,en,6.41,"Drama, Comedy, Thriller, Music, Romance","Paramount, Geoffrey Productions",United States of America,"German, English",1970.0,1970.0,1970s
+106284,Night Terror,6.328,29,Released,1977-02-07,15008927,73,2552781,en,3.131,"TV Movie, Thriller","Charles Fries Productions, NBC",United States of America,English,1977.0,1970.0,1970s
+29856,Hollywood Boulevard,5.966,29,Released,1976-04-25,15008927,83,60000,en,3.193,"Comedy, Thriller",New World Pictures,United States of America,English,1976.0,1970.0,1970s
+79645,The Grissom Gang,6.517,29,Released,1971-05-28,15008927,128,2552781,en,8.93,"Drama, Action, Thriller, Crime","ABC Pictures, The Associates & Aldrich Company, Cinerama Releasing Corporation",United States of America,English,1971.0,1970.0,1970s
+96167,Autopsy,5.9,29,Released,1975-01-18,15008927,100,2552781,it,4.89,"Horror, Thriller, Mystery",Clodio Cinematografica,Italy,"Italian, German",1975.0,1970.0,1970s
+139349,The Premonition,5.241,29,Released,1976-05-19,15008927,94,2552781,en,4.582,"Thriller, Science Fiction, Horror",,United States of America,English,1976.0,1970.0,1970s
+29957,Barracuda,4.121,29,Released,1978-10-16,15008927,98,2552781,en,4.231,"Horror, Thriller","American General Pictures, Marketing Film, Republic Pictures (II)",United States of America,English,1978.0,1970.0,1970s
+69579,My Dear Killer,6.5,29,Released,1972-02-03,15008927,96,2552781,it,4.928,"Drama, Thriller, Horror",B.R.C. Produzione Film,"Italy, Spain",Italian,1972.0,1970.0,1970s
+42213,The Big Fix,5.7,29,Released,1978-10-06,15008927,108,2552781,en,4.27,"Comedy, Thriller, Mystery",Universal Pictures,United States of America,English,1978.0,1970.0,1970s
+47678,The Killing Kind,5.982,28,Released,1974-03-20,15008927,95,2552781,en,2.438,"Horror, Thriller",,United States of America,English,1974.0,1970.0,1970s
+100788,A Cold Night's Death,5.8,28,Released,1973-01-30,15008927,74,2552781,en,3.299,"Horror, Science Fiction, Thriller, TV Movie","Spelling-Goldberg Productions, ABC Circle Films, 20th Century Fox Television, American Broadcasting Company (ABC)",United States of America,English,1973.0,1970.0,1970s
+39979,The Big Racket,6.75,28,Released,1976-08-12,15008927,100,2552781,it,6.091,"Action, Thriller, Crime",Cinemaster,Italy,Italian,1976.0,1970.0,1970s
+5901,The Secret,6.5,28,Released,1974-10-09,15008927,102,2552781,fr,4.271,"Drama, Thriller, Mystery","Président Films, Valoria Films","France, Italy",French,1974.0,1970.0,1970s
+53102,The California Kid,6.25,28,Released,1974-09-25,15008927,74,2552781,en,4.822,"Action, Thriller, TV Movie","Universal Television, American Broadcasting Company (ABC)",United States of America,English,1974.0,1970.0,1970s
+40261,Watch Me When I Kill,5.6,28,Released,1977-08-06,15008927,95,2552781,it,3.745,"Horror, Mystery, Thriller",Elis Cinematografica,Italy,Italian,1977.0,1970.0,1970s
+21949,Trouble Man,6.321,28,Released,1972-11-01,15008927,99,2552781,en,9.1,"Crime, Action, Thriller",20th Century Fox,United States of America,English,1972.0,1970.0,1970s
+72639,The Marseille Contract,6.0,28,Released,1974-09-04,15008927,91,2000000,en,4.153,"Crime, Thriller, Action","Productions et Éditions Cinématographiques Françaises, Kettledrum Films","France, United Kingdom","English, French",1974.0,1970.0,1970s
+74100,The Private Eyes,6.321,28,Released,1976-12-16,15008927,94,2552781,cn,3.872,"Comedy, Thriller","Hui's Film Production Co., Ltd., Orange Sky Golden Harvest",Hong Kong,Cantonese,1976.0,1970.0,1970s
+29596,Nothing But the Night,6.043,28,Released,1973-02-16,15008927,90,2552781,en,4.762,"Crime, Horror, Mystery, Thriller",Charlemagne Productions,United Kingdom,English,1973.0,1970.0,1970s
+36600,The Flesh and Blood Show,5.5,28,Released,1972-10-01,15008927,93,2552781,en,3.019,"Horror, Thriller",Peter Walker (Heritage) Ltd.,"United Kingdom, United States of America",English,1972.0,1970.0,1970s
+34459,"Sheba, Baby",5.8,28,Released,1975-03-26,15008927,90,2552781,en,4.034,"Action, Drama, Thriller","American International Pictures, Mid-America Pictures",United States of America,English,1975.0,1970.0,1970s
+92298,The Sailor Who Fell from Grace with the Sea,6.7,27,Released,1976-04-11,15008927,105,2552781,en,3.38,"Drama, Mystery, Thriller","Haworth Productions, Martin Poll-Lewis John Carlino Production, Sailor Company",United Kingdom,English,1976.0,1970.0,1970s
+63026,The Killer Must Kill Again,6.352,27,Released,1975-03-07,15008927,90,2552781,it,3.717,"Horror, Thriller, Crime","Albione Cinematografica, Git International Film, Paris-Cannes Productions","Italy, France",Italian,1975.0,1970.0,1970s
+168977,All Deceased... Except the Dead,6.259,27,Released,1977-03-10,15008927,99,2552781,it,1.801,"Thriller, Comedy",A.M.A. Film,Italy,"English, Italian",1977.0,1970.0,1970s
+11819,Spare Parts,6.167,27,Released,1979-05-21,15008927,114,2552781,de,4.132,"Thriller, TV Movie","Pentagramma, ZDF",Germany,German,1979.0,1970.0,1970s
+27200,Sherlock Holmes in New York,5.8,27,Released,1976-10-18,15008927,100,2552781,en,3.398,"Thriller, TV Movie",20th Century Fox Television,United States of America,"English, Italian",1976.0,1970.0,1970s
+74325,Eye in the Labyrinth,5.611,27,Released,1972-03-24,15008927,93,2552781,it,2.692,"Horror, Thriller","Transeuropa Film, TV13","Monaco, Italy","Italian, Spanish",1972.0,1970.0,1970s
+64651,Stray Cat Rock: Sex Hunter,6.333,27,Released,1970-09-01,15008927,86,2552781,ja,3.962,"Action, Thriller",Nikkatsu Corporation,Japan,Japanese,1970.0,1970.0,1970s
+152635,The Assassination,6.685,27,Released,1972-10-04,15008927,123,2552781,fr,3.949,"Thriller, History","AMLF, Corona Filmproduktion, Sancrosiap, Terzafilm Produzione Indipendente, Transinter Films","France, Germany, Italy",French,1972.0,1970.0,1970s
+287011,The Bus,6.6,27,Released,1974-01-10,15008927,74,2552781,tr,1.61,"Drama, Comedy, Crime, Thriller","PAN Film, Promete Film, Hélios Films","Turkey, Switzerland","Swedish, Turkish",1974.0,1970.0,1970s
+29165,The Crimes of the Black Cat,5.5,27,Released,1972-08-12,15008927,90,2552781,it,2.867,"Thriller, Mystery",Capitolina Produzioni Cinematografiche,"Denmark, Italy",Italian,1972.0,1970.0,1970s
+70810,The Ghoul,5.0,26,Released,1975-07-11,15008927,90,2552781,de,3.881,"Horror, Thriller",Tyburn Film Productions Limited,United Kingdom,English,1975.0,1970.0,1970s
+99449,The Iguana with the Tongue of Fire,5.0,26,Released,1971-08-24,15008927,92,2552781,it,2.214,"Mystery, Thriller, Horror","Les Films Corona, Oceania Film, Terra-Filmkunst","France, Germany, Ireland, Italy, Switzerland","English, Italian",1971.0,1970.0,1970s
+72615,Exposed,5.0,26,Released,1971-08-23,15008927,89,2552781,sv,4.449,"Thriller, Drama, Romance",Olympic Film,Sweden,Swedish,1971.0,1970.0,1970s
+49800,The Beast in the Cellar,4.8,26,Released,1970-08-01,15008927,101,2552781,en,4.601,"Thriller, Horror","Tigon British Film Productions, Leander Films, Cannon Group",United Kingdom,English,1970.0,1970.0,1970s
+72855,Jackal of Nahueltoro,6.8,26,Released,1970-05-04,15008927,95,2552781,es,1.519,"Drama, Thriller","Cine Experimental de la Universidad de Chile, Cinematográfica Tercer Mundo","Chile, Mexico",Spanish,1970.0,1970.0,1970s
+44914,The Butterfly Murders,6.538,26,Released,1979-07-20,15008927,88,2552781,cn,1.962,"Mystery, Fantasy, Thriller, Horror, Action",Seasonal Film Corporation,Hong Kong,Cantonese,1979.0,1970.0,1970s
+105667,Atrocious Tales of Love and Death,6.2,26,Released,1979-04-12,15008927,115,2552781,it,3.844,"Comedy, Thriller",Irrigazione Cinematografica,Italy,Italian,1979.0,1970.0,1970s
+56095,The Invincible Armour,6.615,26,Released,1977-06-29,1191146,90,2552781,zh,9.129,"Thriller, Action",Lai Wah Film Company,"Hong Kong, Taiwan",Mandarin,1977.0,1970.0,1970s
+4792,Killer,5.308,26,Released,1972-03-01,15008927,87,2552781,fr,1.983,"Thriller, Crime, Drama","Europa Films, C.O.F.C.I., Gafer, Mondial Televisione Film, Rialto Film","France, Germany, Italy",French,1972.0,1970.0,1970s
+84207,Remember My Name,6.3,26,Released,1978-02-10,15008927,94,2552781,en,3.145,"Drama, Thriller","Columbia Pictures, Lions Gate Films",United States of America,English,1978.0,1970.0,1970s
+40210,Straight On Till Morning,5.673,26,Released,1972-07-09,15008927,96,2552781,en,6.644,"Thriller, Mystery",Hammer Film Productions,United Kingdom,English,1972.0,1970.0,1970s
+87362,High Crime,6.154,26,Released,1973-08-12,15008927,103,2552781,it,2.906,"Crime, Drama, Thriller","Capitolina Produzioni Cinematografiche, Star Films S.A.","France, Italy, Spain","Italian, French",1973.0,1970.0,1970s
+99194,The Evictors,6.519,26,Released,1979-04-17,15008927,92,2552781,en,5.412,"Drama, Horror, Thriller, Crime",,United States of America,English,1979.0,1970.0,1970s
+4679,Someone Behind the Door,5.4,26,Released,1971-07-28,15008927,97,2552781,en,5.526,"Thriller, Crime, Drama","SNC, Comacico, Lira Films",France,"English, Portuguese",1971.0,1970.0,1970s
+64576,Stray Cat Rock: Delinquent Girl Boss,5.865,26,Released,1970-05-02,15008927,81,2552781,ja,5.168,"Drama, Crime, Thriller, Action, Music","Nikkatsu Corporation, Horipro",Japan,Japanese,1970.0,1970.0,1970s
+89644,Captive Women 4,5.2,25,Released,1977-09-26,15008927,90,2552781,fr,5.184,Thriller,Eurociné,France,"French, English",1977.0,1970.0,1970s
+131437,Man on a Swing,5.8,25,Released,1974-02-24,15008927,110,2552781,en,4.522,"Crime, Thriller, Mystery","Jaffilms Inc., Paramount",United States of America,English,1974.0,1970.0,1970s
+82224,Flesh of the Orchid,5.76,25,Released,1975-01-29,15008927,110,2552781,fr,5.929,"Drama, Thriller","V.M. Productions, Films Félix Méric, Les Films de l'Astrophore, Oceania Film, Paris-Cannes Productions, Office de Radiodiffusion Télévision Française, TIT Filmproduktion","Germany, France, Italy",French,1975.0,1970.0,1970s
+115867,Bilbao,6.5,25,Released,1978-07-06,15008927,93,2552781,es,2.146,"Drama, Thriller",Ona Films,Spain,"Catalan, Spanish",1978.0,1970.0,1970s
+32722,Alice or the Last Escapade,6.4,25,Released,1977-01-19,15008927,93,2552781,fr,2.84,"Thriller, Drama, Mystery, Fantasy","P.H.P.G., Filmel",France,French,1977.0,1970.0,1970s
+33018,Schizo,5.62,25,Released,1976-11-11,15008927,109,2552781,en,3.829,"Drama, Horror, Mystery, Thriller","Heritage Films, Pete Walker Film Productions",United Kingdom,English,1976.0,1970.0,1970s
+48153,The Outside Man,6.7,25,Released,1972-12-21,15008927,104,2552781,fr,3.936,"Crime, Thriller","Les Productions Artistes Associés, Mondial Televisione Film, Cité Films","United States of America, France, Italy","French, English",1972.0,1970.0,1970s
+79717,Road to Salina,6.56,25,Released,1970-11-09,15008927,96,2552781,fr,5.719,"Drama, Thriller","Transinter Films, Fono Roma, Les Films Corona, Selenia Cinematografica","Italy, France","English, French",1970.0,1970.0,1970s
+105114,"So Sweet, So Dead",6.2,25,Released,1972-07-18,15008927,89,2552781,it,4.171,"Crime, Drama, Horror, Mystery, Romance, Thriller",Produzioni Cinematografiche Romane (P.C.R.),Italy,"English, German, Italian",1972.0,1970.0,1970s
+75905,Fragment of Fear,6.0,24,Released,1970-09-03,15008927,94,2552781,en,3.626,"Crime, Mystery, Thriller",Columbia Pictures,United Kingdom,English,1970.0,1970.0,1970s
+91878,SS Camp 5: Women's Hell,5.396,24,Released,1977-01-11,15008927,96,2552781,it,4.002,"Drama, Thriller, War",Società Europea Films Internazionali Cinematografica (SEFI),Italy,Italian,1977.0,1970.0,1970s
+74071,In the Folds of the Flesh,5.396,24,Released,1970-05-02,15008927,92,2552781,it,3.73,"Drama, Horror, Thriller","Talía Films, MGB Cinematografica","Spain, Italy",Italian,1970.0,1970.0,1970s
+70867,The Dogs,6.125,24,Released,1979-03-07,15008927,100,2552781,fr,3.995,Thriller,"A.J. Films, A.M.S. Productions, Les Films de la Drouette",France,"French, Wolof",1979.0,1970.0,1970s
+92389,Badge 373,5.5,24,Released,1973-07-25,15008927,116,2552781,en,6.964,"Thriller, Crime, Drama",Paramount,United States of America,English,1973.0,1970.0,1970s
+39293,The Human Factor,5.875,24,Released,1979-12-18,15008927,115,2552781,en,7.972,Thriller,"Wheel Productions, The Rank Organisation, The Sigma Production, Metro-Goldwyn-Mayer",United Kingdom,"English, German",1979.0,1970.0,1970s
+50438,Emanuelle and Françoise,4.646,24,Released,1975-05-17,15008927,96,2552781,it,11.54,"Drama, Horror, Thriller",Matra Cinematografica,Italy,Italian,1975.0,1970.0,1970s
+32034,Puppet on a Chain,6.4,24,Released,1970-08-02,15008927,98,2552781,en,4.112,Thriller,Big City,United Kingdom,English,1970.0,1970.0,1970s
+86644,Die Screaming Marianne,6.167,24,Released,1971-08-13,15008927,101,2552781,en,2.534,"Thriller, Crime, Drama",Pete Walker Film Productions,United Kingdom,English,1971.0,1970.0,1970s
+86499,Effects,5.146,24,Released,1979-04-01,15008927,84,55000,en,2.398,"Thriller, Horror","Image Works, International Harmony",United States of America,English,1979.0,1970.0,1970s
+71910,Sitting Target,6.0,24,Released,1972-05-01,15008927,93,2552781,en,3.738,"Crime, Thriller",Metro-Goldwyn-Mayer British Studios,United Kingdom,English,1972.0,1970.0,1970s
+86743,Death Game,5.646,24,Released,1977-05-01,15008927,91,2552781,en,3.404,"Thriller, Horror",First American Films,United States of America,English,1977.0,1970.0,1970s
+39771,The Lady in Red,5.652,23,Released,1979-07-01,15008927,93,2552781,en,7.246,"Action, Thriller, Crime, Romance",New World Pictures,United States of America,English,1979.0,1970.0,1970s
+70490,Massacre Mafia Style,5.792,23,Released,1974-12-19,15008927,82,2552781,en,2.716,"Action, Crime, Drama, Thriller",,United States of America,"Italian, English",1974.0,1970.0,1970s
+263815,The Bricklayers,6.609,23,Released,1976-12-23,15008927,122,2552781,es,2.59,"Drama, Mystery, Thriller","Cinematográfica Marco Polo S.A., Conacine",Mexico,Spanish,1976.0,1970.0,1970s
+69058,Crescendo,5.2,23,Released,1970-06-07,15008927,96,2552781,en,4.169,"Horror, Thriller",Hammer Film Productions,United Kingdom,English,1970.0,1970.0,1970s
+93142,Puzzle,5.7,23,Released,1974-08-23,15008927,92,2552781,it,2.95,"Drama, Horror, Thriller, Crime",Dania Film,Italy,Italian,1974.0,1970.0,1970s
+5656,Black Snake,5.283,23,Released,1973-03-28,15008927,82,300000,en,3.803,"Adventure, Action, Thriller",New Deal Productions,United States of America,English,1973.0,1970.0,1970s
+55781,Terrifying Girls' High School: Lynch Law Classroom,6.1,23,Released,1973-03-31,15008927,89,2552781,ja,4.859,"Action, Crime, Thriller",Toei Company,Japan,Japanese,1973.0,1970.0,1970s
+76764,Who?,5.0,23,Released,1974-04-18,15008927,93,2552781,en,5.001,"Mystery, Thriller, Science Fiction, Drama","Lion International, Hemisphere Productions, MacLean and Company",United Kingdom,English,1974.0,1970.0,1970s
+87884,The Teacher,4.348,23,Released,1974-05-29,15008927,98,2552781,en,2.956,"Crime, Thriller","Crown International Pictures, Hickmar Productions",United States of America,English,1974.0,1970.0,1970s
+106155,A Special Cop in Action,6.283,23,Released,1976-11-27,15008927,98,2552781,it,4.237,"Thriller, Action, Crime",New Film Production,Italy,Italian,1976.0,1970.0,1970s
+116988,Life Sentence,6.5,23,Released,1979-08-09,15008927,95,2552781,es,1.757,"Crime, Drama, Thriller","Estudios Churubusco Azteca, Conacine, Directores Asociados, S. A., Avant Films S.A.",Mexico,Spanish,1979.0,1970.0,1970s
+84425,Shadows in an Empty Room,5.8,23,Released,1976-03-09,15008927,100,2552781,it,4.888,"Drama, Thriller, Mystery","Fida Cinematografica, Security Investment Trust Company","Canada, Italy","French, Italian, English",1976.0,1970.0,1970s
+72449,The Carey Treatment,5.848,23,Released,1972-03-29,15008927,101,2552781,en,3.206,"Crime, Mystery, Thriller","Geoffrey Productions, Metro-Goldwyn-Mayer",United States of America,English,1972.0,1970.0,1970s
+72447,The Last Run,6.717,23,Released,1971-07-07,15008927,95,2552781,en,4.095,"Drama, Crime, Thriller",Metro-Goldwyn-Mayer,United States of America,"English, Portuguese, Spanish",1971.0,1970.0,1970s
+47794,Blood Relatives,5.7,23,Released,1978-02-01,15008927,100,2552781,fr,2.805,"Crime, Drama, Mystery, Thriller","Classic Film Industries, Cinévidéo, Filmel","Canada, France",English,1978.0,1970.0,1970s
+44690,J.D.'s Revenge,6.1,23,Released,1976-08-25,15008927,95,2552781,en,3.103,"Horror, Thriller",American International Pictures,United States of America,English,1976.0,1970.0,1970s
+96243,I Start Counting,6.636,22,Released,1970-10-27,15008927,105,2552781,en,1.93,Thriller,Triumvirate Films,United Kingdom,English,1970.0,1970.0,1970s
+30493,Images in a Convent,5.0,22,Released,1979-08-07,15008927,93,2552781,it,3.161,"Drama, Thriller",Kristal Film,Italy,Italian,1979.0,1970.0,1970s
+40338,Naked Massacre,5.5,22,Released,1976-03-12,15008927,92,2552781,en,5.364,"Drama, Thriller, Horror","Studio Film, TIT Filmproduktion","Canada, France, Germany, Italy",English,1976.0,1970.0,1970s
+29530,Rings of Fear,5.591,22,Released,1978-08-19,15008927,85,2552781,it,2.783,"Mystery, Thriller","Penta Film, Daimo Cinematografica, CIPI Cinematografica S.A., CCC Filmkunst","Germany, Italy, Spain",Italian,1978.0,1970.0,1970s
+105085,Cold Eyes of Fear,5.0,22,Released,1971-04-06,15008927,95,2552781,it,3.465,"Horror, Thriller","Cinemar, Atlántida Films","Italy, Spain",Italian,1971.0,1970.0,1970s
+29333,Murder in a Blue World,4.8,22,Released,1973-08-22,15008927,100,2552781,es,3.381,"Thriller, Crime",Intercontinental Productions,"Spain, France",Spanish,1973.0,1970.0,1970s
+28271,I Don't Want to Be Born,5.159,22,Released,1976-02-01,15008927,95,2552781,en,3.351,"Thriller, Horror","American International Pictures, The Rank Organisation, Unicapital",United Kingdom,English,1976.0,1970.0,1970s
+3701,Gang War in Milan,6.5,22,Released,1973-02-21,15008927,90,2552781,it,1.976,"Action, Crime, Thriller",Telemondial,Italy,Italian,1973.0,1970.0,1970s
+87417,Slither,5.667,21,Released,1973-03-07,15008927,97,2552781,en,5.712,"Comedy, Crime, Thriller","Talent Associates, Norton Simon Inc., Metro-Goldwyn-Mayer",United States of America,English,1973.0,1970.0,1970s
+94752,The Doll Squad,4.524,21,Released,1973-09-19,15008927,101,2552781,en,4.318,"Action, Thriller",Dinero Productions,United States of America,English,1973.0,1970.0,1970s
+114609,Death Rage,5.5,21,Released,1976-10-22,15008927,98,2552781,it,3.746,"Thriller, Action, Crime",Giovine,Italy,"English, Italian",1976.0,1970.0,1970s
+87335,The Weekend Murders,6.214,21,Released,1970-10-15,15008927,98,2552781,it,2.772,"Mystery, Thriller, Crime",Juppiter Generale Cinematografica,Italy,Italian,1970.0,1970.0,1970s
+50448,Count Dracula,7.3,21,Released,1977-12-22,15008927,150,2552781,en,2.568,"Horror, Thriller, Drama, TV Movie",BBC,United Kingdom,English,1977.0,1970.0,1970s
+3030,End of the World,3.4,21,Released,1977-08-01,15008927,88,2552781,en,4.019,"Fantasy, Thriller, Science Fiction, Horror","Charles Band Productions, Full Moon Features",United States of America,English,1977.0,1970.0,1970s
+30792,Crucible of Horror,5.3,21,Released,1971-11-10,15008927,91,2552781,en,1.835,"Horror, Thriller","Abacus Productions, London-Cannon Films, Cannon Group","United Kingdom, United States of America",English,1971.0,1970.0,1970s
+83723,The Deadly Tower,6.4,21,Released,1975-10-18,15008927,100,2552781,en,2.486,"Drama, Thriller, Action, TV Movie",MGM Television,United States of America,English,1975.0,1970.0,1970s
+77156,The House of the Dead,4.429,21,Released,1978-11-22,15008927,80,2552781,en,3.649,"Horror, Action, Thriller",Myriad Cinema International,United States of America,English,1978.0,1970.0,1970s
+62847,The Hound of the Baskervilles,4.4,20,Released,1978-10-01,15008927,85,2552781,en,4.748,"Drama, Horror, Comedy, Thriller, Crime, Mystery",,United Kingdom,English,1978.0,1970.0,1970s
+4162,This Sweet Sickness,6.55,20,Released,1977-09-28,15008927,102,2552781,fr,2.228,"Thriller, Drama, Mystery, Romance","Filmoblic, Prospectacle, FR3",France,French,1977.0,1970.0,1970s
+63959,The Zodiac Killer,5.05,20,Released,1971-04-07,15008927,87,2552781,en,6.636,"Crime, Horror, Thriller",,United States of America,English,1971.0,1970.0,1970s
+87789,Revenge,5.725,20,Released,1971-01-01,15008927,89,2552781,en,3.199,"Thriller, Crime, Drama",George H. Brown Productions,United Kingdom,English,1971.0,1970.0,1970s
+74070,Fly Me the French Way,4.95,20,Released,1974-08-04,15008927,106,2552781,fr,5.83,"Comedy, Drama, Thriller","CTI (Cinema Television International), Nordia Films",France,French,1974.0,1970.0,1970s
+45945,Radio On,6.0,20,Released,1979-11-30,15008927,104,2552781,en,2.487,"Drama, Thriller, Mystery, Music",,"Germany, United Kingdom","German, English",1979.0,1970.0,1970s
+64721,Stray Cat Rock: Wild Jumbo,5.8,20,Released,1970-08-01,15008927,84,2552781,ja,4.042,"Thriller, Action, Crime, Drama","Nikkatsu Corporation, Horipro",Japan,Japanese,1970.0,1970.0,1970s
+64465,"The Case Is Closed, Forget It",6.6,20,Released,1971-10-27,15008927,106,2552781,it,1.874,"Crime, Thriller, Drama",Fair Film,Italy,Italian,1971.0,1970.0,1970s
+83980,The Trial of Billy Jack,6.2,20,Released,1974-11-13,15008927,170,7,en,2.994,"Action, Drama, Music, Thriller",Taylor-Laughlin Productions,United States of America,English,1974.0,1970.0,1970s
+49304,Sisters of Death,4.0,20,Released,1976-04-18,15008927,87,2552781,en,2.952,"Horror, Mystery, Thriller",,United States of America,English,1976.0,1970.0,1970s
+143877,You'll Like My Mother,6.25,20,Released,1972-10-13,15008927,93,2552781,en,3.714,"Drama, Horror, Thriller","Universal Pictures, Bing Crosby Productions",United States of America,English,1972.0,1970.0,1970s
+28358,Bloody Friday,5.5,20,Released,1972-04-28,3500000,94,100000,de,2.693,"Crime, Action, Thriller","Divina-Film, Cineproduzioni Daunia 70, Lisa Film","Germany, Italy",German,1972.0,1970.0,1970s
+150191,I Am the Law,7.3,20,Released,1977-09-23,15008927,113,2552781,it,2.92,"Drama, History, Thriller",Rizzoli Film,Italy,Italian,1977.0,1970.0,1970s
+104360,A White Dress for Marialé,6.2,20,Released,1972-11-30,15008927,92,2552781,it,1.687,"Thriller, Horror",KMG Cinema,Italy,Italian,1972.0,1970.0,1970s
+48364,The Man in the Glass Booth,6.0,20,Released,1975-01-27,15008927,117,2552781,en,4.135,"Action, Drama, Thriller","The Ely Landau Organization Inc., Cinévision Ltée, The American Film Theatre",United States of America,"German, English",1975.0,1970.0,1970s
+112447,The Perverse Countess,4.4,20,Released,1975-12-10,15008927,87,2552781,fr,13.683,"Thriller, Horror",Comptoir Français du Film Production (CFFP),France,French,1975.0,1970.0,1970s
+145444,Scalpel,6.7,20,Released,1977-03-04,15008927,95,2552781,en,4.263,"Drama, Thriller, Horror",PJ Productions,United States of America,English,1977.0,1970.0,1970s
+90187,La Orca,5.3,20,Released,1976-06-01,15008927,90,2552781,it,6.405,"Crime, Drama, Thriller","Stefano Film, Serena Film '75",Italy,Italian,1976.0,1970.0,1970s
+105859,Manhunt in the City,5.8,20,Released,1975-05-08,15008927,90,2552781,it,3.213,"Action, Thriller, Crime",Aquila Cinematografica,Italy,Italian,1975.0,1970.0,1970s
+12176,The Corruption of Chris Miller,6.211,19,Released,1973-05-17,15008927,113,2552781,es,4.495,"Drama, Horror, Mystery, Thriller",Xavier Armet P.C.,Spain,"Spanish, English",1973.0,1970.0,1970s
+88950,'Gator Bait,5.474,19,Released,1974-10-12,15008927,88,2552781,en,5.564,"Action, Thriller",Sebastian Films Limited,United States of America,English,1974.0,1970.0,1970s
+106876,The Black Panther,5.7,19,Released,1977-12-26,15008927,98,2552781,en,3.767,"Crime, Drama, Thriller",Impics Productions,United Kingdom,English,1977.0,1970.0,1970s
+103067,The Designated Victim,6.1,19,Released,1971-04-22,15008927,105,2552781,it,2.293,Thriller,Produzioni Cinematografiche Europee (P.C.E.),Italy,Italian,1971.0,1970.0,1970s
+65502,Fools' Parade,7.395,19,Released,1971-08-18,15008927,98,2552781,en,4.42,"Comedy, Drama, Thriller","Columbia Pictures, Stanmore Productions, Penbar Productions",United States of America,"German, English",1971.0,1970.0,1970s
+42471,The Final Programme,5.2,19,Released,1973-10-04,15008927,89,2552781,en,4.18,"Thriller, Science Fiction, Comedy","Anglo-EMI Film Distributors, Goodtimes Enterprises, Gladiole",United Kingdom,"German, English",1973.0,1970.0,1970s
+98134,Nightmare in Badham County,6.3,19,Released,1976-11-05,15008927,100,2552781,en,3.2,"Drama, Action, TV Movie, Crime, Thriller","ABC Circle Films, American Broadcasting Company (ABC)",United States of America,English,1976.0,1970.0,1970s
+68982,Psychic Killer,5.2,19,Released,1975-12-01,15008927,89,2552781,en,3.967,"Horror, Thriller","Syn-Frank Enterprises, Lexington Productions",United States of America,English,1975.0,1970.0,1970s
+91571,And Hope to Die,6.5,19,Released,1972-09-15,15008927,142,2552781,fr,3.878,"Crime, Thriller","Greenwich Film Production, 20th Century Fox","France, Italy",French,1972.0,1970.0,1970s
+74087,Death Carries a Cane,5.4,19,Released,1973-01-05,15008927,84,2552781,it,2.729,"Horror, Mystery, Thriller","Società Europea Films Internazionali Cinematografica (SEFI), Balcázar","Italy, Spain","German, Italian",1973.0,1970.0,1970s
+86508,Love Camp,5.0,19,Released,1977-10-13,15008927,71,2552781,de,3.901,"Adventure, Drama, Thriller",Elite Film,Switzerland,German,1977.0,1970.0,1970s
+64983,Barocco,6.1,19,Released,1976-12-08,15008927,110,2552781,fr,3.143,Thriller,Sunchild Productions,France,,1976.0,1970.0,1970s
+194088,Chess of the Wind,7.2,18,Released,1976-11-01,15008927,100,2552781,fa,2.933,"Drama, Mystery, Thriller",,Iran,Persian,1976.0,1970.0,1970s
+86600,The Internecine Project,6.222,18,Released,1974-07-24,15008927,89,2552781,en,2.107,Thriller,MacLean and Company,"Germany, United Kingdom",English,1974.0,1970.0,1970s
+86979,The Road Builder,6.444,18,Released,1971-02-25,15008927,98,2552781,en,3.251,"Drama, Thriller","Metro-Goldwyn-Mayer British Studios, Youngstreet, Metro-Goldwyn-Mayer",United Kingdom,English,1971.0,1970.0,1970s
+82598,21 Hours at Munich,6.2,18,Released,1976-11-07,15008927,101,2552781,en,3.494,"Drama, Thriller, TV Movie","Moonlight Productions, Filmways Television",United States of America,"Hebrew, English",1976.0,1970.0,1970s
+27393,A Dragonfly for Each Corpse,6.3,18,Released,1975-09-17,15008927,85,2552781,es,3.854,"Crime, Mystery, Thriller",Profilmes,Spain,Spanish,1975.0,1970.0,1970s
+68133,The Norliss Tapes,5.861,18,Released,1973-02-21,15008927,72,2552781,en,2.841,"Horror, TV Movie, Thriller","Dan Curtis Productions, Metromedia Producers Corporation",United States of America,English,1973.0,1970.0,1970s
+119136,Stray Cat Rock: Beat '71,5.9,18,Released,1971-01-03,15008927,87,2552781,ja,3.51,"Thriller, Action, Crime, Drama","Nikkatsu Corporation, Horipro",Japan,Japanese,1971.0,1970.0,1970s
+22020,Black Shampoo,4.6,18,Released,1976-03-05,15008927,82,2552781,en,4.203,"Action, Comedy, Crime, Drama, Thriller",World Amusement Company,United States of America,English,1976.0,1970.0,1970s
+105091,In the Eye of the Hurricane,6.417,18,Released,1971-04-23,15008927,93,2552781,es,2.758,"Romance, Thriller","Arvo Film, Producciones Cinematográficas Orfeo","Italy, Spain",Spanish,1971.0,1970.0,1970s
+93754,Shatter,5.8,18,Released,1974-12-06,15008927,90,2552781,en,1.712,"Action, Thriller","Hammer Film Productions, Shaw Brothers","Hong Kong, United Kingdom",English,1974.0,1970.0,1970s
+104644,A Reflection of Fear,6.6,18,Released,1973-02-12,15008927,89,2552781,en,2.705,"Horror, Thriller",Columbia Pictures,United States of America,English,1973.0,1970.0,1970s
+162042,Riding with Death,2.7,18,Released,1976-01-01,15008927,97,2552781,en,2.282,"Science Fiction, TV Movie, Action, Thriller",,United States of America,English,1976.0,1970.0,1970s
+55300,Are You in the House Alone?,6.5,18,Released,1978-09-20,15008927,96,2552781,en,3.233,"Mystery, Thriller, TV Movie","Charles Fries Productions, Stonehenge Productions",United States of America,English,1978.0,1970.0,1970s
+102699,The Visitors,6.028,18,Released,1972-02-02,15008927,88,2552781,en,3.665,"Drama, Crime, Thriller",Home Free,United States of America,English,1972.0,1970.0,1970s
+206630,"Scream, Pretty Peggy",6.2,18,Released,1973-11-24,15008927,74,2552781,en,2.193,"Drama, Horror, Mystery, Thriller, TV Movie",Universal Television,United States of America,English,1973.0,1970.0,1970s
+133502,"Attention, the Kids Are Watching",6.8,18,Released,1978-04-12,15008927,103,2552781,fr,1.649,"Thriller, Drama",Adel Productions,France,French,1978.0,1970.0,1970s
+71944,How Awful About Allan,6.139,18,Released,1970-09-22,15008927,74,2552781,en,2.595,"Thriller, TV Movie","Aaron Spelling Productions, American Broadcasting Company (ABC)",United States of America,English,1970.0,1970.0,1970s
+40065,Trip with the Teacher,4.1,18,Released,1975-03-03,15008927,91,2552781,en,3.018,Thriller,"United Filmmakers Organization (UFO), Crown International Pictures",United States of America,English,1975.0,1970.0,1970s
+92804,Bigfoot,3.0,18,Released,1970-10-21,15008927,84,2552781,en,4.131,"Horror, Science Fiction, Thriller","Ellman Film Enterprises, Gemini-American Productions",United States of America,English,1970.0,1970.0,1970s
+4790,The Nada Gang,5.9,17,Released,1974-02-06,15008927,132,2552781,fr,2.745,Thriller,"Verona Produzione, Italian International Film, Les Films La Boétie","France, Italy",French,1974.0,1970.0,1970s
+64719,Stray Cat Rock: Machine Animal,6.0,17,Released,1970-11-22,15008927,82,2552781,ja,2.746,"Thriller, Action, Crime, Drama",Nikkatsu Corporation,Japan,Japanese,1970.0,1970.0,1970s
+64649,The Watcher in the Attic,5.8,17,Released,1976-06-12,15008927,76,2552781,ja,4.028,"Romance, Thriller, Horror",Nikkatsu Corporation,Japan,Japanese,1976.0,1970.0,1970s
+101307,Rage,6.8,17,Released,1972-11-22,15008927,100,2552781,en,3.505,"Drama, Thriller",Warner Bros. Pictures,United States of America,English,1972.0,1970.0,1970s
+58080,The Violent Professionals,6.3,17,Released,1973-08-22,15008927,104,2552781,it,2.732,"Thriller, Crime","Dania Film, Champion, Compagnia Cinematografica Champion",Italy,Italian,1973.0,1970.0,1970s
+28147,The Centerfold Girls,5.353,17,Released,1974-08-08,15008927,91,2552781,en,2.965,"Drama, Thriller",,United States of America,English,1974.0,1970.0,1970s
+254026,Rapine,6.2,17,Released,1975-05-14,15008927,114,2552781,es,1.523,"Thriller, Crime","Sindicato de Trabajadores de la Producción Cinematográfica (STPC), Conacine",Mexico,Spanish,1975.0,1970.0,1970s
+4443,Shadowman,5.8,17,Released,1974-11-20,15008927,104,2552781,fr,1.32,"Horror, Thriller","Terra Films, New Line Cinema, SOAT, TF1",France,French,1974.0,1970.0,1970s
+105398,Death Steps in the Dark,5.1,17,Released,1977-02-17,15008927,91,2552781,it,2.975,"Comedy, Crime, Drama, Horror, Thriller","Salaria Film, Dimitri Dimitriadis Film, R.C.R. Cinematografica","Greece, Italy",Italian,1977.0,1970.0,1970s
+105078,Death Occurred Last Night,6.0,17,Released,1970-09-05,15008927,93,2552781,it,3.058,"Crime, Thriller, Drama","Filmes Cinematografica, Lombard Films, Slogan Film, CCC Filmkunst","Germany, Italy",Italian,1970.0,1970.0,1970s
+84324,The Super Cops,6.206,17,Released,1974-03-20,15008927,90,2552781,en,1.995,"Action, Comedy, Crime, Drama, Thriller","Winger, St. Regis Films, Tom Ward Enterprises, Metro-Goldwyn-Mayer",United States of America,English,1974.0,1970.0,1970s
+55762,Sweeney!,7.2,17,Released,1977-01-14,15008927,97,209595,en,2.966,"Action, Crime, Drama, Thriller",Euston Films,United Kingdom,English,1977.0,1970.0,1970s
+39994,Deported Women of the SS Special Section,5.1,17,Released,1976-11-23,15008927,98,2552781,it,15.69,"Drama, Thriller, War",Nucleo Internazionale,Italy,"German, Italian",1976.0,1970.0,1970s
+95375,"Young, Violent, Dangerous",5.941,17,Released,1976-01-01,15008927,100,2552781,it,2.606,"Thriller, Crime, Drama","Stacofilm, C.P.C.",Italy,Italian,1976.0,1970.0,1970s
+68863,The Heroin Busters,6.2,17,Released,1977-08-13,15008927,94,2552781,it,4.441,"Action, Thriller",Cinemaster,Italy,Italian,1977.0,1970.0,1970s
+81772,Concorde Affair,6.6,17,Released,1979-03-23,15008927,96,2552781,it,3.32,"Action, Crime, Thriller, Drama","National Cinematografica, Dania Film",Italy,Italian,1979.0,1970.0,1970s
+161374,Tarantulas: The Deadly Cargo,5.4,17,Released,1977-12-28,15008927,100,2552781,en,3.309,"Adventure, Horror, Thriller, TV Movie, Action",Alan Landsburg Productions,United States of America,English,1977.0,1970.0,1970s
+116138,The Midnight Man,5.588,17,Released,1974-03-07,15008927,119,2552781,en,5.071,"Mystery, Thriller","Norlan Productions, Universal Pictures",United States of America,English,1974.0,1970.0,1970s
+291224,How a Sausage Dog Works,6.324,17,Released,1972-06-01,15008927,8,2552781,pl,0.9,"Animation, Thriller",Studio Miniatur Filmowych,Poland,Polish,1972.0,1970.0,1970s
+29175,Waves of Lust,5.176,17,Released,1975-08-04,15008927,88,2552781,it,3.881,"Thriller, Drama",T.D.L. Cinematografica,Italy,Italian,1975.0,1970.0,1970s
+184804,A Taste of Evil,6.5,17,Released,1971-10-11,15008927,73,2552781,en,2.47,"Thriller, TV Movie, Horror","Aaron Spelling Productions, American Broadcasting Company (ABC)",United States of America,English,1971.0,1970.0,1970s
+27012,Bone,5.882,17,Released,1972-07-01,15008927,95,2552781,en,2.011,"Comedy, Thriller",Larco Productions,United States of America,English,1972.0,1970.0,1970s
+30933,Home for the Holidays,5.5,17,Released,1974-07-13,15008927,73,2552781,en,2.685,"Horror, Thriller, TV Movie","Spelling-Goldberg Productions, ABC Circle Films",United States of America,English,1974.0,1970.0,1970s
+72114,The Groundstar Conspiracy,6.235,17,Released,1972-06-12,15008927,95,2552781,en,2.908,"Action, Mystery, Thriller","Universal Pictures, Hal Roach Studios","Canada, United States of America",English,1972.0,1970.0,1970s
+163549,Sunday in the Country,6.5,16,Released,1974-11-22,15008927,93,2552781,en,3.488,"Drama, Crime, Thriller","Canadian Film Development Corporation (CFDC), Impact Films, Quadrant Films","United Kingdom, Canada",English,1974.0,1970.0,1970s
+81671,L'immoralità,6.4,16,Released,1978-11-20,15008927,109,2552781,it,12.849,"Drama, Thriller","Una Cinecooperativa, Ducale",Italy,Italian,1978.0,1970.0,1970s
+56364,The Pyx,5.1,16,Released,1973-09-08,15008927,108,2552781,en,1.904,"Crime, Drama, Horror, Thriller",,Canada,"English, French",1973.0,1970.0,1970s
+56132,The Mafu Cage,6.8,16,Released,1978-03-19,15008927,102,2552781,en,2.14,"Thriller, Horror",,United States of America,English,1978.0,1970.0,1970s
+97904,The Mad Bomber,5.125,16,Released,1973-04-01,15008927,91,2552781,en,2.605,"Drama, Thriller, Crime",College Productions,United States of America,English,1973.0,1970.0,1970s
+66745,Malibu High,5.25,16,Released,1979-05-01,15008927,92,56000,en,4.151,"Crime, Drama, Thriller","Star Cinema, Crown International Pictures",United States of America,English,1979.0,1970.0,1970s
+97527,The Girl in Room 2A,5.4,16,Released,1974-07-01,15008927,90,2552781,it,1.635,"Horror, Thriller",Euro Italian Film Production,Italy,Italian,1974.0,1970.0,1970s
+97559,Mako: The Jaws of Death,4.094,16,Released,1976-07-01,15008927,86,2552781,en,3.302,"Horror, Thriller","Universal Majestic Inc., Mako Associates, Cannon Group",United States of America,English,1976.0,1970.0,1970s
+86242,The Bermuda Depths,4.9,16,Released,1978-01-27,15008927,97,2552781,en,2.775,"Science Fiction, TV Movie, Adventure, Fantasy, Thriller","Tsuburaya Productions, Rankin/Bass Productions","Japan, United States of America",English,1978.0,1970.0,1970s
+86236,Dying Room Only,6.6,16,Released,1973-09-18,15008927,74,2552781,en,2.267,"Drama, Thriller, TV Movie","Lorimar Productions, American Broadcasting Company (ABC)",United States of America,English,1973.0,1970.0,1970s
+86647,Blue Rita,4.4,16,Released,1977-07-08,15008927,75,2552781,de,4.483,"Action, Thriller",Elite Film,"France, Switzerland",German,1977.0,1970.0,1970s
+99543,Il mostro,6.125,16,Released,1977-01-10,15008927,94,2552781,it,2.344,Thriller,"Alex Cinematografica, UTI Produzioni Associate",Italy,Italian,1977.0,1970.0,1970s
+133980,Dog Lay Afternoon,4.8,16,Released,1976-11-15,15008927,75,2552781,it,5.983,"Drama, Horror, Thriller","I.P.R.A., Valenti",Italy,Italian,1976.0,1970.0,1970s
+71538,Tropic of Cancer,5.031,16,Released,1972-09-30,15008927,90,2552781,it,2.601,"Thriller, Horror","Plata Cinematografica, 14 Luglio Cinematografica",Italy,Italian,1972.0,1970.0,1970s
+70922,Women Behind Bars,4.344,16,Released,1975-01-01,15008927,75,2552781,fr,2.254,"Thriller, Crime",Brux International Pictures,France,French,1975.0,1970.0,1970s
+134171,Mad Enough to Kill,7.0,16,Released,1975-08-20,15008927,97,2552781,fr,2.906,Thriller,"Lira Films, Produzioni Artistiche Internazionali","France, Italy",French,1975.0,1970.0,1970s
+29338,No One Heard the Scream,6.3,16,Released,1973-03-23,15008927,90,2552781,es,3.128,"Horror, Thriller, Crime","P.I.C.A.S.A., Producciones Benito Perojo",Spain,Spanish,1973.0,1970.0,1970s
+104866,Play Motel,5.813,16,Released,1979-01-01,15008927,87,2552781,it,9.523,"Crime, Thriller, Romance",Midia Cinematografica,Italy,"Italian, German",1979.0,1970.0,1970s
+133167,The Victim,5.875,16,Released,1972-11-14,15008927,74,2552781,en,2.99,"Crime, Drama, Horror, Mystery, Thriller, TV Movie","Universal Television, American Broadcasting Company (ABC)",United States of America,English,1972.0,1970.0,1970s
+105111,Naked Girl Killed in the Park,5.9,16,Released,1972-05-29,15008927,92,2552781,it,4.54,"Horror, Mystery, Thriller","Luis Film, Dauro Films","Italy, Spain",Italian,1972.0,1970.0,1970s
+157085,Sex of the Witch,5.1,16,Released,1973-01-01,15008927,80,2552781,it,5.62,"Thriller, Horror","Produzione Cinematografica Universalia, Produzione Cinematografica Universalia",Italy,Italian,1973.0,1970.0,1970s
+18568,The Master Touch,5.6,16,Released,1972-12-08,15008927,112,2552781,it,2.172,"Thriller, Action, Crime","Verona Produzione, Paramount-Orion Filmproduktion","Italy, Germany",English,1972.0,1970.0,1970s
+106730,Sudden Fury,7.125,16,Released,1975-11-07,15008927,92,115000,en,3.512,"Crime, Drama, Thriller",Film Can Production,Canada,English,1975.0,1970.0,1970s
+84423,The House That Cried Murder,5.8,16,Released,1973-12-01,15008927,85,2552781,en,2.764,"Horror, Thriller",Golden Gate Productions,"Canada, United States of America",English,1973.0,1970.0,1970s
+103079,Submersion of Japan,6.781,16,Released,1973-12-29,49651320,143,18596000,ja,7.472,"Thriller, Science Fiction, Drama","Toho Eizo Co., Toho Pictures, TOHO",Japan,Japanese,1973.0,1970.0,1970s
+40345,Delirium,4.567,15,Released,1972-07-05,15008927,102,2552781,it,2.017,"Mystery, Thriller",G.R.P. Cinematografica,Italy,Italian,1972.0,1970.0,1970s
+92853,I Am Afraid,7.0,15,Released,1977-10-06,15008927,120,2552781,it,3.466,"Drama, Thriller",Filmauro,Italy,Italian,1977.0,1970.0,1970s
+89652,Colt 38 Special Squad,7.0,15,Released,1976-07-24,15008927,103,2552781,it,3.442,"Action, Drama, Thriller","European Inc., Rewind Film",Italy,Italian,1976.0,1970.0,1970s
+121301,Like Rabid Dogs,6.5,15,Released,1976-08-02,15008927,98,2552781,it,2.782,Thriller,"Silva 70, Roma International Film",Italy,Italian,1976.0,1970.0,1970s
+90391,When Michael Calls,5.533,15,Released,1972-02-05,15008927,73,2552781,en,4.597,"Horror, Thriller, TV Movie","20th Century Fox Television, Palomar Pictures International",United States of America,English,1972.0,1970.0,1970s
+86194,Drum,5.3,15,Released,1976-07-30,15008927,100,2552781,en,5.389,"History, Action, Thriller, Drama","United Artists, Dino De Laurentiis Company",United States of America,English,1976.0,1970.0,1970s
+105663,Nine Guests for a Crime,5.4,15,Released,1977-01-12,15008927,91,2552781,it,3.184,"Mystery, Thriller, Crime, Horror","International Movies, Rewind Film",Italy,Italian,1977.0,1970.0,1970s
+105666,The Call of Sex,4.7,15,Released,1977-06-25,15008927,88,2552781,es,19.752,Thriller,"Huracán Films, Atlas Films","Colombia, Dominican Republic, Mexico, Spain",Spanish,1977.0,1970.0,1970s
+174383,No Place to Hide,3.7,15,Released,1974-09-12,15008927,80,2552781,en,2.745,"Drama, Crime, Thriller",,United States of America,English,1974.0,1970.0,1970s
+256166,Murder by Natural Causes,7.0,15,Released,1979-02-17,15008927,100,2552781,en,3.073,"Mystery, Crime, TV Movie, Thriller","CBS Entertainment Productions, Richard Levinson / William Link Productions",United States of America,English,1979.0,1970.0,1970s
+105103,"A.A.A. Masseuse, Good-Looking, Offers Her Services",5.4,15,Released,1972-07-28,15008927,85,2552781,it,2.56,Thriller,Tarquinia Internazionale Cinematografica,Italy,Italian,1972.0,1970.0,1970s
+105099,Something Creeping in the Dark,4.867,15,Released,1971-04-15,15008927,95,2552781,it,1.831,"Horror, Thriller","Akla Productions, SWV",Italy,Italian,1971.0,1970.0,1970s
+29547,Massage Parlor Murders,4.2,15,Released,1973-08-31,15008927,80,2552781,en,2.667,"Mystery, Crime, Thriller, Horror",Ambassador Film Distributors,United States of America,English,1973.0,1970.0,1970s
+138223,Forced Entry,4.3,15,Released,1976-06-23,15008927,88,2552781,en,3.972,Thriller,"Kodiak Films, Productions Two",United States of America,English,1976.0,1970.0,1970s
+63112,Plot of Fear,5.4,15,Released,1976-09-17,15008927,98,2552781,it,3.118,"Crime, Mystery, Thriller, Horror","Centro Produzioni Cinematografiche Città di Milano, G.P.E. Enterprises",Italy,Italian,1976.0,1970.0,1970s
+31861,Wandering Ginza Butterfly,6.6,15,Released,1972-04-01,15008927,86,2552781,ja,1.938,"Action, Thriller",Toei Company,Japan,Japanese,1972.0,1970.0,1970s
+37644,All the Kind Strangers,6.1,15,Released,1974-11-12,15008927,73,2552781,en,3.315,"Horror, Thriller, TV Movie",Cinemation Industries,United States of America,English,1974.0,1970.0,1970s
+199655,With Clean Hands,7.3,15,Released,1972-10-29,15008927,95,2552781,ro,1.237,"Thriller, Action, Crime","Bavaria Film International, România Film, Studioul Cinematografic București","Romania, Germany",Romanian,1972.0,1970.0,1970s
+30422,The Killer Is One of Thirteen,6.1,15,Released,1973-01-01,53074,93,2552781,es,1.302,"Mystery, Horror, Thriller","Producciones Internacionales Cinematográficas Asociadas (PICASA), Belén Films",Spain,Spanish,1973.0,1970.0,1970s
+91624,The Last House on the Beach,5.536,14,Released,1978-04-20,15008927,86,2552781,it,2.916,"Drama, Horror, Thriller, Crime",Magirus Film,Italy,Italian,1978.0,1970.0,1970s
+80844,The Other Side of Midnight,6.1,14,Released,1977-06-08,15008927,165,2552781,en,5.738,"Drama, Romance, Thriller","Frank Yablans Presentations, 20th Century Fox",United States of America,English,1977.0,1970.0,1970s
+171308,Baffled!,4.857,14,Released,1972-12-17,15008927,99,2552781,en,2.612,"Science Fiction, Thriller, Mystery, TV Movie","Arena Productions, ITC Entertainment, NBC","United States of America, United Kingdom",English,1972.0,1970.0,1970s
+67441,Rain over Santiago,6.5,14,Released,1975-12-10,15008927,112,2552781,fr,1.966,"Drama, Thriller","Les Films Marquise, Boyana Film, Bulgarofilm","France, Bulgaria","Spanish, French",1975.0,1970.0,1970s
+105429,The Police Are Blundering in the Dark,4.429,14,Released,1975-01-01,15008927,87,2552781,it,1.667,"Crime, Mystery, Science Fiction, Thriller, Horror",O.I.S. Cinematografica,"Italy, Turkey",Italian,1975.0,1970.0,1970s
+106139,Convoy Busters,5.643,14,Released,1978-12-23,15008927,101,2552781,it,2.801,"Action, Thriller, Crime",Atlas,Italy,"French, Italian",1978.0,1970.0,1970s
+145433,Eyewitness,6.5,14,Released,1970-06-05,15008927,91,2552781,en,5.803,Thriller,"Associated British Picture Corporation, Irving Allen Productions",United Kingdom,English,1970.0,1970.0,1970s
+104264,Calling All Police Cars,6.25,14,Released,1975-08-28,15008927,100,2552781,it,1.209,"Crime, Horror, Thriller","Jarama Film, PAC - CAPITOL INTERNATIONAL VIDEO",Italy,Italian,1975.0,1970.0,1970s
+29210,Savage Intruder,5.571,14,Released,1970-01-01,15008927,100,2552781,en,1.445,"Thriller, Horror","Congdon Productions, Full Moon Pictures, Vinegar Syndrome",United States of America,English,1970.0,1970.0,1970s
+248138,The Year of the Plague,5.4,14,Released,1978-02-12,15008927,109,2552781,es,2.176,"Thriller, Science Fiction, Drama","Conacite Dos, Instituto Mexicano de Cinematografía",Mexico,Spanish,1978.0,1970.0,1970s
+304816,Lady Ice,5.071,14,Released,1973-07-13,15008927,93,2552781,en,2.768,"Drama, Crime, Thriller",Tomorrow Entertainment,United States of America,English,1973.0,1970.0,1970s
+68714,The House on Skull Mountain,5.071,14,Released,1974-10-04,15008927,89,2552781,en,2.126,"Horror, Thriller","Chocolate Chip, Pinto, 20th Century Fox",United States of America,English,1974.0,1970.0,1970s
+37415,The Killer Inside Me,4.5,14,Released,1976-10-01,15008927,99,2552781,en,3.131,"Crime, Drama, Thriller",,United States of America,English,1976.0,1970.0,1970s
+52825,Pursuit,5.5,14,Released,1972-12-12,15008927,73,2552781,en,2.739,"Action, Thriller, TV Movie",20th Century Fox Television,United States of America,English,1972.0,1970.0,1970s
+134800,The Screaming Woman,6.679,14,Released,1972-01-29,15008927,74,2552781,en,1.968,"Drama, Horror, Thriller, TV Movie",Universal Television,United States of America,English,1972.0,1970.0,1970s
+94744,The Devil with Seven Faces,4.6,14,Released,1971-12-09,15008927,90,2552781,it,1.449,Thriller,Cine Escalation,Italy,Italian,1971.0,1970.0,1970s

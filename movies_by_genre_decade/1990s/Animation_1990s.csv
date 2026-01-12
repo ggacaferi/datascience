@@ -1,0 +1,457 @@
+id,title,vote_average,vote_count,status,release_date,revenue,runtime,budget,original_language,popularity,genres,production_companies,production_countries,spoken_languages,year,decade,decade_label
+862,Toy Story,7.971,17152,Released,1995-10-30,394400000,81,30000000,en,78.404,"Animation, Adventure, Family, Comedy",Pixar,United States of America,English,1995.0,1990.0,1990s
+8587,The Lion King,8.256,16991,Released,1994-06-24,763455561,89,45000000,en,87.384,"Family, Animation, Drama","Walt Disney Pictures, Walt Disney Feature Animation",United States of America,English,1994.0,1990.0,1990s
+863,Toy Story 2,7.589,12904,Released,1999-10-30,497366869,92,90000000,en,73.516,"Animation, Comedy, Family",Pixar,United States of America,English,1999.0,1990.0,1990s
+812,Aladdin,7.645,10547,Released,1992-11-25,504050219,95,28000000,en,52.027,"Animation, Family, Adventure, Fantasy, Romance","Walt Disney Pictures, Walt Disney Feature Animation",United States of America,English,1992.0,1990.0,1990s
+10020,Beauty and the Beast,7.734,9256,Released,1991-10-22,424967620,84,25000000,en,72.077,"Romance, Family, Animation, Fantasy","Walt Disney Pictures, Silver Screen Partners IV, Walt Disney Feature Animation",United States of America,"French, English",1991.0,1990.0,1990s
+10674,Mulan,7.915,8920,Released,1998-06-18,304320254,88,90000000,en,73.011,"Animation, Family, Adventure","Walt Disney Pictures, Walt Disney Feature Animation",United States of America,"English, Mandarin",1998.0,1990.0,1990s
+9487,A Bug's Life,6.969,8541,Released,1998-11-25,363258859,95,120000000,en,58.168,"Adventure, Animation, Comedy, Family","Pixar, Walt Disney Pictures",United States of America,English,1998.0,1990.0,1990s
+9479,The Nightmare Before Christmas,7.841,8484,Released,1993-10-09,75634409,76,24000000,en,106.816,"Fantasy, Animation, Family","Tim Burton Productions, Skellington Productions Inc., Touchstone Pictures, Walt Disney Pictures",United States of America,English,1993.0,1990.0,1990s
+128,Princess Mononoke,8.338,7228,Released,1997-07-12,169000000,134,23500000,ja,54.696,"Adventure, Fantasy, Animation","Studio Ghibli, Nibariki, dentsu Music And Entertainment, TNDG, Tokuma Shoten, Nippon Television Network Corporation, dentsu",Japan,Japanese,1997.0,1990.0,1990s
+11970,Hercules,7.501,6823,Released,1997-06-20,252712101,93,85000000,en,57.069,"Animation, Family, Fantasy, Adventure, Comedy, Romance","Walt Disney Pictures, Walt Disney Feature Animation",United States of America,"English, Spanish, Greek",1997.0,1990.0,1990s
+37135,Tarzan,7.402,6238,Released,1999-06-18,448191819,88,130000000,en,72.359,"Family, Adventure, Animation, Drama","Walt Disney Pictures, Edgar Rice Burroughs Inc., Walt Disney Feature Animation",United States of America,English,1999.0,1990.0,1990s
+2300,Space Jam,6.835,5608,Released,1996-11-15,250200000,88,80000000,en,27.025,"Family, Animation, Comedy, Science Fiction","Warner Bros. Pictures, Northern Lights Entertainment, Courtside Seats Productions, Warner Bros. Animation",United States of America,English,1996.0,1990.0,1990s
+10530,Pocahontas,6.926,5306,Released,1995-06-14,346079773,81,55000000,en,37.713,"Adventure, Animation, Family, Romance","Walt Disney Pictures, Walt Disney Feature Animation",United States of America,English,1995.0,1990.0,1990s
+10386,The Iron Giant,7.925,5105,Released,1999-08-06,23159305,86,70000000,en,41.39,"Family, Animation, Science Fiction, Drama","Warner Bros. Pictures, Warner Bros. Animation",United States of America,English,1999.0,1990.0,1990s
+9444,Anastasia,7.611,4958,Released,1997-11-20,139804348,94,53000000,en,36.612,"Animation, Family, Fantasy, Adventure","Fox Animation Studios, Fox Family Films, The Big Gun Project, Little Wolf Entertainment, 20th Century Fox",United States of America,"English, Russian, French",1997.0,1990.0,1990s
+10545,The Hunchback of Notre Dame,7.103,4614,Released,1996-06-21,325338851,91,100000000,en,37.775,"Drama, Animation, Family","Walt Disney Pictures, Walt Disney Feature Animation",United States of America,"Latin, English",1996.0,1990.0,1990s
+8916,Antz,6.14,4134,Released,1998-10-02,171757863,83,60000000,en,25.402,"Adventure, Animation, Comedy, Family","DreamWorks Animation, Pacific Data Images, DreamWorks Pictures",United States of America,English,1998.0,1990.0,1990s
+9732,The Lion King II: Simba's Pride,6.941,4130,Released,1998-10-24,0,81,0,en,51.941,"Family, Adventure, Animation, Action","Disney Television Animation, DisneyToon Studios, Walt Disney Pictures",United States of America,English,1998.0,1990.0,1990s
+9837,The Prince of Egypt,7.245,3630,Released,1998-12-16,218613188,99,70000000,en,36.543,"Adventure, Animation, Drama, Family","DreamWorks Animation, DreamWorks Pictures",United States of America,"Hebrew, English",1998.0,1990.0,1990s
+15969,The Return of Jafar,6.242,3203,Released,1994-05-20,0,69,3500000,en,31.587,"Family, Adventure, Animation, Romance",Disney Television Animation,United States of America,English,1994.0,1990.0,1990s
+9323,Ghost in the Shell,7.927,3009,Released,1995-11-18,515905,82,3000000,ja,37.693,"Action, Animation, Science Fiction","Bandai Visual, Production I.G, Kodansha, Manga Entertainment","Japan, United Kingdom",Japanese,1995.0,1990.0,1990s
+11621,Porco Rosso,7.787,2922,Released,1992-07-18,0,94,0,ja,22.171,"Family, Comedy, Animation, Adventure","Studio Ghibli, Walt Disney Studios Home Entertainment",Japan,Japanese,1992.0,1990.0,1990s
+9473,"South Park: Bigger, Longer & Uncut",7.252,2459,Released,1999-06-30,83137603,81,21000000,en,22.369,"Animation, Comedy","Comedy Central Films, Comedy Central, Paramount, Scott Rudin Productions, Warner Bros. Pictures, South Park Studios",United States of America,English,1999.0,1990.0,1990s
+10494,Perfect Blue,8.287,2175,Released,1998-02-28,112536,81,830000,ja,30.077,"Animation, Thriller","Madhouse, Rex Entertainment, Kotobuki Seihan Printing, Asahi Broadcasting Corporation, Fangs Co.",Japan,Japanese,1998.0,1990.0,1990s
+21032,Balto,7.29,1887,Released,1995-12-22,11348324,78,31000000,en,15.431,"Family, Animation, Adventure","Amblin Entertainment, Amblimation, Universal Pictures",United States of America,English,1995.0,1990.0,1990s
+125521,Slayers Return,6.534,1817,Released,1996-08-03,0,60,0,ja,8.294,"Animation, Adventure, Comedy, Fantasy","Toei Animation, J.C.STAFF, Bandai Visual",Japan,Japanese,1996.0,1990.0,1990s
+37797,Whisper of the Heart,7.942,1738,Released,1995-07-15,0,111,0,ja,30.773,"Animation, Drama, Family","Studio Ghibli, Nippon Television Network Corporation, Tokuma Shoten, Hakuhodo",Japan,Japanese,1995.0,1990.0,1990s
+11238,Aladdin and the King of Thieves,6.254,1722,Released,1996-05-20,0,81,0,en,29.257,"Adventure, Animation, Family",Disney Television Animation,United States of America,English,1996.0,1990.0,1990s
+15789,A Goofy Movie,6.981,1592,Released,1995-04-07,35348597,78,18000000,en,20.923,"Romance, Animation, Family, Comedy, Adventure","Walt Disney Pictures, Walt Disney Animation, Phoenix Animation Studios, Pixibox, Walt Disney Animation, Walt Disney Feature Animation","Australia, Canada, France, United States of America",English,1995.0,1990.0,1990s
+18491,Neon Genesis Evangelion: The End of Evangelion,8.339,1379,Released,1997-07-19,20000000,87,0,ja,46.759,"Animation, Science Fiction, Action, Drama","GAINAX, movic, Star Child Recording, TV Tokyo, Production I.G, Kadokawa Shoten, Toei Company, SEGA",Japan,Japanese,1997.0,1990.0,1990s
+10228,Pokémon: The First Movie,6.907,1333,Released,1998-07-18,163644662,85,30000000,ja,20.476,"Animation, Family, Adventure, Fantasy, Action","OLM, Shogakukan Production, TV Tokyo, Pikachu Project '98, Media Factory, Creatures, Nintendo, GAME FREAK, East Japan Marketing & Communications, Shogakukan, Tomy",Japan,Japanese,1998.0,1990.0,1990s
+13761,Pocahontas II: Journey to a New World,5.477,1251,Released,1998-08-04,0,72,0,en,15.737,"Family, Adventure, Animation, Romance",Disney Television Animation,United States of America,English,1998.0,1990.0,1990s
+10539,James and the Giant Peach,6.556,1196,Released,1996-04-12,28946127,79,38000000,en,27.497,"Adventure, Animation, Family, Fantasy","Allied Filmmakers, Walt Disney Pictures",United States of America,English,1996.0,1990.0,1990s
+49948,Fantasia 2000,6.994,1162,Released,1999-12-31,60655420,74,80000000,en,25.748,"Animation, Family, Music",Walt Disney Pictures,United States of America,English,1999.0,1990.0,1990s
+11135,The Rescuers Down Under,6.616,1151,Released,1990-11-16,47431461,77,37931000,en,5.786,"Animation, Adventure, Family, Fantasy","Walt Disney Pictures, Silver Screen Partners IV, Walt Disney Feature Animation",United States of America,English,1990.0,1990.0,1990s
+13929,Geri's Game,7.687,1050,Released,1997-11-24,0,4,0,en,10.741,"Animation, Family","Pixar, Walt Disney Pictures",United States of America,No Language,1997.0,1990.0,1990s
+21348,Kirikou and the Sorceress,7.31,1024,Released,1998-12-09,0,71,4495000,fr,12.902,"Fantasy, Adventure, Animation, Family","Les Armateurs, Monipoly Productions, France 3 Cinéma, RTBF","France, Belgium, Luxembourg",French,1998.0,1990.0,1990s
+14919,Batman: Mask of the Phantasm,7.486,967,Released,1993-12-25,5617391,76,6000000,en,20.015,"Action, Animation, Crime, Mystery",Warner Bros. Family Entertainment,United States of America,English,1993.0,1990.0,1990s
+15080,Only Yesterday,7.363,950,Released,1991-07-20,473110,119,0,ja,21.033,"Animation, Drama, Romance","Studio Ghibli, Studio Fuga",Japan,Japanese,1991.0,1990.0,1990s
+13313,Beauty and the Beast: The Enchanted Christmas,6.172,924,Released,1997-11-11,0,72,0,en,20.354,"Animation, Family, Fantasy",Disney Television Animation,"Canada, United States of America",English,1997.0,1990.0,1990s
+22586,The Swan Princess,6.576,903,Released,1994-11-18,9771658,89,20000000,en,20.896,"Family, Animation, Fantasy, Adventure, Comedy",Rich Animation Studios,United States of America,English,1994.0,1990.0,1990s
+15283,Pom Poko,7.17,902,Released,1994-07-16,0,119,0,ja,20.612,"Adventure, Animation, Fantasy",Studio Ghibli,Japan,Japanese,1994.0,1990.0,1990s
+531,The Wrong Trousers,7.765,863,Released,1993-12-17,0,30,0,en,14.891,"Animation, Comedy, Family",Aardman,United Kingdom,English,1993.0,1990.0,1990s
+10837,DuckTales: The Movie - Treasure of the Lost Lamp,6.747,803,Released,1990-08-03,18115724,74,0,en,20.28,"Adventure, Animation, Family, Comedy, Fantasy",Walt Disney Animation,France,English,1990.0,1990.0,1990s
+34433,Dragon Ball Z: Broly – The Legendary Super Saiyan,7.23,798,Released,1993-03-06,21658982,70,0,ja,54.544,"Animation, Science Fiction, Action","Toei Company, Bird Studios, Toei Animation",Japan,Japanese,1993.0,1990.0,1990s
+12599,Pokémon the Movie 2000,6.675,781,Released,1999-07-17,163649270,84,30000000,ja,22.838,"Adventure, Fantasy, Animation, Science Fiction, Family","Nintendo, OLM, Pikachu Project '99, Shogakukan, TV Tokyo, GAME FREAK, Shogakukan Production, East Japan Marketing & Communications, Tomy, Creatures",Japan,"Japanese, English",1999.0,1990.0,1990s
+530,A Grand Day Out,7.5,752,Released,1990-05-18,0,23,17300,en,20.074,"Animation, Comedy, Family","Aardman, NFTS",United Kingdom,English,1990.0,1990.0,1990s
+21057,Ocean Waves,6.377,750,Released,1993-05-05,0,72,0,ja,24.383,"Animation, Drama, Romance, TV Movie","Studio Ghibli, Tokuma Shoten, J.C.STAFF, Nippon Television Network Corporation",Japan,Japanese,1993.0,1990.0,1990s
+18937,Quest for Camelot,6.84,739,Released,1998-05-15,38172500,86,40000000,en,20.075,"Fantasy, Animation, Drama, Romance, Family","Warner Bros. Pictures, Warner Bros. Animation",United States of America,English,1998.0,1990.0,1990s
+39103,Dragon Ball Z: The Return of Cooler,6.487,732,Released,1992-03-07,19581369,46,0,ja,31.953,"Action, Animation, Science Fiction","Toei Company, Bird Studios, Toei Animation",Japan,"English, Japanese",1992.0,1990.0,1990s
+39107,Dragon Ball Z: Fusion Reborn,7.458,726,Released,1995-03-04,23500000,55,0,ja,43.007,"Animation, Action, Fantasy, Science Fiction","Toei Company, Bird Studios, Toei Animation",Japan,Japanese,1995.0,1990.0,1990s
+532,A Close Shave,7.536,711,Released,1995-04-10,0,30,0,en,11.942,"Family, Animation, Comedy",Aardman,United Kingdom,English,1995.0,1990.0,1990s
+15139,The Pagemaster,6.382,687,Released,1994-11-23,13670688,75,27000000,en,18.292,"Family, Fantasy, Science Fiction, Animation","20th Century Fox, Turner Pictures",United States of America,English,1994.0,1990.0,1990s
+13151,Scooby-Doo on Zombie Island,7.706,664,Released,1998-09-22,0,77,0,en,24.959,"Animation, Mystery, Family, Horror","Hanna-Barbera Productions, Warner Bros. Family Entertainment",United States of America,English,1998.0,1990.0,1990s
+10380,An American Tail: Fievel Goes West,6.31,663,Released,1991-11-21,40766041,75,0,en,22.271,"Adventure, Animation, Family, Western","Amblin Entertainment, Universal Pictures, Amblimation",United States of America,English,1991.0,1990.0,1990s
+14239,Cool World,5.535,644,Released,1992-07-10,14110589,102,30000000,en,18.283,"Animation, Comedy, Fantasy","Paramount, Bakshi Animation",United States of America,English,1992.0,1990.0,1990s
+39108,Dragon Ball Z: Wrath of the Dragon,7.249,629,Released,1995-07-15,24000000,51,0,ja,58.315,"Animation, Action, Science Fiction","Toei Company, Bird Studios, Toei Animation",Japan,Japanese,1995.0,1990.0,1990s
+3179,Beavis and Butt-Head Do America,6.609,612,Released,1996-12-15,63118386,80,12000000,en,18.602,"Animation, Comedy","Paramount, Geffen Pictures, MTV Films",United States of America,English,1996.0,1990.0,1990s
+44251,Dragon Ball Z: Broly – Second Coming,6.697,591,Released,1994-03-12,24200000,48,0,ja,54.021,"Animation, Action, Science Fiction","Toei Company, Bird Studios, Toei Animation",Japan,Japanese,1994.0,1990.0,1990s
+39323,Dragon Ball Z: Bardock - The Father of Goku,7.527,586,Released,1990-10-17,0,48,0,ja,64.446,"Animation, Action, Science Fiction, Drama, Fantasy","Bird Studios, Toei Animation, Toei Company",Japan,Japanese,1990.0,1990.0,1990s
+15400,Mickey's Once Upon a Christmas,7.078,585,Released,1999-10-31,0,66,0,en,16.452,"Animation, Family, Comedy",Disney Television Animation,United States of America,English,1999.0,1990.0,1990s
+49992,Lucky and Zorba,7.678,581,Released,1998-12-22,0,75,0,it,10.607,"Family, Animation",Cecchi Gori Group Tiger Cinematografica,Italy,"Danish, Italian",1998.0,1990.0,1990s
+24752,Dragon Ball Z: Cooler's Revenge,6.908,579,Released,1991-07-20,16331742,48,0,ja,41.236,"Action, Animation, Science Fiction","Toei Animation, Toei Company",Japan,"English, Japanese",1991.0,1990.0,1990s
+14282,Ninja Scroll,7.8,541,Released,1993-06-05,0,94,60000000,ja,22.225,"Fantasy, Adventure, Animation","Madhouse, Animate Film, JVC, movic",Japan,Japanese,1993.0,1990.0,1990s
+9369,Asterix Conquers America,6.201,537,Released,1994-09-29,0,85,0,fr,19.015,"Family, Animation, Adventure, Comedy","Extrafilm, Milimetros, Hahn Film AG, StudioCanal, 20th Century Fox","France, Germany, Spain","German, French, English",1994.0,1990.0,1990s
+22582,Tom and Jerry: The Movie,6.266,522,Released,1992-10-01,0,84,35,en,15.938,"Family, Animation, Comedy","Film Roman, Live Entertainment, WMG Film, Turner Entertainment, Miramax","Germany, United States of America",English,1992.0,1990.0,1990s
+14444,The Rugrats Movie,6.165,519,Released,1998-11-20,100491683,79,30000000,en,21.571,"Family, Animation, Comedy, Adventure","Klasky-Csupo, Nickelodeon Movies, Paramount",United States of America,English,1998.0,1990.0,1990s
+15997,The Land Before Time II: The Great Valley Adventure,6.255,515,Released,1994-12-12,0,73,0,en,20.054,"Animation, Adventure, Family","Universal Cartoon Studios, AKOM Production Company","South Korea, United States of America",English,1994.0,1990.0,1990s
+13225,FernGully: The Last Rainforest,6.324,515,Released,1992-04-10,32710894,76,24000000,en,15.408,"Family, Fantasy, Animation, Adventure","Kroyer Films, Youngheart Productions, FAI Films","Australia, United States of America",English,1992.0,1990.0,1990s
+39101,Dragon Ball Z: The Tree of Might,6.485,494,Released,1990-06-07,15000000,61,0,ja,32.081,"Action, Animation, Science Fiction",Toei Animation,Japan,"English, Japanese",1990.0,1990.0,1990s
+39105,Dragon Ball Z: Bojack Unbound,7.084,487,Released,1993-07-10,20100000,51,0,ja,42.0,"Action, Animation, Science Fiction",Toei Animation,Japan,Japanese,1993.0,1990.0,1990s
+39104,Dragon Ball Z: Super Android 13!,6.843,487,Released,1992-07-11,18554927,46,0,ja,37.598,"Action, Animation, Science Fiction","Toei Animation, Bird Studios, Toei Company",Japan,Japanese,1992.0,1990.0,1990s
+39324,Dragon Ball Z: The History of Trunks,7.5,476,Released,1993-02-24,0,48,0,ja,31.435,"Animation, Action, Science Fiction","Fuji Television Network, Toei Company",Japan,Japanese,1993.0,1990.0,1990s
+39106,Dragon Ball Z: Bio-Broly,5.735,466,Released,1994-07-09,19500000,50,0,ja,34.262,"Animation, Action, Science Fiction","Toei Company, Bird Studios, Toei Animation",Japan,Japanese,1994.0,1990.0,1990s
+39102,Dragon Ball Z: Lord Slug,6.438,463,Released,1991-03-19,16400000,52,0,ja,36.165,"Action, Animation, Science Fiction",Toei Animation,Japan,"English, Japanese",1991.0,1990.0,1990s
+28032,Thumbelina,6.427,454,Released,1994-03-29,11373501,86,28000000,en,16.267,"Animation, Family, Fantasy, Romance, Music","Warner Bros. Pictures, Sullivan Bluth Studios, Warner Bros. Family Entertainment","Ireland, United States of America",English,1994.0,1990.0,1990s
+16198,My Neighbors the Yamadas,7.001,447,Released,1999-07-17,0,104,0,ja,20.966,"Animation, Family","Studio Ghibli, Hakuhodo DY Media Partners",Japan,Japanese,1999.0,1990.0,1990s
+39100,Dragon Ball Z: The World's Strongest,6.502,433,Released,1990-03-10,18000000,60,0,ja,30.166,"Action, Animation, Science Fiction","Toei Company, Toei Animation",Japan,"Japanese, English",1990.0,1990.0,1990s
+20235,Belle's Magical World,6.166,427,Released,1998-02-16,0,92,0,en,15.404,"Animation, Family",Disney Television Animation,United States of America,English,1998.0,1990.0,1990s
+823,Jin-Roh: The Wolf Brigade,7.403,413,Released,1999-11-17,0,102,0,ja,17.421,"Animation, Science Fiction, Thriller","Bandai Visual, Production I.G, ING",Japan,Japanese,1999.0,1990.0,1990s
+15805,Batman & Mr. Freeze: SubZero,6.892,393,Released,1998-02-11,0,67,0,en,18.855,"Animation, Action, Crime","DC Comics, Warner Bros. Animation",United States of America,English,1998.0,1990.0,1990s
+21832,Neon Genesis Evangelion: Death and Rebirth,7.469,383,Released,1997-03-15,0,101,0,ja,17.667,"Drama, Science Fiction, Animation","GAINAX, Production I.G",Japan,Japanese,1997.0,1990.0,1990s
+17681,Scooby-Doo! and the Witch's Ghost,7.365,379,Released,1999-11-05,0,70,0,en,45.21,"Animation, Comedy, Mystery, Family, Fantasy","Hanna-Barbera Productions, Warner Bros. Animation, Mook Animation","Japan, United States of America",English,1999.0,1990.0,1990s
+18890,We're Back! A Dinosaur's Story,6.004,373,Released,1993-11-24,9317021,72,0,en,12.051,"Animation, Science Fiction, Family","Amblin Entertainment, Amblimation, Universal Pictures",United States of America,English,1993.0,1990.0,1990s
+42994,Memories,7.435,367,Released,1995-12-23,0,113,0,ja,40.456,"Fantasy, Animation, Science Fiction","Bandai Visual, Shochiku, Madhouse, Kodansha, STUDIO4℃",Japan,Japanese,1995.0,1990.0,1990s
+19004,The Land Before Time III: The Time of the Great Giving,6.163,358,Released,1995-03-16,0,70,0,en,12.344,"Animation, Adventure, Family","Universal Cartoon Studios, AKOM Production Company","South Korea, United States of America",English,1995.0,1990.0,1990s
+14903,Pooh's Grand Adventure: The Search for Christopher Robin,7.134,325,Released,1997-08-05,0,76,0,en,13.486,"Animation, Family, Adventure","Disney Television Animation, DisneyToon Studios",United States of America,English,1997.0,1990.0,1990s
+19164,The Land Before Time IV: Journey Through the Mists,6.175,314,Released,1996-11-01,0,74,0,en,13.221,"Adventure, Animation, Comedy, Family","Universal Cartoon Studios, AKOM Production Company","South Korea, United States of America",English,1996.0,1990.0,1990s
+39148,Dragon Ball: The Path to Power,7.346,309,Released,1996-03-04,0,80,0,ja,23.76,"Animation, Adventure, Fantasy",Toei Animation,Japan,Japanese,1996.0,1990.0,1990s
+19165,The Land Before Time V: The Mysterious Island,6.162,296,Released,1997-09-12,0,74,0,en,16.938,"Animation, Family, Adventure","Universal Cartoon Studios, AKOM Production Company","South Korea, United States of America",English,1997.0,1990.0,1990s
+18095,Dragon Ball GT: A Hero's Legacy,6.747,290,Released,1997-03-26,0,45,0,ja,56.565,"Animation, Family, Fantasy",Toei Animation,Japan,Japanese,1997.0,1990.0,1990s
+54113,The Swan Princess: Escape from Castle Mountain,6.059,271,Released,1997-06-19,273644,71,0,en,13.03,"Family, Fantasy, Animation, Romance","Rich Animation Studios, Swan II LLC, NEST Family Entertainment",United States of America,English,1997.0,1990.0,1990s
+17337,The Land Before Time VI: The Secret of Saurus Rock,6.08,251,Released,1998-12-01,0,77,0,en,10.233,"Animation, Adventure, Family","Universal Cartoon Studios, AKOM Production Company","South Korea, United States of America",English,1998.0,1990.0,1990s
+19042,All Dogs Go to Heaven 2,5.886,245,Released,1996-03-29,8620678,82,0,en,15.902,"Romance, Animation, Family, Adventure, Fantasy",Metro-Goldwyn-Mayer,United States of America,English,1996.0,1990.0,1990s
+20421,Rock-A-Doodle,6.226,243,Released,1991-08-02,11657385,77,18000000,en,13.7,"Comedy, Family, Animation, Fantasy, Music","Goldcrest, Sullivan Bluth Studios, Samuel Goldwyn Company","Ireland, United Kingdom, United States of America",English,1991.0,1990.0,1990s
+28302,The Swan Princess: The Mystery of the Enchanted Kingdom,6.008,236,Released,1998-08-04,0,71,0,en,10.374,"Family, Fantasy, Animation, Mystery","Rich Animation Studios, Swan III, NEST Family Entertainment","South Korea, United States of America",English,1998.0,1990.0,1990s
+12613,Street Fighter II: The Animated Movie,7.011,220,Released,1994-08-06,0,101,0,ja,16.03,"Animation, Action","Group TAC, CAPCOM, Sony Music Entertainment (Japan)",Japan,"English, Japanese",1994.0,1990.0,1990s
+17074,The Batman Superman Movie: World's Finest,7.346,211,Released,1997-10-04,0,64,0,en,10.625,"Action, Animation, TV Movie, Science Fiction","Warner Bros. Animation, Warner Bros. Television, DC Comics",United States of America,English,1997.0,1990.0,1990s
+21422,Detective Conan: The Time Bombed Skyscraper,7.3,203,Released,1997-04-19,9107390,95,0,ja,25.435,"Adventure, Mystery, Animation","TOHO, Kyokuichi-Tokyo Movie",Japan,Japanese,1997.0,1990.0,1990s
+25831,The Prince and the Pauper,6.7,194,Released,1990-11-16,0,25,0,en,11.248,"Animation, Comedy, Family","Walt Disney Pictures, Walt Disney Feature Animation",United States of America,English,1990.0,1990.0,1990s
+19594,Bartok the Magnificent,6.021,193,Released,1999-09-07,0,68,0,en,11.606,"Animation, Comedy, Family, Fantasy, Music",Fox Animation Studios,United States of America,English,1999.0,1990.0,1990s
+17189,Battle Angel,6.793,181,Released,1993-06-21,0,54,0,ja,11.558,"Animation, Action, Science Fiction","KSS, Atelier BWCA, Sound Box, Madhouse, Animate Film, movic",Japan,Japanese,1993.0,1990.0,1990s
+17009,Jetsons: The Movie,5.928,174,Released,1990-06-06,0,82,0,en,10.53,"Animation, Comedy, Family, Science Fiction",Hanna-Barbera Productions,United States of America,English,1990.0,1990.0,1990s
+21452,Detective Conan: The Fourteenth Target,7.1,173,Released,1998-04-19,16330622,100,0,ja,14.163,"Adventure, Animation, Crime, Family, Mystery","TOHO, Kyokuichi-Tokyo Movie",Japan,Japanese,1998.0,1990.0,1990s
+64202,Batman Beyond: The Movie,7.316,171,Released,1999-01-10,0,41,0,en,7.887,"Animation, Action, Family, Science Fiction, TV Movie","DC Comics, Warner Bros. Television, Warner Bros. Animation",United States of America,English,1999.0,1990.0,1990s
+24662,Cats Don't Dance,7.178,166,Released,1997-03-26,3566637,75,32000000,en,15.28,"Animation, Comedy, Family, Music","David Kirschner Productions, Warner Bros. Pictures, Turner Feature Animation, Warner Bros. Animation",United States of America,English,1997.0,1990.0,1990s
+18143,She and Her Cat,6.597,160,Released,1999-10-01,0,5,0,ja,8.545,Animation,Shinkai Makoto,Japan,Japanese,1999.0,1990.0,1990s
+33719,Rudolph the Red-Nosed Reindeer: The Movie,6.083,156,Released,1998-10-16,113484,83,10000000,en,9.433,"Animation, Family, Music","GoodTimes Entertainment, Golden Books Family Entertainment, Tundra Productions","United Kingdom, United States of America",English,1998.0,1990.0,1990s
+31473,An American Tail: The Treasure of Manhattan Island,6.247,152,Released,1998-11-16,0,78,0,en,11.065,"Family, Animation, Adventure",Universal Pictures,United States of America,"Czech, English",1998.0,1990.0,1990s
+36107,More,7.652,151,Released,1998-09-01,0,6,0,en,4.208,"Animation, Science Fiction","Large Format Cinema, Bad Clams Productions, Flemington Pictures, Swell Productions",United States of America,No Language,1998.0,1990.0,1990s
+37100,Sailor Moon R: The Movie,7.9,148,Released,1993-12-05,12307555,61,0,ja,22.611,"Animation, Romance, Action, Fantasy","Toei Animation, TV Asahi",Japan,Japanese,1993.0,1990.0,1990s
+9742,Werner - Beinhart!,6.578,147,Released,1990-11-29,0,93,0,de,8.848,"Animation, Comedy, Action","Constantin Film, TFC Trickompany Filmproduktion",Germany,German,1990.0,1990.0,1990s
+28808,Detective Conan: The Last Wizard of the Century,7.2,144,Released,1999-04-17,22951145,100,0,ja,14.558,"Animation, Thriller, Mystery","TOHO, Kyokuichi-Tokyo Movie",Japan,Japanese,1999.0,1990.0,1990s
+38577,The Old Man and the Sea,7.7,140,Released,1999-07-03,0,22,0,ru,9.742,"Animation, Adventure, Drama","IMAX, Panorama Studio, Ogden Entertainment Company, Dentsu Tec, NHK, IMAGICA, Les productions Pascal Blais","Canada, Japan, Russia",English,1999.0,1990.0,1990s
+10840,On Your Mark,7.301,134,Released,1995-07-15,0,7,0,ja,13.774,"Animation, Drama, Science Fiction, Music",Studio Ghibli,Japan,No Language,1995.0,1990.0,1990s
+3126,Alvin and the Chipmunks Meet Frankenstein,6.782,133,Released,1999-09-28,0,78,0,en,13.911,"Animation, Comedy","Universal Cartoon Studios, Bagdasarian Productions",United States of America,English,1999.0,1990.0,1990s
+26945,Cardcaptor Sakura: The Movie,7.678,132,Released,1999-08-21,0,81,0,ja,13.99,"Fantasy, Animation, Adventure, Action, Drama","Shelty, Bandai Visual, NHK Enterprises, NHK, Madhouse",Japan,Japanese,1999.0,1990.0,1990s
+13351,Scooby-Doo! in Arabian Nights,7.458,131,Released,1994-09-03,0,69,0,en,11.666,"Family, Fantasy, Animation, TV Movie, Music, Mystery, Adventure","Hanna-Barbera Productions, Taft Broadcasting",United States of America,English,1994.0,1990.0,1990s
+35614,A Troll in Central Park,5.077,130,Released,1994-10-07,71368,76,23000000,en,11.95,"Fantasy, Animation, Science Fiction, Family","Warner Bros. Pictures, Sullivan Bluth Studios",United States of America,English,1994.0,1990.0,1990s
+28460,Sailor Moon SuperS: The Movie: Black Dream Hole,8.06,125,Released,1995-12-23,0,60,0,ja,19.58,"Animation, Fantasy, Action, Romance, Comedy",Toei Animation,Japan,Japanese,1995.0,1990.0,1990s
+48874,A Flintstones Christmas Carol,6.5,124,Released,1994-11-24,0,70,0,en,8.754,"Animation, Comedy, Family, TV Movie",Hanna-Barbera Productions,United States of America,English,1994.0,1990.0,1990s
+27653,An American Tail: The Mystery of the Night Monster,6.266,122,Released,1999-02-04,0,78,0,en,10.685,"Adventure, Fantasy, Animation, Mystery, Family","Universal Pictures, Universal Cartoon Studios",United States of America,"Czech, English",1999.0,1990.0,1990s
+30575,Sailor Moon S the Movie: Hearts in Ice,7.794,119,Released,1994-12-04,9940717,60,0,ja,25.042,"Animation, Fantasy, Action, Romance, Comedy","TV Asahi, Toei Animation",Japan,Japanese,1994.0,1990.0,1990s
+33539,Once Upon a Forest,6.621,116,Released,1993-06-18,6582052,71,13000000,en,13.718,"Animation, Family, Adventure","Hanna-Barbera Productions, HTV Cymru Wales","Argentina, Canada, Denmark, Spain, Taiwan, United Kingdom, United States of America",English,1993.0,1990.0,1990s
+270768,Daredevil vs. Spider-Man,7.4,111,Released,1994-11-19,0,80,0,en,7.294,"Animation, Adventure, Action",,United States of America,English,1994.0,1990.0,1990s
+18881,Kite,6.632,110,Released,1998-02-25,0,50,0,ja,19.494,"Animation, Crime, Action, Thriller","ARMS, Green Bunny, Studio Beam",Japan,"Japanese, English",1998.0,1990.0,1990s
+53064,Midori,6.271,109,Released,1992-05-02,0,48,0,ja,21.541,"Animation, Drama, Horror, Romance",Kiryûkan,Japan,Japanese,1992.0,1990.0,1990s
+54648,The Pebble and the Penguin,5.208,108,Released,1995-04-12,3983912,74,28000000,en,11.659,"Animation, Adventure, Family","Metro-Goldwyn-Mayer, Sullivan Bluth Studios","Ireland, United States of America",English,1995.0,1990.0,1990s
+8983,Felidae,6.495,107,Released,1994-11-03,0,82,0,de,5.879,"Animation, Mystery, Thriller, Horror","Fontana Film, TFC Trickompany Filmproduktion, Senator Film",Germany,German,1994.0,1990.0,1990s
+26672,The Thief and the Cobbler,7.0,104,Released,1993-09-23,669276,72,28000000,en,13.432,"Adventure, Fantasy, Animation, Family","Allied Filmmakers, Richard Williams Productions, Miramax",United Kingdom,English,1993.0,1990.0,1990s
+60316,Food,7.712,104,Released,1992-06-08,0,16,0,cs,5.083,"Animation, Comedy",,"Czechoslovakia, United Kingdom",No Language,1992.0,1990.0,1990s
+299963,Dragon Ball Z: Gather Together! Goku's World,7.071,99,Released,1992-09-17,0,26,0,ja,24.642,"Action, Animation, Adventure",Toei Animation,Japan,Japanese,1992.0,1990.0,1990s
+9514,Werner - Eat my dust,5.939,98,Released,1996-06-27,0,85,0,de,6.386,"Animation, Comedy, Action","Constantin Film, TFC Trickompany Filmproduktion",Germany,German,1996.0,1990.0,1990s
+52989,How the Toys Saved Christmas,7.258,97,Released,1996-12-05,0,92,0,it,7.05,"Family, Animation","Alpha-Film (II), Lanterna Magica, Monipoly Productions, Fama Film","Italy, Switzerland, Germany, Luxembourg",Italian,1996.0,1990.0,1990s
+47288,The King and I,5.422,96,Released,1999-03-19,12000000,87,25000000,en,9.24,"Animation, Drama, Family","NEST Family Entertainment, Rich Animation Studios, Morgan Creek",United States of America,English,1999.0,1990.0,1990s
+35648,Roujin Z,6.484,96,Released,1991-09-14,0,80,0,ja,16.304,"Animation, Drama, Science Fiction","Tokyo Theatres Company, Sony Music Entertainment, movic, Kadokawa Shoten, TV Asahi, Aniplex, APPP Company",Japan,Japanese,1991.0,1990.0,1990s
+30785,Evil Toons,4.828,96,Released,1992-01-08,0,83,140000,en,12.177,"Comedy, Horror, Animation","American Independent Productions, Curb/Esquire Films",United States of America,English,1992.0,1990.0,1990s
+14572,Patlabor 2: The Movie,7.194,93,Released,1993-08-07,0,113,2000000,ja,10.532,"Animation, Science Fiction, Action, Thriller","Production I.G, Bandai Visual, TFC, ING",Japan,Japanese,1993.0,1990.0,1990s
+51985,An All Dogs Christmas Carol,5.821,92,Released,1998-11-17,0,73,0,en,8.354,"Animation, Family, Comedy",Metro-Goldwyn-Mayer,United States of America,English,1998.0,1990.0,1990s
+37021,Ranma ½: The Movie 2 — The Battle of Togenkyo: Rescue the Brides!,8.054,92,Released,1992-08-02,0,63,0,ja,25.191,"Action, Comedy, Animation","Studio Deen, VIZ Media",Japan,Japanese,1992.0,1990.0,1990s
+16508,Doug's 1st Movie,5.354,89,Released,1999-03-26,0,77,0,en,12.296,"Animation, Family, Comedy","Walt Disney Pictures, Jumbo Pictures",United States of America,English,1999.0,1990.0,1990s
+56828,Dexter's Laboratory: Ego Trip,7.385,87,Released,1999-12-17,0,50,0,en,6.377,"Animation, Comedy, Family, Science Fiction",,,"English, Spanish",1999.0,1990.0,1990s
+73901,Animaniacs: Wakko's Wish,7.161,87,Released,1999-12-20,0,80,0,en,9.956,"Animation, Music, Comedy","Rough Draft Studios, Amblin Entertainment, Warner Bros. Pictures","United States of America, South Korea",English,1999.0,1990.0,1990s
+28042,Frosty Returns,5.5,86,Released,1992-12-01,0,24,0,en,7.483,"Animation, Family, TV Movie","Bill Melendez Productions, CBS Entertainment Productions, Classic Media",United States of America,English,1992.0,1990.0,1990s
+13664,Annabelle's Wish,6.506,86,Released,1997-10-21,0,54,0,en,7.825,"Family, Animation, Music, Adventure","Hallmark Entertainment, Ralph Edwards Productions",United States of America,English,1997.0,1990.0,1990s
+20378,The Brave Little Toaster to the Rescue,5.94,84,Released,1997-11-01,0,74,0,en,7.006,"Animation, Comedy, Family, Fantasy","Hyperion Pictures, The Kushner-Locke Company",United States of America,English,1997.0,1990.0,1990s
+32531,Billy's Balloon,6.361,83,Released,1998-10-01,0,6,0,en,3.416,"Animation, Comedy, Thriller",Bitter Films,United States of America,No Language,1998.0,1990.0,1990s
+28697,Fatal Fury: The Motion Picture,7.638,80,Released,1994-07-16,0,95,0,ja,10.014,"Action, Animation, Fantasy","Studio Wombat, Fuji Television Network, Pony Canyon, NAS",Japan,Japanese,1994.0,1990.0,1990s
+9496,Werner - Volles Rooäää!!!,5.481,78,Released,1999-09-16,0,77,0,de,4.727,"Animation, Comedy, Action","Hahn Film AG, Achterbahn AG, Constantin Film",Germany,German,1999.0,1990.0,1990s
+16767,Spriggan,6.0,78,Released,1998-09-05,25824,90,0,ja,13.073,"Action, Animation, Science Fiction","TBS, Bandai Visual, STUDIO4℃",Japan,Japanese,1998.0,1990.0,1990s
+37024,Ranma ½: The Movie — The Battle of Nekonron: The Fight to Break the Rules!,7.266,77,Released,1991-11-02,0,74,0,ja,20.345,"Animation, Comedy, Action, Romance","Studio Deen, VIZ Media, Kitty Films","Japan, United States of America",Japanese,1991.0,1990.0,1990s
+50410,Spider-Man: The Venom Saga,6.773,77,Released,1994-06-07,0,95,0,en,6.314,Animation,,,English,1994.0,1990.0,1990s
+65931,Manuelita,6.623,77,Released,1999-07-08,9100000,86,5000000,es,5.765,"Animation, Family, Comedy, Adventure","Columbia Pictures of Argentina, SCOPE Pictures, Alliance Atlantis",Argentina,Spanish,1999.0,1990.0,1990s
+39977,Rurouni Kenshin: Requiem for the Ishin Patriots,7.026,77,Released,1997-12-20,0,91,0,ja,14.139,"Animation, Action, Fantasy",Studio Deen,Japan,Japanese,1997.0,1990.0,1990s
+23998,"It's Christmastime Again, Charlie Brown",6.026,76,Released,1992-11-27,0,22,0,en,12.261,"Animation, TV Movie, Family","Lee Mendelson Film Productions, Bill Melendez Productions, Charles M. Schulz Creative Associates, United Media Productions",United States of America,English,1992.0,1990.0,1990s
+17433,Street Fighter Alpha: The Movie,6.375,76,Released,1999-12-22,0,100,0,ja,10.485,"Action, Animation","Group TAC, CAPCOM, Plum",Japan,Japanese,1999.0,1990.0,1990s
+857862,Evangelion: Death (True)²,6.8,73,Released,1998-03-07,0,69,0,ja,12.583,"Animation, Science Fiction, Action, Drama","GAINAX, Tatsunoko Production, Toei Company",Japan,Japanese,1998.0,1990.0,1990s
+20377,The Brave Little Toaster Goes to Mars,5.63,73,Released,1998-05-19,0,73,0,en,9.732,"Animation, Family","The Kushner-Locke Company, Hyperion Pictures",United States of America,English,1998.0,1990.0,1990s
+97787,Digimon Adventure,7.671,73,Released,1999-03-06,20000000,20,0,ja,10.767,"Animation, Adventure, Action, Fantasy",Toei Animation,Japan,Japanese,1999.0,1990.0,1990s
+59892,Conspirators of Pleasure,6.9,71,Released,1996-10-17,0,83,0,cs,4.729,"Drama, Animation, Comedy","Cominici, ATHANOR, Delfilm","Czech Republic, Switzerland, United Kingdom","Czech, No Language",1996.0,1990.0,1990s
+36257,Tiny Toon Adventures: How I Spent My Vacation,6.704,71,Released,1992-03-11,0,80,350000,en,7.349,"Adventure, Animation, Comedy, Family","Warner Bros. Television, Amblin Entertainment, Warner Bros. Animation",United States of America,"Spanish, English",1992.0,1990.0,1990s
+20756,The Secret of NIMH 2: Timmy to the Rescue,4.601,69,Released,1998-12-22,0,66,6000000,en,8.188,"Animation, Family","Metro-Goldwyn-Mayer, Wang Film Productions",United States of America,English,1998.0,1990.0,1990s
+261339,Winnie the Pooh: Seasons of Giving,6.724,67,Released,1999-11-08,0,70,0,en,7.488,"Animation, Family",,United States of America,English,1999.0,1990.0,1990s
+13759,The Nutcracker Prince,6.439,66,Released,1990-11-21,0,75,0,en,8.219,"Animation, Family","Lacewood Productions, Hinton Animation Studios, The Ontario Film Development Corporation, Allied Filmmakers",Canada,English,1990.0,1990.0,1990s
+22466,Rover Dangerfield,5.341,66,Released,1991-07-01,0,74,0,en,8.126,"Animation, Comedy, Family","Hyperion Pictures, Warner Bros. Pictures",United States of America,English,1991.0,1990.0,1990s
+18919,Faust,7.469,65,Released,1994-09-10,0,97,0,cs,5.516,"Animation, Fantasy, Drama","BBC, ATHANOR, Heart of Europe Prague K Productions, Kominsk, Lumen Films, Pandora Cinema, CNC","Czech Republic, France, United Kingdom","Czech, Latin",1994.0,1990.0,1990s
+67166,Runaway Brain,6.5,64,Released,1995-08-11,0,8,0,en,5.292,"Horror, Animation, Comedy","Walt Disney Pictures, Walt Disney Feature Animation",United States of America,English,1995.0,1990.0,1990s
+19738,Revolutionary Girl Utena: The Adolescence of Utena,7.5,64,Released,1999-08-14,0,85,998000,ja,10.231,"Animation, Fantasy, Action, Romance","J.C.STAFF, King Records, movic, Shogakukan, Shôjo Kakumei Utena Production Co., Star Child Recording, TV Tokyo, Tokyo Laboratory",Japan,Japanese,1999.0,1990.0,1990s
+423336,The Scooby-Doo Project,8.5,64,Released,1999-10-31,0,20,0,en,6.033,"Animation, Mystery, Horror, Comedy",,United States of America,English,1999.0,1990.0,1990s
+45278,Yu Yu Hakusho: The Movie - The Golden Seal,7.659,63,Released,1993-07-10,0,30,0,ja,8.879,"Animation, Action, Adventure, Comedy",Pierrot,Japan,Japanese,1993.0,1990.0,1990s
+83202,Roller Coaster Rabbit,6.587,63,Released,1990-06-15,0,7,0,en,5.781,"Family, Comedy, Animation","Amblin Entertainment, Touchstone Pictures",United States of America,"German, English",1990.0,1990.0,1990s
+9497,Kleines Arschloch - Der Film,5.352,61,Released,1997-03-06,0,82,0,de,3.564,"Animation, Comedy","Senator Film, TFC Trickompany Filmproduktion",Germany,German,1997.0,1990.0,1990s
+343693,Aladdin,6.057,61,Released,1992-04-27,0,49,0,en,5.747,"Animation, Fantasy, Family, Adventure","American Film Investment Corporation, Golden Films, PolyGram Video, KNM Home Entertainment GmbH, GoodTimes Entertainment","Japan, United States of America, Germany",English,1992.0,1990.0,1990s
+33376,Pikachu's Vacation,6.358,60,Released,1998-07-18,0,23,0,ja,6.901,"Animation, Family, Comedy","Nintendo, OLM, Pikachu Project '98, Shogakukan Production, TV Tokyo, Shogakukan, Media Factory, Tomy, Creatures, GAME FREAK, East Japan Marketing & Communications",Japan,Japanese,1998.0,1990.0,1990s
+47257,A Christmas Carol,6.4,60,Released,1997-12-20,0,72,0,en,7.2,"Animation, Family",DiC Entertainment,United States of America,English,1997.0,1990.0,1990s
+14368,Jungle Emperor Leo,6.8,60,Released,1997-08-01,0,100,0,ja,10.104,"Adventure, Animation, Comedy, Family","Shochiku, Tezuka Productions",Japan,Japanese,1997.0,1990.0,1990s
+36616,Bebe's Kids,5.759,58,Released,1992-07-31,8442162,72,0,en,6.468,"Animation, Comedy, Family","Paramount, Hyperion Pictures",United States of America,English,1992.0,1990.0,1990s
+16487,The Spirit of Christmas,6.719,57,Released,1995-12-25,0,5,0,en,3.522,"Animation, Comedy",,United States of America,English,1995.0,1990.0,1990s
+18948,FernGully 2: The Magical Rescue,5.939,57,Released,1998-03-17,0,72,0,en,7.867,"Animation, Family","20th Century Fox Home Entertainment, CBS Films, Buena Vista International",United States of America,English,1998.0,1990.0,1990s
+48628,Urotsukidōji III: Return of the Overfiend,6.821,56,Released,1993-12-31,0,90,0,ja,9.416,"Animation, Horror",,Japan,Japanese,1993.0,1990.0,1990s
+378240,Yu☆Gi☆Oh!,7.098,56,Released,1999-03-06,0,31,0,ja,7.167,"Adventure, Animation, Fantasy",Toei Animation,Japan,Japanese,1999.0,1990.0,1990s
+270764,Spider-Man: The Return of the Green Goblin,7.427,55,Released,1997-07-12,0,79,0,en,3.965,"Animation, Action, Adventure","New World Entertainment Films, Genesis Entertainment, Marvel Productions, Marvel Enterprises, Kyokuichi-Tokyo Movie",United States of America,English,1997.0,1990.0,1990s
+105444,Doraemon: Nobita's Great Adventure in the South Seas,6.509,54,Released,1998-03-07,0,98,0,ja,17.268,Animation,,Japan,Japanese,1998.0,1990.0,1990s
+48347,The Old Lady and the Pigeons,7.491,54,Released,1997-05-27,0,25,0,fr,2.37,"Animation, Comedy","Trans Europe Film, Django Films, club invest, Les productions Pascal Blais, Odec Kid Cartoons, Les Armateurs","Canada, France, Belgium, United Kingdom",French,1997.0,1990.0,1990s
+119855,The Dream of a Ridiculous Man,7.074,54,Released,1992-10-07,0,20,0,ru,5.313,"Animation, Drama","Panorama Studio, Sverdlovsk Film Studio",Russia,Russian,1992.0,1990.0,1990s
+18837,Macross Plus: The Movie,7.2,53,Released,1995-10-06,0,115,0,ja,8.66,"Action, Adventure, Animation, Science Fiction","Studio Nue, Triangle Staff, Bandai Visual, Studio Boston",Japan,Japanese,1995.0,1990.0,1990s
+49076,Superman: The Last Son of Krypton,6.877,53,Released,1996-09-06,0,64,0,en,6.121,"Animation, Family, Fantasy, Action","Warner Bros. Animation, Warner Bros. Pictures, Warner Bros. Television",United States of America,English,1996.0,1990.0,1990s
+40647,Around the World With Timon & Pumbaa,6.33,53,Released,1996-05-03,0,71,0,en,6.543,"Animation, Family, Comedy",Disney Television Animation,United States of America,English,1996.0,1990.0,1990s
+32535,Lily and Jim,6.25,52,Released,1997-10-09,0,13,0,en,3.009,"Animation, Comedy",Bitter Films,United States of America,English,1997.0,1990.0,1990s
+31049,Lupin the Third: Farewell to Nostradamus,6.712,52,Released,1995-04-22,0,100,0,ja,7.427,"Animation, Action, Adventure, Drama, Crime, Comedy","Nippon Television Network Corporation, VAP, Nippon TV Music, Tokyo Movie Shinsha, Telecom Animation Film",Japan,Japanese,1995.0,1990.0,1990s
+188403,Doraemon: Nobita's Dorabian Nights,7.375,52,Released,1991-03-09,0,99,0,ja,10.553,"Animation, Adventure, Fantasy","Shogakukan, TV Asahi, Shin-Ei Animation",Japan,Japanese,1991.0,1990.0,1990s
+45279,Yu Yu Hakusho: Poltergeist Report,7.779,52,Released,1994-04-09,0,93,0,ja,9.024,"Animation, Fantasy, Action",Pierrot,Japan,Japanese,1994.0,1990.0,1990s
+16486,The Spirit of Christmas,6.183,52,Released,1992-12-01,0,4,0,en,3.119,"Animation, Comedy, Thriller",,United States of America,English,1992.0,1990.0,1990s
+16355,Sonic the Hedgehog: The Movie,6.68,50,Released,1996-01-26,0,54,0,ja,9.787,"Action, Adventure, Animation, Comedy, Family, Science Fiction","General Entertainment Co. LTD, Pierrot, ADV Films, SEGA",Japan,"English, Japanese",1996.0,1990.0,1990s
+48610,Bunny,6.49,50,Released,1998-11-02,0,7,0,en,4.066,Animation,Blue Sky Studios,United States of America,,1998.0,1990.0,1990s
+48581,The Sandman,6.92,50,Released,1991-05-01,0,10,0,en,2.208,"Animation, Horror, Fantasy","Batty Berry Mackinnon Productions, Cosgrove Hall Films",United Kingdom,No Language,1991.0,1990.0,1990s
+126208,Stellar,6.21,50,Released,1993-12-31,0,2,0,en,3.202,Animation,,United States of America,No Language,1993.0,1990.0,1990s
+434559,Kamen Rider SD: Strange?! Kumo Otoko,6.02,49,Released,1993-01-24,0,29,0,ja,2.886,"Animation, Comedy, Science Fiction","Ishinomori Productions, Toei Company",Japan,Japanese,1993.0,1990.0,1990s
+233880,At the Ends of the Earth,7.194,49,Released,1999-06-01,0,8,0,fr,2.619,"Animation, Comedy",Folimage,France,No Language,1999.0,1990.0,1990s
+44587,X: The Movie,5.813,48,Released,1996-08-02,0,97,0,ja,5.615,"Action, Animation, Fantasy","Bandai Visual, Marubeni, Victor Entertainment, Shelty Company Limited, Madhouse, Kadokawa Shoten",Japan,Japanese,1996.0,1990.0,1990s
+126204,Black Ice,5.969,48,Released,1994-12-31,0,3,0,en,2.619,Animation,,United States of America,No Language,1994.0,1990.0,1990s
+48486,The Monk and the Fish,6.191,47,Released,1994-01-01,0,6,0,fr,3.442,Animation,"Folimage, Canal+",France,No Language,1994.0,1990.0,1990s
+31599,Lupin the Third: Island of Assassins,6.734,47,Released,1997-08-01,0,93,0,ja,8.612,"Action, Adventure, Animation, TV Movie, Crime","Monkey Punch Pictures, Nippon Television Network Corporation, Kyokuichi-Tokyo Movie",Japan,Japanese,1997.0,1990.0,1990s
+33322,Armitage III: Poly Matrix,6.446,46,Released,1996-06-25,0,90,0,ja,6.92,"Animation, Science Fiction, Thriller","Anime International Company, Jay Film","United States of America, Japan","Italian, Japanese",1996.0,1990.0,1990s
+72557,I Yabba Dabba Do!,5.9,46,Released,1993-02-07,0,92,0,en,6.102,"TV Movie, Comedy, Animation, Family",Hanna-Barbera Productions,United States of America,English,1993.0,1990.0,1990s
+17830,TEKKEN: The Motion Picture,5.348,46,Released,1998-01-21,0,57,0,ja,5.192,"Action, Animation, Adventure","ASCII Corporation, Namco, Sony Music Entertainment (Japan)",Japan,Japanese,1998.0,1990.0,1990s
+441333,Tintin in Tibet,7.022,46,Released,1992-04-06,0,43,0,fr,1.986,"Animation, Adventure, TV Movie","Ellipsanime Productions, Nelvana","Belgium, Canada, France","Italian, German, French",1992.0,1990.0,1990s
+441291,Red Rackham's Treasure,6.9,46,Released,1991-10-30,0,24,0,fr,2.72,"Animation, Adventure, TV Movie","Ellipsanime Productions, Nelvana","Belgium, Canada, France","German, French",1991.0,1990.0,1990s
+106164,Doraemon: Nobita and the Galaxy Super-express,7.9,45,Released,1996-03-02,0,97,0,ja,14.879,"Animation, Science Fiction, Action, Family",TOHO,Japan,Japanese,1996.0,1990.0,1990s
+76190,Lupin the Third: Voyage to Danger,6.767,45,Released,1999-05-04,0,92,0,ja,8.357,"Animation, TV Movie, Action, Comedy, Crime","Nippon Television Network Corporation, Tokyo Movie Shinsha",Japan,Japanese,1999.0,1990.0,1990s
+441288,The Secret of the Unicorn,7.2,44,Released,1991-10-16,0,40,0,fr,1.988,"Animation, Adventure, Crime, TV Movie","Ellipsanime Productions, Nelvana","Belgium, Canada, France","German, French",1991.0,1990.0,1990s
+32529,"Ah, l'Amour",6.08,44,Released,1995-01-01,0,2,0,en,2.74,"Animation, Comedy",Bitter Films,United States of America,English,1995.0,1990.0,1990s
+441120,The Blue Lotus,6.442,43,Released,1991-11-20,0,41,0,fr,2.317,"Animation, Adventure, Crime, Mystery, TV Movie","Ellipsanime Productions, France 3, Nelvana","Belgium, Canada, France",French,1991.0,1990.0,1990s
+83203,Trail Mix-Up,7.116,43,Released,1993-03-12,0,8,0,en,5.939,"Comedy, Animation","Amblin Entertainment, Walt Disney Pictures",United States of America,"German, English",1993.0,1990.0,1990s
+89458,Crayon Shin-chan: Pursuit of the Balls of Darkness,7.345,42,Released,1997-04-19,0,100,0,ja,15.921,"Animation, Comedy",Shin-Ei Animation,Japan,Japanese,1997.0,1990.0,1990s
+54270,Revival of Evangelion,7.631,42,Released,1998-03-07,0,160,0,ja,10.431,"Action, Animation, Drama, Science Fiction","GAINAX, Tatsunoko Production, Production I.G",Japan,Japanese,1998.0,1990.0,1990s
+441127,The Crab with the Golden Claws,6.8,42,Released,1991-10-02,0,42,0,fr,2.194,"Animation, Action, Adventure, Crime, TV Movie","Ellipsanime Productions, France 3, Nelvana","Belgium, Canada, France","German, French",1991.0,1990.0,1990s
+13379,"Olive, The Other Reindeer",6.905,42,Released,1999-12-17,0,45,0,en,5.136,"Animation, Family, Comedy, TV Movie","The Curiosity Company, 20th Century Fox Television, Flower Films, DNA Productions",United States of America,English,1999.0,1990.0,1990s
+128871,Crayon Shin-chan: Great Adventure In Henderland,7.31,42,Released,1996-04-13,0,97,0,ja,11.233,"Animation, Comedy, Adventure, Fantasy",Shin-Ei Animation,"Japan, Spain, United States of America",Japanese,1996.0,1990.0,1990s
+32533,Genre,6.841,42,Released,1996-01-01,0,5,0,en,2.657,Animation,,United States of America,English,1996.0,1990.0,1990s
+652754,Dragon Ball Z Side Story: Plan to Eradicate the Saiyans,6.3,42,Released,1993-09-23,0,59,0,ja,14.598,"Action, Adventure, Animation","Bird Studios, Toei Animation",Japan,Japanese,1993.0,1990.0,1990s
+31050,Lupin the Third: Dead or Alive,6.793,41,Released,1996-04-20,0,95,0,ja,6.96,"Animation, Action, Comedy, Drama, Crime","TOHO, Kyokuichi-Tokyo Movie",Japan,Japanese,1996.0,1990.0,1990s
+73799,Other Worlds,5.451,41,Released,1999-01-02,0,2,0,ja,1.511,"Animation, Romance, Drama",Shinkai Makoto,Japan,Japanese,1999.0,1990.0,1990s
+441339,Tintin and the Picaros,6.5,41,Released,1992-04-20,0,41,0,fr,2.679,"Animation, Adventure, TV Movie","Ellipsanime Productions, Nelvana","Belgium, Canada, France","German, French, Italian",1992.0,1990.0,1990s
+44310,The Legend of the Titanic,3.512,41,Released,1999-04-17,0,84,0,it,3.341,"Animation, Family","Hollywood Gang Productions, Mondo TV, International TV Broadcasting","Italy, Spain, United States of America","Arabic, Italian, Dutch, Czech",1999.0,1990.0,1990s
+441002,Tintin in America,6.524,41,Released,1992-09-28,0,22,0,fr,3.306,"Animation, Adventure, TV Movie","Ellipsanime Productions, Nelvana","Belgium, Canada, France",French,1992.0,1990.0,1990s
+22914,Gundam Wing: The Endless Waltz,7.113,40,Released,1998-08-01,0,90,0,ja,9.515,"Drama, Animation, Science Fiction","SUNRISE, Bandai Visual, Sotsu",Japan,Japanese,1998.0,1990.0,1990s
+53894,Lupin the Third: The Secret of Twilight Gemini,6.625,40,Released,1996-08-02,0,90,0,ja,11.43,"Animation, TV Movie, Action, Comedy, Crime","Nippon Television Network Corporation, VAP, TFC, Kyokuichi-Tokyo Movie",Japan,Japanese,1996.0,1990.0,1990s
+116315,One Piece: Defeat the Pirate Ganzak!,6.2,40,Released,1998-07-26,0,28,0,ja,9.766,"Action, Animation, Comedy, Fantasy, Adventure",Production I.G,Japan,Japanese,1998.0,1990.0,1990s
+441124,The Black Island,6.6,39,Released,1991-12-09,0,42,0,fr,2.287,"Animation, Adventure, Crime, Mystery, TV Movie","Ellipsanime Productions, Nelvana","Belgium, Canada, France",French,1991.0,1990.0,1990s
+40651,"Institute Benjamenta, or This Dream People Call Human Life",7.654,39,Released,1995-08-01,0,104,0,en,3.779,"Animation, Drama","Koninck Studios, Image Forum, Pandora Film, Hot Property Films, Film4 Productions","Germany, Japan, United Kingdom","Afrikaans, English, German, Spanish",1995.0,1990.0,1990s
+45378,Lupin the Third: The Pursuit of Harimao's Treasure,6.474,39,Released,1995-08-04,0,90,0,ja,5.074,"Animation, TV Movie, Action, Comedy, Crime",Tokyo Movie Shinsha,Japan,Japanese,1995.0,1990.0,1990s
+441319,Destination Moon,7.4,39,Released,1992-08-31,0,42,0,fr,2.806,"Animation, Adventure, Science Fiction, TV Movie","Ellipsanime Productions, Nelvana","Belgium, Canada, France","German, French",1992.0,1990.0,1990s
+51943,Lupin the Third: Dragon of Doom,6.718,39,Released,1994-07-29,0,90,0,ja,9.067,"Animation, TV Movie, Comedy, Adventure, Crime",Tokyo Movie Shinsha,Japan,Japanese,1994.0,1990.0,1990s
+37949,A Monkey's Tale,6.244,39,Released,1999-06-02,0,80,0,fr,4.238,"Adventure, Animation, Family","Steve Walsh Productions, Cologne Cartoon, Les Films du Triangle, La Fabrique, France 3 Cinéma, Kecskemétfilm, Ventureworld Films","Hungary, France, United Kingdom, Germany",French,1999.0,1990.0,1990s
+441135,The Shooting Star,6.5,39,Released,1992-01-06,0,23,0,fr,2.045,"Animation, Action, Adventure, TV Movie","Ellipsanime Productions, Nelvana","Belgium, Canada, France","German, French",1992.0,1990.0,1990s
+168478,The Mermaid,7.269,39,Released,1997-02-14,0,10,0,ru,2.685,"Animation, Fantasy, Romance",Dago Productions,Russia,Russian,1997.0,1990.0,1990s
+441294,The Seven Crystal Balls,7.2,38,Released,1992-07-20,0,42,0,fr,2.744,"Animation, Mystery, TV Movie","Ellipsanime Productions, Nelvana","Belgium, Canada, France","German, French",1992.0,1990.0,1990s
+97187,Cyber City Oedo 808,6.934,38,Released,1990-06-21,0,128,0,ja,5.598,"Animation, Science Fiction, Horror, Action, Crime","Sound Box, Madhouse, Tokyo Laboratory, Japan Home Video",Japan,Japanese,1990.0,1990.0,1990s
+160332,When the Day Breaks,6.763,38,Released,1999-02-21,0,10,0,en,1.975,Animation,ONF | NFB,Canada,No Language,1999.0,1990.0,1990s
+221300,Dexter's Laboratory,6.934,38,Released,1995-02-19,0,6,0,en,3.411,Animation,Hanna-Barbera Productions,United States of America,English,1995.0,1990.0,1990s
+128868,Crayon Shin-chan: Action Mask vs. Leotard Devil,7.132,38,Released,1993-07-24,0,93,0,ja,13.601,"Animation, Comedy","TV Asahi, Shin-Ei Animation, Asatsu-DK",Japan,Japanese,1993.0,1990.0,1990s
+68449,Grappler Baki: The Ultimate Fighter,6.697,38,Released,1994-08-21,0,45,0,ja,12.703,"Animation, Action",KnacK,Japan,Japanese,1994.0,1990.0,1990s
+441108,Cigars of the Pharaoh,6.5,38,Released,1991-11-06,0,44,0,fr,3.14,"Animation, Adventure, Mystery, Crime, TV Movie","Ellipsanime Productions, France 3, Nelvana","Belgium, Canada, France","French, German",1991.0,1990.0,1990s
+57224,Bio Hunter,5.851,37,Released,1995-12-08,0,58,0,ja,4.395,"Horror, Animation, Action","Madhouse, BMG Japan, Comic Burger, Filmlink International, Goodhill Vision",Japan,Japanese,1995.0,1990.0,1990s
+126282,The Death of Stalinism in Bohemia,7.405,37,Released,1991-02-13,0,10,0,cs,3.641,Animation,BBC,"Czechoslovakia, Germany, United Kingdom",Czech,1991.0,1990.0,1990s
+31595,Lupin the Third: Tokyo Crisis,6.595,37,Released,1998-07-24,0,95,0,ja,9.574,"Animation, Action, Comedy, Drama, TV Movie, Crime","VAP, Kyokuichi-Tokyo Movie",Japan,Japanese,1998.0,1990.0,1990s
+441122,The Broken Ear,6.5,37,Released,1992-01-13,0,41,0,fr,2.516,"Animation, Adventure, TV Movie","Ellipsanime Productions, Nelvana","Belgium, Canada, France","German, French",1992.0,1990.0,1990s
+42001,The Princess and the Goblin,5.865,37,Released,1991-12-20,0,82,0,en,6.587,"Adventure, Animation, Family, Fantasy","Siriol Productions, Pannónia Filmstúdió, Sianel 4 Cymru (S4C), NHK Enterprises, Plaza Entertainment","Hungary, United Kingdom",French,1991.0,1990.0,1990s
+441332,The Red Sea Sharks,6.6,37,Released,1992-07-06,0,42,0,fr,2.112,"Animation, Adventure, TV Movie","Ellipsanime Productions, Nelvana","Belgium, Canada, France","German, French",1992.0,1990.0,1990s
+82386,Ranma ½: The Movie 3 — The Super Non-Discriminatory Showdown: Team Ranma vs. the Legendary Phoenix,7.681,36,Released,1994-08-20,0,35,0,ja,32.258,"Animation, Comedy","Studio Deen, Kitty Films",Japan,Japanese,1994.0,1990.0,1990s
+27213,Black Jack: The Movie,6.514,36,Released,1996-11-29,0,93,0,ja,4.779,"Animation, Drama, Thriller","Akita Publishing, Akita Shoten, Shochiku, Tezuka Productions",Japan,Japanese,1996.0,1990.0,1990s
+441298,Prisoners of the Sun,6.9,36,Released,1992-08-03,0,40,0,fr,2.705,"Animation, Adventure, TV Movie","Ellipsanime Productions, Nelvana","Belgium, Canada, France","German, French",1992.0,1990.0,1990s
+51942,I Married a Strange Person!,7.0,35,Released,1997-08-09,206272,72,250000,en,3.745,"Comedy, Animation, Fantasy, Action, Science Fiction",Bill Plympton Studios,United States of America,English,1997.0,1990.0,1990s
+16308,Mobile Suit Gundam F91,6.414,35,Released,1991-03-16,0,115,0,ja,9.106,"Animation, Science Fiction",SUNRISE,Japan,Japanese,1991.0,1990.0,1990s
+45974,The Halloween Tree,6.7,35,Released,1993-10-02,0,69,0,en,3.287,"Animation, Family, TV Movie, Adventure",Hanna-Barbera Productions,United States of America,English,1993.0,1990.0,1990s
+53346,Hercules and Xena - The Animated Movie: The Battle for Mount Olympus,6.029,35,Released,1998-01-06,0,80,0,en,8.086,"Fantasy, Adventure, Animation","Renaissance Pictures, Universal Cartoon Studios",United States of America,English,1998.0,1990.0,1990s
+441317,Land of Black Gold,6.4,35,Released,1992-05-04,0,42,0,fr,1.403,"Animation, Adventure, TV Movie","Ellipsanime Productions, Nelvana","Belgium, Canada, France","German, French, Italian",1992.0,1990.0,1990s
+441125,King Ottokar's Sceptre,6.5,35,Released,1992-01-27,0,42,0,fr,1.724,"Animation, Adventure, Mystery, Crime, TV Movie","Ellipsanime Productions, Nelvana","Belgium, Canada, France","German, French",1992.0,1990.0,1990s
+441337,Flight 714,7.0,35,Released,1992-05-18,0,42,0,fr,1.702,"Animation, Adventure, Science Fiction, TV Movie","Ellipsanime Productions, Nelvana","Belgium, Canada, France","German, French",1992.0,1990.0,1990s
+161822,Doraemon: Nobita and the Tin Labyrinth,7.357,35,Released,1993-03-06,14800000,97,4000000,ja,13.535,"Adventure, Animation","TV Asahi, Asatsu-DK, Shogakukan Production, Shin-Ei Animation",Japan,Japanese,1993.0,1990.0,1990s
+513813,Yu Yu Hakusho: Eizou Hakusho,8.9,34,Released,1994-01-01,0,23,0,ja,2.264,Animation,,,Japanese,1994.0,1990.0,1990s
+441331,Explorers on the Moon,7.4,34,Released,1992-09-14,0,41,0,fr,1.857,"Animation, Adventure, Science Fiction, TV Movie","Ellipsanime Productions, Nelvana","Belgium, Canada, France","German, French",1992.0,1990.0,1990s
+40697,Dining Out with Timon & Pumbaa,6.221,34,Released,1996-09-17,0,65,0,en,5.224,"Family, Animation, Comedy",Disney Television Animation,United States of America,"Cantonese, German",1996.0,1990.0,1990s
+315505,Scooby-Doo's Greatest Mysteries,9.3,34,Released,1999-05-23,0,109,0,en,2.603,"Comedy, Animation, Mystery",Hanna-Barbera Productions,United States of America,English,1999.0,1990.0,1990s
+109526,Crayon Shin-chan: The Hidden Treasure of the Buri Buri Kingdom,6.897,34,Released,1994-04-23,0,95,0,ja,9.592,"Comedy, Animation, Adventure","Futabasha, Shin-Ei Animation",Japan,Japanese,1994.0,1990.0,1990s
+65639,Todd McFarlane's Spawn,6.926,34,Released,1997-05-15,0,139,0,en,5.439,"Animation, Horror, Action",New Line Cinema,United States of America,"Spanish, English",1997.0,1990.0,1990s
+80861,Lupin the Third: The Hemingway Papers,6.324,34,Released,1990-03-01,0,92,0,ja,4.914,"Action, Animation, Comedy, TV Movie, Crime",Tokyo Movie Shinsha,Japan,Japanese,1990.0,1990.0,1990s
+12630,Pippi Longstocking,5.576,33,Released,1997-08-20,0,76,0,en,8.764,"Adventure, Animation, Comedy, Family","Nelvana, SF Studios, Beta Film, TFC Trickompany Filmproduktion, Iduna Film Produktiongesellschaft, Téléfilm Canada, Astrid Lindgrens Värld","Canada, Germany, Sweden",English,1997.0,1990.0,1990s
+441336,The Castafiore Emerald,6.8,33,Released,1992-08-17,0,43,0,fr,2.853,"Animation, Mystery, TV Movie","Ellipsanime Productions, Nelvana","Belgium, Canada, France","German, French",1992.0,1990.0,1990s
+887697,Test,6.985,33,Released,1999-01-01,0,0,0,cs,1.218,"Animation, Drama",,,Czech,1999.0,1990.0,1990s
+36756,Pokémon: Pikachu's Rescue Adventure,6.288,33,Released,1999-07-17,0,23,0,ja,8.243,"Animation, Comedy, Adventure, Family","Shogakukan Production, Nintendo, OLM, Pikachu Project '99, Shogakukan, TV Tokyo, Media Factory, Tomy, Creatures, GAME FREAK, East Japan Marketing & Communications",Japan,Japanese,1999.0,1990.0,1990s
+172418,Captain Tsubasa Movie 05: The most powerful opponent Holland Youth,7.4,33,Released,1994-11-14,0,47,0,ja,3.959,Animation,"J.C.STAFF, YOMIKO Advertising",Japan,Japanese,1994.0,1990.0,1990s
+35829,Gisèle Kérozène,5.719,32,Released,1990-01-01,0,5,0,fr,1.877,"Comedy, Action, Animation",,France,No Language,1990.0,1990.0,1990s
+18242,The Secret Adventures of Tom Thumb,6.625,32,Released,1993-12-10,0,61,0,en,2.272,"Animation, Science Fiction, Adventure, Horror","Lumen Films, Tara, bolexbrothers",United Kingdom,English,1993.0,1990.0,1990s
+84092,Ramayana: The Legend of Prince Rama,8.2,32,Released,1992-12-05,0,129,0,hi,6.497,"Animation, Fantasy, Family, Action, Adventure",Nippon Ramayana Film Co.,"India, Japan","English, Hindi",1992.0,1990.0,1990s
+536552,The Calculus Affair,7.0,32,Released,1991-12-16,0,43,0,fr,2.151,"Animation, Adventure, Science Fiction, TV Movie","Ellipsanime Productions, Nelvana","Belgium, Canada, France","German, Estonian, French",1991.0,1990.0,1990s
+36323,"Hugo, the Jungle Creature",6.3,32,Released,1993-12-10,0,73,0,da,5.875,"Animation, Family","A. Film Production, Per Holst Filmproduktion",Denmark,"Danish, Dutch",1993.0,1990.0,1990s
+146747,Carrotblanca,6.6,32,Released,1995-08-25,0,8,0,en,3.139,"Animation, Comedy, Family","Warner Bros. Pictures, Warner Bros. Animation",United States of America,English,1995.0,1990.0,1990s
+32638,Cartoon All-Stars to the Rescue,6.328,32,Released,1990-04-21,0,26,0,en,4.969,"Family, Comedy, Animation","Southern Star Productions, Wang Film Productions, Academy of Television Arts & Sciences, Ronald McDonald House Charities",United States of America,English,1990.0,1990.0,1990s
+161707,Doraemon: Nobita and the Animal Planet,7.016,31,Released,1990-03-10,0,99,0,ja,9.272,"Fantasy, Animation, Adventure",Shin-Ei Animation,Japan,Japanese,1990.0,1990.0,1990s
+80857,Lupin the Third: From Siberia with Love,6.391,31,Released,1992-09-01,0,88,0,ja,7.198,"Action, Animation, Comedy, TV Movie, Crime","Nippon Television Network Corporation, Tokyo Movie Shinsha",Japan,Japanese,1992.0,1990.0,1990s
+280507,2112: The Birth of Doraemon,8.161,31,Released,1995-03-04,0,30,0,ja,4.537,"Family, Animation",,Japan,Japanese,1995.0,1990.0,1990s
+683415,Ziggy: Soreyuke! R&R Band,8.1,31,Released,1991-07-12,0,70,0,ja,2.492,"Animation, Music, Action",Studio Deen,Japan,Japanese,1991.0,1990.0,1990s
+583315,Hunter × Hunter Pilot,8.968,31,Released,1998-07-26,0,25,0,ja,2.875,"Animation, Action, Adventure, Fantasy",Pierrot,Japan,Japanese,1998.0,1990.0,1990s
+42070,A Wind Named Amnesia,5.71,31,Released,1990-12-22,0,80,0,ja,4.999,"Animation, Drama, Science Fiction","Japan Home Video, Madhouse",Japan,Japanese,1990.0,1990.0,1990s
+80357,Winnie the Pooh & Christmas Too,7.033,30,Released,1991-12-14,0,26,0,en,5.54,"Animation, Family",Disney Television Animation,United States of America,English,1991.0,1990.0,1990s
+41581,Dunno on the Moon,7.3,30,Released,1997-05-01,0,151,0,ru,2.751,"Adventure, Animation, Comedy",F.A.F. Entertainment,Russia,Russian,1997.0,1990.0,1990s
+72886,Mortal Kombat: The Journey Begins,3.833,30,Released,1995-08-28,0,39,0,en,7.53,"Action, Animation","Threshold Entertainment, New Line Home Entertainment",United States of America,English,1995.0,1990.0,1990s
+203847,Tiny Toon Night Ghoulery,6.5,29,Released,1995-05-28,0,45,0,en,4.519,"Animation, Family, Comedy, TV Movie, Horror","Amblin Entertainment, Warner Bros. Television, Warner Bros. Animation",United States of America,"English, French",1995.0,1990.0,1990s
+153609,Hercules: Zero to Hero,6.552,29,Released,1999-08-17,0,70,0,en,5.815,"Animation, Family, Action, Adventure",Disney Television Animation,United States of America,English,1999.0,1990.0,1990s
+258680,Beauty and the Beast,6.1,29,Released,1992-05-04,0,49,0,en,3.686,"Animation, Adventure, Drama, Fantasy, Romance","American Film Investment Corporation, Golden Films, Jetlag Productions, GoodTimes Entertainment","Japan, United States of America",English,1992.0,1990.0,1990s
+59178,The Wind in the Willows,7.214,28,Released,1995-12-24,0,74,0,en,8.385,"Family, Animation, Adventure, Comedy, TV Movie","TVC London, Carlton UK Productions, HiT Entertainment",United Kingdom,English,1995.0,1990.0,1990s
+47567,Golgo 13: Queen Bee,5.446,28,Released,1998-05-21,0,57,0,ja,3.594,"Action, Animation","Filmlink International, Sony BMG Feature Films, Tezuka Productions, Goodhill Vision, Saito Production, Shogakukan",Japan,Japanese,1998.0,1990.0,1990s
+214163,The Chicken from Outer Space,7.232,28,Released,1996-02-18,0,8,0,en,2.165,"Animation, Comedy, Horror, Science Fiction","Cartoon Network Studios, Hanna-Barbera Productions, Stretch Films",United States of America,English,1996.0,1990.0,1990s
+52691,A Wish for Wings That Work,6.089,28,Released,1991-12-18,0,22,0,en,4.282,"Animation, Comedy, Family","Amblin Television, Universal Cartoon Studios",United States of America,English,1991.0,1990.0,1990s
+70089,Comet in Moominland,7.1,28,Released,1992-08-08,0,70,0,ja,5.123,"Animation, Comedy, Fantasy, Adventure, Family","Telecable Benelux B.V., Shochiku","Japan, Netherlands",Japanese,1992.0,1990.0,1990s
+116743,Snow White,6.8,27,Released,1995-04-27,0,46,0,en,5.621,"Animation, Drama, Family","Jetlag Productions, GoodTimes Entertainment","United States of America, Japan","English, Russian",1995.0,1990.0,1990s
+69919,Uncle,6.5,27,Released,1996-01-01,0,6,0,en,1.644,Animation,"Adam Benjamin Elliot Pty. Ltd., Victorian College of the Arts",Australia,English,1996.0,1990.0,1990s
+431230,Inspector Gadget Saves Christmas,7.0,27,Released,1992-12-04,0,22,0,en,2.221,"Animation, Comedy, Family",DiC Entertainment,United States of America,English,1992.0,1990.0,1990s
+50515,Todd McFarlane's Spawn 3: The Ultimate Battle,6.296,27,Released,1999-08-17,0,140,0,en,6.203,"Horror, Animation, Action",,,English,1999.0,1990.0,1990s
+371370,Looking Back at it All: The Dragon Ball Z Year-End Show!,7.074,27,Released,1993-12-31,0,5,0,ja,5.542,"Action, Animation, Comedy",Toei Animation,Japan,Japanese,1993.0,1990.0,1990s
+80865,Lupin the Third: Napoleon's Dictionary,6.685,27,Released,1991-08-09,0,90,0,ja,5.405,"Animation, Action, Comedy, TV Movie, Crime","Nippon Television Network Corporation, Tokyo Movie Shinsha",Japan,Japanese,1991.0,1990.0,1990s
+134162,Doraemon: Nobita and the Kingdom of Clouds,7.148,27,Released,1992-03-07,0,90,0,ja,14.603,"Animation, Fantasy",,Japan,Japanese,1992.0,1990.0,1990s
+154727,Legend of the Galactic Heroes: Overture to a New War,8.296,27,Released,1993-12-18,0,90,0,ja,3.917,"Animation, Science Fiction, War","Tokuma Shoten, Kitty Films, Magic Capsule, Mushi Production, Studio Aoi, Sound Box",Japan,Japanese,1993.0,1990.0,1990s
+24500,Father Christmas,6.481,27,Released,1991-12-24,0,25,0,en,2.736,"Animation, Family",Channel 4 Television,United Kingdom,English,1991.0,1990.0,1990s
+154189,Lupin the Third: Greatest Capers,7.4,27,Released,1995-01-01,0,50,0,en,4.486,"Animation, Action, Adventure, Comedy, Crime",Kyokuichi-Tokyo Movie,Japan,"English, Japanese",1995.0,1990.0,1990s
+72208,The Grey Wolf & Little Red Riding Hood,7.2,26,Released,1990-08-28,0,27,0,ru,2.071,Animation,Soyuzmultfilm,Soviet Union,"Russian, French",1990.0,1990.0,1990s
+86791,Gunsmith Cats,6.308,26,Released,1995-11-01,0,90,0,ja,2.227,"Animation, Action, Comedy","IMAGICA, TBS, OLM, Kodansha",Japan,Japanese,1995.0,1990.0,1990s
+48265,Cousin,6.962,26,Released,1999-10-08,0,4,0,en,1.159,Animation,,Australia,English,1999.0,1990.0,1990s
+234467,The Ride to the Abyss,5.9,26,Released,1992-01-01,0,5,0,fr,1.791,"Animation, Music",Studio GDS,,French,1992.0,1990.0,1990s
+45660,Devilman - Volume 2: Demon Bird,7.0,25,Released,1990-02-23,0,57,0,ja,5.288,"Fantasy, Animation, Horror, Action",Dynamic Planning,Japan,"Japanese, English",1990.0,1990.0,1990s
+39354,Beavis and Butt-Head Do Christmas,7.18,25,Released,1995-12-19,0,40,0,en,2.178,"Animation, Comedy",,United States of America,English,1995.0,1990.0,1990s
+186117,Little Red Riding Hood,6.7,25,Released,1995-07-30,0,49,0,ja,3.206,"Family, Animation","Jetlag Productions, GoodTimes Entertainment, Cayre Brothers","United States of America, Japan",English,1995.0,1990.0,1990s
+69724,Son of Bambi Meets Godzilla,3.375,25,Released,1999-01-01,0,2,0,en,2.085,"Animation, Comedy, Horror","Dreadknought Pictures, Silly Pixel",United States of America,English,1999.0,1990.0,1990s
+203848,Tiny Toon Spring Break,6.6,25,Released,1994-03-27,0,45,0,en,4.299,"Animation, TV Movie, Comedy","Amblin Entertainment, Warner Bros. Television, Warner Bros. Animation",United States of America,English,1994.0,1990.0,1990s
+40645,On Holiday With Timon & Pumbaa,6.16,25,Released,1997-08-14,0,65,0,en,2.751,"Animation, Comedy, Family",Disney Television Animation,United States of America,English,1997.0,1990.0,1990s
+48273,Bob's Birthday,6.6,25,Released,1994-10-01,0,12,0,en,1.883,"Comedy, Animation, Drama",ONF | NFB,"Canada, United Kingdom",English,1994.0,1990.0,1990s
+189071,City Hunter: Million Dollar Conspiracy,6.7,24,Released,1990-08-24,0,48,0,ja,5.427,"Action, Animation, Comedy, Thriller",SUNRISE,Japan,Japanese,1990.0,1990.0,1990s
+140695,Superior Duck,5.875,24,Released,1996-08-23,0,7,0,en,2.482,"Animation, Comedy, Family","Chuck Jones Film Productions, Warner Bros. Pictures, Warner Bros. Animation, Warner Bros. Family Entertainment",United States of America,English,1996.0,1990.0,1990s
+93114,Quest,6.6,24,Released,1997-06-01,0,12,0,xx,1.223,Animation,Thomas Stellmach Animation,Germany,No Language,1997.0,1990.0,1990s
+214157,Gagarin,6.875,24,Released,1994-01-01,0,3,0,ru,1.261,"Animation, Comedy",Second Frog Animation Group,Russia,No Language,1994.0,1990.0,1990s
+110395,Freddie as F.R.O.7.,5.38,24,Released,1992-08-14,1119368,91,0,en,3.023,"Adventure, Animation, Family, Fantasy","Miramax, The Rank Organisation",United Kingdom,English,1992.0,1990.0,1990s
+44424,A Chinese Ghost Story: The Tsui Hark Animation,6.063,24,Released,1997-07-26,0,84,0,cn,8.626,"Action, Fantasy, Animation, Comedy, Romance","Triangle Staff, Film Workshop","Hong Kong, Japan","Cantonese, Mandarin",1997.0,1990.0,1990s
+18068,Babar: King of the Elephants,6.2,24,Released,1999-04-28,0,80,0,en,5.27,"Family, Animation",,"Canada, France, Germany","English, French",1999.0,1990.0,1990s
+109420,Heidi,6.1,24,Released,1995-01-01,0,47,0,en,3.778,"Adventure, Animation, Drama, Family",Jetlag Productions,"Japan, United States of America","English, German",1995.0,1990.0,1990s
+132298,Dibu: La Película,6.5,24,Released,1997-07-10,0,105,3000000,es,4.287,"Animation, Comedy","Telefe, Patagonik",Argentina,Spanish,1997.0,1990.0,1990s
+83674,Another Froggy Evening,6.0,23,Released,1995-10-06,0,9,0,en,1.512,"Animation, Family, Comedy, Music","Chuck Jones Film Productions, Warner Bros. Pictures, Warner Bros. Animation",United States of America,"English, French",1995.0,1990.0,1990s
+342708,The Flintstones: Hollyrock a Bye Baby,6.3,23,Released,1993-12-05,0,96,0,en,3.039,"Family, Animation",,United States of America,English,1993.0,1990.0,1990s
+140149,Season's Greetings,6.9,23,Released,1996-12-31,0,4,0,en,1.205,"Horror, Animation",Tisch School of the Arts (NYU),United States of America,English,1996.0,1990.0,1990s
+16224,Plastic Little: The Adventures of Captain Tita,5.7,23,Released,1994-08-09,0,55,0,ja,5.912,"Animation, Science Fiction, Adventure, Comedy","KSS, movic, Sony Music Entertainment (Japan), Jay Film, Studio Boston, Pierrot",Japan,Japanese,1994.0,1990.0,1990s
+35105,Slayers Perfect,6.761,23,Released,1995-08-05,0,75,0,ja,3.836,"Animation, Fantasy, Comedy, Adventure","Toei Animation, J.C.STAFF",Japan,Japanese,1995.0,1990.0,1990s
+258712,The Hunchback of Notre Dame,7.2,23,Released,1996-04-30,0,49,0,en,4.024,"Animation, Adventure, Drama","Cayre Brothers, Jetlag Productions, GoodTimes Entertainment","Japan, United States of America",English,1996.0,1990.0,1990s
+188425,Mona Lisa Descending a Staircase,6.8,23,Released,1992-10-01,0,7,0,en,0.99,"Animation, Music",Joan C. Gratz Productions,United States of America,,1992.0,1990.0,1990s
+59360,The Comb,6.565,23,Released,1991-10-11,0,18,0,en,1.74,Animation,Koninck Studios,United Kingdom,,1991.0,1990.0,1990s
+120253,Genocyber,4.826,23,Released,1994-03-02,0,145,0,ja,5.065,"Animation, Horror, Science Fiction","Bandai Visual, K-Production, ARTMIC Co., Ltd.",Japan,Japanese,1994.0,1990.0,1990s
+59363,Stille Nacht II: Are We Still Married?,6.0,23,Released,1992-08-31,0,3,0,en,1.142,"Animation, Mystery, Horror",Koninck Studios,United Kingdom,,1992.0,1990.0,1990s
+183913,Felix in Exile,5.848,23,Released,1994-06-15,0,9,0,en,0.899,"Drama, Animation",,South Africa,Zulu,1994.0,1990.0,1990s
+431006,Cinderella,6.826,23,Released,1995-01-01,0,91,0,it,1.673,Animation,"Mondo TV, Tatsunoko Production","Japan, Italy","Italian, Japanese",1995.0,1990.0,1990s
+48611,Grasshoppers,7.109,23,Released,1990-05-01,0,9,0,en,1.229,"Comedy, Animation",,Italy,Italian,1990.0,1990.0,1990s
+209674,Next Door,6.196,23,Released,1990-09-14,0,3,0,en,1.252,Animation,Skywalker Sound,United States of America,English,1990.0,1990.0,1990s
+105875,Cinderella,6.435,23,Released,1994-08-06,0,48,0,en,3.928,"Animation, Family, Fantasy","GoodTimes Entertainment, Jetlag Productions, Cayre Brothers","Japan, United States of America","Afrikaans, German",1994.0,1990.0,1990s
+46314,Hugo the Movie Star,5.7,22,Released,1996-12-20,0,72,0,da,2.582,"Animation, Family","Per Holst Filmproduktion, Miramax",Denmark,Danish,1996.0,1990.0,1990s
+54821,Adam,6.136,22,Released,1992-10-05,0,6,500000,xx,1.72,"Comedy, Animation, Romance",Aardman,United Kingdom,No Language,1992.0,1990.0,1990s
+31594,Lupin the Third: The Columbus Files,6.114,22,Released,1999-07-30,0,92,0,ja,7.73,"Action, Animation, Comedy, TV Movie, Drama, Crime","VAP, Kyokuichi-Tokyo Movie",Japan,Japanese,1999.0,1990.0,1990s
+72016,Fatal Fury 2: The New Battle,6.341,22,Released,1993-06-30,0,75,0,ja,4.747,"Action, Animation","SNK, Fuji Television Network",Japan,"English, Japanese",1993.0,1990.0,1990s
+284557,Office Space,6.591,22,Released,1992-01-01,0,2,0,en,1.739,"Animation, Comedy",,United States of America,English,1992.0,1990.0,1990s
+20172,Sleeping Beauty,6.5,22,Released,1995-12-19,0,48,0,en,3.877,"Animation, Family, Fantasy","Jetlag Productions, GoodTimes Entertainment","Japan, United States of America",English,1995.0,1990.0,1990s
+207251,The Hat,5.7,22,Released,1999-01-01,0,6,0,en,0.834,Animation,ONF | NFB,Canada,,1999.0,1990.0,1990s
+163394,Doraemon: Nobita and the Spiral City,7.205,22,Released,1997-03-08,0,97,0,ja,10.635,"Animation, Science Fiction, Family",,Japan,Japanese,1997.0,1990.0,1990s
+168202,"Hen, His Wife",5.9,21,Released,1990-05-01,0,13,0,ru,1.682,Animation,Pilot Moscow Animation Studio,Soviet Union,Russian,1990.0,1990.0,1990s
+69770,Snoopy's Reunion,7.024,21,Released,1991-05-01,0,23,0,en,5.415,"Animation, Family, TV Movie","Charles M. Schulz Creative Associates, United Media Productions, Bill Melendez Productions, Lee Mendelson Film Productions",United States of America,English,1991.0,1990.0,1990s
+129631,Two Sisters,5.619,21,Released,1991-09-30,0,10,0,fr,1.304,"Drama, Animation",ONF | NFB,Canada,"English, French",1991.0,1990.0,1990s
+285763,Gargoyles: The Heroes Awaken,6.8,21,Released,1996-05-02,0,82,0,en,4.274,"Animation, Fantasy, Family",Disney Television Animation,"Japan, United States of America",English,1996.0,1990.0,1990s
+87442,Sonic Christmas Blast,5.0,21,Released,1996-11-24,0,20,0,en,5.67,"Animation, Adventure, Comedy, Family","Saerom Entertainment, DiC Entertainment, Gnome Productions",United States of America,English,1996.0,1990.0,1990s
+127824,El Héroe,6.7,21,Released,1994-10-31,0,5,0,es,1.006,"Animation, Drama",Instituto Mexicano de Cinematografía,Mexico,Spanish,1994.0,1990.0,1990s
+104154,Crayon Shin-chan: Unkokusai's Ambition,6.405,21,Released,1995-04-05,0,96,0,ja,13.829,Animation,Shin-Ei Animation,Japan,Japanese,1995.0,1990.0,1990s
+433387,The Wacky Adventures of Ronald McDonald: Scared Silly,7.095,21,Released,1998-10-08,0,40,0,en,2.807,Animation,"Klasky-Csupo, McDonald's",United States of America,English,1998.0,1990.0,1990s
+76669,Winnie the Pooh: A Valentine for You,6.548,21,Released,1999-02-12,0,22,0,en,4.411,"Animation, Family",Walt Disney Pictures,United States of America,English,1999.0,1990.0,1990s
+287095,Light and Heavy,5.524,21,Released,1991-05-01,0,1,0,en,1.587,"Animation, Family",Pixar,United States of America,English,1991.0,1990.0,1990s
+207247,Repete,5.5,21,Released,1995-01-01,0,8,0,cs,0.824,Animation,,Czech Republic,No Language,1995.0,1990.0,1990s
+41313,The Tune,6.048,21,Released,1992-09-04,0,70,0,en,2.949,"Animation, Comedy, Music",,United States of America,English,1992.0,1990.0,1990s
+379421,Darkwing Duck - Darkly Dawns the Duck,6.35,20,Released,1991-09-06,0,43,0,en,1.643,"Action, Animation, Comedy, Family",Disney Television Animation,,"English, German",1991.0,1990.0,1990s
+48873,A Flintstone Family Christmas,6.4,20,Released,1993-12-18,0,30,0,en,3.451,"Animation, Comedy, Family",Hanna-Barbera Productions,United States of America,English,1993.0,1990.0,1990s
+279089,Talespin: Plunder & Lightning,6.1,20,Released,1990-09-07,0,91,0,en,2.579,"Adventure, Animation, Comedy","Disney Television Animation, American Broadcasting Company (ABC)",United States of America,English,1990.0,1990.0,1990s
+256651,Fugue,5.9,20,Released,1999-06-01,0,7,0,en,1.484,Animation,,,,1999.0,1990.0,1990s
+38952,City Hunter Special: The Secret Service,7.2,20,Released,1996-01-05,0,90,0,ja,4.703,"Action, Animation, Comedy, Crime",SUNRISE,Japan,Japanese,1996.0,1990.0,1990s
+133131,"Why, Charlie Brown, Why?",7.3,20,Released,1990-03-16,0,22,0,en,4.473,"Family, Animation, Comedy, Drama","Lee Mendelson Film Productions, Bill Melendez Productions, Charles M. Schulz Creative Associates, United Media Productions",United States of America,English,1990.0,1990.0,1990s
+331253,Lotus Lantern,7.2,20,Released,1999-07-30,0,85,0,zh,2.883,Animation,Shanghai Animation Film Studio,China,Mandarin,1999.0,1990.0,1990s
+128875,Crayon Shin-chan: Dengeki! Buta no Hizume Daisakusen,6.4,20,Released,1998-04-18,0,99,0,ja,7.672,"Animation, Comedy",Shin-Ei Animation,Japan,Japanese,1998.0,1990.0,1990s
+136601,The Restaurant of Many Orders,6.2,20,Released,1993-08-03,0,19,0,ja,1.792,"Animation, Fantasy, Horror",IMAGICA,Japan,Japanese,1993.0,1990.0,1990s
+48626,Urotsukidōji II: Legend of the Demon Womb,5.6,20,Released,1991-07-27,0,88,0,ja,5.697,"Animation, Fantasy, Horror",Phoenix Entertainment,Japan,Japanese,1991.0,1990.0,1990s
+62434,Yogi the Easter Bear,6.7,19,Released,1994-04-03,0,46,0,en,2.321,"Family, Animation",Hanna-Barbera Productions,United States of America,,1994.0,1990.0,1990s
+246988,Tom Sweep,5.6,19,Released,1992-01-01,0,3,0,en,1.02,Animation,Richard Purdum Productions,France,,1992.0,1990.0,1990s
+318356,Todd McFarlane's Spawn 2,6.722,19,Released,1998-08-25,0,144,0,en,6.848,"Horror, Animation, Action","HBO, Madhouse",,English,1998.0,1990.0,1990s
+189068,City Hunter: Bay City Wars,6.2,19,Released,1990-08-24,0,45,0,ja,5.86,"Action, Comedy, Animation, Thriller, Crime",SUNRISE,Japan,Japanese,1990.0,1990.0,1990s
+179453,The Forgotten Toys,7.579,19,Released,1995-01-01,0,25,0,en,2.083,"Animation, Family, Fantasy",Meridian Broadcasting Ltd,,English,1995.0,1990.0,1990s
+110812,The Magic Voyage,4.816,19,Released,1992-04-09,0,82,0,de,5.576,"Family, Fantasy, Animation, Adventure","ZDF, MS-Films, Bavaria Film",Germany,"English, German",1992.0,1990.0,1990s
+48661,The Dog of Flanders,7.9,19,Released,1997-03-15,0,93,0,ja,3.427,"Animation, Drama, Romance","Nippon Animation, Onkyo Eizo System Co., Ltd.",Japan,Japanese,1997.0,1990.0,1990s
+67357,The Animated Adventures of Tom Sawyer,6.556,19,Released,1998-07-21,0,73,0,en,3.613,"Family, Comedy, Adventure, Animation",,,English,1998.0,1990.0,1990s
+273307,VeggieTales: Larry-Boy and the Rumor Weed,6.389,18,Released,1999-07-27,0,35,0,en,1.52,"Animation, Family, Action, Drama, Fantasy, Adventure",Big Idea Productions,United States of America,English,1999.0,1990.0,1990s
+513573,Mobile Suit SD Gundam Mk IV,4.472,18,Released,1990-09-25,0,20,0,ja,1.453,"Animation, Action, Comedy, Science Fiction","SUNRISE, Bandai Visual, Sotsu",Japan,Japanese,1990.0,1990.0,1990s
+517064,The Village,7.222,18,Released,1993-05-01,0,14,0,en,1.191,Animation,Studio AKA,United Kingdom,,1993.0,1990.0,1990s
+27757,The Little Engine That Could,7.0,18,Released,1991-01-01,0,30,0,en,5.221,"Adventure, Family, Animation",Dave Edwards Studio,United Kingdom,English,1991.0,1990.0,1990s
+120275,Franz  Kafka,6.3,18,Released,1992-05-05,0,16,0,pl,0.69,"Animation, Documentary",Studio Miniatur Filmowych,Poland,No Language,1992.0,1990.0,1990s
+197740,Chariots of Fur,6.1,18,Released,1994-12-20,0,6,0,en,0.877,Animation,"Warner Bros. Pictures, Warner Bros. Animation, Chuck Jones Film Productions",United States of America,No Language,1994.0,1990.0,1990s
+209792,The Little Mermaid,5.4,18,Released,1992-05-24,0,50,0,en,3.005,"Family, Animation","Mondo Home Entertainment, GoodTimes Entertainment","Germany, United States of America",English,1992.0,1990.0,1990s
+359921,Snow White,6.8,18,Released,1990-09-14,0,49,0,en,2.135,"Music, Family, Animation, Fantasy",Golden Films,United States of America,English,1990.0,1990.0,1990s
+34935,Tenchi Muyo! In Love,6.028,18,Released,1996-04-20,0,95,0,ja,2.948,"Animation, Comedy","Anime International Company, Pioneer LDC, Kadokawa Shoten, GAGA Communications",Japan,Japanese,1996.0,1990.0,1990s
+41097,The Seventh Brother,6.6,18,Released,1991-01-25,0,76,0,hu,3.388,"Animation, Family, Adventure",Pannónia Filmstúdió,"Hungary, United States of America, Germany",Hungarian,1991.0,1990.0,1990s
+161715,Doraemon: Nobita's Three Visionary Swordsmen,7.667,18,Released,1994-03-12,0,98,0,ja,10.628,Animation,Shin-Ei Animation,Japan,Japanese,1994.0,1990.0,1990s
+264417,Winnie the Pooh: Un-Valentine's Day,6.8,18,Released,1995-01-10,0,30,0,en,1.303,"Animation, Family",,,English,1995.0,1990.0,1990s
+315520,The Uncut Story of Mewtwo's Origin,7.9,18,Released,1999-07-08,0,10,0,ja,3.524,"Animation, Drama, Fantasy","OLM, Shogakukan Production, TV Tokyo, Nintendo, Pikachu Project '98, Media Factory, GAME FREAK, East Japan Marketing & Communications, Tomy, Shogakukan, Creatures",Japan,Japanese,1999.0,1990.0,1990s
+59361,Anamorphosis,6.472,18,Released,1993-04-09,0,15,0,en,0.695,Animation,Koninck Studios,United Kingdom,No Language,1993.0,1990.0,1990s
+216983,Madeline: Lost in Paris,6.974,18,Released,1999-08-02,0,76,0,en,3.342,"Animation, Family, Comedy, Drama",DiC Entertainment,"Canada, United States of America","English, French, German",1999.0,1990.0,1990s
+227326,Fight!! Spirit of the Sword,6.2,18,Released,1993-06-17,0,29,0,ja,1.006,"Animation, Action, Fantasy","J.C.STAFF, Pony Canyon",Japan,Japanese,1993.0,1990.0,1990s
+151455,Puss in Boots,6.588,17,Released,1995-01-01,0,27,0,ru,1.0,"Animation, Comedy, Drama, Family",,,Russian,1995.0,1990.0,1990s
+315945,Sailor Moon SuperS: Ami's First Love,6.9,17,Released,1995-12-23,0,16,0,ja,4.219,"Animation, Fantasy, Romance, Comedy",Toei Animation,Japan,Japanese,1995.0,1990.0,1990s
+150342,The Snow Queen,6.5,17,Released,1995-01-01,0,75,0,en,3.708,"Animation, Family",Warner Bros. Entertainment Germany,United Kingdom,"English, German, Greek",1995.0,1990.0,1990s
+145278,The Night,6.2,17,Released,1999-11-08,0,6,0,pt,1.4,"Animation, Drama","Filmógrafo, Instituto do Cinema, Audiovisual e Multimédia",Portugal,Portuguese,1999.0,1990.0,1990s
+308870,Jungle Book,5.2,17,Released,1990-09-14,0,28,0,en,1.291,"Animation, Family",American Film Investment Corporation,United States of America,English,1990.0,1990.0,1990s
+270054,Looney Tunes All Stars,6.9,17,Released,1999-01-01,0,90,0,en,1.235,"Animation, Comedy",Warner Bros. Animation,United States of America,English,1999.0,1990.0,1990s
+338379,Slam Dunk: The Movie,5.676,17,Released,1994-03-12,0,29,0,ja,11.562,"Drama, Animation, Comedy",Toei Animation,Japan,Japanese,1994.0,1990.0,1990s
+47207,Manipulation,6.0,17,Released,1991-01-01,0,7,0,en,0.895,"Animation, Comedy",Tandem Films,United Kingdom,English,1991.0,1990.0,1990s
+68892,Sex & Violence,5.7,17,Released,1997-01-01,0,8,0,en,1.153,"Animation, Comedy",,United States of America,English,1997.0,1990.0,1990s
+72015,Fatal Fury: Legend of the Hungry Wolf,5.588,17,Released,1992-12-23,0,50,0,ja,4.605,"Action, Animation","SNK, Fuji Television Network",Japan,Japanese,1992.0,1990.0,1990s
+341986,Belle's Tales of Friendship,7.0,17,Released,1999-08-17,0,70,0,en,1.987,"Family, Animation",Walt Disney Pictures,United States of America,English,1999.0,1990.0,1990s
+146808,Scratch and Crow,4.7,17,Released,1995-07-02,0,5,0,en,1.15,Animation,,,,1995.0,1990.0,1990s
+72850,Babes in Toyland,5.1,17,Released,1997-10-14,0,74,0,en,5.728,"Animation, Family",Metro-Goldwyn-Mayer,United States of America,"English, Italian",1997.0,1990.0,1990s
+50349,The Magician's Hat,6.6,16,Released,1990-08-19,0,75,0,sh,1.952,Animation,Zagreb Film,Yugoslavia,Croatian,1990.0,1990.0,1990s
+189077,City Hunter Special: The Death of Vicious Criminal Saeba Ryo,7.3,16,Released,1999-04-22,0,91,0,ja,5.599,"Animation, Action, Comedy",SUNRISE,Japan,Japanese,1999.0,1990.0,1990s
+54041,The Sky-Colored Seed,5.375,16,Released,1992-11-03,0,2,0,ja,0.916,Animation,Studio Ghibli,Japan,No Language,1992.0,1990.0,1990s
+308794,The Christmas Tree,2.406,16,Released,1991-02-02,0,43,0,en,0.911,"Animation, Family, TV Movie",Flamarion Ferreira Films,"Brazil, United States of America",English,1991.0,1990.0,1990s
+51576,Darkside Blues,5.188,16,Released,1994-10-08,0,83,0,ja,4.168,"Animation, Horror, Mystery, Science Fiction","Encore Action, Akita Publishing, J.C.STAFF, TOHO",Japan,Japanese,1994.0,1990.0,1990s
+162069,Doraemon: Nobita's Diary on the Creation of the World,7.75,16,Released,1995-03-04,0,97,0,ja,6.343,"Animation, Science Fiction",,Japan,Japanese,1995.0,1990.0,1990s
+201300,Frog Baseball,6.313,16,Released,1992-09-04,0,3,0,en,1.403,"Animation, Comedy",,,,1992.0,1990.0,1990s
+90823,The Mighty River,7.0,16,Released,1993-06-01,0,24,0,fr,1.207,"Animation, Documentary",Société Radio-Canada,Canada,"English, French",1993.0,1990.0,1990s
+154708,The Wacky Adventures of Ronald McDonald: The Visitors from Outer Space,6.438,16,Released,1999-04-23,0,40,0,en,2.828,"Comedy, Family, Fantasy, Animation","Klasky-Csupo, McDonald's",United States of America,English,1999.0,1990.0,1990s
+154501,Legend of the Galactic Heroes: Golden Wings,7.563,16,Released,1992-12-12,0,59,0,ja,5.145,"Animation, Action, Drama, Science Fiction",Kitty Films,Japan,Japanese,1992.0,1990.0,1990s
+134434,Pinocchio,6.3,16,Released,1992-05-11,0,49,0,en,1.808,"Animation, Adventure, Drama, Family","American Film Investment Corporation, Golden Films, Jetlag Productions, GoodTimes Entertainment","Japan, United States of America, Germany",English,1992.0,1990.0,1990s
+385920,I'm Mad,6.313,16,Released,1994-03-30,0,5,0,en,1.24,"Comedy, Animation","Amblin Entertainment, Warner Bros. Pictures",United States of America,English,1994.0,1990.0,1990s
+246109,Pocahontas,6.2,16,Released,1994-10-19,0,45,0,en,1.89,"Adventure, Animation, Family",Jetlag Productions,"Japan, United States of America",English,1994.0,1990.0,1990s
+102022,The Junky's Christmas,6.844,16,Released,1993-04-14,0,21,0,en,1.477,Animation,"VH1 Television, Island Records, Palomar Pictures",United States of America,English,1993.0,1990.0,1990s
+42067,1001 Nights,6.2,16,Released,1998-04-30,0,23,0,en,1.584,"Animation, Drama, Fantasy",BS24,"United States of America, Japan",English,1998.0,1990.0,1990s
+54245,Dr. Seuss' How the Grinch Stole Christmas! and Horton Hears a Who!,7.1,15,Released,1999-10-05,0,60,0,en,3.675,"Animation, Family",,,English,1999.0,1990.0,1990s
+48522,The Periwig-Maker,7.5,15,Released,1999-11-13,0,15,0,de,2.078,"Animation, Drama","Three Mills Studios, Ideal Standard Film",Germany,German,1999.0,1990.0,1990s
+79419,The First Snow of Winter,6.267,15,Released,1998-12-25,0,28,0,en,2.034,"Animation, Family",BBC,United Kingdom,English,1998.0,1990.0,1990s
+141891,"You're in the Super Bowl, Charlie Brown",6.25,15,Released,1994-01-18,0,25,0,en,2.245,"Animation, Comedy, Family","Lee Mendelson Film Productions, Charles M. Schulz Creative Associates, United Feature Syndicate (UFS)",United States of America,English,1994.0,1990.0,1990s
+210075,Alice in Wonderland,4.8,15,Released,1995-07-30,0,45,0,en,2.13,"Animation, Family","Cayre Brothers, Jetlag Productions, GoodTimes Entertainment","United States of America, Japan, Canada",English,1995.0,1990.0,1990s
+47777,Dragon Half,5.733,15,Released,1993-03-26,0,50,0,ja,3.119,"Animation, Fantasy, Comedy","Studio Takuranke, Production I.G, Bihou. Incorporated, Trans Arts, Kadokawa Shoten, Victor Entertainment",Japan,Japanese,1993.0,1990.0,1990s
+34194,Tenchi the Movie 2: The Daughter of Darkness,6.9,15,Released,1997-08-02,0,60,0,ja,3.659,"Animation, Science Fiction, Comedy, Adventure",Anime International Company,Japan,Japanese,1997.0,1990.0,1990s
+68367,Dirty Pair: Flight 005 Conspiracy,7.133,15,Released,1990-01-25,0,60,0,ja,2.095,"Animation, Science Fiction","SUNRISE, Bandai Visual",Japan,Japanese,1990.0,1990.0,1990s
+215685,The Secret Garden,6.2,15,Released,1994-11-05,0,0,0,en,2.489,"Animation, Family","Mike Young Productions, Greengrass Productions","United Kingdom, United States of America","Spanish, English",1994.0,1990.0,1990s
+37297,Garfield Gets a Life,6.267,15,Released,1991-05-08,0,22,0,en,1.875,Animation,,United States of America,,1991.0,1990.0,1990s
+605026,The Simpsons: Too Hot For TV,7.1,15,Released,1999-03-08,0,112,0,en,1.594,"Animation, Comedy",20th Century Fox Home Entertainment,United States of America,English,1999.0,1990.0,1990s
+41365,Slayers Gorgeous,6.857,14,Released,1998-01-01,0,64,0,ja,2.294,"Animation, Adventure, Comedy, Fantasy","Kadokawa Shoten, TV Tokyo, Toei Animation, Bandai Visual, J.C.STAFF",Japan,Japanese,1998.0,1990.0,1990s
+137602,Flatworld,6.714,14,Released,1997-06-01,0,30,0,en,1.122,Animation,"Sianel 4 Cymru (S4C), BBC",United Kingdom,,1997.0,1990.0,1990s
+85424,Hotel E,4.429,14,Released,1992-01-20,0,29,0,et,1.383,Animation,"Eesti Joonisfilm, Tallinnfilm",Estonia,Estonian,1992.0,1990.0,1990s
+357684,A Winnie the Pooh Thanksgiving,6.6,14,Released,1998-11-22,0,22,0,en,1.786,"Animation, Family",,,,1998.0,1990.0,1990s
+20089,Twilight of the Dark Master,4.429,14,Released,1998-01-21,0,50,0,ja,5.711,"Animation, Fantasy, Science Fiction, Horror",,Japan,Japanese,1998.0,1990.0,1990s
+511869,A Rugrats Vacation,6.9,14,Released,1997-07-08,0,30,0,en,1.531,"Family, Animation, Adventure, Comedy",,,English,1997.0,1990.0,1990s
+226429,The Man with the Beautiful Eyes,6.607,14,Released,1999-01-01,0,6,0,en,0.796,Animation,,United Kingdom,English,1999.0,1990.0,1990s
+43475,Gumby: The Movie,5.5,14,Released,1995-10-04,57100,91,2800000,en,2.47,"Fantasy, Animation, Family, Music, Adventure, Science Fiction, Western","Premavision Inc., Arrow Releasing, WarnerVision Films",,English,1995.0,1990.0,1990s
+21770,City Hunter Special: Goodbye My Sweetheart,6.2,14,Released,1997-04-01,0,90,0,ja,3.647,"Action, Animation, Comedy, Crime",SUNRISE,Japan,Japanese,1997.0,1990.0,1990s
+59091,Mighty Ducks the Movie: The First Face-Off,6.321,14,Released,1996-09-06,0,66,0,en,2.665,"Animation, Action, Comedy","Disney Television Animation, Walt Disney Home Video",United States of America,English,1996.0,1990.0,1990s
+44318,Achilles,5.6,14,Released,1995-08-31,0,11,0,en,2.056,"Animation, War, Fantasy, Drama, Romance","Bareboards Productions, Channel 4 Television",United Kingdom,English,1995.0,1990.0,1990s
+61495,Santa Claus and the Magic Drum,7.3,14,Released,1996-12-24,0,51,0,fi,1.045,"Animation, Family",YLE,"Finland, Hungary",Finnish,1996.0,1990.0,1990s
+273127,VeggieTales: Dave and the Giant Pickle,5.393,14,Released,1996-03-01,0,27,0,en,0.976,"Adventure, Family, Animation, Comedy, Music",Big Idea Productions,United States of America,,1996.0,1990.0,1990s
+51106,You're Under Arrest: The Movie,5.679,14,Released,1999-04-29,0,92,0,ja,4.24,"Animation, Drama, Action, Thriller","Kodansha, TBS, Bandai Visual, Studio Deen",Japan,Japanese,1999.0,1990.0,1990s
+423590,Marmalade Boy,5.6,14,Released,1995-03-04,0,23,0,ja,4.897,"Animation, Romance",Toei Animation,Japan,Japanese,1995.0,1990.0,1990s
+14829,Tenchi Forever!,6.679,14,Released,1999-04-24,0,95,0,ja,5.4,"Animation, Drama, Fantasy",,Japan,Japanese,1999.0,1990.0,1990s
+48589,Wat's Pig,6.429,14,Released,1996-04-10,0,11,0,en,1.171,Animation,Aardman,United Kingdom,English,1996.0,1990.0,1990s
+83787,From Hare to Eternity,5.4,14,Released,1997-11-04,0,7,0,en,2.22,"Animation, Comedy, Family, Music","Chuck Jones Film Productions, Warner Bros. Pictures, Warner Bros. Animation",United States of America,English,1997.0,1990.0,1990s
+78694,The Fearless Four,5.75,14,Released,1997-10-02,0,89,15000000,de,2.811,"Animation, Family, Fantasy, Music","Munich Animation, Stardust Pictures London, Neue Bioskop Film, Warner Bros. Animation",Germany,German,1997.0,1990.0,1990s
+130140,Candy Candy: The Movie,6.8,14,Released,1992-04-25,0,26,0,ja,5.878,"Drama, Romance, Animation",Toei Animation,Japan,Japanese,1992.0,1990.0,1990s
+54920,"It's Spring Training, Charlie Brown",6.1,14,Released,1996-01-01,0,23,0,en,1.985,"Family, Animation, TV Movie","Lee Mendelson Film Productions, Charles M. Schulz Creative Associates, United Media Productions",United States of America,English,1996.0,1990.0,1990s

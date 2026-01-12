@@ -1,0 +1,69 @@
+id,title,vote_average,vote_count,status,release_date,revenue,runtime,budget,original_language,popularity,genres,production_companies,production_countries,spoken_languages,year,decade,decade_label
+3035,Frankenstein,7.5,1385,Released,1931-11-21,12000000,70,291000.0,en,25.884,"Drama, Horror, Science Fiction",Universal Pictures,United States of America,English,1931.0,1930.0,1930s
+244,King Kong,7.61,1331,Released,1933-03-15,10000000,104,672000.0,en,21.668,"Adventure, Fantasy, Horror",RKO Radio Pictures,United States of America,English,1933.0,1930.0,1930s
+136,Freaks,7.825,1067,Released,1932-02-12,2000000,66,310607.0,en,22.973,"Drama, Horror",Metro-Goldwyn-Mayer,United States of America,"English, French, German",1932.0,1930.0,1930s
+138,Dracula,7.181,1052,Released,1931-02-12,700000,74,355000.0,en,22.098,"Horror, Drama, Fantasy",Universal Pictures,United States of America,"English, Hungarian, Latin",1931.0,1930.0,1930s
+229,The Bride of Frankenstein,7.535,840,Released,1935-04-20,2000000,75,393750.0,en,14.234,"Drama, Horror, Science Fiction",Universal Pictures,United States of America,English,1935.0,1930.0,1930s
+10787,The Invisible Man,7.518,731,Released,1933-11-03,2000000,71,328000.0,en,17.645,"Horror, Science Fiction",Universal Pictures,United States of America,English,1933.0,1930.0,1930s
+15849,The Mummy,6.819,545,Released,1932-01-01,2000000,73,196000.0,en,13.381,"Horror, Drama, Fantasy",Universal Pictures,United States of America,"English, Arabic, French",1932.0,1930.0,1930s
+779,Vampyr,7.3,451,Released,1932-05-06,2000000,74,302588.5,de,12.555,Horror,Tobis Filmkunst,"Germany, France",German,1932.0,1930.0,1930s
+3019,Dr. Jekyll and Mr. Hyde,7.3,240,Released,1931-12-24,1300000,98,535000.0,en,10.98,"Horror, Science Fiction, Drama",Paramount,United States of America,English,1931.0,1930.0,1930s
+1994,The Most Dangerous Game,6.947,234,Released,1932-09-16,2000000,63,200000.0,en,12.8,"Action, Adventure, Thriller, Horror",RKO Radio Pictures,United States of America,"Russian, English",1932.0,1930.0,1930s
+24106,The Black Cat,6.74,233,Released,1934-05-07,236000,63,95745.0,en,10.33,"Horror, Mystery",Universal Pictures,United States of America,"English, Latin, Hungarian, French",1934.0,1930.0,1930s
+26860,White Zombie,5.867,225,Released,1932-07-28,2000000,67,50000.0,en,7.069,Horror,Victor & Edward Halperin Productions,United States of America,English,1932.0,1930.0,1930s
+31592,The Old Dark House,6.8,221,Released,1932-10-19,2000000,72,302588.5,en,10.848,"Comedy, Horror",Universal Pictures,United States of America,English,1932.0,1930.0,1930s
+3031,Island of Lost Souls,6.893,206,Released,1932-12-24,2000000,70,300000.0,en,10.295,"Adventure, Horror, Science Fiction",Paramount,United States of America,English,1932.0,1930.0,1930s
+3077,Son of Frankenstein,6.729,203,Released,1939-01-13,2000000,99,420000.0,en,12.499,"Horror, Science Fiction",Universal Pictures,United States of America,English,1939.0,1930.0,1930s
+27118,The Hound of the Baskervilles,7.097,170,Released,1939-03-24,2000000,80,302588.5,en,10.762,"Mystery, Thriller, Horror",20th Century Fox,United States of America,English,1939.0,1930.0,1930s
+31685,The Hunchback of Notre Dame,7.202,168,Released,1939-12-29,6877900,117,1800000.0,en,17.814,"Drama, Romance, Horror",RKO Radio Pictures,United States of America,"English, Latin",1939.0,1930.0,1930s
+22440,Dracula's Daughter,6.025,157,Released,1936-05-11,2000000,71,278380.0,en,9.467,"Drama, Fantasy, Horror",Universal Pictures,United States of America,"English, German",1936.0,1930.0,1930s
+17907,The Raven,6.516,125,Released,1935-07-08,2000000,61,115000.0,en,8.008,Horror,Universal Pictures,United States of America,English,1935.0,1930.0,1930s
+32652,Mystery of the Wax Museum,6.513,116,Released,1933-02-18,2000000,77,302588.5,en,7.601,"Horror, Mystery","The Vitaphone Corporation, Warner Bros. Pictures",United States of America,English,1933.0,1930.0,1930s
+28910,Mark of the Vampire,6.1,110,Released,1935-04-26,2000000,60,305177.0,en,8.779,"Horror, Mystery",Metro-Goldwyn-Mayer,United States of America,"Czech, English",1935.0,1930.0,1930s
+27970,Werewolf of London,5.967,106,Released,1935-05-13,2000000,75,302588.5,en,9.351,"Horror, Fantasy",Universal Pictures,United States of America,"Latin, English, Cantonese",1935.0,1930.0,1930s
+28435,Murders in the Rue Morgue,6.086,105,Released,1932-01-27,2000000,60,302588.5,en,8.984,"Crime, Horror, Mystery, Romance",Universal Pictures,United States of America,"English, Danish, German",1932.0,1930.0,1930s
+43149,The Son of Kong,5.505,103,Released,1933-12-22,2000000,70,250000.0,en,13.255,"Adventure, Action, Horror",RKO Radio Pictures,United States of America,English,1933.0,1930.0,1930s
+39259,Drácula,6.743,101,Released,1931-03-11,2000000,104,66000.0,es,10.516,Horror,Universal Pictures,United States of America,Spanish,1931.0,1930.0,1930s
+28261,Mad Love,6.959,97,Released,1935-07-12,2000000,68,302588.5,en,8.849,"Horror, Romance",Metro-Goldwyn-Mayer,United States of America,English,1935.0,1930.0,1930s
+29320,The Devil-Doll,6.806,90,Released,1936-07-10,2000000,78,302588.5,en,6.273,"Horror, Science Fiction",Metro-Goldwyn-Mayer,United States of America,English,1936.0,1930.0,1930s
+139753,Bimbo's Initiation,7.061,75,Released,1931-07-24,2000000,6,302588.5,en,4.157,"Comedy, Animation, Music, Horror",Fleischer Studios,United States of America,English,1931.0,1930.0,1930s
+3484,The Mask of Fu Manchu,5.486,71,Released,1932-11-05,2000000,68,327627.0,en,6.5,"Adventure, Horror, Science Fiction","Cosmopolitan Productions, Metro-Goldwyn-Mayer",United States of America,English,1932.0,1930.0,1930s
+27115,The Walking Dead,6.279,68,Released,1936-03-01,2000000,66,302588.5,en,5.978,"Crime, Horror, Science Fiction",Warner Bros. Pictures,United States of America,English,1936.0,1930.0,1930s
+101806,The Mad Doctor,7.2,66,Released,1933-01-21,2000000,7,302588.5,en,3.551,"Animation, Comedy, Family, Horror, Thriller",Walt Disney Productions,United States of America,English,1933.0,1930.0,1930s
+3574,Doctor X,5.985,65,Released,1932-08-03,2000000,76,302588.5,en,8.634,"Comedy, Crime, Horror, Mystery, Science Fiction, Thriller","First National Pictures, Warner Bros. Pictures",United States of America,English,1932.0,1930.0,1930s
+85051,Minnie the Moocher,6.65,60,Released,1932-03-11,2000000,8,302588.5,en,3.736,"Music, Animation, Comedy, Fantasy, Horror",Fleischer Studios,United States of America,English,1932.0,1930.0,1930s
+18851,The Cat and the Canary,6.9,58,Released,1939-10-27,2000000,72,302588.5,en,4.351,"Comedy, Horror, Mystery, Thriller",Paramount,United States of America,English,1939.0,1930.0,1930s
+43148,The Vampire Bat,5.357,56,Released,1933-01-21,2000000,64,302588.5,en,5.597,"Horror, Thriller","Larry Darmour Productions, Majestic Pictures",United States of America,English,1933.0,1930.0,1930s
+27003,The Black Room,6.471,52,Released,1935-07-15,2000000,70,302588.5,en,6.776,"Crime, Horror, Thriller",Columbia Pictures,United States of America,English,1935.0,1930.0,1930s
+28046,The Ghoul,5.447,47,Released,1933-08-01,2000000,80,302588.5,en,4.196,"Horror, Mystery",Gaumont-British Picture Corporation,United Kingdom,English,1933.0,1930.0,1930s
+27918,The Invisible Ray,6.2,45,Released,1936-01-20,2000000,79,302588.5,en,3.688,"Science Fiction, Horror, Thriller",Universal Pictures,United States of America,"English, French",1936.0,1930.0,1930s
+3575,The Return of Doctor X,5.944,45,Released,1939-11-23,2000000,62,302588.5,en,3.659,"Horror, Mystery, Science Fiction, Thriller","First National Pictures, Warner Bros. Pictures",United States of America,English,1939.0,1930.0,1930s
+129403,A Night on Bald Mountain,6.3,43,Released,1933-01-01,2000000,9,302588.5,fr,2.675,"Animation, Fantasy, Horror",,France,No Language,1933.0,1930.0,1930s
+23122,Maniac,3.75,42,Released,1934-09-11,2000000,51,302588.5,en,4.532,Horror,Road Show Attractions,United States of America,English,1934.0,1930.0,1930s
+26925,The Man They Could Not Hang,6.641,39,Released,1939-08-17,2000000,64,302588.5,en,3.816,"Science Fiction, Horror, Crime",Columbia Pictures,United States of America,English,1939.0,1930.0,1930s
+45803,Svengali,6.162,37,Released,1931-05-20,2000000,81,302588.5,en,2.945,"Drama, Horror, Romance","Warner Bros. Pictures, The Vitaphone Corporation",United States of America,"German, French, Italian, English",1931.0,1930.0,1930s
+39311,Murders in the Zoo,6.015,33,Released,1933-03-31,2000000,62,302588.5,en,3.397,"Crime, Horror",Paramount,United States of America,English,1933.0,1930.0,1930s
+87911,Sweeney Todd: The Demon Barber of Fleet Street,5.467,30,Released,1936-03-01,2000000,76,302588.5,en,4.677,"Horror, History, Drama",George King Productions,United Kingdom,English,1936.0,1930.0,1930s
+30640,The Man Who Changed His Mind,6.074,27,Released,1936-09-11,2000000,66,302588.5,en,2.936,"Horror, Science Fiction",Gainsborough Pictures,United Kingdom,English,1936.0,1930.0,1930s
+27144,The Dark Eyes of London,5.615,26,Released,1939-11-03,2000000,76,302588.5,en,4.82,Horror,"John Argyle Productions, Monogram Pictures","United States of America, United Kingdom",English,1939.0,1930.0,1930s
+162804,Swing You Sinners!,6.8,24,Released,1930-09-23,2000000,9,302588.5,en,2.155,"Animation, Horror","Fleischer Studios, Paramount",United States of America,English,1930.0,1930.0,1930s
+26162,The Bat Whispers,6.114,22,Released,1930-11-13,2000000,83,302588.5,en,1.622,"Crime, Drama, Mystery, Thriller, Horror","Art Cinema Corporation, Joseph M. Schenck Productions",United States of America,English,1930.0,1930.0,1930s
+30992,Song at Midnight,5.9,21,Released,1937-02-01,2000000,113,302588.5,zh,1.633,"Horror, Drama, Music, Romance","Xinhua Film Company, Hsin Hwa Motion Picture Company",China,Mandarin,1937.0,1930.0,1930s
+130633,I Accuse,6.0,20,Released,1938-01-23,2000000,119,302588.5,fr,2.221,"Horror, War, Science Fiction",Forrester-Parant Productions,France,French,1938.0,1930.0,1930s
+29126,Black Moon,5.4,20,Released,1934-06-15,2000000,68,302588.5,en,2.332,Horror,Columbia Pictures,United States of America,English,1934.0,1930.0,1930s
+109841,Supernatural,6.0,20,Released,1933-04-21,2000000,65,302588.5,en,2.665,"Mystery, Thriller, Horror",Paramount,United States of America,English,1933.0,1930.0,1930s
+41307,El Signo de la Muerte,5.8,20,Released,1939-12-23,2000000,93,302588.5,es,2.897,"Comedy, Horror, Mystery",CISA,Mexico,Spanish,1939.0,1930.0,1930s
+184940,The Phantom of the Convent,6.1,19,Released,1934-06-26,2000000,85,302588.5,es,1.571,Horror,Producciones FESA (Films Exchange),Mexico,Spanish,1934.0,1930.0,1930s
+89723,The Gorilla,4.947,19,Released,1939-05-26,2000000,68,302588.5,en,3.296,"Horror, Thriller, Comedy",20th Century Fox,United States of America,English,1939.0,1930.0,1930s
+23389,Revolt of the Zombies,3.2,18,Released,1936-06-04,2000000,65,302588.5,en,3.422,Horror,Victor & Edward Halperin Productions,United States of America,English,1936.0,1930.0,1930s
+84505,Kongo,6.471,17,Released,1932-10-01,2000000,87,302588.5,en,3.477,"Drama, Adventure, Horror",Metro-Goldwyn-Mayer,United States of America,English,1932.0,1930.0,1930s
+95560,The Monster Walks,4.3,17,Released,1932-02-07,2000000,60,302588.5,en,3.636,"Horror, Thriller, Mystery","Action Pictures, Mayfair Pictures Corporation",United States of America,English,1932.0,1930.0,1930s
+156329,The Mad Genius,6.3,17,Released,1931-09-30,2000000,81,302588.5,en,6.646,"Drama, Horror, Romance",Warner Bros. Pictures,United States of America,English,1931.0,1930.0,1930s
+26921,The Mystery of the Mary Celeste,5.531,16,Released,1935-04-27,2000000,80,302588.5,en,1.482,"Drama, Mystery, Horror",Hammer Film Productions,United Kingdom,English,1935.0,1930.0,1930s
+138017,The Ghost Walks,5.2,16,Released,1934-12-01,2000000,69,302588.5,en,1.12,"Mystery, Horror",Invincible Pictures Corp.,United States of America,English,1934.0,1930.0,1930s
+175180,The Case of the Stuttering Pig,6.5,16,Released,1937-10-30,2000000,8,302588.5,en,2.414,"Animation, Horror, Comedy",Leon Schlesinger Productions,United States of America,English,1937.0,1930.0,1930s
+118570,Secret of the Blue Room,5.533,15,Released,1933-07-20,2000000,66,302588.5,en,2.643,"Horror, Mystery, Thriller",Universal Pictures,United States of America,English,1933.0,1930.0,1930s
+100100,The Return of Chandu,4.6,15,Released,1934-10-01,2000000,203,302588.5,en,2.604,"Action, Fantasy, Romance, Adventure, Horror",Sol Lesser Productions,United States of America,English,1934.0,1930.0,1930s
+248099,The Crying Woman,5.2,15,Released,1933-03-31,2000000,73,302588.5,es,1.45,"Horror, Mystery",Eco Films,Mexico,Spanish,1933.0,1930.0,1930s
+73179,Haunted Gold,4.767,15,Released,1932-12-17,2000000,57,302588.5,en,1.851,"Western, Horror, Mystery",Leon Schlesinger Productions,United States of America,English,1932.0,1930.0,1930s
+138956,Night of Terror,5.571,14,Released,1933-04-23,2000000,65,302588.5,en,1.748,"Horror, Thriller","Bryan Foy Productions, Columbia Pictures",United States of America,English,1933.0,1930.0,1930s

@@ -1,0 +1,583 @@
+id,title,vote_average,vote_count,status,release_date,revenue,runtime,budget,original_language,popularity,genres,production_companies,production_countries,spoken_languages,year,decade,decade_label
+744,Top Gun,7.0,7710,Released,1986-05-16,356830601,110,15000000,en,50.029,"Romance, Drama, Action","Paramount, Don Simpson/Jerry Bruckheimer Films",United States of America,English,1986.0,1980.0,1980s
+88,Dirty Dancing,7.345,5679,Released,1987-08-21,214577242,100,6000000,en,29.153,"Drama, Music, Romance","Great American Films Limited Partnership, Vestron Pictures",United States of America,English,1987.0,1980.0,1980s
+2493,The Princess Bride,7.674,4176,Released,1987-09-25,30861665,99,16000000,en,31.347,"Adventure, Family, Fantasy, Comedy, Romance","The Princess Bride Ltd., Buttercup Films Ltd., Act III Productions",United States of America,English,1987.0,1980.0,1980s
+11216,Cinema Paradiso,8.453,3954,Released,1988-11-17,11990401,124,5000000,it,30.498,"Drama, Romance","Les Films Ariane, Cristaldifilm, RAI, TF1 Films Production, Forum Picture, Miramax","France, Italy",Italian,1988.0,1980.0,1980s
+9602,Coming to America,6.867,3948,Released,1988-06-29,288752301,117,30000000,en,38.827,"Comedy, Romance","Eddie Murphy Productions, Paramount",United States of America,English,1988.0,1980.0,1980s
+10515,Castle in the Sky,7.961,3735,Released,1986-08-02,5228752,125,3000000,ja,40.12,"Adventure, Fantasy, Animation, Action, Family, Romance","Studio Ghibli, Nibariki, Tokuma Shoten",Japan,Japanese,1986.0,1980.0,1980s
+639,When Harry Met Sally...,7.405,3655,Released,1989-07-21,92823546,96,16000000,en,26.961,"Comedy, Romance, Drama","Castle Rock Entertainment, Nelson Entertainment",United States of America,English,1989.0,1980.0,1980s
+2280,Big,7.162,3299,Released,1988-06-03,151927281,104,18000000,en,20.662,"Fantasy, Drama, Comedy, Romance, Family","American Entertainment Partners II L.P., Gracie Films, 20th Century Fox",United States of America,English,1988.0,1980.0,1980s
+9494,Look Who's Talking,6.272,2135,Released,1989-10-12,296999813,93,7500000,en,14.735,"Comedy, Romance","Management Company Entertainment Group (MCEG), Hollywood Licensing Group",United States of America,English,1989.0,1980.0,1980s
+8856,The Karate Kid Part II,6.259,1975,Released,1986-06-18,115103979,113,13000000,en,24.245,"Adventure, Drama, Action, Romance, Family","Columbia Pictures, Delphi II Productions",United States of America,English,1986.0,1980.0,1980s
+15144,Sixteen Candles,6.8,1925,Released,1984-05-04,23686027,93,6500000,en,16.277,"Comedy, Romance","Universal Pictures, Channel Productions",United States of America,English,1984.0,1980.0,1980s
+1788,Footloose,6.661,1827,Released,1984-02-17,80035402,107,8200000,en,22.03,"Drama, Romance","Paramount, IndieProd Company Productions, Phoenix Pictures",United States of America,English,1984.0,1980.0,1980s
+5689,The Blue Lagoon,6.155,1670,Released,1980-07-05,58853106,104,4500000,en,22.65,"Romance, Adventure",Columbia Pictures,United States of America,English,1980.0,1980.0,1980s
+9326,Romancing the Stone,6.8,1643,Released,1984-03-30,86572238,106,10000000,en,20.248,"Adventure, Romance, Comedy, Action","SLM Production Group, Nina Saxon Film Design, El Corazon Producciones S.A., 20th Century Fox","Mexico, United States of America","French, English, Spanish",1984.0,1980.0,1980s
+9576,Tootsie,7.202,1590,Released,1982-12-17,177200000,116,21000000,en,19.232,"Comedy, Romance","Mirage Enterprises, Punch Productions, Delphi Films, Columbia Pictures",United States of America,English,1982.0,1980.0,1980s
+9281,Witness,7.068,1469,Released,1985-02-08,68706993,112,12000000,en,18.957,"Crime, Drama, Romance, Thriller",Paramount,United States of America,"German, English",1985.0,1980.0,1980s
+175,The Big Blue,7.5,1310,Released,1988-05-10,12082946,168,14390509,fr,17.654,"Adventure, Drama, Romance",Gaumont,"France, Italy, United States of America","English, French, Italian",1988.0,1980.0,1980s
+535,Flashdance,6.496,1310,Released,1983-04-14,201500000,95,7000000,en,21.263,"Drama, Romance","Paramount, PolyGram Filmed Entertainment, Don Simpson/Jerry Bruckheimer Films",United States of America,English,1983.0,1980.0,1980s
+7520,Cocktail,6.082,1306,Released,1988-07-29,171504781,104,20000000,en,18.157,"Romance, Drama, Comedy","Interscope Communications, Touchstone Pictures, Silver Screen Partners III",United States of America,"Portuguese, Spanish, English",1988.0,1980.0,1980s
+606,Out of Africa,7.147,1252,Released,1985-12-20,227514205,161,31000000,en,17.812,"History, Romance, Drama","Universal Pictures, Mirage Entertainment, Mirage Enterprises",United States of America,"English, Swahili",1985.0,1980.0,1980s
+2619,Splash,6.249,1208,Released,1984-03-09,69821334,111,8000000,en,17.54,"Comedy, Fantasy, Romance",Touchstone Pictures,United States of America,English,1984.0,1980.0,1980s
+9346,Risky Business,6.586,1151,Released,1983-08-05,63541777,98,6200000,en,16.557,"Romance, Comedy, Drama","Geffen Pictures, Warner Bros. Pictures",United States of America,"German, English",1983.0,1980.0,1980s
+144,Wings of Desire,7.768,1140,Released,1987-05-17,3210139,128,2500000,de,16.002,"Drama, Fantasy, Romance","Argos Films, Wim Wenders Stiftung, WDR, Road Movies","France, Germany","German, English, Spanish, French, Hebrew, Japanese, Turkish",1987.0,1980.0,1980s
+166,The Party,6.611,1045,Released,1980-12-17,12082946,110,10000000,fr,12.76,"Drama, Romance, Comedy","Productions Marcel Dassault, Gaumont, Gaumont International",France,French,1980.0,1980.0,1980s
+859,Dangerous Liaisons,7.2,1042,Released,1988-12-21,34670720,119,14000000,en,12.852,"Drama, Romance","Lorimar Film Entertainment, NFH Films, Warner Bros. Pictures","United Kingdom, United States of America",English,1988.0,1980.0,1980s
+10303,The Jewel of the Nile,6.214,1031,Released,1985-08-01,96773200,106,25000000,en,22.018,"Adventure, Action, Comedy, Romance","SLM Production Group, Stone Group Pictures, 20th Century Fox",United States of America,"Arabic, English",1985.0,1980.0,1980s
+11824,Teen Wolf,6.169,1015,Released,1985-08-23,80000000,91,1200000,en,29.02,"Comedy, Fantasy, Romance","Wolfkill, Atlantic Releasing Corporation",United States of America,English,1985.0,1980.0,1980s
+10466,The Money Pit,6.498,1014,Released,1986-03-26,54999651,91,10000000,en,19.048,"Comedy, Romance","Amblin Entertainment, Universal Pictures",United States of America,English,1986.0,1980.0,1980s
+11522,Pretty in Pink,6.76,1006,Released,1986-02-28,40471663,97,9000000,en,21.063,"Comedy, Romance, Drama",Paramount,United States of America,English,1986.0,1980.0,1980s
+2623,An Officer and a Gentleman,7.013,996,Released,1982-07-28,129795554,124,7500000,en,22.31,"Drama, Romance","Paramount, Lorimar Film Entertainment",United States of America,English,1982.0,1980.0,1980s
+403587,Return,5.935,964,Released,1985-10-31,12082946,82,10000000,en,9.671,"Horror, Fantasy, Romance",,United States of America,English,1985.0,1980.0,1980s
+10849,The Purple Rose of Cairo,7.394,909,Released,1985-03-01,10631333,82,15000000,en,11.886,"Fantasy, Comedy, Romance",Orion Pictures,United States of America,English,1985.0,1980.0,1980s
+2028,Say Anything...,7.0,892,Released,1989-04-14,20036737,100,16000000,en,20.019,"Romance, Comedy, Drama","Gracie Films, 20th Century Fox",United States of America,English,1989.0,1980.0,1980s
+10068,Nine 1/2 Weeks,6.086,888,Released,1986-02-09,6735922,117,17000000,en,22.071,"Romance, Drama","Jonesfilm, Galactic Films, Triple Ajaxxx, Metro-Goldwyn-Mayer, PSO",United States of America,English,1986.0,1980.0,1980s
+3525,Working Girl,6.587,836,Released,1988-12-20,103173635,114,28000000,en,13.631,"Comedy, Romance, Drama",20th Century Fox,United States of America,"German, English",1988.0,1980.0,1980s
+2039,Moonstruck,6.855,812,Released,1987-12-16,80640528,102,15000000,en,20.181,"Comedy, Drama, Romance","Star Partners, Metro-Goldwyn-Mayer",United States of America,"English, Italian",1987.0,1980.0,1980s
+15764,Sophie's Choice,7.34,781,Released,1982-12-08,30036000,151,12000000,en,14.359,"Drama, Romance, War","ITC Entertainment, Keith Barish Productions, Universal Pictures","United Kingdom, United States of America","Czech, German, French, Polish, Russian, English",1982.0,1980.0,1980s
+11418,National Lampoon's European Vacation,6.159,766,Released,1985-07-25,49364621,95,17000000,en,28.729,"Adventure, Comedy, Romance",Warner Bros. Pictures,United States of America,English,1985.0,1980.0,1980s
+10780,Overboard,6.811,759,Released,1987-12-16,26713187,112,22000000,en,19.244,"Comedy, Romance","Star Partners, Hawn / Sylbert Movie Company, Metro-Goldwyn-Mayer",United States of America,"English, French",1987.0,1980.0,1980s
+9663,Starman,6.878,756,Released,1984-12-13,28744356,115,22000000,en,11.121,"Science Fiction, Romance, Drama","Columbia Pictures, Industrial Light & Magic, Delphi II Productions",United States of America,English,1984.0,1980.0,1980s
+10323,Clash of the Titans,6.857,676,Released,1981-06-12,41092328,118,12000000,en,23.604,"Action, Adventure, Fantasy, Romance","Peerford Ltd., Metro-Goldwyn-Mayer, Charles H. Schneer Productions",United States of America,"Spanish, English, Portuguese",1981.0,1980.0,1980s
+11257,A Room with a View,7.014,669,Released,1986-03-07,20966644,117,3000000,en,22.518,"Drama, Romance","Curzon Film Distributors, Goldcrest, National Film Finance Corporation (NFFC), Film4 Productions",United Kingdom,"English, Italian",1986.0,1980.0,1980s
+10019,Mannequin,6.823,631,Released,1987-02-13,42721196,89,6000000,en,29.517,"Comedy, Romance, Fantasy","Gladden Entertainment, 20th Century Fox, Cannon Group",United States of America,English,1987.0,1980.0,1980s
+9037,Grease 2,5.1,627,Released,1982-06-11,15171476,115,13200000,en,16.559,"Comedy, Music, Romance",Paramount,United States of America,English,1982.0,1980.0,1980s
+12919,Can't Buy Me Love,6.97,605,Released,1987-08-14,31623833,94,1800000,en,14.658,"Drama, Comedy, Romance","Silver Screen Partners II, Apollo Pictures, Touchstone Pictures, The Mount Company",United States of America,English,1987.0,1980.0,1980s
+10860,Steel Magnolias,7.2,596,Released,1989-11-15,95904091,119,15000000,en,17.518,"Comedy, Drama, Romance","Rastar Productions, TriStar Pictures",United States of America,English,1989.0,1980.0,1980s
+171,The Party 2,6.448,586,Released,1982-12-08,12082946,109,10000000,fr,12.065,"Comedy, Romance, Drama","Productions Marcel Dassault, Gaumont, Gaumont International",France,French,1982.0,1980.0,1980s
+11584,Roxanne,6.412,565,Released,1987-06-19,40050884,107,12000000,en,16.846,"Comedy, Romance","L.A. Films, Columbia Pictures, IndieProd Company Productions",United States of America,English,1987.0,1980.0,1980s
+12150,Sea of Love,6.605,553,Released,1989-09-15,110879513,113,19000000,en,12.452,"Crime, Drama, Romance, Mystery, Thriller",Universal Pictures,United States of America,English,1989.0,1980.0,1980s
+11352,Always,6.285,524,Released,1989-12-22,74134790,122,31000000,en,12.669,"Romance, Fantasy, Drama","Amblin Entertainment, Universal Pictures, United Artists",United States of America,English,1989.0,1980.0,1980s
+287,Bull Durham,6.678,512,Released,1988-06-15,50888000,108,7000000,en,13.927,"Comedy, Romance","The Mount Company, Metro-Goldwyn-Mayer, Orion Pictures",United States of America,English,1988.0,1980.0,1980s
+14412,Body Heat,7.024,509,Released,1981-08-28,24058838,113,9000000,en,20.117,"Crime, Thriller, Romance",The Ladd Company,United States of America,English,1981.0,1980.0,1980s
+16633,Somewhere in Time,7.524,500,Released,1980-10-02,12082946,103,5100000,en,16.164,"Drama, Fantasy, Romance","Universal Pictures, Rastar Productions",United States of America,English,1980.0,1980.0,1980s
+11557,St. Elmo's Fire,6.151,475,Released,1985-06-28,37803872,110,10000000,en,12.997,"Drama, Romance, Comedy",Columbia Pictures,United States of America,English,1985.0,1980.0,1980s
+26371,Maurice,7.59,465,Released,1987-08-21,2438304,140,2600000,en,17.23,"Drama, Romance","Merchant Ivory Productions, Film4 Productions",United Kingdom,"English, Latin",1987.0,1980.0,1980s
+1394,Nostalgia,7.88,463,Released,1983-05-01,12082946,126,10000000,ru,12.078,"Drama, Romance","Sovinfilm, Opera Film Produzione, RAI","Italy, Soviet Union","Italian, Russian",1983.0,1980.0,1980s
+14924,Sid and Nancy,6.774,452,Released,1986-10-24,2826523,114,4000000,en,14.642,"Drama, Romance","Initial Pictures, Zenith Entertainment",United Kingdom,English,1986.0,1980.0,1980s
+11191,Mystic Pizza,6.244,450,Released,1988-10-13,12793213,104,6000000,en,19.225,"Comedy, Drama, Romance","Night Light Films, Samuel Goldwyn Company",United States of America,English,1988.0,1980.0,1980s
+10396,Tequila Sunrise,6.049,449,Released,1988-12-02,105900000,115,23000000,en,17.297,"Crime, Romance, Thriller","Cinema City Films, The Mount Company, Warner Bros. Pictures",United States of America,"English, Spanish",1988.0,1980.0,1980s
+5968,The Woman in Red,6.203,446,Released,1984-08-15,25308147,87,9000000,en,13.785,"Comedy, Romance",Orion Pictures,United States of America,English,1984.0,1980.0,1980s
+11027,The Postman Always Rings Twice,6.533,443,Released,1981-03-20,12376625,122,12000000,en,14.425,"Crime, Romance, Drama, Thriller","CIP Filmproduktion GmbH, Lorimar Film Entertainment, Northstar International","Germany, United States of America",English,1981.0,1980.0,1980s
+918,Blind Date,6.009,435,Released,1987-03-27,39321715,95,18000000,en,13.293,"Comedy, Romance","Permut Presentations, TriStar Pictures, Blake Edwards Entertainment, Delphi V Productions, ML Delphi Premier Productions",United States of America,English,1987.0,1980.0,1980s
+1716,The Last Metro,7.206,432,Released,1980-09-17,12082946,131,10000000,fr,12.305,"Drama, Romance, War","Les Films du Carrosse, Sédif Productions, SFP, TF1 Films Production, TF1",France,"German, Italian, French",1980.0,1980.0,1980s
+15143,Some Kind of Wonderful,6.858,425,Released,1987-02-27,18553948,95,10000000,en,15.023,"Drama, Romance","Hughes Entertainment, Paramount",United States of America,English,1987.0,1980.0,1980s
+11002,"Greystoke: The Legend of Tarzan, Lord of the Apes",6.353,425,Released,1984-03-30,45858563,143,10000000,en,16.884,"Adventure, Drama, Action, Romance","Edgar Rice Burroughs Inc., Warner Bros. Pictures, WEA Records","United Kingdom, United States of America",English,1984.0,1980.0,1980s
+11816,On Golden Pond,7.268,413,Released,1981-12-01,119285432,109,15000000,en,15.088,"Drama, Romance","Universal Pictures, IPC Films, ITC Entertainment",United States of America,English,1981.0,1980.0,1980s
+10644,The Unbearable Lightness of Being,6.9,397,Released,1988-02-05,10006806,171,17000000,en,17.891,"Drama, Romance",Warner Bros. Pictures,United States of America,English,1988.0,1980.0,1980s
+14370,Real Genius,6.672,381,Released,1985-08-07,12952019,106,8000000,en,15.141,"Comedy, Romance, Science Fiction","Tri-Star-Delphi III Productions, Brian Grazer Productions",United States of America,English,1985.0,1980.0,1980s
+13665,Arthur,6.512,378,Released,1981-07-17,95461682,97,7000000,en,16.124,"Comedy, Drama, Romance","Orion Pictures, Jack Rollins & Charles H. Joffe Productions",United States of America,English,1981.0,1980.0,1980s
+12614,Victor/Victoria,7.257,378,Released,1982-04-25,28215453,134,15000000,en,9.796,"Comedy, Music, Romance","Peerford Ltd., Artista Management, Metro-Goldwyn-Mayer","United Kingdom, United States of America","English, French",1982.0,1980.0,1980s
+11054,Hairspray,6.857,378,Released,1988-02-26,6671108,92,2000000,en,16.952,"Comedy, Drama, Romance",New Line Cinema,United States of America,English,1988.0,1980.0,1980s
+11591,The Man with Two Brains,6.189,375,Released,1983-06-10,12082946,93,10100000,en,12.972,"Comedy, Romance, Science Fiction","Aspen Film Society, Warner Bros. Pictures",United States of America,English,1983.0,1980.0,1980s
+15392,Crossroads,7.295,374,Released,1986-03-14,5738952,99,10000000,en,14.352,"Drama, Music, Mystery, Romance",Columbia Pictures,United States of America,English,1986.0,1980.0,1980s
+43645,The Little Devil,6.73,372,Released,1988-07-01,12082946,99,10000000,it,7.579,"Comedy, Fantasy, Romance","Cecchi Gori Group Tiger Cinematografica, Yarno Cinematografica",Italy,Italian,1988.0,1980.0,1980s
+11337,Stardust Memories,6.972,370,Released,1980-09-26,10389003,89,10000000,en,11.507,"Comedy, Drama, Romance","Jack Rollins & Charles H. Joffe Productions, United Artists",United States of America,"English, French",1980.0,1980.0,1980s
+11986,Betty Blue,7.247,363,Released,1986-04-09,2003822,120,10000000,fr,17.979,"Drama, Romance","Gaumont, Cargo Films, Constellation Productions, CNC",France,French,1986.0,1980.0,1980s
+11379,The Adventures of Buckaroo Banzai Across the 8th Dimension,6.01,359,Released,1984-08-15,12082946,103,10000000,en,29.521,"Science Fiction, Comedy, Adventure, Romance",Sherwood Productions,United States of America,English,1984.0,1980.0,1980s
+12626,Broadcast News,6.733,356,Released,1987-12-16,67330500,133,20000000,en,13.535,"Comedy, Romance","Amercent Films, American Entertainment Partners L.P., Gracie Films, 20th Century Fox",United States of America,"French, German, Spanish, English",1987.0,1980.0,1980s
+10859,Stakeout,6.4,356,Released,1987-08-05,65700000,116,14500000,en,10.468,"Action, Comedy, Romance","Silver Screen Partners II, Touchstone Pictures",United States of America,English,1987.0,1980.0,1980s
+8288,A Midsummer Night's Sex Comedy,6.455,356,Released,1982-07-16,12082946,88,10000000,en,10.115,"Comedy, Romance",Orion Pictures,United States of America,English,1982.0,1980.0,1980s
+28468,The Key,6.008,355,Released,1983-10-19,12082946,110,10000000,it,53.824,"Drama, Romance","Selenia Cinematografica, International Video Service, San Francisco Film",Italy,Italian,1983.0,1980.0,1980s
+11205,Wheels on Meals,6.916,340,Released,1984-08-17,12082946,108,10000000,cn,20.594,"Romance, Action, Comedy, Crime","Orange Sky Golden Harvest, Laurenfilm",Hong Kong,"Cantonese, English",1984.0,1980.0,1980s
+37777,Soap and Water,6.748,335,Released,1983-10-27,12082946,109,10000000,it,6.246,"Comedy, Romance",Intercapital,Italy,Italian,1983.0,1980.0,1980s
+11215,Baby Boom,6.357,333,Released,1987-10-07,26712476,110,15000000,en,14.695,"Comedy, Drama, Romance","United Artists, Meyers/Shyer",United States of America,English,1987.0,1980.0,1980s
+11899,The Muppets Take Manhattan,6.456,333,Released,1984-06-27,25500000,94,8000000,en,12.372,"Romance, Comedy, Family","The Jim Henson Company, Delphi II Productions, TriStar Pictures","United Kingdom, United States of America",English,1984.0,1980.0,1980s
+2075,Prizzi's Honor,6.356,331,Released,1985-06-14,26657534,124,10000000,en,13.776,"Romance, Comedy, Crime","ABC Pictures, 20th Century Fox",United States of America,English,1985.0,1980.0,1980s
+13763,Purple Rain,6.682,330,Released,1984-07-27,68392977,111,7200000,en,19.427,"Drama, Music, Romance","Water, Purple Films, Warner Bros. Pictures",United States of America,English,1984.0,1980.0,1980s
+10945,Jumpin' Jack Flash,6.114,321,Released,1986-04-23,29844101,100,18000000,en,13.223,"Romance, Comedy, Thriller","Lawrence Gordon Productions, Silver Pictures, 20th Century Fox",United States of America,English,1986.0,1980.0,1980s
+31056,A Short Film About Love,7.8,319,Released,1988-08-21,12082946,87,10000000,pl,9.145,"Drama, Romance",Zespół Filmowy TOR,Poland,"German, Polish, Portuguese",1988.0,1980.0,1980s
+52744,Falling in Love,6.628,313,Released,1984-11-21,11129057,102,12000000,en,12.22,"Drama, Romance",Paramount,United States of America,English,1984.0,1980.0,1980s
+10935,Heaven's Gate,6.74,310,Released,1980-11-19,3484331,217,44000000,en,18.364,"Drama, Western, Romance",Partisan Productions,United States of America,"English, French, German, Polish, Russian, Serbo-Croatian, Ukrainian",1980.0,1980.0,1980s
+10631,All of Me,6.451,307,Released,1984-09-21,36403064,93,10000000,en,11.638,"Comedy, Fantasy, Romance","Universal Pictures, Kings Road Entertainment, Old Times Productions",United States of America,English,1984.0,1980.0,1980s
+10937,Barfly,6.9,300,Released,1987-09-02,3221568,100,3000000,en,11.604,"Comedy, Drama, Romance","Golan-Globus Productions, Cannon Group, American Zoetrope",United States of America,English,1987.0,1980.0,1980s
+27995,She's Gotta Have It,6.609,293,Released,1986-08-08,7137503,84,175000,en,6.624,"Comedy, Romance","40 Acres and a Mule Filmworks, Island Films",United States of America,English,1986.0,1980.0,1980s
+18254,Reds,6.861,292,Released,1981-12-25,40382659,195,35000000,en,11.309,"Drama, History, Romance","JRS Productions, Barclays Mercantile Industrial Finance, Paramount",United States of America,"English, Finnish, French, German, Italian, Russian",1981.0,1980.0,1980s
+11300,Something Wild,6.561,286,Released,1986-11-07,8362969,114,10000000,en,12.233,"Crime, Comedy, Romance",Religiosa Primitiva,United States of America,English,1986.0,1980.0,1980s
+10875,The Fabulous Baker Boys,6.581,285,Released,1989-10-13,18428904,114,13000000,en,9.845,"Comedy, Drama, Music, Romance","Tobis, Gladden Entertainment, Mirage, 20th Century Fox",United States of America,English,1989.0,1980.0,1980s
+11541,The Year of Living Dangerously,6.677,285,Released,1982-12-17,1317657,115,6000000,en,13.852,"Romance, Drama","McElroy & McElroy, Metro-Goldwyn-Mayer, United International Pictures, Freddie Fields Productions","Australia, United States of America","English, Indonesian, Tagalog",1982.0,1980.0,1980s
+1890,Children of a Lesser God,6.929,282,Released,1986-09-13,31853080,119,10000000,en,11.654,"Drama, Romance",Paramount,United States of America,English,1986.0,1980.0,1980s
+3,Shadows in Paradise,7.199,281,Released,1986-10-17,12082946,74,10000000,fi,5.946,"Drama, Comedy, Romance",Villealfa Filmproductions,Finland,"English, Finnish, Swedish",1986.0,1980.0,1980s
+18197,Running on Empty,7.477,278,Released,1988-09-09,2835116,116,10000000,en,13.547,"Drama, Romance","Double Play, Lorimar Film Entertainment",United States of America,English,1988.0,1980.0,1980s
+12579,The Woman Next Door,7.094,265,Released,1981-09-30,12082946,106,10000000,fr,9.202,"Drama, Romance","Les Films du Carrosse, TF1 Films Production",France,"English, French",1981.0,1980.0,1980s
+24163,As Tears Go By,7.03,264,Released,1988-06-09,12082946,102,10000000,cn,14.832,"Drama, Crime, Romance",In-Gear Film Production Co. Ltd.,Hong Kong,Cantonese,1988.0,1980.0,1980s
+24548,Just One of the Guys,6.5,263,Released,1985-04-26,11528900,100,11500000,en,15.617,"Comedy, Romance","Triton, Summa Entertainment Group, Columbia Pictures",United States of America,English,1985.0,1980.0,1980s
+2,Ariel,7.1,262,Released,1988-10-21,12082946,73,10000000,fi,8.155,"Drama, Comedy, Romance",Villealfa Filmproductions,Finland,Finnish,1988.0,1980.0,1980s
+19064,Once Bitten,5.801,259,Released,1985-11-15,10000000,94,3200000,en,10.509,"Comedy, Horror, Romance",Night Light Films,United States of America,English,1985.0,1980.0,1980s
+13703,Less Than Zero,6.313,257,Released,1987-11-06,12396383,98,8000000,en,14.951,"Drama, Crime, Romance","Amercent Films, American Entertainment Partners L.P., 20th Century Fox",United States of America,"German, Spanish, English",1987.0,1980.0,1980s
+5203,Wild Orchid,5.2,257,Released,1989-12-22,11060485,105,7000000,en,12.312,"Romance, Drama",Vision P.D.G.,United States of America,"English, Portuguese",1989.0,1980.0,1980s
+8992,The Sure Thing,6.524,249,Released,1985-03-01,18135531,100,4500000,en,11.129,"Comedy, Romance","Monument Pictures, Embassy Films Associates",United States of America,English,1985.0,1980.0,1980s
+3064,Chances Are,6.667,239,Released,1989-03-10,16300000,108,16000000,en,11.767,"Fantasy, Comedy, Romance",TriStar Pictures,United States of America,English,1989.0,1980.0,1980s
+37606,Valmont,6.695,239,Released,1989-11-17,1132112,137,33000000,en,12.508,"Drama, Romance","Timothy Burrill Productions, Renn Productions, Pathé","France, United States of America",English,1989.0,1980.0,1980s
+52286,The Student,5.9,237,Released,1988-10-05,12082946,100,10000000,fr,10.257,"Romance, Comedy, Drama","Cecchi Gori Group Tiger Cinematografica, Gaumont Production, Reteitalia, TF1 Films Production","France, Italy",French,1988.0,1980.0,1980s
+17496,Urban Cowboy,6.466,234,Released,1980-06-06,12082946,132,10000000,en,10.852,"Drama, Romance, Western",Paramount,United States of America,English,1980.0,1980.0,1980s
+23954,Atlantic City,6.835,233,Released,1980-09-03,12729675,104,7200000,en,11.315,"Crime, Drama, Romance","Canadian Film Development Corporation (CFDC), Famous Players Limited, Selta Films, International Cinema Corporation (ICC), Cine-Neighbor","Canada, France","French, English",1980.0,1980.0,1980s
+11240,My Beautiful Laundrette,6.763,232,Released,1985-11-16,2451545,98,860000,en,9.223,"Comedy, Drama, Romance","Working Title Films, SAF Productions, Film4 Productions",United Kingdom,"English, Urdu",1985.0,1980.0,1980s
+21733,Dragons Forever,7.184,231,Released,1988-02-11,12082946,93,10000000,cn,15.326,"Action, Comedy, Romance","Paragon Films Ltd., Orange Sky Golden Harvest, Golden Way Films Ltd.",Hong Kong,"Cantonese, Mandarin",1988.0,1980.0,1980s
+15668,Xanadu,5.7,231,Released,1980-08-08,22762571,96,20000000,en,11.664,"Fantasy, Science Fiction, Romance",Universal Pictures,United States of America,English,1980.0,1980.0,1980s
+18172,All the Right Moves,5.7,229,Released,1983-10-21,17233166,91,5600000,en,14.519,"Romance, Drama","Lucille Ball Productions, 20th Century Fox",United States of America,English,1983.0,1980.0,1980s
+2321,Married to the Mob,5.869,229,Released,1988-08-19,21486757,104,10000000,en,17.942,"Comedy, Crime, Romance","Orion Pictures, Mysterious Arts",United States of America,English,1988.0,1980.0,1980s
+21866,Bronco Billy,6.328,224,Released,1980-06-11,24265583,116,6500000,en,15.619,"Drama, Romance, Comedy","Second Street Films, Warner Bros. Pictures",United States of America,English,1980.0,1980.0,1980s
+64131,Mauvais Sang,7.201,216,Released,1986-11-26,12082946,119,10000000,fr,10.436,"Crime, Drama, Romance","Soprofilms, Unité Trois, Limbo Film AG, Les Films Plain Chant, FR3 Films Production, Georges Reinhart Productions, Sofima, Sogedis, CNC","Switzerland, France",French,1986.0,1980.0,1980s
+1058,Breathless,5.8,215,Released,1983-05-13,19910002,100,7500000,en,13.008,"Romance, Drama, Action","Orion Pictures, Breathless Associates, Miko Productions",United States of America,"English, Spanish",1983.0,1980.0,1980s
+54898,The Green Ray,7.481,214,Released,1986-08-29,12082946,98,10000000,fr,11.669,"Drama, Romance","Ministères de la Culture de l'industrie et des P.T.T., Ministère de la Culture et de la Communication, P.T.T., Les Films du Losange",France,"English, Spanish, German, French",1986.0,1980.0,1980s
+24739,Miracle Mile,6.995,213,Released,1988-05-19,1145404,88,3700000,en,12.071,"Romance, Drama, Science Fiction, Thriller, Comedy","Miracle Mile Productions Inc., Hemdale Film",United States of America,English,1988.0,1980.0,1980s
+10002,Mona Lisa,6.876,206,Released,1986-06-13,5794184,105,10000000,en,8.6,"Crime, Drama, Romance, Thriller","HandMade Films, Palace Productions, Film4 Productions",United Kingdom,English,1986.0,1980.0,1980s
+26827,Who's That Girl,5.5,205,Released,1987-08-07,7305209,92,18500000,en,11.152,"Comedy, Romance","The Guber-Peters Company, Warner Bros. Pictures",United States of America,English,1987.0,1980.0,1980s
+31052,The Accidental Tourist,6.183,205,Released,1988-12-23,32632093,121,10000000,en,11.857,"Comedy, Drama, Romance",Warner Bros. Pictures,United States of America,English,1988.0,1980.0,1980s
+10269,Yentl,6.571,203,Released,1983-11-18,30400000,132,12000000,en,13.367,"Music, Drama, Romance","Ladbroke, United Artists, Barwood Films","United Kingdom, United States of America",English,1983.0,1980.0,1980s
+21028,Moscow Does Not Believe in Tears,7.786,202,Released,1980-02-11,2500000,142,900000,ru,8.793,"Drama, Comedy, Romance","Mosfilm, Vtoroe Tvorcheskoe Obedinenie",Soviet Union,Russian,1980.0,1980.0,1980s
+19053,Valley Girl,5.937,198,Released,1983-04-08,17343596,99,350000,en,18.895,"Comedy, Romance","Atlantic Entertainment Group, Valley 9000",United States of America,English,1983.0,1980.0,1980s
+20006,Pink Cadillac,5.416,197,Released,1989-05-26,12100000,122,19000000,en,14.005,"Action, Adventure, Comedy, Drama, Romance","Malpaso Productions, Warner Bros. Pictures",United States of America,English,1989.0,1980.0,1980s
+17465,Youngblood,6.1,196,Released,1986-01-31,12082946,110,10000000,en,14.083,"Drama, Romance","United Artists, The Guber-Peters Company",United States of America,English,1986.0,1980.0,1980s
+13346,Lucas,6.645,196,Released,1986-03-28,8200000,108,6000000,en,8.019,"Comedy, Drama, Romance","20th Century Fox, Lawrence Gordon Productions",United States of America,English,1986.0,1980.0,1980s
+18169,About Last Night...,6.081,191,Released,1986-07-02,38702310,113,8500000,en,15.074,"Comedy, Drama, Romance","TriStar Pictures, Delphi V Productions",United States of America,English,1986.0,1980.0,1980s
+19114,Endless Love,5.54,187,Released,1981-07-17,32492674,116,10000000,en,24.506,"Romance, Drama",Universal Pictures,United States of America,English,1981.0,1980.0,1980s
+10293,Pauline at the Beach,7.1,183,Released,1983-03-23,12082946,94,10000000,fr,11.436,"Romance, Comedy, Drama","Les Films du Losange, Les Films Ariane",France,"Spanish, French",1983.0,1980.0,1980s
+12714,She's Having a Baby,5.9,181,Released,1988-02-05,16000000,106,20000000,en,11.48,"Comedy, Drama, Romance","Paramount, Hughes Entertainment",United States of America,English,1988.0,1980.0,1980s
+12537,The French Lieutenant's Woman,6.419,180,Released,1981-08-28,2689068,124,10000000,en,9.954,"Drama, Romance, History",Juniper Films,United Kingdom,English,1981.0,1980.0,1980s
+42006,Red Sorghum,7.168,179,Released,1988-10-10,12082946,91,10000000,zh,10.736,"Drama, War, Romance",Xi'an Film Studio,China,"Mandarin, Japanese",1988.0,1980.0,1980s
+43559,Time for Loving,6.376,178,Released,1983-02-17,12082946,94,10000000,it,7.115,"Romance, Comedy",Dean Film,Italy,Italian,1983.0,1980.0,1980s
+19429,Absence of Malice,6.602,177,Released,1981-11-19,40716963,116,12000000,en,14.4,"Crime, Drama, Romance","Mirage Enterprises, Columbia Pictures",United States of America,English,1981.0,1980.0,1980s
+15677,84 Charing Cross Road,7.09,177,Released,1987-02-13,12082946,100,10000000,en,12.684,"Drama, Romance","Brooksfilms, Columbia Pictures","United Kingdom, United States of America",English,1987.0,1980.0,1980s
+17258,The Pick-up Artist,5.656,173,Released,1987-09-18,13290368,81,15000000,en,8.059,"Romance, Comedy, Crime","Amercent Films, American Entertainment Partners L.P., 20th Century Fox",United States of America,English,1987.0,1980.0,1980s
+13818,Heartburn,5.997,173,Released,1986-07-25,52600000,108,15000000,en,9.396,"Comedy, Drama, Romance",Paramount,United States of America,"English, Italian",1986.0,1980.0,1980s
+23111,Moscow on the Hudson,6.218,172,Released,1984-06-04,25100000,115,10000000,en,8.596,"Comedy, Drama, Romance","Bavaria Film, ML Delphi Premier Productions, Columbia Pictures",United States of America,"Russian, English",1984.0,1980.0,1980s
+2282,A Nos Amours,6.808,169,Released,1983-11-16,12082946,102,10000000,fr,8.093,"Drama, Romance","Les Films du Livradois, Gaumont, France 3 Cinéma",France,"English, French",1983.0,1980.0,1980s
+22160,Against All Odds,5.675,169,Released,1984-03-02,12082946,128,10000000,en,20.052,"Crime, Drama, Romance, Thriller","Columbia Pictures, New Visions, Columbia-Delphi Productions",United States of America,"English, Spanish",1984.0,1980.0,1980s
+18282,One Crazy Summer,6.06,167,Released,1986-08-08,12082946,89,13431806,en,13.457,"Comedy, Romance, Family","A&M Films, Warner Bros. Pictures",United States of America,"English, French, Spanish",1986.0,1980.0,1980s
+39543,My American Uncle,6.97,164,Released,1980-05-21,12082946,126,10000000,fr,6.717,"Comedy, Drama, Romance","Philippe Dussart, TF1, Andrea Films",France,French,1980.0,1980.0,1980s
+24742,Secret Admirer,6.901,162,Released,1985-06-14,8622757,98,10000000,en,10.899,"Comedy, Romance",Orion Pictures,United States of America,English,1985.0,1980.0,1980s
+18835,Private School,5.546,162,Released,1983-06-29,12082946,89,10000000,en,15.192,"Comedy, Romance","Unity Productions, Universal Pictures",United States of America,English,1983.0,1980.0,1980s
+49370,Perfect,5.648,162,Released,1985-05-15,12918858,115,19000000,en,10.018,"Drama, Romance","Tri-Star-Delphi III Productions, Pluperfect, Columbia Pictures",United States of America,"English, French",1985.0,1980.0,1980s
+5241,Two Moon Junction,6.1,158,Released,1988-04-29,1547397,104,10000000,en,13.688,"Drama, Romance","DDM Film Corporation, Lorimar Motion Pictures",United States of America,"English, Spanish",1988.0,1980.0,1980s
+31650,Someone to Watch Over Me,5.9,158,Released,1987-10-09,10278549,103,17000000,en,13.136,"Drama, Romance, Thriller",Columbia Pictures,United States of America,English,1987.0,1980.0,1980s
+16263,Girls Just Want to Have Fun,6.155,155,Released,1985-04-12,12082946,87,10000000,en,18.202,"Comedy, Family, Music, Romance",New World Pictures,United States of America,English,1985.0,1980.0,1980s
+25199,Teen Witch,6.058,154,Released,1989-04-28,27843,94,10000000,en,10.806,"Comedy, Fantasy, Music, Romance","United Artists, Trans World Entertainment",United States of America,English,1989.0,1980.0,1980s
+17362,Loverboy,6.112,147,Released,1989-04-28,3960327,98,10000000,en,10.278,"Comedy, Romance","TriStar Pictures, Crescent Film Enterprises",United States of America,"Spanish, English",1989.0,1980.0,1980s
+27150,Silent Rage,6.049,144,Released,1982-04-02,10500000,103,4500000,en,13.378,"Action, Horror, Science Fiction, Romance","Topkick Productions, Columbia Pictures",United States of America,English,1982.0,1980.0,1980s
+14347,Blame It on Rio,5.671,143,Released,1984-02-17,18644570,100,9000000,en,17.462,"Comedy, Romance","Sherwood, 20th Century Fox",United States of America,"English, Portuguese",1984.0,1980.0,1980s
+41291,One from the Heart,5.7,136,Released,1982-02-11,636796,107,26000000,en,9.135,"Drama, Romance",American Zoetrope,United States of America,English,1982.0,1980.0,1980s
+26044,Arthur 2: On the Rocks,5.5,135,Released,1988-07-08,14681192,113,10000000,en,9.94,"Comedy, Romance",Warner Bros. Pictures,United States of America,English,1988.0,1980.0,1980s
+31939,Another Country,6.474,134,Released,1984-06-01,12082946,87,2256000,en,12.427,"Drama, Romance","Goldcrest, National Film Finance Corporation (NFFC), Film4 Productions",United Kingdom,English,1984.0,1980.0,1980s
+28124,Seems Like Old Times,6.229,133,Released,1980-12-19,43995918,102,10000000,en,10.978,"Comedy, Romance",Rastar Productions,United States of America,"English, Italian",1980.0,1980.0,1980s
+15259,Breakin',6.788,132,Released,1984-01-10,38682707,90,1200000,en,13.911,"Music, Comedy, Drama, Romance","Golan-Globus Productions, Metro-Goldwyn-Mayer, Cannon Group",United States of America,"English, Spanish",1984.0,1980.0,1980s
+26355,For Keeps,6.5,130,Released,1988-01-15,17514553,98,10000000,en,7.877,"Comedy, Drama, Romance",TriStar Pictures,United States of America,English,1988.0,1980.0,1980s
+20537,Caravaggio,6.146,130,Released,1986-08-29,12082946,93,10000000,en,9.569,"Drama, History, Romance","BFI, Film4 Productions",United Kingdom,"English, Italian",1986.0,1980.0,1980s
+27171,The Lonely Guy,6.365,126,Released,1984-01-27,12082946,90,10000000,en,13.12,"Comedy, Romance","Universal Pictures, Aspen Film Society",United States of America,English,1984.0,1980.0,1980s
+294,Desert Hearts,7.128,125,Released,1985-10-01,2400000,91,350000,en,11.522,"Drama, Romance","Desert Hearts Productions, Samuel Goldwyn Company",United States of America,English,1985.0,1980.0,1980s
+11709,Camille Claudel,6.855,124,Released,1988-12-07,3331297,175,10000000,fr,9.201,"Drama, History, Romance","DD Productions, Les Films Christian Fechner, Lilith Films I.A., Gaumont, France 2, Films A2",France,French,1988.0,1980.0,1980s
+24266,The Man from Snowy River,6.821,123,Released,1982-03-25,20659423,104,3500000,en,7.714,"Drama, Romance, Adventure, Western, Family","Cambridge Productions, Michael Edgley International, Snowy River Investment Pty. Ltd.",Australia,English,1982.0,1980.0,1980s
+32644,Two of a Kind,6.013,120,Released,1983-12-13,23646952,88,10000000,en,9.336,"Fantasy, Comedy, Romance",20th Century Fox,United States of America,English,1983.0,1980.0,1980s
+15142,Dream a Little Dream,5.838,120,Released,1989-03-03,5552441,114,10000000,en,8.81,"Fantasy, Comedy, Romance",Lightning Pictures,United States of America,English,1989.0,1980.0,1980s
+14750,Mischief,6.818,118,Released,1985-02-08,8692426,93,10000000,en,13.71,"Comedy, Romance",20th Century Fox,United States of America,English,1985.0,1980.0,1980s
+118663,Decalogue III,7.1,118,Released,1989-09-07,12082946,56,10000000,pl,4.621,"Drama, TV Movie, Romance","Sender Freies Berlin, Studio Filmowe Tor, TVP","Germany, Poland",Polish,1989.0,1980.0,1980s
+21764,Gregory's Girl,6.684,114,Released,1981-04-23,7710,91,10000000,en,8.526,"Comedy, Romance","Lake Films, National Film Finance Corporation (NFFC), Scottish Television (STV)",United Kingdom,"English, Italian",1981.0,1980.0,1980s
+43571,Rich and Poor,6.107,112,Released,1983-03-30,12082946,92,10000000,it,6.314,"Comedy, Romance",Faso Film,Italy,Italian,1983.0,1980.0,1980s
+30069,Vision Quest,6.356,111,Released,1985-02-15,12082946,105,10000000,en,10.739,"Drama, Romance","The Guber-Peters Company, Warner Bros. Pictures",United States of America,English,1985.0,1980.0,1980s
+40724,Anne of Green Gables: The Sequel,7.95,109,Released,1987-05-19,12082946,230,10000000,en,13.165,"Drama, Romance, Family","Anne of Green Gables Productions, CBC, Channel 4 Television","United Kingdom, United States of America, Canada",English,1987.0,1980.0,1980s
+42121,Tender Mercies,6.579,108,Released,1983-04-02,8400000,92,4500000,en,9.963,"Drama, Music, Romance",Antron Media Production,United States of America,English,1983.0,1980.0,1980s
+29968,Nothing in Common,5.741,106,Released,1986-07-29,32324557,118,12000000,en,10.837,"Drama, Comedy, Romance",TriStar Pictures,United States of America,"English, Spanish",1986.0,1980.0,1980s
+32334,Love and Pigeons,7.665,106,Released,1984-01-07,12082946,107,10000000,ru,7.602,"Comedy, Romance",Mosfilm,Soviet Union,Russian,1984.0,1980.0,1980s
+8219,Labyrinth of Passion,6.173,104,Released,1982-09-29,12082946,100,10000000,es,9.142,"Comedy, Drama, Romance",Alphaville S.A.,Spain,Spanish,1982.0,1980.0,1980s
+31618,Betrayed,6.019,104,Released,1988-08-26,12082946,127,19000000,en,11.474,"Crime, Drama, Romance, Thriller","CST Telecommunications, United Artists, Winkler Films","Japan, United States of America",English,1988.0,1980.0,1980s
+52556,The Road,7.211,102,Released,1982-09-01,12082946,124,10000000,tr,7.474,"Drama, Romance","Cactus Films, Güney Film, Antenne 2, SRF","France, Switzerland, Turkey","Kurdish, Turkish",1982.0,1980.0,1980s
+47045,She's Out of Control,5.158,101,Released,1989-04-14,12065892,97,10000000,en,9.331,"Comedy, Romance","Weintraub Entertainment Group, Columbia Pictures",United States of America,English,1989.0,1980.0,1980s
+26560,Continental Divide,6.055,100,Released,1981-09-18,15578237,103,10000000,en,9.644,"Comedy, Romance","Universal Pictures, Amblin Entertainment",United States of America,English,1981.0,1980.0,1980s
+28410,Tuff Turf,5.838,99,Released,1985-01-11,12082946,112,10000000,en,8.261,"Drama, Action, Romance","Planet Productions, New World Pictures, New World Production",United States of America,English,1985.0,1980.0,1980s
+23942,Paradise,6.253,99,Released,1982-03-12,5588800,100,10000000,en,14.857,"Romance, Adventure","RSL Entertainment Corp., Guardian Trust Company, Moviecorp VI, Embassy Pictures Corporation",Canada,English,1982.0,1980.0,1980s
+118669,Decalogue IX,7.638,98,Released,1989-09-13,12082946,58,10000000,pl,5.313,"Drama, TV Movie, Romance","Sender Freies Berlin, Studio Filmowe Tor, TVP","Germany, Poland",Polish,1989.0,1980.0,1980s
+63418,Boy Meets Girl,6.7,98,Released,1984-11-21,12082946,104,10000000,fr,7.667,"Drama, Romance",Abilene,France,French,1984.0,1980.0,1980s
+6320,Police,5.948,97,Released,1985-09-04,12082946,113,10000000,fr,6.117,"Romance, Crime, Thriller","Gaumont, TF1 Films Production",France,French,1985.0,1980.0,1980s
+41280,Private Lessons,5.698,96,Released,1981-08-21,26279000,87,2800000,en,27.257,"Comedy, Romance","Jensen Farley Pictures, Barry & Enright Productions",United States of America,English,1981.0,1980.0,1980s
+21867,Lady Jane,6.8,96,Released,1986-02-07,12082946,142,8500000,en,8.539,"Drama, Romance, History","Capital Equipment Leasing, Paramount",United Kingdom,English,1986.0,1980.0,1980s
+42008,The Family,7.5,95,Released,1987-01-20,12082946,127,10000000,it,5.994,"Romance, Drama","Cinecittà, Cinémax","France, Italy, Spain","English, Italian, Spanish",1987.0,1980.0,1980s
+42337,Beau Pere,6.707,94,Released,1981-09-15,12082946,123,10000000,fr,13.361,"Drama, Romance","Sara Films, Antenne 2",France,French,1981.0,1980.0,1980s
+37533,White Wedding,6.5,94,Released,1989-11-08,12082946,92,10000000,fr,12.817,"Drama, Romance","Les Films du Losange, La Sept Cinéma, La Sorcière Rouge",France,French,1989.0,1980.0,1980s
+31924,The Morning After,5.986,94,Released,1986-12-25,25147055,102,10000000,en,8.842,"Crime, Mystery, Romance, Thriller","American Filmworks, Lorimar Productions, Warner Bros. Pictures",United States of America,"French, English",1986.0,1980.0,1980s
+27102,Full Moon in Paris,6.9,93,Released,1984-08-29,12082946,100,10000000,fr,7.253,"Drama, Romance","Les Films Ariane, Les Films du Losange",France,French,1984.0,1980.0,1980s
+48524,Too Beautiful for You,6.382,93,Released,1989-10-21,12082946,91,10000000,fr,5.549,"Drama, Comedy, Romance","Ciné Valse, DD Productions, Orly Films, Societé d'Exploitation et de Distribution de Films (SEDIF), TF1 Films Production",France,French,1989.0,1980.0,1980s
+70966,Courier,7.592,92,Released,1986-06-06,12082946,88,10000000,ru,4.951,"Drama, Romance, Comedy",Mosfilm,Soviet Union,Russian,1986.0,1980.0,1980s
+40072,Spetters,6.451,92,Released,1980-02-28,12082946,120,10000000,nl,7.533,"Drama, Romance","VSE Film, Endemol Entertainment",Netherlands,Dutch,1980.0,1980.0,1980s
+2264,Lola,7.19,92,Released,1981-08-20,12082946,113,10000000,de,8.528,"Drama, Romance","Rialto Film, Trio Film, WDR",Germany,"Latin, German, English, French",1981.0,1980.0,1980s
+38545,The Unbelievable Truth,6.83,91,Released,1989-04-01,12082946,90,10000000,en,5.941,"Comedy, Drama, Romance",Action Features,United States of America,English,1989.0,1980.0,1980s
+28370,Date With an Angel,6.766,89,Released,1987-11-20,1988962,105,8,en,11.776,"Comedy, Fantasy, Romance, Science Fiction",DEG,United States of America,"English, Italian, Portuguese",1987.0,1980.0,1980s
+41760,Author! Author!,5.819,89,Released,1982-06-18,12082946,110,10000000,en,4.929,"Comedy, Drama, Romance",20th Century Fox,United States of America,English,1982.0,1980.0,1980s
+41952,Criminal Law,5.443,88,Released,1989-04-28,9974446,114,5000000,en,7.613,"Drama, Thriller, Romance","Hemdale Film Corporation, Northwood Productions",Canada,English,1989.0,1980.0,1980s
+27145,The Aviator's Wife,7.122,86,Released,1981-03-04,12082946,106,10000000,fr,7.695,"Comedy, Drama, Romance",Les Films du Losange,France,"English, French, German",1981.0,1980.0,1980s
+64544,Boyfriends and Girlfriends,7.2,86,Released,1987-08-26,12082946,103,10000000,fr,8.987,"Drama, Comedy, Romance","Les Films du Losange, Investimage, Compagnie Éric Rohmer (CER)",France,French,1987.0,1980.0,1980s
+23614,The Heavenly Kid,6.435,85,Released,1985-07-26,12082946,90,10000000,en,8.225,"Fantasy, Comedy, Romance",Engelberg-Sumner-Cheikes,United States of America,English,1985.0,1980.0,1980s
+8463,Torch Song Trilogy,7.376,85,Released,1988-12-14,4865997,120,10000000,en,7.824,"Comedy, Drama, Romance","New Line Cinema, Howard Gottfried/Ronald K. Fierstein Production",United States of America,English,1988.0,1980.0,1980s
+45225,The Big Picture,5.881,84,Released,1989-09-15,117463,100,5000000,en,9.346,"Comedy, Romance",Columbia Pictures,United States of America,English,1989.0,1980.0,1980s
+35151,Hello Again,5.9,84,Released,1987-11-06,20419446,96,10000000,en,8.433,"Fantasy, Comedy, Romance",Touchstone Pictures,United States of America,English,1987.0,1980.0,1980s
+52212,Miranda,5.161,84,Released,1985-10-15,12082946,93,10000000,it,32.631,"Comedy, Romance",San Francisco Film,Italy,Italian,1985.0,1980.0,1980s
+39415,Loulou,6.287,82,Released,1980-09-03,12082946,106,10000000,fr,7.634,"Drama, Romance","Gaumont, Action Films",France,French,1980.0,1980.0,1980s
+40461,Ænigma,5.19,79,Released,1987-10-25,12082946,90,10000000,it,8.866,"Horror, Mystery, Romance, Thriller","Sutjeska Film, A.M. Trading International S.r.l., Imperial Entertainment","Italy, Yugoslavia","English, Italian",1987.0,1980.0,1980s
+32689,First Name: Carmen,6.297,79,Released,1983-09-04,12082946,85,10000000,fr,9.564,"Comedy, Crime, Drama, Romance, Music","Sara Films, JLG Films, Films A2",France,"French, English",1983.0,1980.0,1980s
+17450,Pennies from Heaven,6.044,79,Released,1981-12-11,9171289,108,22000000,en,8.825,"Drama, Music, Romance","Hera Productions, SLM Production Group, Metro-Goldwyn-Mayer",United States of America,English,1981.0,1980.0,1980s
+68797,The Quack,7.4,78,Released,1982-04-12,12082946,128,10000000,pl,11.331,"Drama, Romance",Studio Filmowe Zodiak,Poland,Polish,1982.0,1980.0,1980s
+45227,A Man from Boulevard des Capucines,7.449,78,Released,1987-06-23,12082946,98,10000000,ru,4.456,"Comedy, Romance, Western, Music",Mosfilm,Soviet Union,Russian,1987.0,1980.0,1980s
+18683,Shirley Valentine,6.156,77,Released,1989-08-30,12082946,108,10000000,en,9.027,"Romance, Comedy",Paramount,"United Kingdom, United States of America",English,1989.0,1980.0,1980s
+64504,My Best Friend's Girl,5.8,77,Released,1983-08-31,12082946,99,10000000,fr,6.453,"Romance, Comedy",,France,French,1983.0,1980.0,1980s
+32261,Scandal,5.9,77,Released,1989-03-03,8800000,115,10000000,en,12.203,"Drama, History, Romance","British Screen Productions, Palace Pictures, Miramax, British Satellite Broadcasting (BSB)",United Kingdom,English,1989.0,1980.0,1980s
+31083,Some Girls,5.579,76,Released,1988-09-09,401421,94,10000000,en,8.868,"Comedy, Drama, Romance","Wildwood Enterprises, Metro-Goldwyn-Mayer",United States of America,"French, English",1988.0,1980.0,1980s
+38950,Hero and the Terror,5.547,75,Released,1988-08-26,12082946,96,10000000,en,12.458,"Drama, Action, Thriller, Crime, Romance","Golan-Globus Productions, Cannon Group",United States of America,English,1988.0,1980.0,1980s
+16471,Modern Problems,5.367,75,Released,1981-12-25,26154211,89,8000000,en,6.276,"Comedy, Science Fiction, Romance",20th Century Fox,United States of America,English,1981.0,1980.0,1980s
+5896,Bolero,3.412,74,Released,1984-08-31,8914881,105,7000000,en,13.633,"Drama, Romance","Golan-Globus Productions, Cannon Group",United States of America,English,1984.0,1980.0,1980s
+24782,Buster,5.61,73,Released,1988-09-16,12082946,102,10000000,en,7.887,"Comedy, Romance, Crime","Buster Productions, The Movie Group, NFH Films",United Kingdom,English,1988.0,1980.0,1980s
+43967,Urusei Yatsura: Beautiful Dreamer,7.2,73,Released,1984-02-11,12082946,95,10000000,ja,12.749,"Animation, Comedy, Romance, Science Fiction","Kitty Films, Pierrot, TOHO",Japan,Japanese,1984.0,1980.0,1980s
+61178,Nadine,5.396,72,Released,1987-08-07,5669831,83,12000000,en,8.747,"Action, Comedy, Romance",TriStar Pictures,United States of America,English,1987.0,1980.0,1980s
+25010,The Flamingo Kid,6.2,71,Released,1984-12-21,12082946,100,10000000,en,4.541,"Comedy, Drama, Romance","Mercury Productions, Edgewood Productions, 20th Century Fox",United States of America,English,1984.0,1980.0,1980s
+34014,Moon Over Parador,5.683,71,Released,1988-09-09,12082946,103,20000000,en,8.43,"Comedy, Romance",Universal Pictures,United States of America,English,1988.0,1980.0,1980s
+26555,Club Paradise,5.109,70,Released,1986-07-11,12308521,96,15000000,en,8.643,"Comedy, Drama, Romance",Warner Bros. Pictures,United States of America,English,1986.0,1980.0,1980s
+47359,Racing with the Moon,6.117,70,Released,1984-03-23,6045657,108,9000000,en,8.402,"Drama, Romance","Jaffe-Lansing, Paramount",United States of America,English,1984.0,1980.0,1980s
+44658,Dark Eyes,6.979,70,Released,1987-02-01,12082946,121,10000000,ru,7.876,"Comedy, Drama, Romance","Adriana International Corporation, RAI","Italy, Soviet Union","French, Italian, Russian",1987.0,1980.0,1980s
+4269,A Room in Town,6.64,68,Released,1982-10-27,12082946,94,10000000,fr,7.312,"Drama, Romance","TF1 Films Production, Union Générale Cinématographique (UGC), Top n°1, Progéfi",France,French,1982.0,1980.0,1980s
+29077,The Bride,5.366,67,Released,1985-08-16,3558669,114,10000000,en,7.503,"Drama, Horror, Romance, Science Fiction","Columbia Pictures, Colgems Productions Ltd., Lee International Studios, Tri-Star-Delphi III Productions",United Kingdom,English,1985.0,1980.0,1980s
+54339,Abbas in Flower,7.3,67,Released,1982-09-01,12082946,87,10000000,tr,2.818,"Comedy, Romance",Kök Film,Turkey,Turkish,1982.0,1980.0,1980s
+45996,Dust in the Wind,7.716,67,Released,1986-05-09,12082946,109,10000000,zh,6.947,"Drama, Romance",Central Motion Picture Corporation,Taiwan,Mandarin,1986.0,1980.0,1980s
+12478,Skin Deep,6.144,66,Released,1989-03-03,12082946,97,10000000,en,8.747,"Romance, Comedy, Drama","Morgan Creek, Beco Films, 20th Century Fox",United States of America,English,1989.0,1980.0,1980s
+42010,Made in Heaven,6.682,66,Released,1987-11-06,12082946,103,10000000,en,10.444,"Comedy, Drama, Fantasy, Romance",Lorimar Motion Pictures,United States of America,"English, Italian",1987.0,1980.0,1980s
+21185,Vibes,5.72,66,Released,1988-08-05,1883811,99,1884000,en,7.261,"Romance, Action, Comedy","Imagine Entertainment, Columbia Pictures",United States of America,English,1988.0,1980.0,1980s
+34604,Casual Sex?,5.197,66,Released,1988-04-22,12277096,88,10000000,en,6.205,"Comedy, Romance","Jascat, Universal Pictures",United States of America,English,1988.0,1980.0,1980s
+58048,Shanghai Surprise,4.318,66,Released,1986-08-29,2315683,97,17000000,en,7.398,"Adventure, Comedy, Crime, Drama, Romance","HandMade Films, The Vista Organization",United Kingdom,English,1986.0,1980.0,1980s
+35685,Lady Chatterley's Lover,5.354,65,Released,1981-06-29,12082946,104,10000000,en,14.882,"Drama, Romance","Cine Artist Film GmbH, Cine-Source, London-Cannon Films, Cannon Group, Golan-Globus Productions","France, Germany, United Kingdom",English,1981.0,1980.0,1980s
+32148,Space Mutiny,2.692,65,Released,1988-08-01,12082946,93,10000000,en,8.844,"Romance, Adventure, Science Fiction",Action International Pictures,"United States of America, South Africa",English,1988.0,1980.0,1980s
+63443,Modern Romance,6.762,65,Released,1981-03-13,12082946,93,10000000,en,6.071,"Comedy, Drama, Romance",Columbia Pictures,United States of America,English,1981.0,1980.0,1980s
+118732,For a Cop's Hide,5.9,64,Released,1981-09-09,12082946,105,10000000,fr,7.021,"Thriller, Action, Romance, Crime",Adel Productions,France,French,1981.0,1980.0,1980s
+265,Lili Marleen,6.242,64,Released,1981-01-14,8144,120,10000000,de,7.612,"Drama, Romance","Rialto Films, Roxy Film, CIP Filmproduktion GmbH, BR",Germany,"German, English",1981.0,1980.0,1980s
+38909,Salsa,6.781,64,Released,1988-07-09,8892589,98,10000000,en,4.63,"Music, Romance","Golan-Globus Productions, Cannon Group",United States of America,"English, Spanish",1988.0,1980.0,1980s
+2861,A Good Marriage,6.96,63,Released,1982-05-19,12082946,97,10000000,fr,5.536,"Drama, Comedy, Romance","Les Films du Carrosse, Les Films du Losange",France,French,1982.0,1980.0,1980s
+18446,Swing Shift,5.9,62,Released,1984-04-13,12082946,100,10000000,en,4.994,"Drama, Romance, War","Warner Bros. Pictures, Lantana, Hawn / Sylbert Movie Company, Jerry Bick",United States of America,English,1984.0,1980.0,1980s
+21148,Spring Break,4.9,62,Released,1983-03-25,24071666,102,10000000,en,6.883,"Comedy, Romance","Fogbound Inc., Columbia Pictures",United States of America,English,1983.0,1980.0,1980s
+39934,Longtime Companion,6.861,62,Released,1989-10-11,4609953,96,10000000,en,5.848,"Drama, Romance","American Playhouse, Companion Productions, Samuel Goldwyn Company",United States of America,English,1989.0,1980.0,1980s
+24077,The Tall Guy,5.669,62,Released,1989-02-01,12082946,92,10000000,en,5.387,"Comedy, Romance","LWT, Virgin Vision, Working Title Films",United Kingdom,"English, German",1989.0,1980.0,1980s
+46976,Wish You Were Here,6.556,62,Released,1987-07-24,12082946,92,10000000,en,4.8,"Comedy, Drama, Romance","Working Title Films, Zenith Entertainment, Film4 Productions",United Kingdom,English,1987.0,1980.0,1980s
+40929,Heaven Help Us,6.25,62,Released,1985-02-08,12082946,104,10000000,en,6.404,"Comedy, Drama, Romance","TriStar Pictures, Silver Screen Partners, HBO",United States of America,English,1985.0,1980.0,1980s
+19415,Summer Lovers,5.484,61,Released,1982-07-16,12082946,98,10000000,en,12.009,"Drama, Romance, Comedy",Filmways Pictures,United States of America,"French, English",1982.0,1980.0,1980s
+2193,My Tutor,4.992,61,Released,1983-03-04,22587834,97,10000000,en,8.588,"Comedy, Drama, Romance","Marimark Productions, Crown International Pictures, Lionsgate",United States of America,English,1983.0,1980.0,1980s
+49934,Do You Remember Dolly Bell?,7.356,59,Released,1981-04-10,12082946,107,10000000,sh,3.287,"Comedy, Drama, Romance","Union film, Sutjeska Film, Kinema Sarajevo, SIZ za kinematografiju SR BiH, Televizija Sarajevo",Yugoslavia,Serbo-Croatian,1981.0,1980.0,1980s
+17126,Satisfaction,5.197,59,Released,1988-02-12,8253123,92,10000000,en,5.813,"Comedy, Music, Romance","20th Century Fox, NBC",United States of America,English,1988.0,1980.0,1980s
+42017,Absolute Beginners,5.432,59,Released,1986-04-04,12082946,108,10000000,en,7.796,"Drama, Music, Romance","Goldcrest, Palace Pictures, Virgin",United Kingdom,English,1986.0,1980.0,1980s
+55059,Happy Together,5.7,59,Released,1989-05-04,12082946,102,10000000,en,5.21,"Comedy, Romance",Apollo Productions,United States of America,English,1989.0,1980.0,1980s
+21989,Hot Dog... The Movie,4.621,58,Released,1984-01-13,20307325,96,4506756,en,4.122,"Comedy, Romance","United Artists, Hot Dog Partnership Productions",United States of America,"English, German, Spanish",1984.0,1980.0,1980s
+8768,The Little Thief,6.4,58,Released,1988-12-21,12082946,110,10000000,fr,5.48,"Romance, Drama, Crime",Orly Films,France,French,1988.0,1980.0,1980s
+42106,Carmen,6.716,58,Released,1983-05-06,12082946,102,10000000,es,6.176,"Drama, Romance","Emiliano Piedra, TVE, Emiliano Piedra P.C.",Spain,Spanish,1983.0,1980.0,1980s
+53234,Identification of a Woman,5.922,58,Released,1982-10-21,12082946,128,10000000,it,3.359,"Romance, Drama","Iterfilm, Gaumont, RAI","France, Italy","French, English, Italian",1982.0,1980.0,1980s
+34322,Murphy's Romance,6.069,58,Released,1985-12-25,30867525,107,13000000,en,5.275,"Comedy, Drama, Romance",Columbia Pictures,United States of America,English,1985.0,1980.0,1980s
+15310,The Jazz Singer,5.828,58,Released,1980-12-17,12082946,115,10000000,en,8.065,"Drama, Music, Romance",EMI Films,United States of America,English,1980.0,1980.0,1980s
+47818,A Night in the Life of Jimmy Reardon,4.966,58,Released,1988-07-26,6264058,93,10000000,en,5.288,"Drama, Romance","Universal Pictures, 20th Century Fox",United States of America,English,1988.0,1980.0,1980s
+26642,The Dark Side of the Sun,5.0,56,Released,1988-12-21,12082946,101,10000000,en,6.066,"Drama, Romance","Avala Film, Cinequanon Pictures International Inc.","Canada, United States of America, Yugoslavia",English,1988.0,1980.0,1980s
+34093,Rendez-vous,5.7,55,Released,1985-05-15,12082946,82,10000000,fr,8.251,"Drama, Romance","Films A2, T. Films",France,"French, English",1985.0,1980.0,1980s
+76821,Hotel America,6.333,54,Released,1981-12-02,12082946,95,10000000,fr,3.437,"Romance, Drama","Films A2, Sara Films",France,French,1981.0,1980.0,1980s
+32336,Station for Two,7.557,53,Released,1982-06-06,12082946,141,10000000,ru,5.064,"Comedy, Drama, Romance",Mosfilm,Soviet Union,Russian,1982.0,1980.0,1980s
+10582,Hot Bubblegum,6.066,53,Released,1981-04-07,12082946,90,10000000,he,10.09,"Comedy, Romance","Planet Film, Noah Films, Cannon Group, Golan-Globus Productions","Germany, Israel",Hebrew,1981.0,1980.0,1980s
+68883,Rouge,7.4,53,Released,1987-12-05,12082946,96,10000000,cn,10.684,"Drama, Fantasy, Romance, Mystery","Golden Way Films Ltd., Orange Sky Golden Harvest",Hong Kong,Cantonese,1987.0,1980.0,1980s
+65142,The Most Charming and Attractive,7.274,53,Released,1985-12-02,12082946,89,10000000,ru,3.045,"Comedy, Romance",Mosfilm,Soviet Union,Russian,1985.0,1980.0,1980s
+47429,Kung-Fu Master!,6.5,53,Released,1988-03-09,12082946,80,10000000,fr,5.198,"Drama, Romance","La Sept Cinéma, Ciné-Tamaris",France,"English, French, German",1988.0,1980.0,1980s
+47985,Assa,7.125,52,Released,1987-11-01,12082946,153,10000000,ru,5.588,"Crime, Drama, Romance, Music","Mosfilm, Krug",Soviet Union,Russian,1987.0,1980.0,1980s
+25290,Year of the Jellyfish,5.7,51,Released,1984-11-14,12082946,110,10000000,fr,6.427,"Thriller, Drama, Romance","France 3 Cinéma, Parafrance",France,French,1984.0,1980.0,1980s
+58147,Blame it on Paradise,6.52,51,Released,1985-12-19,12082946,102,10000000,it,4.184,"Comedy, Romance","Union P.N., C.G. Silver Film",Italy,Italian,1985.0,1980.0,1980s
+64437,L'été en pente douce,6.402,51,Released,1987-04-29,12082946,102,10000000,fr,4.539,"Drama, Romance","Films A2, Flach Film, Solus Productions, Séléna Audiovisuel",France,French,1987.0,1980.0,1980s
+73134,Tender Cousins,5.775,51,Released,1980-11-19,12082946,92,10000000,fr,22.701,"Drama, Romance","Stéphan Films, Filmédis, Planet-Film Berlin, Crown International Pictures","Germany, France","French, Italian",1980.0,1980.0,1980s
+41963,Masquerade,5.431,51,Released,1988-03-11,12082946,91,10000000,en,5.456,"Drama, Romance, Thriller",Metro-Goldwyn-Mayer,United States of America,"French, English",1988.0,1980.0,1980s
+24583,Death in a French Garden,6.3,51,Released,1985-02-13,12082946,101,10000000,fr,5.606,"Crime, Drama, Mystery, Romance","Gaumont, Eléfilm, TF1 Films Production",France,French,1985.0,1980.0,1980s
+42019,Taboo,7.314,51,Released,1981-11-07,12082946,86,10000000,en,70.373,"Drama, Romance","Dart Enterprises, Standard Video",United States of America,English,1981.0,1980.0,1980s
+27940,Formula of Love,7.76,50,Released,1984-12-30,12082946,90,10000000,ru,4.122,"Romance, Comedy",Ekran,Soviet Union,Russian,1984.0,1980.0,1980s
+73764,My Nights Are More Beautiful Than Your Days,6.12,50,Released,1989-04-19,12082946,110,10000000,fr,7.371,"Drama, Romance",Saris,France,French,1989.0,1980.0,1980s
+78830,Ma femme s'appelle reviens,5.14,50,Released,1982-01-27,12082946,85,10000000,fr,5.368,"Comedy, Romance","Les Films Christian Fechner, Fildebroc",France,French,1982.0,1980.0,1980s
+42129,The Pool Hustlers,6.8,50,Released,1983-03-11,12082946,103,10000000,it,3.003,"Comedy, Romance",Hera International Film,Italy,Italian,1983.0,1980.0,1980s
+27624,Maine Pyar Kiya,6.2,50,Released,1989-12-29,12082946,192,10000000,hi,5.21,"Romance, Drama",Rajshri Productions,India,Hindi,1989.0,1980.0,1980s
+26369,Cannibal Women in the Avocado Jungle of Death,4.46,50,Released,1989-03-15,12082946,90,10000000,en,7.294,"Horror, Comedy, Adventure, Romance, Action","Beyond Infinity, Gaucamolle Pictures, Phantom Productions, Full Moon Entertainment",United States of America,English,1989.0,1980.0,1980s
+24585,Fraternity Vacation,5.337,49,Released,1985-12-04,3333306,94,10000000,en,4.185,"Comedy, Romance",New World Pictures,United States of America,English,1985.0,1980.0,1980s
+31674,Cousins,6.0,49,Released,1989-02-10,22030000,109,13000000,en,11.224,"Comedy, Romance",Paramount,United States of America,English,1989.0,1980.0,1980s
+44772,No Small Affair,5.5,49,Released,1984-11-09,12082946,102,10000000,en,4.884,"Comedy, Drama, Romance","Delphi II Productions, Columbia Pictures",United States of America,English,1984.0,1980.0,1980s
+71193,Sugar Pie Lady,7.6,49,Released,1983-09-02,12082946,90,10000000,tr,2.505,"Comedy, Romance, Music, History",Arzu Film,Turkey,Turkish,1983.0,1980.0,1980s
+42094,Micki + Maude,5.4,49,Released,1984-12-21,12082946,118,10000000,en,5.999,"Romance, Comedy","Columbia Pictures, BBE",United States of America,English,1984.0,1980.0,1980s
+38043,Shag,6.2,49,Released,1989-04-14,12082946,98,10000000,en,6.293,"Comedy, Drama, Romance",Palace Pictures,"United Kingdom, United States of America",English,1989.0,1980.0,1980s
+35705,Devil in the Flesh,5.646,48,Released,1986-04-22,546904,114,10000000,it,16.224,"Drama, Romance","L.P. Film, Film Sextile, Istituto Luce Cinecittà","France, Italy",Italian,1986.0,1980.0,1980s
+22711,Blaze,6.323,48,Released,1989-12-15,19131000,117,10000000,en,5.075,"Drama, Romance",Touchstone Pictures,United States of America,English,1989.0,1980.0,1980s
+17190,Gross Anatomy,5.538,47,Released,1989-10-20,11604598,109,8500000,en,4.684,"Comedy, Drama, Romance","Touchstone Pictures, Sandollar Productions",United States of America,"Spanish, English",1989.0,1980.0,1980s
+41977,Magicians,7.12,46,Released,1982-12-31,12082946,154,10000000,ru,3.65,"Comedy, Romance, Fantasy, TV Movie","Gosteleradio USSR, Odessa Film Studio",Soviet Union,Russian,1982.0,1980.0,1980s
+40978,Emmanuelle 4,4.674,46,Released,1984-02-15,12082946,89,10000000,fr,63.018,"Drama, Romance","Sara Films, AS Productions, Cannon Group",France,French,1984.0,1980.0,1980s
+85791,Broken Down Film,6.5,46,Released,1985-08-17,12082946,6,10000000,xx,1.927,"Romance, Animation, Comedy, Western, Action",Tezuka Productions,Japan,No Language,1985.0,1980.0,1980s
+35866,Every Time We Say Goodbye,6.0,46,Released,1986-11-14,12082946,95,278,en,4.918,"War, Drama, Romance",TriStar Pictures,"Israel, United States of America",English,1986.0,1980.0,1980s
+37176,The Pokrovsky Gates,7.641,46,Released,1983-02-11,12082946,140,10000000,ru,4.03,"Comedy, Drama, Romance, TV Movie",Mosfilm,Soviet Union,Russian,1983.0,1980.0,1980s
+32331,Stealing Home,6.413,46,Released,1988-08-26,7467504,98,10000000,en,7.62,"Drama, Romance","The Mount Company, Warner Bros. Pictures",United States of America,English,1988.0,1980.0,1980s
+77985,Maria's Lovers,6.2,46,Released,1984-10-03,12082946,109,10000000,en,7.909,"Drama, Romance","Cannon Group, Golan-Globus Productions","Israel, United States of America","English, Croatian, Serbian",1984.0,1980.0,1980s
+27964,Qayamat Se Qayamat Tak,6.778,45,Released,1988-07-09,12082946,162,10000000,hi,5.33,"Drama, Romance","Nasir Hussain Films, United Producers",India,Hindi,1988.0,1980.0,1980s
+75996,Waiter!,5.389,45,Released,1983-11-09,12082946,102,10000000,fr,3.703,"Drama, Comedy, Romance","Sara Films, Renn Productions",France,French,1983.0,1980.0,1980s
+94440,The Boost,5.443,45,Released,1988-12-23,784990,95,8000000,en,6.134,"Drama, Romance",Hemdale Film Corporation,United States of America,English,1988.0,1980.0,1980s
+66091,A Cruel Romance,7.5,45,Released,1984-06-06,12082946,142,10000000,ru,3.721,"Drama, Romance",Mosfilm,Soviet Union,Russian,1984.0,1980.0,1980s
+42045,Sweet Dreams,6.622,45,Released,1985-10-02,12082946,115,10000000,en,7.012,"Drama, Music, Romance","TriStar Pictures, Silver Screen Partners, HBO",United States of America,English,1985.0,1980.0,1980s
+673892,El diario íntimo de una cabaretera,7.1,44,Released,1989-12-28,12082946,97,10000000,es,2.007,"Crime, Drama, Romance",Frontera Films,Mexico,Spanish,1989.0,1980.0,1980s
+42048,The Coca-Cola Kid,5.568,44,Released,1985-07-14,12082946,98,10000000,en,5.799,"Comedy, Drama, Romance","Grand Bay Films International Pty., Australian Film Commission, Cinema Enterprises",Australia,English,1985.0,1980.0,1980s
+38164,Kaos,7.614,44,Released,1984-11-23,12082946,188,10000000,it,4.882,"Fantasy, Romance, Drama","Filmtre, RAI",Italy,Italian,1984.0,1980.0,1980s
+47212,China Girl,6.14,43,Released,1987-09-25,1262091,90,10000000,en,14.3,"Romance, Crime, Drama","Great American Films Limited Partnership, Vestron Pictures",United States of America,English,1987.0,1980.0,1980s
+33345,Under the Cherry Moon,5.744,43,Released,1986-07-02,10090429,98,10000000,en,6.207,"Comedy, Music, Romance",Warner Bros. Pictures,United States of America,"French, English",1986.0,1980.0,1980s
+67307,The Big Town,5.523,43,Released,1987-09-25,1733017,109,10000000,en,5.68,"Drama, Romance","Albacore Productions Inc., Columbia Pictures",United States of America,English,1987.0,1980.0,1980s
+47874,Irreconcilable Differences,5.6,43,Released,1984-09-28,12384120,113,10000000,en,6.499,"Comedy, Drama, Romance","Hemdale, Lantana, Warner Bros. Pictures",United States of America,English,1984.0,1980.0,1980s
+47876,Little Miss Marker,6.5,43,Released,1980-03-21,6321392,103,10000000,en,4.931,"Comedy, Romance",Universal Pictures,United States of America,English,1980.0,1980.0,1980s
+85654,Fire with Fire,6.535,43,Released,1986-05-09,12082946,103,10000000,en,6.125,"Drama, Romance",Paramount,United States of America,English,1986.0,1980.0,1980s
+25113,The Four Seasons,6.186,43,Released,1981-05-22,50427646,107,10000000,en,9.576,"Comedy, Drama, Romance",Universal Pictures,United States of America,English,1981.0,1980.0,1980s
+19317,"Zorro, The Gay Blade",5.9,43,Released,1981-07-17,12082946,93,10000000,en,7.469,"Western, Action, Comedy, Adventure, Romance","Melvin Simon Productions, 20th Century Fox",Mexico,English,1981.0,1980.0,1980s
+41243,Creator,6.221,43,Released,1985-09-20,12082946,107,10000000,en,7.192,"Comedy, Romance, Science Fiction",,United States of America,English,1985.0,1980.0,1980s
+31955,Mrs. Soffel,6.107,42,Released,1984-12-26,4385312,112,11000000,en,8.634,"Drama, Romance",Metro-Goldwyn-Mayer,United States of America,English,1984.0,1980.0,1980s
+69007,The Honorary Consul,5.6,42,Released,1983-09-30,12082946,104,11800000,en,7.283,"Action, Drama, Romance","Parsons & Whittemore Lyddon Ltd., World Film Services",United Kingdom,"English, Latin, Spanish",1983.0,1980.0,1980s
+59847,Mélo,7.107,42,Released,1986-09-03,12082946,112,10000000,fr,3.326,"Drama, Romance","Films A2, MK2 Films, CNC",France,French,1986.0,1980.0,1980s
+64765,Could One Imagine?,7.262,42,Released,1980-06-06,12082946,90,10000000,ru,3.975,"Drama, Romance",Gorky Film Studios,Soviet Union,Russian,1980.0,1980.0,1980s
+51521,My Demon Lover,5.7,42,Released,1987-04-24,12082946,90,10000000,en,5.521,"Comedy, Fantasy, Horror, Romance",New Line Cinema,United States of America,English,1987.0,1980.0,1980s
+2189,Tomboy,4.9,41,Released,1985-01-25,14100000,91,10000000,en,5.732,"Comedy, Romance","Crown International Pictures, Marimark Productions",United States of America,English,1985.0,1980.0,1980s
+22915,North Shore,5.838,40,Released,1987-08-14,3832228,96,10000000,en,5.522,"Romance, Action, Drama",Universal Pictures,United States of America,English,1987.0,1980.0,1980s
+60041,White Mischief,5.975,40,Released,1987-11-10,12082946,107,5300000,en,8.515,"Crime, Drama, Romance, Thriller","Goldcrest, Nelson Entertainment, Power Tower Investments, Umbrella Films",United Kingdom,English,1987.0,1980.0,1980s
+25297,Cannery Row,5.988,40,Released,1982-02-12,12082946,120,11300000,en,6.552,"Drama, Romance","Chai Productions, Metro-Goldwyn-Mayer",United States of America,English,1982.0,1980.0,1980s
+41961,Little Vera,6.115,39,Released,1988-10-01,12082946,128,10000000,ru,4.301,"Drama, Romance",Gorky Film Studios,Soviet Union,Russian,1988.0,1980.0,1980s
+45840,Best Friends,5.128,39,Released,1982-12-17,36800000,116,15000000,en,5.685,"Comedy, Romance","Warner Bros. Pictures, Timberlane Productions",United States of America,English,1982.0,1980.0,1980s
+27397,Crossing Delancey,5.705,39,Released,1988-08-17,16262415,97,10000000,en,5.982,"Comedy, Romance",Warner Bros. Pictures,United States of America,"English, French, Hebrew, Yiddish",1988.0,1980.0,1980s
+64015,An Autumn's Tale,7.3,39,Released,1987-07-16,12082946,98,10000000,cn,6.246,"Drama, Romance",D & B Films,Hong Kong,"Japanese, English, Cantonese",1987.0,1980.0,1980s
+36672,Coming Out,6.487,38,Released,1989-11-09,12082946,113,10000000,de,4.222,"Drama, Romance",DEFA,East Germany,German,1989.0,1980.0,1980s
+23615,The Scarlet Pimpernel,6.895,38,Released,1982-11-09,12082946,142,10000000,en,5.818,"Action, Drama, Romance, TV Movie",Edgar J. Scherick Associates,United Kingdom,English,1982.0,1980.0,1980s
+34053,Everybody's All-American,5.5,38,Released,1988-11-04,12638294,127,10000000,en,4.449,"Drama, Romance",Warner Bros. Pictures,United States of America,English,1988.0,1980.0,1980s
+30670,Humongous,5.095,37,Released,1982-06-11,12082946,94,1912000,en,4.383,"Horror, Romance",Humongous Films,Canada,English,1982.0,1980.0,1980s
+122973,Hibiscus Town,7.838,37,Released,1987-03-05,12082946,164,10000000,zh,8.165,"Drama, History, Romance",Shanghai Film Studio,China,Mandarin,1987.0,1980.0,1980s
+327935,Şabaniye,5.8,37,Released,1984-06-02,12082946,93,10000000,tr,1.771,"Romance, Comedy, Drama",Tibet Film (TR),Turkey,Turkish,1984.0,1980.0,1980s
+42116,The Makioka Sisters,7.2,37,Released,1983-12-30,12082946,140,10000000,ja,3.687,"Drama, Romance","Toho Eizo Co., TOHO",Japan,Japanese,1983.0,1980.0,1980s
+41166,Plenty,5.662,37,Released,1985-09-20,6148000,124,10000000,en,6.769,"Drama, Romance","Pressman Productions, 20th Century Fox, RKO Pictures LLC","United Kingdom, United States of America",English,1985.0,1980.0,1980s
+41913,Making Love,6.986,36,Released,1982-02-12,11897978,113,10000000,en,5.439,"Drama, Romance",20th Century Fox,,English,1982.0,1980.0,1980s
+70929,The Seventh Target,5.972,36,Released,1984-12-19,12082946,108,10000000,fr,3.27,"Thriller, Drama, Romance",Gaumont International,France,French,1984.0,1980.0,1980s
+35125,Taxi zum Klo,6.375,36,Released,1981-01-01,12082946,96,10000000,de,4.029,"Romance, Drama, Comedy",Exportfilm Bischoff & Co.,Germany,German,1981.0,1980.0,1980s
+69928,The Man Who Loved Women,4.694,36,Released,1983-12-18,11000000,110,19000000,en,5.187,"Comedy, Drama, Romance","Columbia Pictures, Delphi Films",United States of America,English,1983.0,1980.0,1980s
+50812,Unfaithfully Yours,5.3,35,Released,1984-02-10,12082946,96,10000000,en,5.334,"Comedy, Romance",20th Century Fox,United States of America,"English, Italian",1984.0,1980.0,1980s
+80752,The Dark Side of Love,5.8,35,Released,1984-12-01,12082946,91,10000000,it,4.8,"Drama, Romance","National Cinematografica, Globe Films, Dania Film, Filmes International",Italy,Italian,1984.0,1980.0,1980s
+50212,Ladies' Choice,6.2,35,Released,1982-09-28,12082946,90,10000000,fr,3.84,"Comedy, Romance","Top n°1, Swanie Productions, Union Générale Cinématographique (UGC)",France,French,1982.0,1980.0,1980s
+38665,The Legend of the Lone Ranger,5.057,35,Released,1981-08-20,2945600,98,18000000,en,5.076,"Action, Adventure, Romance, Western","ITC Entertainment, Wrather Productions, Eaves Movie Ranch",United States of America,English,1981.0,1980.0,1980s
+214216,Babycakes,7.143,35,Released,1989-02-14,12082946,94,10000000,en,2.767,"Comedy, Drama, Romance",The Königsberg Company,United States of America,English,1989.0,1980.0,1980s
+38172,Baby Love,6.257,35,Released,1984-03-09,12082946,86,10000000,he,7.029,"Romance, Comedy","KF Kinofilm, Golan-Globus Productions, Cannon Group","Germany, Israel","Hebrew, Portuguese",1984.0,1980.0,1980s
+98927,Mad Love,6.114,35,Released,1985-02-27,12082946,101,10000000,fr,18.112,"Romance, Drama, Comedy",Sara Films,France,French,1985.0,1980.0,1980s
+52772,Shoot the Moon,6.4,34,Released,1982-01-22,8100000,124,10000000,en,5.713,"Drama, Romance","SLM Production Group, Metro-Goldwyn-Mayer",United States of America,English,1982.0,1980.0,1980s
+31921,They All Laughed,5.7,34,Released,1981-11-20,12082946,115,10000000,en,6.085,"Comedy, Romance",Time Life Films,United States of America,English,1981.0,1980.0,1980s
+38981,Seven Minutes in Heaven,6.0,34,Released,1985-05-09,31430,88,31430,en,4.195,"Comedy, Drama, Romance","Fifteen, Warner Bros. Pictures, American Zoetrope",United States of America,English,1985.0,1980.0,1980s
+10583,Private Popsicle,6.118,34,Released,1982-12-11,12082946,107,10000000,he,5.181,"Comedy, Romance","KF Kinofilm, Golan-Globus Productions, Cannon Group","Germany, Israel",Hebrew,1982.0,1980.0,1980s
+83524,Intergirl,6.765,34,Released,1989-01-21,12082946,143,10000000,ru,1.969,"Drama, Romance",Mosfilm,"Soviet Union, Sweden",Russian,1989.0,1980.0,1980s
+32330,Worth Winning,5.221,34,Released,1989-10-27,12082946,103,10000000,en,3.357,"Comedy, Romance","A&M Films, 20th Century Fox",United States of America,English,1989.0,1980.0,1980s
+25872,The Pirate Movie,4.897,34,Released,1982-08-06,12082946,98,10000000,en,4.511,"Action, Comedy, Drama, Family, Music, Romance","Joseph Hamilton International Productions, 20th Century Fox",Australia,English,1982.0,1980.0,1980s
+27307,How I Got Into College,6.136,33,Released,1989-05-19,1642239,86,10000000,en,7.099,"Comedy, Romance, Family",20th Century Fox,United States of America,"English, Spanish",1989.0,1980.0,1980s
+186383,Kimagure Orange Road: I Want to Return to That Day,7.455,33,Released,1988-10-08,12082946,70,10000000,ja,8.521,"Romance, Animation, Drama, Comedy","TOHO, Pierrot",Japan,Japanese,1988.0,1980.0,1980s
+32058,Making Mr. Right,5.1,33,Released,1987-04-03,12082946,98,10000000,en,4.408,"Comedy, Romance, Science Fiction","Orion Pictures, Barry & Enright Productions",United States of America,English,1987.0,1980.0,1980s
+37795,Taboo II,8.0,33,Released,1982-05-03,12082946,97,10000000,en,197.988,"Drama, Romance","Dart Enterprises, Ad-Art Films, Standard Video",United States of America,English,1982.0,1980.0,1980s
+299508,The Curious,6.7,33,Released,1986-10-28,12082946,96,10000000,tr,2.481,"Drama, Family, Romance, Comedy","Yeni Stüdyo, Fanatik Video, Uğur Film",Turkey,Turkish,1986.0,1980.0,1980s
+116014,"Enemies, a Love Story",6.439,33,Released,1989-12-13,7754571,119,10000000,en,5.277,"Comedy, Drama, Romance","Morgan Creek, 20th Century Fox","Canada, United States of America",English,1989.0,1980.0,1980s
+70903,Mata Hari,3.742,33,Released,1985-09-05,12082946,108,10000000,en,6.674,"Drama, Action, Thriller, Romance","Cannon Group, Golan-Globus Productions",United States of America,English,1985.0,1980.0,1980s
+33802,In the White City,7.047,32,Released,1983-03-11,12082946,109,10000000,fr,5.169,"Drama, Romance","Filmograph, Metro Filmes","Portugal, Switzerland","English, French, German, Italian, Portuguese",1983.0,1980.0,1980s
+96404,A Breed Apart,5.688,32,Released,1984-06-01,12082946,101,3000000,en,3.187,"Action, Romance","Sagittarius Productions, Hemdale Film, Cinema 84",United States of America,English,1984.0,1980.0,1980s
+119623,Swann in Love,5.8,32,Released,1984-02-23,12082946,110,10000000,fr,4.263,"Drama, Romance","Gaumont, S.F.P.C., Neue Bioskop Film","France, Germany","Czech, English, French, German",1984.0,1980.0,1980s
+71125,Fool for Love,5.9,32,Released,1985-12-06,12082946,106,10000000,en,4.601,"Drama, Romance","Cannon Group, Golan-Globus Productions",United States of America,English,1985.0,1980.0,1980s
+37818,The Allnighter,5.281,32,Released,1987-05-01,12082946,108,10000000,en,7.137,"Comedy, Romance",Universal Pictures,,English,1987.0,1980.0,1980s
+38916,Modern Girls,5.355,31,Released,1986-11-07,12082946,84,10000000,en,3.686,"Comedy, Romance",Atlantic Releasing Corporation,United States of America,English,1986.0,1980.0,1980s
+61651,And God Created Woman,4.3,31,Released,1988-03-04,12082946,100,10000000,en,6.487,"Comedy, Drama, Romance","Vestron Pictures, Crow Productions",United States of America,English,1988.0,1980.0,1980s
+66600,Sweet Liberty,5.581,31,Released,1986-05-16,12082946,106,10000000,en,5.624,"Comedy, Romance",Universal Pictures,United States of America,English,1986.0,1980.0,1980s
+49038,Beauty and the Beast,6.3,31,Released,1987-04-01,12082946,94,10000000,en,2.207,"Family, Romance, Music","Golan-Globus Productions, Cannon Group","Israel, United States of America",English,1987.0,1980.0,1980s
+42103,Baby It's You,5.8,31,Released,1983-04-03,1867792,105,3000000,en,2.793,"Comedy, Drama, Romance","Double Play, Paramount",United States of America,English,1983.0,1980.0,1980s
+404172,Coqueta,7.484,31,Released,1983-06-29,12082946,91,10000000,es,2.098,"Drama, Music, Romance",Cinematográfica Tabasco S.A.,Mexico,Spanish,1983.0,1980.0,1980s
+40084,Caligula and Messalina,4.1,30,Released,1981-12-17,12082946,111,10000000,fr,12.287,"Romance, History, Drama",,"Italy, France",French,1981.0,1980.0,1980s
+159862,Lovable You,6.2,30,Released,1980-01-01,12082946,90,10000000,zh,1.762,"Drama, Romance",Eurêka! Productions,Taiwan,"French, Mandarin",1980.0,1980.0,1980s
+116997,Ghost of Love,7.25,30,Released,1981-04-03,12082946,93,10000000,it,5.867,"Romance, Drama, Horror, Mystery","Dean Film, Roxy Film, AMLF","France, Italy, Germany",Italian,1981.0,1980.0,1980s
+61798,Cuori nella tormenta,5.533,30,Released,1984-10-19,12082946,98,10000000,it,3.391,"Romance, Comedy","Dean Film, Mass Film",Italy,Italian,1984.0,1980.0,1980s
+150023,Urusei Yatsura: Only You,6.4,30,Released,1983-02-11,12082946,101,10000000,ja,8.139,"Animation, Romance, Science Fiction, Comedy, Family",Kitty Films,Japan,Japanese,1983.0,1980.0,1980s
+15716,The Pirates of Penzance,5.983,30,Released,1983-02-18,694497,112,10000000,en,3.85,"Comedy, Music, Romance",Universal Pictures,"United Kingdom, United States of America",English,1983.0,1980.0,1980s
+49375,Rough Cut,5.633,30,Released,1980-06-19,16656125,112,14000000,en,3.846,"Adventure, Comedy, Crime, Mystery, Romance","David Merrick Productions, Paramount",United States of America,English,1980.0,1980.0,1980s
+67794,Heat and Dust,6.1,30,Released,1983-01-01,12082946,133,10000000,en,6.96,"Drama, Romance",Merchant Ivory Productions,United Kingdom,"Hindi, English, Urdu",1983.0,1980.0,1980s
+264859,Six Swedish Girls in Alps,5.9,30,Released,1983-07-22,12082946,90,10000000,de,104.784,"Romance, Comedy",,Germany,German,1983.0,1980.0,1980s
+70971,Four Friends,6.883,30,Released,1981-12-11,12082946,115,10000000,en,2.867,"Drama, Romance, Comedy","Geria Productions, Cinema 77, Filmways Pictures, Florin",United States of America,English,1981.0,1980.0,1980s
+81346,To Begin Again,6.3,29,Released,1982-03-01,12082946,87,10000000,es,3.049,"Drama, Romance",Nickel Odeon,Spain,Spanish,1982.0,1980.0,1980s
+47808,Sahara,5.448,29,Released,1983-12-01,12082946,111,10000000,en,9.293,"Action, Adventure, Drama, Romance","Cannon Group, Cabal Film, London-Cannon Films, Metro-Goldwyn-Mayer, Golan-Globus Productions","United Kingdom, United States of America",English,1983.0,1980.0,1980s
+42109,Gabriela,5.6,29,Released,1983-03-24,12082946,99,10000000,pt,5.1,"Drama, Romance","Sultana, United Artists, Metro-Goldwyn-Mayer",Brazil,Portuguese,1983.0,1980.0,1980s
+19958,The Year My Voice Broke,7.0,29,Released,1987-10-15,12082946,105,10000000,en,3.748,"Drama, Romance",Kennedy Miller Productions,Australia,English,1987.0,1980.0,1980s
+46021,A Handful of Dust,5.983,29,Released,1988-06-24,1561000,118,10000000,en,6.306,"Romance, Drama","Handful of Dust, Stagescreen Productions, Compact Yellowbill, LWT",United Kingdom,English,1988.0,1980.0,1980s
+40775,The Bostonians,5.1,29,Released,1984-05-01,12082946,122,10000000,en,5.069,"Drama, Romance",Merchant Ivory Productions,"United Kingdom, United States of America",English,1984.0,1980.0,1980s
+47542,Peter-No-Tail,6.3,29,Released,1981-12-25,955401,81,48740,sv,2.058,"Romance, Family, Animation, Drama","Sandrews, Treklövern, Team Film AB, Svenska Filminstitutet",Sweden,Swedish,1981.0,1980.0,1980s
+42084,Cal,6.054,28,Released,1984-08-24,12082946,102,10000000,en,5.164,"Drama, Thriller, Romance",,"Ireland, United Kingdom",English,1984.0,1980.0,1980s
+108969,Winter People,5.696,28,Released,1989-04-14,12082946,110,10000000,en,3.501,"Drama, Romance","Nelson Entertainment, Castle Rock Entertainment",United States of America,English,1989.0,1980.0,1980s
+68368,Dirty Pair: Project Eden,6.946,28,Released,1986-11-28,12082946,83,10000000,ja,19.091,"Animation, Science Fiction, Action, Comedy, Romance",SUNRISE,Japan,Japanese,1986.0,1980.0,1980s
+54156,First Desires,4.5,28,Released,1983-12-11,12082946,93,10000000,fr,12.12,"Drama, Romance","Rialto Films, T. Films, Sara Films","France, Germany","German, French",1983.0,1980.0,1980s
+73462,The Aviator,5.357,28,Released,1985-03-01,1304192,96,10000000,en,4.901,"Drama, Adventure, Romance",Mace Neufeld Productions,United States of America,English,1985.0,1980.0,1980s
+43281,Love Without Pity,7.3,28,Released,1989-11-22,12082946,84,10000000,fr,3.762,"Romance, Comedy","Les Productions Lazennec, CNC, Christian Bourgois Productions",France,French,1989.0,1980.0,1980s
+48249,Tempest,5.9,28,Released,1982-08-13,12082946,140,13000000,en,4.916,"Comedy, Drama, Romance",Columbia Pictures,United States of America,"Greek, English",1982.0,1980.0,1980s
+38922,Fatso,5.796,27,Released,1980-02-01,12082946,93,10000000,en,4.48,"Comedy, Drama, Romance","Brooksfilms, 20th Century Fox",United States of America,English,1980.0,1980.0,1980s
+125157,"Eleven Days, Eleven Nights",5.1,27,Released,1987-03-27,12082946,101,10000000,it,17.394,"Drama, Romance",Filmirage,Italy,Italian,1987.0,1980.0,1980s
+42085,Camila,7.037,27,Released,1984-05-17,12082946,109,10000000,es,2.891,"Drama, Romance","GEA Producciones, Impala","Argentina, Spain",Spanish,1984.0,1980.0,1980s
+465,36 Fillette,5.222,27,Released,1988-03-03,12082946,88,10000000,fr,2.775,"Drama, Romance","CB Films, French Productions",France,French,1988.0,1980.0,1980s
+78177,Lianna,6.3,27,Released,1983-01-19,1530839,113,300000,en,3.164,"Drama, Romance",Winwood Company,United States of America,English,1983.0,1980.0,1980s
+11767,Cabo Blanco,5.4,27,Released,1980-03-13,12082946,87,10000000,en,3.955,"Adventure, Drama, Romance",Arco Films,"Mexico, United States of America",English,1980.0,1980.0,1980s
+31281,Ghosts Can't Do It,2.667,27,Released,1989-10-17,25000,90,10000000,en,5.79,"Fantasy, Action, Comedy, Science Fiction, Romance","Triumph Films, Epic Productions, Sarliu/Diamant",United States of America,English,1989.0,1980.0,1980s
+38524,Nobody's Perfect,5.6,27,Released,1981-10-22,12082946,104,10000000,it,5.005,"Romance, Drama, Comedy","Filmauro, Intercontinental Film Company",Italy,Italian,1981.0,1980.0,1980s
+19809,Copper Mountain,2.577,26,Released,1983-07-07,12082946,60,10000000,en,5.126,"Comedy, Romance, TV Movie",Rose & Ruby Productions,Canada,English,1983.0,1980.0,1980s
+48149,"Good Morning, Babylon",6.231,26,Released,1987-05-13,183700,117,10000000,it,3.975,"Romance, Drama","Filmtre, RAI, Film4 Productions","France, Italy, United Kingdom, United States of America","English, Italian",1987.0,1980.0,1980s
+39406,My Chauffeur,5.9,26,Released,1986-01-24,4781448,97,10000000,en,2.962,"Comedy, Romance","Marimark Productions, Crown International Pictures",United States of America,English,1986.0,1980.0,1980s
+37174,Carnival,7.615,26,Released,1981-11-08,12082946,151,10000000,ru,2.1,"Comedy, Drama, Romance",Gorky Film Studios,Soviet Union,Russian,1981.0,1980.0,1980s
+41944,The Rachel Papers,5.135,26,Released,1989-05-12,12082946,95,10000000,en,5.974,"Comedy, Romance","Longfellow Pictures, Initial Film and Television, Virgin",United Kingdom,English,1989.0,1980.0,1980s
+43345,Old Gringo,5.8,26,Released,1989-09-13,12082946,120,10000000,en,4.658,"Action, Drama, Romance","Fonda Films, Columbia Pictures",United States of America,"Spanish, English",1989.0,1980.0,1980s
+36810,Pushpaka Vimana,7.1,26,Released,1987-11-17,12082946,131,10000000,kn,3.932,"Comedy, Drama, Romance",,India,No Language,1987.0,1980.0,1980s
+80047,Rowing with the Wind,5.635,26,Released,1988-09-19,12082946,126,10000000,es,4.071,"Horror, Drama, Romance, Thriller",,Spain,English,1988.0,1980.0,1980s
+75892,Blood and Sand,5.3,26,Released,1989-09-22,12082946,113,10000000,de,4.276,"Drama, Romance",20th Century Fox,"Spain, United States of America","Spanish, English",1989.0,1980.0,1980s
+2304,The Wounded Man,5.3,26,Released,1983-05-25,12082946,109,10000000,fr,6.301,"Romance, Crime, Drama","France 3 Cinéma, Oliane Productions, Partner's Productions, Gaumont, AJO Distribution, Renn Productions, Azor Films",France,French,1983.0,1980.0,1980s
+67022,Quartet,5.64,25,Released,1981-10-25,12082946,101,10000000,fr,6.256,"Drama, Romance","Lyric International, National Film Trustee Company, Merchant Ivory Productions","France, United Kingdom","English, French, German",1981.0,1980.0,1980s
+104599,Bewitched,6.4,25,Released,1981-09-11,12082946,101,10000000,cn,3.682,"Horror, Fantasy, Comedy, Science Fiction, Romance",Shaw Brothers,Hong Kong,"Mandarin, Thai, Cantonese",1981.0,1980.0,1980s
+66135,The Cry of the Owl,5.4,25,Released,1987-10-28,12082946,102,10000000,fr,3.207,"Drama, Romance, Thriller","TF1, Civite Casa Films, Italfrance Films","France, Italy",French,1987.0,1980.0,1980s
+76350,A Man and a Woman: 20 Years Later,5.5,25,Released,1986-05-13,12082946,112,10000000,fr,4.955,"Drama, Romance","Sofimage, Les Films 13, Sofica Cinergie",France,French,1986.0,1980.0,1980s
+140413,All Night Long,5.22,25,Released,1981-03-06,10000000,87,10000000,en,4.288,"Comedy, Romance",Universal Pictures,United States of America,English,1981.0,1980.0,1980s
+79756,Signes extérieurs de richesse,5.6,25,Released,1983-11-09,12082946,92,10000000,fr,2.794,"Romance, Comedy","TF1 Films Production, Via productions",France,French,1983.0,1980.0,1980s
+80385,The Hunchback of Notre Dame,5.9,25,Released,1982-02-02,12082946,102,10000000,en,11.146,"Drama, Romance, TV Movie","Columbia Pictures Television, Rosemont Productions",United Kingdom,English,1982.0,1980.0,1980s
+42096,A Year of the Quiet Sun,6.8,24,Released,1984-09-09,12082946,110,10000000,pl,4.239,"Romance, Drama","Regina Ziegler Filmproduktion, Zespól Filmowy ""Tor"", TeleCulture","Germany, Poland, United States of America","English, Polish",1984.0,1980.0,1980s
+56850,Mignon Has Left,7.0,24,Released,1988-10-20,12082946,96,10000000,it,2.151,"Romance, Drama, Comedy","Ellepi Films, Chrysalide Film","France, Italy",Italian,1988.0,1980.0,1980s
+361174,Street Wise,6.896,24,Released,1984-08-10,12082946,98,10000000,es,1.211,"Music, Romance",,Mexico,Spanish,1984.0,1980.0,1980s
+92132,White Dew,6.9,24,Released,1983-06-06,12082946,89,10000000,ru,1.159,"Drama, Romance, Comedy",Belarusfilm,Soviet Union,Russian,1983.0,1980.0,1980s
+62327,Promised Land,4.979,24,Released,1988-01-22,316000,102,10000000,en,5.247,"Drama, Romance","Great American Films Limited Partnership, Vestron Pictures",United States of America,English,1988.0,1980.0,1980s
+104301,The Good Mother,5.521,24,Released,1988-11-04,4764606,104,14000000,en,5.41,"Drama, Romance",Touchstone Pictures,United States of America,"English, Portuguese",1988.0,1980.0,1980s
+41971,The Moderns,5.688,24,Released,1988-04-15,12082946,126,10000000,en,3.214,"Comedy, Drama, Romance","Nelson Entertainment, Alive Productions",United States of America,"English, French",1988.0,1980.0,1980s
+59897,Where the Boys Are,4.4,24,Released,1984-04-06,10530000,94,10000000,en,7.105,"Comedy, Romance","TriStar Pictures, ITC Entertainment",United States of America,English,1984.0,1980.0,1980s
+77451,The Things of Love,7.3,24,Released,1989-09-19,12082946,99,10000000,es,3.015,"Drama, Romance, Music","Compañía Iberoamericana de TV, Lince Films S.A., Productora Andaluza de Programas S.A., TVE",Spain,Spanish,1989.0,1980.0,1980s
+50433,The Alcove,5.4,24,Released,1985-01-21,12082946,88,10000000,it,7.058,"Drama, Romance, Thriller","M.A.D. Film, Filmirage, Golden Hawk Entertainment",Italy,Italian,1985.0,1980.0,1980s
+10584,Young Love,5.771,24,Released,1987-05-21,12082946,91,10000000,de,4.587,"Comedy, Romance, Drama","KF Kinofilm, Cannon Group","Germany, Israel",German,1987.0,1980.0,1980s
+28892,Etoile,5.63,23,Released,1989-03-17,12082946,101,10000000,it,6.501,"Fantasy, Mystery, Romance, Thriller","Reteitalia, Gruppo Bema",Italy,"English, Italian",1989.0,1980.0,1980s
+60816,A Change of Seasons,5.9,23,Released,1980-12-01,12082946,102,10000000,en,6.731,"Drama, Romance, Comedy","Film Finance Group, Polyc International BV, 20th Century Fox",United States of America,English,1980.0,1980.0,1980s
+60623,Love Unto Death,6.6,23,Released,1984-09-05,12082946,92,10000000,fr,1.801,"Drama, Romance","Films A2, Philippe Dussart, Les Films Ariane",France,French,1984.0,1980.0,1980s
+12585,Summertime Blues,5.804,23,Released,1988-08-18,12082946,85,10000000,de,4.652,"Comedy, Romance",KF Kinofilm,"Germany, Israel",German,1988.0,1980.0,1980s
+67539,Lady of the Camelias,6.4,23,Released,1981-02-26,12082946,109,10000000,it,2.998,"Romance, Drama","Gaumont, Opera Film Produzione","France, Italy","Italian, German, French",1981.0,1980.0,1980s
+52826,Nothing Lasts Forever,6.391,23,Released,1984-09-06,12082946,82,10000000,en,2.567,"Romance, Science Fiction, Fantasy, Comedy","Broadway Pictures, Metro-Goldwyn-Mayer",United States of America,English,1984.0,1980.0,1980s
+214181,It's My Turn,6.0,23,Released,1980-10-24,11000000,91,10000000,en,1.982,"Comedy, Romance",Columbia Pictures,United States of America,English,1980.0,1980.0,1980s
+35841,The Lonely Passion of Judith Hearne,6.609,23,Released,1987-12-23,12082946,116,10000000,en,3.283,"Drama, Romance","United British Artists (UBA), HandMade Films",United Kingdom,English,1987.0,1980.0,1980s
+42086,Choose Me,6.3,23,Released,1984-08-29,12082946,106,700000,en,2.768,"Romance, Comedy, Drama",Tartan Productions,United States of America,"English, French",1984.0,1980.0,1980s
+144069,The Corruption,5.0,23,Released,1986-04-17,12082946,82,10000000,it,19.457,"Drama, Romance",Faso Film,"France, Italy",Italian,1986.0,1980.0,1980s
+41945,The Rainbow,5.6,23,Released,1989-05-05,12082946,113,10000000,en,5.754,"Drama, Romance",Vestron Pictures,"United Kingdom, United States of America",English,1989.0,1980.0,1980s
+118641,Overdrawn at the Memory Bank,2.522,23,Released,1984-09-22,12082946,83,10000000,en,3.004,"Romance, Science Fiction, TV Movie","Thirteen, RSL, SFTV","United States of America, Canada",English,1984.0,1980.0,1980s
+38702,Reckless,5.978,23,Released,1984-02-03,12082946,90,10000000,en,4.446,"Drama, Romance",Metro-Goldwyn-Mayer,United States of America,English,1984.0,1980.0,1980s
+199011,Graduation Party,7.1,22,Released,1985-09-24,12082946,94,10000000,it,2.692,"Comedy, Drama, Romance","Dania Film, Duea Film, Filmes International",Italy,Italian,1985.0,1980.0,1980s
+124352,Le Choc,5.318,22,Released,1982-04-28,12082946,100,10000000,fr,4.736,"Crime, Action, Romance",Sara Films,France,"French, Russian",1982.0,1980.0,1980s
+55728,Plain Clothes,6.1,22,Released,1988-04-15,289323,98,7500000,en,5.747,"Comedy, Thriller, Mystery, Romance, Action","Sierra Alta Productions, Paramount",United States of America,English,1988.0,1980.0,1980s
+42022,Taboo III,7.7,22,Released,1984-02-18,12082946,93,10000000,en,14.324,"Drama, Romance",Ad-Art Films,United States of America,English,1984.0,1980.0,1980s
+63111,Paroles et musique,5.0,22,Released,1984-12-19,12082946,109,10000000,fr,3.048,"Drama, Music, Romance","Sept Films Cinéma, FR3",France,French,1984.0,1980.0,1980s
+224626,Olivia,4.864,22,Released,1983-03-01,12082946,80,10000000,en,2.443,"Crime, Horror, Drama, Romance","New West, Ambassador","Germany, United States of America",English,1983.0,1980.0,1980s
+85556,Speaking Parts,6.0,22,Released,1989-09-29,12082946,93,10000000,en,2.84,"Drama, Romance","Academy Pictures, Ego Film Arts","Canada, Italy, United Kingdom",English,1989.0,1980.0,1980s
+32039,The Killing Time,4.5,22,Released,1987-10-23,500283,94,10000000,en,5.909,"Action, Thriller, Mystery, Romance","New World Pictures, Tapestry Films",United States of America,English,1987.0,1980.0,1980s
+261525,Miss Lonely,7.0,22,Released,1985-04-12,12082946,112,10000000,ja,3.668,"Romance, Comedy","TOHO, Amuse Cinema City",Japan,Japanese,1985.0,1980.0,1980s
+72096,Bloodhounds of Broadway,5.636,22,Released,1989-11-03,43671,93,4000000,en,3.324,"Drama, Comedy, Music, Romance","American Playhouse, Columbia Pictures",United States of America,"Spanish, French, English",1989.0,1980.0,1980s
+65110,Winter Evening in Gagry,6.773,22,Released,1985-12-09,12082946,88,10000000,ru,1.535,"Comedy, Drama, Romance, Music",Mosfilm,Soviet Union,Russian,1985.0,1980.0,1980s
+80336,Marriage of the Century,5.429,21,Released,1985-10-08,12082946,100,10000000,fr,2.29,"Comedy, Romance","Films A2, Les Films Christian Fechner",France,French,1985.0,1980.0,1980s
+155017,Megazone 23,7.262,21,Released,1985-03-09,12082946,81,10000000,ja,4.243,"Animation, Action, Science Fiction, Romance, Music","Idol Company, Victor Entertainment, Tokyo Laboratory, Mushi Production, Seion Studio, Tatsunoko Production",Japan,"Japanese, English",1985.0,1980.0,1980s
+255382,Desiring Julia,4.5,21,Released,1986-09-05,12082946,87,10000000,it,10.624,"Drama, Romance","Medusa Distribuzione, Dania Cinematografica, Filmes Cinematografica, National Cinematografica",Italy,"Italian, German",1986.0,1980.0,1980s
+53741,Crazy Love,5.8,21,Released,1987-10-01,119919,83,10000000,nl,2.191,"Comedy, Drama, Romance","Centre du Cinéma et de l'Audiovisuel de la FWB, Kabinet van de Gemeenschapsminister van Cultuur, Multimedia (BE)",Belgium,"Dutch, Italian, German",1987.0,1980.0,1980s
+38923,High School U.S.A.,5.857,21,Released,1983-10-16,12082946,100,10000000,en,4.422,"TV Movie, Romance, Comedy",Hill/Mandelker Films,United States of America,English,1983.0,1980.0,1980s
+210492,Thoovanathumbikal,7.7,21,Released,1987-01-03,12082946,151,10000000,ml,3.423,"Drama, Romance",,India,Malayalam,1987.0,1980.0,1980s
+42020,El amor brujo,7.0,21,Released,1986-03-23,12082946,100,10000000,es,1.053,"Romance, Music","Emiliano Piedra P.C., Emiliano Piedra",Spain,Spanish,1986.0,1980.0,1980s
+109161,The Squeeze,4.905,21,Released,1987-07-10,2228951,101,10000000,en,4.137,"Action, Comedy, Crime, Romance, Thriller",TriStar Pictures,United States of America,English,1987.0,1980.0,1980s
+108878,Unmasked Part 25,5.762,21,Released,1989-06-09,12082946,88,10000000,en,2.122,"Comedy, Horror, Romance",Strange Cinema,United Kingdom,English,1989.0,1980.0,1980s
+98486,"Sister, Sister",4.5,21,Released,1987-09-13,743445,91,4000000,en,2.068,"Romance, Thriller, Drama, Mystery",New World Entertainment,United States of America,English,1987.0,1980.0,1980s
+57738,Cross My Heart,4.833,21,Released,1987-12-13,12082946,90,10000000,en,3.159,"Comedy, Romance","Universal Pictures, Northern",United States of America,"English, Spanish",1987.0,1980.0,1980s
+104349,Le Bon Plaisir,6.0,21,Released,1984-01-18,12082946,108,10000000,fr,2.676,"Comedy, Drama, Romance","SFP, MK2 Films, Films A2",France,French,1984.0,1980.0,1980s
+62385,The Little Girl Who Conquered Time,6.333,21,Released,1983-07-16,12082946,104,10000000,ja,5.11,"Science Fiction, Romance",KADOKAWA,Japan,Japanese,1983.0,1980.0,1980s
+61108,Emmanuelle 6,4.238,21,Released,1988-07-06,12082946,80,10000000,fr,51.03,"Drama, Romance","AS Productions, Société Générale de Gestion Cinématographique (SGGC)",France,French,1988.0,1980.0,1980s
+52471,American Dreamer,6.19,20,Released,1984-10-26,12082946,105,10000000,en,4.033,"Action, Adventure, Comedy, Crime, Romance",CBS Theatrical Films,United States of America,English,1984.0,1980.0,1980s
+195503,Love by Request,6.525,20,Released,1982-11-01,12082946,89,10000000,ru,1.518,"Drama, Romance, Comedy",Lenfilm,Soviet Union,Russian,1982.0,1980.0,1980s
+85509,Joy of Sex,4.525,20,Released,1984-08-03,4463841,93,10000000,en,3.314,"Comedy, Romance","Cinema Group Ventures, Paramount",United States of America,English,1984.0,1980.0,1980s
+47888,Rollover,5.16,20,Released,1981-10-11,10217873,116,10000000,en,4.981,"Drama, Mystery, Romance, Thriller","IPC Films, Orion Pictures, Warner Bros. Pictures",United States of America,"French, English",1981.0,1980.0,1980s
+55727,Making the Grade,5.025,20,Released,1984-05-18,12082946,105,10000000,en,2.715,"Comedy, Romance","Cannon Group, Metro-Goldwyn-Mayer, Golan-Globus Productions",United States of America,English,1984.0,1980.0,1980s
+61653,Back Roads,6.0,20,Released,1981-03-13,11800000,94,10000000,en,5.509,"Comedy, Romance","CBS Theatrical Films, Meta-Films Associates",United States of America,English,1981.0,1980.0,1980s
+54165,A Summer in St. Tropez,4.45,20,Released,1983-06-06,12082946,59,10000000,fr,5.295,"Drama, Romance",JVC,France,No Language,1983.0,1980.0,1980s
+110901,Kagero-za,6.5,20,Released,1981-08-21,12082946,139,10000000,ja,10.277,"Fantasy, Thriller, Romance, History",Cinema Placet,Japan,Japanese,1981.0,1980.0,1980s
+110789,Francisca,7.8,20,Released,1981-12-03,12082946,166,10000000,pt,2.513,"Drama, Romance",V.O. Filmes,Portugal,Portuguese,1981.0,1980.0,1980s
+77670,Kansas,5.175,20,Released,1988-09-23,12082946,110,10000000,en,3.282,"Drama, Thriller, Crime, Romance",Trans World Entertainment (TWE),United States of America,English,1988.0,1980.0,1980s
+60363,Letter to Brezhnev,6.4,20,Released,1985-11-15,12082946,91,10000000,en,2.95,"Comedy, Romance","Palace Pictures, Film4 Productions",United Kingdom,English,1985.0,1980.0,1980s
+95152,Last Rites,4.7,20,Released,1988-11-18,426965,103,10000000,en,7.597,"Romance, Thriller, Horror, Crime, Mystery, Drama",Metro-Goldwyn-Mayer,United States of America,English,1988.0,1980.0,1980s
+118694,Love on the Quiet,5.2,19,Released,1985-07-07,12082946,100,10000000,fr,3.896,"Comedy, Romance",Gaumont International,France,French,1985.0,1980.0,1980s
+38982,Fresh Horses,5.2,19,Released,1988-11-18,12082946,105,10000000,en,3.67,"Drama, Romance","Weintraub Entertainment Group, Columbia Pictures",United States of America,English,1988.0,1980.0,1980s
+77074,Romantic Comedy,5.2,19,Released,1983-10-07,12082946,103,10000000,en,4.524,"Comedy, Romance","United Artists, The Mirisch Company, TAFT Entertainment Pictures",United States of America,English,1983.0,1980.0,1980s
+104292,Farewell to the Ark,7.1,19,Released,1984-09-08,12082946,127,10000000,ja,5.169,"Fantasy, Mystery, Romance",Art Theatre Guild,Japan,Japanese,1984.0,1980.0,1980s
+75986,Love Letters,5.579,19,Released,1983-04-01,5269990,88,550000,en,4.108,"Drama, Romance","New World Pictures, Millennium Media",United States of America,English,1983.0,1980.0,1980s
+119336,Wild Search,6.7,19,Released,1989-06-03,12082946,98,10000000,cn,5.065,"Crime, Thriller, Romance, Drama",Born Top Producers,Hong Kong,"Cantonese, Mandarin",1989.0,1980.0,1980s
+22288,Honeysuckle Rose,5.8,19,Released,1980-07-18,12082946,119,10000000,en,5.606,"Drama, Music, Romance",Warner Bros. Pictures,United States of America,English,1980.0,1980.0,1980s
+96466,A Terra-Cotta Warrior,6.421,19,Released,1989-12-18,12082946,110,10000000,zh,3.665,"Romance, Fantasy, Adventure",Art & Talent Groupe Inc.,Hong Kong,"Mandarin, Cantonese",1989.0,1980.0,1980s
+298973,"His Motorbike, Her Island",7.474,19,Released,1986-04-26,12082946,90,10000000,ja,2.058,"Romance, Drama",KADOKAWA,Japan,Japanese,1986.0,1980.0,1980s
+5686,A Night in Heaven,4.556,19,Released,1983-11-18,12082946,86,10000000,en,4.496,"Comedy, Drama, Romance",20th Century Fox,United States of America,English,1983.0,1980.0,1980s
+83079,Crystal Heart,6.5,19,Released,1986-02-01,12082946,103,10000000,en,2.366,"Drama, Music, Romance","Ízaro Films, Eagle Films, Soltar N.V.","Spain, United States of America",English,1986.0,1980.0,1980s
+44454,Kaze to Ki no Uta Sanctus: Sei Naru Kana,5.8,19,Released,1987-11-06,12082946,60,10000000,ja,2.153,"Animation, Drama, Romance","Pavilion Films, Konami, Shogakukan Production",Japan,Japanese,1987.0,1980.0,1980s
+82124,Mouna Raagam,7.6,18,Released,1986-08-15,12082946,146,10000000,ta,1.981,"Romance, Drama",Sujatha Films,India,Tamil,1986.0,1980.0,1980s
+55969,Taboo IV: The Younger Generation,7.472,18,Released,1985-02-18,12082946,106,10000000,en,157.668,"Drama, Romance","Ad-Art Films, Dart Enterprises",United States of America,English,1985.0,1980.0,1980s
+31944,"Reuben, Reuben",6.4,18,Released,1983-12-19,12082946,101,10000000,en,2.521,"Drama, Comedy, Romance",,United States of America,English,1983.0,1980.0,1980s
+148622,Forgotten Tune for the Flute,7.222,18,Released,1987-10-23,12082946,134,10000000,ru,1.885,"Drama, Romance, Comedy",Mosfilm,Soviet Union,Russian,1987.0,1980.0,1980s
+31235,Shaan,6.8,18,Released,1980-12-12,12082946,181,10000000,hi,5.394,"Action, Crime, Drama, Romance, Thriller",,India,Hindi,1980.0,1980.0,1980s
+54107,"Splash, Too",4.444,18,Released,1988-05-01,12082946,87,10000000,en,2.95,"Romance, Comedy, Family, TV Movie",Walt Disney Pictures,United States of America,English,1988.0,1980.0,1980s
+48406,A Hazard of Hearts,8.3,18,Released,1987-12-27,12082946,90,10000000,en,5.407,"Drama, Romance, TV Movie","Gainsborough Pictures, The Grade Company",United Kingdom,English,1987.0,1980.0,1980s
+59864,A Fool and His Money,4.833,18,Released,1989-11-18,12082946,81,10000000,en,3.939,"Romance, Comedy",,,"English, French",1989.0,1980.0,1980s
+57300,The Shooting Party,6.778,18,Released,1985-02-01,12082946,98,10000000,en,2.241,"Drama, Romance, History","Castle Hill Productions, Edenflow, Geoff Reeve Films & Television Ltd.",United Kingdom,English,1985.0,1980.0,1980s
+90104,Cecilia,4.0,18,Released,1983-05-18,12082946,105,10000000,fr,6.28,"Drama, Romance","Eurociné, Belfilms","Belgium, France",French,1983.0,1980.0,1980s
+70542,Flaming Brothers,5.9,18,Released,1987-07-30,12082946,99,10000000,cn,5.65,"Action, Crime, Romance",In-Gear Film Production Co. Ltd.,Hong Kong,"English, Thai, Mandarin, Cantonese",1987.0,1980.0,1980s
+33367,Harem,4.8,18,Released,1985-11-06,12082946,113,10000000,en,3.855,"History, Drama, Romance",Sara Films,France,English,1985.0,1980.0,1980s
+143479,Shanghai Blues,7.1,18,Released,1984-10-11,12082946,103,10000000,cn,3.383,"Comedy, Romance",Film Workshop,Hong Kong,Cantonese,1984.0,1980.0,1980s
+45182,The Delinquents,5.1,17,Released,1989-12-21,12082946,101,10000000,en,3.111,"Drama, Romance","Village Roadshow Entertainment, Silver Lining Entertainment, Queensland Film Development Office, New South Wales Film & Television Office, Australian Film Commission, Australian Film Finance Corporation, Warner Bros. Pictures",Australia,English,1989.0,1980.0,1980s
+141331,The Graduates,8.2,17,Released,1986-05-01,12082946,96,10000000,ro,1.436,"Comedy, Romance",Casa de Filme 4,Romania,Romanian,1986.0,1980.0,1980s
+58843,Fanny Hill,5.4,17,Released,1983-01-01,12082946,98,10000000,en,3.878,"Romance, Drama, Comedy","Brent Walker Film Productions, Theatre Division, F.H. Filmproduction Limited, Playboy Enterprises","United Kingdom, Germany",English,1983.0,1980.0,1980s
+28214,They Were Eleven,6.9,17,Released,1986-11-01,12082946,91,10000000,ja,4.655,"Animation, Romance, Science Fiction, Thriller","Victor Entertainment, Kitty Films",Japan,Japanese,1986.0,1980.0,1980s
+42158,The Competition,6.139,17,Released,1980-12-03,12082946,123,10000000,en,2.799,"Drama, Romance, Music","Rastar Productions, Columbia Pictures",United States of America,English,1980.0,1980.0,1980s
+54407,Bliss,6.4,17,Released,1985-10-04,660537,112,3400000,en,1.914,"Comedy, Drama, Romance","Window III Productions, New South Wales Film Corp.",Australia,English,1985.0,1980.0,1980s
+78033,My Heart Is That Eternal Rose,7.5,17,Released,1989-04-20,12082946,91,10000000,cn,4.407,"Drama, Action, Crime, Romance",Maverick Films,Hong Kong,Cantonese,1989.0,1980.0,1980s
+192671,Gandhinagar 2nd Street,7.4,17,Released,1986-07-03,12082946,140,10000000,ml,3.143,"Comedy, Family, Romance",Century Films,India,Malayalam,1986.0,1980.0,1980s
+63215,Toute une nuit,6.882,17,Released,1982-10-27,12082946,90,10000000,fr,3.314,"Drama, Romance","Paradise Films, Avidia Films","Belgium, France","English, French",1982.0,1980.0,1980s
+47070,Brenda Starr,4.3,17,Released,1989-05-15,67878,93,16000000,en,4.158,"Adventure, Fantasy, Comedy, Romance","New World Pictures, AM/PM Entertainment, Tribune Entertainment",United States of America,English,1989.0,1980.0,1980s
+143889,Nagina,7.1,17,Released,1986-10-15,12082946,138,10000000,hi,5.557,"Romance, Fantasy, Action, Horror, Mystery",Emkay Enterprises,India,Hindi,1986.0,1980.0,1980s
+115332,Cross Creek,6.4,17,Released,1983-09-21,12082946,127,10000000,en,3.303,"Drama, Romance",,,English,1983.0,1980.0,1980s
+70690,Cinderella '80,7.088,17,Released,1984-02-16,12082946,110,10000000,it,3.894,"Drama, Fantasy, Romance, Music",RAI,"Italy, France",Italian,1984.0,1980.0,1980s
+71304,Sharaabi,6.5,17,Released,1984-10-27,12082946,180,10000000,hi,2.989,"Drama, Romance",,India,Hindi,1984.0,1980.0,1980s
+36503,I'm the King of the Castle,7.0,17,Released,1989-02-22,12082946,85,10000000,fr,1.769,"Drama, Thriller, Romance","AAA Production, Images Investissements",France,French,1989.0,1980.0,1980s
+65928,"Ico, the Brave Horse",7.7,17,Released,1987-06-09,12082946,85,10000000,es,1.694,"Animation, Adventure, Drama, Family, Fantasy, Mystery, Romance",Producciones García Ferré,,"German, Spanish",1987.0,1980.0,1980s
+73247,Heartbeeps,3.912,17,Released,1981-12-18,2154696,79,12000000,en,4.933,"Comedy, Romance, Family",Universal Pictures,United States of America,English,1981.0,1980.0,1980s
+82523,Montenegro,6.5,17,Released,1981-10-09,12082946,96,10000000,sv,2.787,"Comedy, Drama, Romance","Viking Film, Europa Film, Smart Egg Pictures","Sweden, United Kingdom","Swedish, English",1981.0,1980.0,1980s
+80310,Children's Island,6.0,17,Released,1980-12-25,2110516,104,10000000,sv,7.448,"Drama, Family, Romance","Svenska Filminstitutet, Treklövern",Sweden,Swedish,1980.0,1980.0,1980s
+81297,"Oh, Karol!",5.1,16,Released,1985-10-21,12082946,94,10000000,pl,2.121,"Comedy, Romance",,,Polish,1985.0,1980.0,1980s
+218572,Teresa,4.3,16,Released,1987-11-27,12082946,98,10000000,it,4.074,"Romance, Comedy","Reteitalia, Dean Film",Italy,Italian,1987.0,1980.0,1980s
+114266,A Chorus of Disapproval,5.438,16,Released,1989-08-18,216373,95,10000000,en,3.463,"Drama, Comedy, Romance","Palisades Entertainment, Curzon Film Distributors",United Kingdom,"English, Welsh",1989.0,1980.0,1980s
+110538,It Takes Two,5.188,16,Released,1988-07-13,12082946,78,10000000,en,4.742,"Comedy, Romance",United Artists,United States of America,,1988.0,1980.0,1980s
+86408,Listen to Me,5.8,16,Released,1989-05-05,4299023,107,10000000,en,2.811,"Romance, Drama","Weintraub Entertainment Group, Columbia Pictures",United States of America,"English, Spanish",1989.0,1980.0,1980s
+86466,Stuck on You!,4.438,16,Released,1982-01-01,12082946,88,150000,en,4.238,"Romance, Comedy, Fantasy",Troma Entertainment,United States of America,English,1982.0,1980.0,1980s
+96419,Oriana,5.4,16,Released,1985-09-08,12082946,88,10000000,es,1.665,"Drama, Mystery, Romance","Pandora Films, Arion Productions","Venezuela, France","French, Spanish",1985.0,1980.0,1980s
+123623,A Summer Story,6.2,16,Released,1988-08-11,12082946,95,10000000,en,4.133,"Romance, Drama",ITC Entertainment,United Kingdom,English,1988.0,1980.0,1980s
+64511,Erotic Symphony,5.2,16,Released,1980-03-31,12082946,80,10000000,es,4.133,"Drama, Romance","Tritón P.C., Barcino Barcino Films S.A., Estudio 8","Portugal, Spain",Spanish,1980.0,1980.0,1980s
+46830,Poison Ivy,6.406,16,Released,1985-02-10,12082946,97,10000000,en,8.438,"Comedy, Romance, TV Movie",NBC Productions,United States of America,English,1985.0,1980.0,1980s
+131958,Where Is Enohp Located?,6.0,16,Released,1987-11-07,12082946,78,10000000,ru,2.342,"Comedy, Romance",Mosfilm,Soviet Union,Russian,1987.0,1980.0,1980s
+86006,The Gypsy,4.9,16,Released,1986-02-12,12082946,95,10000000,fr,3.576,"Romance, Comedy","T. Films, Films A2",France,French,1986.0,1980.0,1980s
+78460,Is This Reasonable?,6.344,16,Released,1981-03-25,12082946,109,10000000,fr,2.192,"Comedy, Action, Romance","AMLF, Sara Films",France,French,1981.0,1980.0,1980s
+219210,I Feel in Love,5.1,16,Released,1985-09-04,176000,97,65000,tr,1.182,"Comedy, Romance","Burak Film, Sineray Film",Turkey,Turkish,1985.0,1980.0,1980s
+23178,Elvis and Me,6.8,15,Released,1988-02-07,12082946,240,8000000,en,3.322,"TV Movie, Drama, Romance, Music","New World Television, Navarone Productions",United States of America,English,1988.0,1980.0,1980s
+88448,In the Mood,5.5,15,Released,1987-09-16,12082946,98,10000000,en,3.581,"Comedy, Romance","Kings Road Entertainment, Lorimar Motion Pictures",United States of America,English,1987.0,1980.0,1980s
+85628,The Third Prince,6.133,15,Released,1983-07-01,12082946,84,10000000,cs,1.968,"Family, Fantasy, Romance",Filmové studio Barrandov,Czechoslovakia,Czech,1983.0,1980.0,1980s
+120518,See You in the Morning,5.7,15,Released,1989-04-14,12082946,119,10000000,en,3.393,"Drama, Romance","Lorimar Film Entertainment, Warner Bros. Pictures",United States of America,English,1989.0,1980.0,1980s
+42371,Take This Job and Shove It,5.2,15,Released,1981-04-24,12082946,100,10000000,en,2.555,"Comedy, Romance",Cinema Group Ventures,United States of America,English,1981.0,1980.0,1980s
+40924,Doña Herlinda and Her Son,5.1,15,Released,1985-11-11,12082946,90,10000000,es,2.946,"Comedy, Romance","Clasa Films Mundiales, Vanguard Cinema",Mexico,Spanish,1985.0,1980.0,1980s
+42159,The Idolmaker,5.6,15,Released,1980-11-14,12082946,117,10000000,en,3.964,"Drama, Romance, Music","Kirkwood, Koch Company",United States of America,English,1980.0,1980.0,1980s
+253792,Mariana Mariana,6.433,15,Released,1987-08-05,12082946,85,10000000,es,2.029,"Drama, Romance",Instituto Mexicano de Cinematografía,Mexico,Spanish,1987.0,1980.0,1980s
+4814,Three Crazy Jerks II,5.7,15,Released,1988-06-30,12082946,94,10000000,de,3.037,"Romance, Comedy, Science Fiction",K.S. Film,Germany,German,1988.0,1980.0,1980s
+208614,The Ratings Game,5.267,15,Released,1984-12-15,12082946,102,10000000,en,3.823,"Comedy, Romance, TV Movie","Newstreet Productions, Imagination Productions, New Street",United States of America,"Spanish, English",1984.0,1980.0,1980s
+436067,Keriz,6.2,15,Released,1985-01-01,12082946,89,10000000,tr,1.711,"Comedy, Romance",Erler Film,Turkey,Turkish,1985.0,1980.0,1980s
+198466,I Love You,6.3,15,Released,1986-05-14,12082946,101,10000000,fr,2.299,"Drama, Fantasy, Romance",AFC,"Italy, France",French,1986.0,1980.0,1980s
+45329,"P'tang, Yang, Kipperbang",6.9,15,Released,1982-11-03,12082946,80,10000000,en,3.956,"Comedy, TV Movie, Romance","Goldcrest, Enigma TV, Film4 Productions",United Kingdom,English,1982.0,1980.0,1980s
+57204,Touch and Go,6.3,15,Released,1986-08-22,1300000,101,10000000,en,2.311,"Comedy, Drama, Romance","TriStar Pictures, Kings Road Entertainment",United States of America,English,1986.0,1980.0,1980s
+249786,Cover Up,5.467,15,Released,1983-08-24,12082946,103,10000000,fr,1.698,"Crime, Romance, Thriller","Films A2, T. Films",France,French,1983.0,1980.0,1980s
+138100,Sunday Lovers,6.3,14,Released,1980-10-31,12082946,125,10000000,fr,1.882,"Romance, Comedy, Drama","Viaduc Productions, Medusa Distribuzione, Metro-Goldwyn-Mayer","France, Italy","English, Italian, French",1980.0,1980.0,1980s
+147950,The Romancing Star,5.7,14,Released,1987-06-25,12082946,102,10000000,cn,3.552,"Comedy, Romance",,Hong Kong,Cantonese,1987.0,1980.0,1980s
+75597,Just the Way You Are,6.107,14,Released,1984-11-16,12082946,94,10000000,en,3.099,"Comedy, Music, Romance",Metro-Goldwyn-Mayer,United States of America,English,1984.0,1980.0,1980s
+163523,14 Going on 30,5.214,14,Released,1988-03-06,12082946,94,10000000,en,2.689,"Science Fiction, Romance, Comedy, Family, TV Movie","Disney Branded Television, Buena Vista Visual Effects",United States of America,English,1988.0,1980.0,1980s
+120910,Lady Cops,5.2,14,Released,1987-12-16,12082946,93,10000000,fr,2.507,"Romance, Comedy",,France,French,1987.0,1980.0,1980s
+62768,Flying,5.929,14,Released,1986-05-14,12082946,96,10000000,en,3.081,"Drama, Romance","Flying Pictures Productions, Orange Sky Golden Harvest, Brightstar Films",Canada,English,1986.0,1980.0,1980s
+243840,Namukku Parkkan Munthiri Thoppukal,7.2,14,Released,1986-07-15,12082946,137,10000000,ml,1.452,"Romance, Drama",Ragam Movies,India,Malayalam,1986.0,1980.0,1980s
+4813,Three Crazy Jerks,4.5,14,Released,1987-08-20,12082946,93,10000000,de,2.184,"Comedy, Romance",K.S. Film,Germany,German,1987.0,1980.0,1980s
+63300,Be My Husband,7.033,14,Released,1981-06-06,12082946,87,10000000,ru,1.092,"Comedy, Romance",Mosfilm,Soviet Union,Russian,1981.0,1980.0,1980s
+441785,Little House: Look Back to Yesterday,7.0,14,Released,1983-12-12,12082946,95,10000000,en,37.64,"Western, Drama, Family, Romance",Ed Friendly Productions,United States of America,"Italian, English",1983.0,1980.0,1980s
+155908,King Thrushbeard,6.9,14,Released,1984-12-01,12082946,94,10000000,sk,3.314,"Family, Fantasy, Romance, Adventure","ZDF, Slovenská filmová tvorba Koliba (SFT)","Czechoslovakia, Germany",Slovak,1984.0,1980.0,1980s
+86706,Hussy,4.786,14,Released,1980-05-01,12082946,95,10000000,en,5.14,"Drama, Romance","Berwick Street Productions, Boyd's Company, No. 5 Films, Watchgrove Films",United Kingdom,English,1980.0,1980.0,1980s
+58201,Portrait of a Nude Woman,5.6,14,Released,1981-11-06,12082946,112,10000000,it,3.643,"Romance, Comedy","Mass Film, Les Films Marceau-Cocinor","France, Italy",Italian,1981.0,1980.0,1980s
+44861,Final Victory,6.5,14,Released,1987-03-12,12082946,93,10000000,cn,3.152,"Crime, Drama, Romance",D & B Films,Hong Kong,Cantonese,1987.0,1980.0,1980s
+46556,Black Venus,4.0,14,Released,1983-01-05,12082946,95,10000000,en,5.671,"Drama, Romance",,"Bahamas, France, Spain, United States of America","English, French",1983.0,1980.0,1980s
+42776,Sea Prince and the Fire Child,6.4,14,Released,1981-07-18,12082946,108,10000000,ja,4.213,"Family, Fantasy, Animation, Romance","Lippsync, Sanrio",Japan,Japanese,1981.0,1980.0,1980s
+77625,Moving Target,6.393,14,Released,1988-02-08,12082946,100,10000000,en,3.127,"Thriller, Crime, Drama, Romance, TV Movie","Bateman Company Productions, Lewis B. Chesler Productions, Finnegan/Pinchuk Productions",United States of America,English,1988.0,1980.0,1980s
+80605,A Man in Love,4.5,14,Released,1987-05-07,12082946,125,10000000,fr,4.143,"Drama, Romance",Alexandre Films,"France, Italy","English, French, Italian",1987.0,1980.0,1980s

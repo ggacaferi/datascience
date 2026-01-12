@@ -1,0 +1,266 @@
+id,title,vote_average,vote_count,status,release_date,revenue,runtime,budget,original_language,popularity,genres,production_companies,production_countries,spoken_languages,year,decade,decade_label
+567,Rear Window,8.359,5893,Released,1954-08-01,37034514,112,1000000,en,27.612,"Thriller, Mystery","Paramount, Patron Inc.",United States of America,English,1954.0,1950.0,1950s
+426,Vertigo,8.18,5251,Released,1958-05-28,7797728,128,2479000,en,28.086,"Mystery, Romance, Thriller","Paramount, Alfred J. Hitchcock Productions",United States of America,English,1958.0,1950.0,1950s
+213,North by Northwest,7.989,3735,Released,1959-07-08,13275000,136,4000000,en,27.878,"Mystery, Thriller",Metro-Goldwyn-Mayer,United States of America,English,1959.0,1950.0,1950s
+521,Dial M for Murder,8.021,2339,Released,1954-05-29,3000000,105,1400000,en,19.662,"Thriller, Crime",Warner Bros. Pictures,United States of America,English,1954.0,1950.0,1950s
+845,Strangers on a Train,7.681,1503,Released,1951-06-27,7000000,103,1200000,en,19.469,"Crime, Thriller",Warner Bros. Pictures,United States of America,"French, English",1951.0,1950.0,1950s
+3112,The Night of the Hunter,7.889,1390,Released,1955-08-26,3000000,93,795000,en,16.379,"Crime, Drama, Thriller","Paul Gregory Productions, United Artists",United States of America,English,1955.0,1950.0,1950s
+381,To Catch a Thief,7.303,1358,Released,1955-08-03,8750000,106,2500000,en,16.206,"Mystery, Thriller, Romance, Comedy, Crime",Paramount,United States of America,"French, English",1955.0,1950.0,1950s
+247,The Killing,7.673,1347,Released,1956-06-06,3000000,85,320000,en,14.04,"Crime, Thriller","United Artists, Harris-Kubrick Productions",United States of America,English,1956.0,1950.0,1950s
+1480,Touch of Evil,7.8,1291,Released,1958-03-30,2247500,111,829000,en,19.983,"Crime, Thriller, Mystery",Universal International Pictures,United States of America,"Spanish, English",1958.0,1950.0,1950s
+574,The Man Who Knew Too Much,7.468,1235,Released,1956-05-16,11300000,120,1200000,en,13.636,"Thriller, Mystery",Paramount,United States of America,"Arabic, English, French",1956.0,1950.0,1950s
+828,The Day the Earth Stood Still,7.472,989,Released,1951-09-28,1850000,92,995000,en,46.696,"Drama, Science Fiction, Thriller",20th Century Fox,United States of America,"English, French",1951.0,1950.0,1950s
+827,Diabolique,7.884,846,Released,1955-01-29,3000000,117,1082000,fr,15.292,"Drama, Horror, Thriller","Véra Films, Filmsonor",France,"English, French",1955.0,1950.0,1950s
+1678,Godzilla,7.6,802,Released,1954-11-03,2250000,96,900000,ja,31.786,"Thriller, Horror, Science Fiction","TOHO, Toho Film (Eiga) Co. Ltd.",Japan,Japanese,1954.0,1950.0,1950s
+204,The Wages of Fear,8.022,798,Released,1953-04-22,3000000,148,1082000,fr,17.571,"Drama, Thriller, Adventure","Compagnie Industrielle et Commerciale Cinématographique (CICC), Véra Films, Fono Roma, Filmsonor","France, Italy","French, English, Spanish, Italian, German",1953.0,1950.0,1950s
+11219,The Trouble with Harry,7.003,743,Released,1955-10-03,7000000,99,1200000,en,11.329,"Comedy, Mystery, Thriller","Alfred J. Hitchcock Productions, Paramount",United States of America,English,1955.0,1950.0,1950s
+1093,Elevator to the Gallows,7.637,529,Released,1958-01-29,263404,91,1082000,fr,14.072,"Crime, Drama, Thriller",Nouvelles Éditions de Films (NEF),France,"German, French",1958.0,1950.0,1950s
+17057,In a Lonely Place,7.545,497,Released,1950-05-17,3000000,94,1082000,en,11.188,"Drama, Romance, Mystery, Crime, Thriller","Santana Pictures Corporation, Columbia Pictures",United States of America,English,1950.0,1950.0,1950s
+934,Rififi,7.836,492,Released,1955-04-13,460000,118,200000,fr,11.423,"Crime, Thriller, Drama","Indusfilms, Société Nationale Pathé Cinéma, Prima Films",France,"English, French, Italian",1955.0,1950.0,1950s
+10056,Killer's Kiss,6.333,482,Released,1955-10-01,3000000,68,75000,en,9.437,"Crime, Drama, Thriller","Minotaur Productions, United Artists",United States of America,"English, Italian",1955.0,1950.0,1950s
+15244,A Man Escaped,7.9,456,Released,1956-11-11,3000000,101,1082000,fr,12.884,"Thriller, Drama","Nouvelles Éditions de Films (NEF), Gaumont",France,"German, French",1956.0,1950.0,1950s
+14580,The Big Heat,7.7,433,Released,1953-10-14,3000000,89,1082000,en,11.922,"Crime, Thriller",Columbia Pictures,United States of America,English,1953.0,1950.0,1950s
+30159,I Confess,7.092,376,Released,1953-02-18,3000000,95,1082000,en,15.61,"Drama, Thriller, Crime",Warner Bros. Pictures,United States of America,"English, French, Italian",1953.0,1950.0,1950s
+19997,Niagara,6.748,335,Released,1953-01-26,8500000,92,1250000,en,14.972,Thriller,20th Century Fox,United States of America,English,1953.0,1950.0,1950s
+18030,Kiss Me Deadly,7.1,333,Released,1955-04-28,726000,106,410000,en,13.803,"Mystery, Thriller, Crime","Parklane Pictures Inc., United Artists",United States of America,English,1955.0,1950.0,1950s
+14554,Bad Day at Black Rock,7.288,326,Released,1955-01-13,3788000,81,1271000,en,12.957,"Thriller, Drama, Mystery, Western","Loew's Incorporated, Metro-Goldwyn-Mayer",United States of America,English,1955.0,1950.0,1950s
+14168,3:10 to Yuma,7.172,314,Released,1957-08-07,3000000,92,1082000,en,15.198,"Western, Drama, Thriller",Columbia Pictures,United States of America,English,1957.0,1950.0,1950s
+11791,The Hound of the Baskervilles,6.868,280,Released,1959-05-04,3000000,87,1082000,en,11.888,"Mystery, Thriller, Horror","Hammer Film Productions, United Artists",United Kingdom,"German, English",1959.0,1950.0,1950s
+1978,Stage Fright,6.7,275,Released,1950-02-23,1900000,110,1450000,en,9.826,Thriller,Warner Bros. Pictures,United Kingdom,English,1950.0,1950.0,1950s
+25955,Pickup on South Street,7.393,247,Released,1953-05-27,3000000,80,780000,en,7.381,"Crime, Thriller, Romance",20th Century Fox,United States of America,English,1953.0,1950.0,1950s
+18671,Gun Crazy,7.512,245,Released,1950-01-20,3000000,87,1082000,en,10.5,"Crime, Thriller, Action, Romance","King Brothers Productions, United Artists",United States of America,English,1950.0,1950.0,1950s
+14698,"Suddenly, Last Summer",7.316,242,Released,1959-12-22,9000000,114,3000000,en,9.841,"Thriller, Drama, Mystery","Horizon Pictures, Academy Pictures Corporation, Camp Films, Columbia Pictures","United Kingdom, United States of America",English,1959.0,1950.0,1950s
+42196,The Bad Seed,7.069,211,Released,1956-09-12,3000000,129,1000000,en,11.594,"Thriller, Mystery, Horror, Drama",Warner Bros. Pictures,United States of America,English,1956.0,1950.0,1950s
+27430,Touchez Pas au Grisbi,7.13,200,Released,1954-03-17,3000000,95,1082000,fr,9.95,"Crime, Drama, Thriller","Del Duca Films, Antares Produzione Cinematografica","France, Italy",French,1954.0,1950.0,1950s
+20442,The Naked Spur,6.871,186,Released,1953-01-30,3000000,91,1261000,en,11.826,"Western, Drama, Thriller","Metro-Goldwyn-Mayer, Loew's Incorporated",United States of America,English,1953.0,1950.0,1950s
+41462,The Hitch-Hiker,6.76,167,Released,1953-03-30,3000000,71,1082000,en,7.632,"Crime, Thriller",RKO Radio Pictures,United States of America,"Spanish, English",1953.0,1950.0,1950s
+44026,Mr. Arkadin,6.943,150,Released,1955-08-09,3000000,99,1082000,en,12.392,"Mystery, Thriller","Bavaria Film, Sevilla Films, Filmorsa, Cervantes Films, Mercury Productions","France, Spain, Switzerland","English, French, German, Polish",1955.0,1950.0,1950s
+17221,Where the Sidewalk Ends,7.169,148,Released,1950-07-07,3000000,95,1082000,en,8.37,"Crime, Drama, Thriller",20th Century Fox,United States of America,English,1950.0,1950.0,1950s
+18612,The Desperate Hours,6.946,138,Released,1955-10-05,2500000,112,2300000,en,11.984,"Crime, Thriller",Paramount,United States of America,English,1955.0,1950.0,1950s
+24005,Don't Bother to Knock,6.688,133,Released,1952-07-18,3000000,76,1082000,en,10.112,"Drama, Thriller",20th Century Fox,United States of America,English,1952.0,1950.0,1950s
+31713,The Narrow Margin,7.258,126,Released,1952-05-03,3000000,71,10000000,en,7.263,"Crime, Drama, Thriller, Mystery",RKO Radio Pictures,United States of America,English,1952.0,1950.0,1950s
+32078,Panic in the Streets,6.829,126,Released,1950-07-27,3000000,96,1082000,en,9.832,"Thriller, Crime",20th Century Fox,United States of America,"Mandarin, Greek, English",1950.0,1950.0,1950s
+13210,The Dam Busters,6.9,123,Released,1955-05-16,3000000,124,1082000,en,11.221,"Drama, Action, History, Thriller, War",Associated British Picture Corporation,United Kingdom,English,1955.0,1950.0,1950s
+43344,Él,7.643,119,Released,1953-07-09,3000000,92,1082000,es,7.617,"Drama, Thriller, Romance",Producciones Tepeyac,Mexico,Spanish,1953.0,1950.0,1950s
+852,It Happened in Broad Daylight,7.326,118,Released,1958-06-09,3000000,100,1082000,de,6.137,"Crime, Thriller","Praesens-Film AG, Chamartín, CCC Filmkunst","Germany, Spain, Switzerland",German,1958.0,1950.0,1950s
+19171,Sudden Fear,7.269,117,Released,1952-08-07,3000000,110,1082000,en,7.773,Thriller,Joseph Kaufman Productions,United States of America,English,1952.0,1950.0,1950s
+31152,On Dangerous Ground,6.478,116,Released,1951-12-13,3000000,82,1082000,en,8.393,"Crime, Drama, Thriller",RKO Radio Pictures,United States of America,English,1951.0,1950.0,1950s
+36786,While the City Sleeps,6.996,116,Released,1956-04-19,3000000,100,1082000,en,10.186,"Drama, Thriller","Bert E. Friedlob Productions, RKO Radio Pictures",United States of America,English,1956.0,1950.0,1950s
+35813,The Bat,5.8,103,Released,1959-08-09,3000000,80,1082000,en,6.671,"Horror, Mystery, Thriller, Crime",Liberty Pictures,United States of America,English,1959.0,1950.0,1950s
+18398,Suddenly,6.354,96,Released,1954-09-17,3000000,77,1082000,en,10.522,"Crime, Thriller",Libra Productions Inc.,United States of America,English,1954.0,1950.0,1950s
+72083,Death of a Cyclist,7.144,90,Released,1955-09-07,3000000,88,1082000,es,6.067,"Crime, Drama, Thriller","Guión PC, Trionfalcine, Cesáreo González","Spain, Italy","English, Spanish",1955.0,1950.0,1950s
+28433,No Way Out,6.94,83,Released,1950-08-16,3000000,106,1082000,en,10.949,"Crime, Drama, Thriller",20th Century Fox,United States of America,English,1950.0,1950.0,1950s
+26712,The Enforcer,7.088,80,Released,1951-02-24,2873000,87,1109000,en,6.667,"Drama, Thriller",United States Pictures,United States of America,English,1951.0,1950.0,1950s
+28663,Woman on the Run,6.769,78,Released,1950-11-10,3000000,77,1082000,en,6.69,"Crime, Thriller, Mystery","Fidelity Pictures Corporation, Universal Pictures",United States of America,English,1950.0,1950.0,1950s
+34667,Nightfall,6.789,76,Released,1956-11-09,3000000,78,1082000,en,6.692,"Crime, Drama, Romance, Thriller","Copa Productions, Columbia Pictures",United States of America,English,1956.0,1950.0,1950s
+24508,The Lineup,7.059,76,Released,1958-06-11,3000000,87,1082000,en,6.815,"Action, Crime, Drama, Thriller","Pajemer Productions, Columbia Pictures",United States of America,English,1958.0,1950.0,1950s
+18930,Murder by Contract,6.76,75,Released,1958-12-18,3000000,81,1082000,en,4.998,"Thriller, Crime",Orbit Productions,United States of America,English,1958.0,1950.0,1950s
+36916,The Men Who Tread on the Tiger's Tail,6.82,75,Released,1952-04-24,3000000,59,1082000,ja,8.386,"Drama, Comedy, History, Thriller",TOHO,Japan,Japanese,1952.0,1950.0,1950s
+38898,Night Train,7.547,74,Released,1959-09-06,3000000,97,1082000,pl,4.416,"Mystery, Thriller, Drama","Zespół Filmowy ""Kadr"", WFF Lodz",Poland,Polish,1959.0,1950.0,1950s
+43791,The Man Who Never Was,7.11,73,Released,1956-04-03,3000000,103,1082000,en,6.606,"Thriller, War, Drama, History",Sumar Productions,United Kingdom,"English, Latin, Spanish, German",1956.0,1950.0,1950s
+59087,5 Fingers,7.597,71,Released,1952-02-22,3000000,108,1082000,en,7.404,"Drama, Thriller",20th Century Fox,United States of America,English,1952.0,1950.0,1950s
+26983,Odds Against Tomorrow,6.627,71,Released,1959-10-15,3000000,96,1082000,en,4.347,"Crime, Drama, Thriller","HarBel Productions, United Artists",United States of America,English,1959.0,1950.0,1950s
+22985,The Prowler,6.906,69,Released,1951-05-25,3000000,93,1082000,en,5.323,"Drama, Thriller",Horizon Pictures,United Kingdom,English,1951.0,1950.0,1950s
+30014,House by the River,6.7,68,Released,1950-03-25,3000000,88,1082000,en,5.907,"Crime, Thriller, Drama","Republic Pictures, Fidelity Pictures Corporation",United States of America,English,1950.0,1950.0,1950s
+29106,Whirlpool,6.41,67,Released,1950-01-13,3000000,98,1082000,en,7.634,"Drama, Thriller, Crime, Mystery",20th Century Fox,United States of America,English,1950.0,1950.0,1950s
+71171,23 Paces to Baker Street,6.75,64,Released,1956-05-18,3000000,103,1375000,en,8.048,"Crime, Mystery, Thriller","20th Century Fox, Odeon Entertainment",United States of America,"English, French",1956.0,1950.0,1950s
+51997,No Name on the Bullet,6.617,64,Released,1959-02-01,3000000,77,1082000,en,6.517,"Action, Thriller, Western",Universal International Pictures,United States of America,English,1959.0,1950.0,1950s
+50153,The Man from Planet X,5.611,63,Released,1951-04-27,3000000,70,50000,en,6.312,"Horror, Science Fiction, Thriller",Mid Century Film Productions Ltd.,United States of America,English,1951.0,1950.0,1950s
+19618,Crime Wave,7.0,63,Released,1953-10-22,3000000,73,1082000,en,6.225,"Crime, Thriller",Warner Bros. Pictures,United States of America,English,1953.0,1950.0,1950s
+37635,Witness to Murder,6.153,62,Released,1954-04-15,3000000,83,1082000,en,4.966,"Crime, Drama, Thriller","Chester Erskine Productions, United Artists",United States of America,"German, English",1954.0,1950.0,1950s
+82779,El señor fotógrafo,8.242,60,Released,1953-09-02,3000000,100,1082000,es,6.399,"Comedy, Thriller",POSA Films,Mexico,Spanish,1953.0,1950.0,1950s
+17761,The High and the Mighty,5.992,59,Released,1954-07-03,3000000,147,1082000,en,9.653,"Action, Adventure, Drama, Thriller",Wayne-Fellows Productions,United States of America,English,1954.0,1950.0,1950s
+25551,The Sniper,6.737,59,Released,1952-05-09,3000000,88,1082000,en,12.283,"Crime, Thriller","Stanley Kramer Productions, Columbia Pictures",United States of America,English,1952.0,1950.0,1950s
+31555,Pushover,6.319,58,Released,1954-07-21,3000000,88,1082000,en,5.874,"Drama, Thriller, Crime",Columbia Pictures,United States of America,English,1954.0,1950.0,1950s
+53712,A Kiss Before Dying,6.304,56,Released,1956-04-20,3000000,94,1082000,en,7.98,"Crime, Mystery, Thriller, Drama","United Artists, Crown Productions",United States of America,English,1956.0,1950.0,1950s
+26009,Scandal Sheet,6.929,56,Released,1952-01-16,3000000,82,1082000,en,5.65,"Thriller, Crime","Columbia Pictures, Motion Picture Investors",United States of America,English,1952.0,1950.0,1950s
+34084,I Bury the Living,6.107,56,Released,1958-07-01,3000000,76,1082000,en,4.262,"Mystery, Thriller, Horror",Maxim Productions,United States of America,English,1958.0,1950.0,1950s
+27061,Two Men in Manhattan,6.4,55,Released,1959-10-16,3000000,84,1082000,fr,2.474,"Crime, Drama, Thriller","Belfort Films, Alter Films",France,"French, English",1959.0,1950.0,1950s
+434966,Maigret and the St. Fiacre Case,7.009,54,Released,1959-09-02,3000000,98,1082000,fr,3.709,"Drama, Mystery, Thriller","Pretoria Film, Filmsonor, Intermondia Films, Titanus, Cinétel","Italy, France",French,1959.0,1950.0,1950s
+3014,The Man Between,7.096,52,Released,1953-11-18,3000000,100,1082000,en,5.891,Thriller,London Films Productions,United Kingdom,"Russian, German, English",1953.0,1950.0,1950s
+76772,Deadlier Than the Male,7.221,52,Released,1956-04-13,3000000,113,1082000,fr,5.087,"Drama, Thriller","Société Nouvelle Pathé Cinéma, Les Films Agiman",France,French,1956.0,1950.0,1950s
+33673,His Kind of Woman,6.657,51,Released,1951-08-15,2000000,120,1825000,en,7.865,"Thriller, Crime, Comedy",RKO Radio Pictures,United States of America,"English, Spanish, Italian",1951.0,1950.0,1950s
+22924,Armored Car Robbery,6.451,51,Released,1950-06-08,3000000,67,1082000,en,4.516,"Crime, Thriller",RKO Radio Pictures,United States of America,English,1950.0,1950.0,1950s
+28434,The House on Telegraph Hill,6.373,51,Released,1951-05-12,3000000,93,1082000,en,3.952,"Drama, Mystery, Thriller",20th Century Fox,United States of America,English,1951.0,1950.0,1950s
+34078,The Screaming Skull,3.776,49,Released,1958-08-25,3000000,68,1082000,en,3.842,"Thriller, Horror","Madera Productions, American International Pictures",United States of America,English,1958.0,1950.0,1950s
+35139,Teenagers from Outer Space,4.01,49,Released,1959-06-01,3000000,86,1082000,en,3.418,"Crime, Horror, Science Fiction, Romance, Thriller","Tom Graeff Productions, Warner Bros. Pictures",United States of America,English,1959.0,1950.0,1950s
+40954,Beast from Haunted Cave,4.531,48,Released,1959-10-30,3000000,66,1082000,en,4.618,"Crime, Horror, Thriller","Gene Corman Productions, The Filmgroup",United States of America,English,1959.0,1950.0,1950s
+1920,Crime of Passion,6.298,47,Released,1956-12-28,3000000,83,1082000,en,6.004,"Crime, Drama, Thriller","Robert Goldstein Productions, United Artists",United States of America,English,1956.0,1950.0,1950s
+27999,The Killer is Loose,6.6,47,Released,1956-02-03,3000000,73,1082000,en,4.048,"Drama, Thriller, Crime","Crown Productions, United Artists",United States of America,English,1956.0,1950.0,1950s
+36373,M,6.149,47,Released,1951-03-01,3000000,88,1082000,en,3.932,"Crime, Drama, Thriller","Superior Pictures, Columbia Pictures",United States of America,English,1951.0,1950.0,1950s
+44940,Hell Drivers,6.717,46,Released,1957-07-23,3000000,108,1082000,en,8.406,"Crime, Drama, Thriller",The Rank Organisation,United Kingdom,English,1957.0,1950.0,1950s
+54392,The Blue Lamp,6.8,44,Released,1950-01-19,3000000,84,1082000,en,5.565,"Crime, Thriller, Action","J. Arthur Rank Organisation, Ealing Studios",United Kingdom,English,1950.0,1950.0,1950s
+33814,Cast a Dark Shadow,6.284,44,Released,1955-09-20,3000000,83,1082000,en,3.27,"Crime, Thriller",Angel Productions,United Kingdom,English,1955.0,1950.0,1950s
+25726,Cry Danger,6.773,44,Released,1951-02-23,3000000,79,1082000,en,4.483,"Crime, Drama, Thriller",RKO Radio Pictures,United States of America,English,1951.0,1950.0,1950s
+25738,He Ran All the Way,7.216,44,Released,1951-06-20,3000000,77,1082000,en,4.538,"Crime, Drama, Thriller",Roberts Pictures Inc.,United States of America,English,1951.0,1950.0,1950s
+19170,Mystery Street,6.761,44,Released,1950-06-23,3000000,93,1082000,en,4.146,"Crime, Thriller",Metro-Goldwyn-Mayer,United States of America,English,1950.0,1950.0,1950s
+20153,Where Danger Lives,6.395,43,Released,1950-11-16,3000000,82,1082000,en,2.308,Thriller,RKO Radio Pictures,United States of America,English,1950.0,1950.0,1950s
+19368,Thunder Road,6.321,43,Released,1958-05-10,3000000,92,1082000,en,6.934,"Drama, Action, Thriller",D.R.M. Productions,United States of America,English,1958.0,1950.0,1950s
+67736,Thérèse Raquin,6.5,42,Released,1953-11-06,3000000,106,1082000,fr,8.355,"Thriller, Drama, Crime, Romance","Paris Films Productions, Lux Film","France, Italy","French, Italian",1953.0,1950.0,1950s
+64291,Sapphire,7.0,42,Released,1959-11-02,3000000,92,1082000,en,5.804,"Crime, Mystery, Thriller","Artna Films Ltd., The Rank Organisation",United Kingdom,English,1959.0,1950.0,1950s
+44052,Black Widow,6.25,42,Released,1954-10-28,3000000,95,1082000,en,5.256,"Mystery, Romance, Thriller",20th Century Fox,United States of America,English,1954.0,1950.0,1950s
+28063,"Caltiki, the Immortal Monster",5.75,42,Released,1959-08-07,3000000,76,1082000,it,3.75,"Thriller, Adventure, Science Fiction, Horror","Lux Film, Climax Pictures, Galatea Film","Italy, United States of America",Italian,1959.0,1950.0,1950s
+36459,Man in the Shadow,6.821,42,Released,1957-12-12,3000000,80,1082000,en,3.826,"Drama, Thriller, Western",Universal International Pictures,United States of America,English,1957.0,1950.0,1950s
+43112,Tiger Bay,7.207,41,Released,1959-03-01,3000000,105,1082000,en,6.764,"Thriller, Crime, Drama",Independent Artists,United Kingdom,"English, Polish, Spanish",1959.0,1950.0,1950s
+61430,Affair in Trinidad,6.4,41,Released,1952-07-29,3000000,98,1082000,en,6.773,"Thriller, Mystery, Romance","The Beckworth Corporation, Columbia Pictures",United States of America,English,1952.0,1950.0,1950s
+27625,It Conquered the World,4.622,41,Released,1956-07-14,3000000,71,1082000,en,3.325,"Horror, Science Fiction, Thriller","Sunset Productions, American International Pictures",United States of America,English,1956.0,1950.0,1950s
+25728,The Mob,6.613,40,Released,1951-09-07,3000000,87,1082000,en,8.728,"Crime, Drama, Thriller",Columbia Pictures,United States of America,English,1951.0,1950.0,1950s
+29377,Blood Alley,5.91,39,Released,1955-10-01,3000000,110,1082000,en,6.463,"Adventure, Action, Thriller, Drama","Batjac Productions, Warner Bros. Pictures",United States of America,English,1955.0,1950.0,1950s
+29393,Macabre,6.038,39,Released,1958-10-01,5000000,72,90000,en,4.204,"Horror, Thriller, Mystery",William Castle Productions,United States of America,English,1958.0,1950.0,1950s
+4461,Decision Before Dawn,6.7,39,Released,1951-12-21,3000000,119,1082000,en,4.759,"War, Action, Thriller","Bavaria Film, 20th Century Fox","Germany, United States of America","English, German",1951.0,1950.0,1950s
+38751,The Man Who Cheated Himself,6.118,38,Released,1950-12-26,3000000,81,1082000,en,4.355,"Crime, Drama, Mystery, Thriller",Jack M. Warner Productions,United States of America,English,1950.0,1950.0,1950s
+41018,Man in the Attic,5.697,38,Released,1953-12-23,3000000,82,1082000,en,4.837,"Crime, Drama, Mystery, Thriller","Panoramic Productions, Leonard Goldstein",United States of America,English,1953.0,1950.0,1950s
+37467,The Atomic Submarine,5.3,38,Released,1959-11-29,3000000,72,1082000,en,3.73,"Science Fiction, Thriller",Gorham Productions,United States of America,English,1959.0,1950.0,1950s
+23020,Jail Bait,3.9,38,Released,1954-05-12,3000000,74,1082000,en,3.529,"Crime, Thriller",Howco Productions Inc.,United States of America,English,1954.0,1950.0,1950s
+28363,The Mad Magician,6.908,38,Released,1954-05-19,3000000,72,1082000,en,4.731,"Horror, Thriller, Mystery",Columbia Pictures,United States of America,English,1954.0,1950.0,1950s
+54139,Fourteen Hours,7.095,37,Released,1951-04-01,3000000,92,1082000,en,5.318,"Drama, Thriller",20th Century Fox,United States of America,English,1951.0,1950.0,1950s
+43396,Union Station,6.306,36,Released,1950-10-04,3000000,81,1082000,en,5.193,"Drama, Thriller, Crime",Paramount,United States of America,English,1950.0,1950.0,1950s
+60938,Time Without Pity,6.681,36,Released,1957-03-21,3000000,88,1082000,en,3.61,"Crime, Drama, Mystery, Thriller",Harlequin Productions Ltd,United Kingdom,English,1957.0,1950.0,1950s
+96546,Fear,6.444,36,Released,1954-11-05,3000000,83,1082000,it,4.497,Thriller,Minerva Film,"Germany, Italy","English, Italian, German",1954.0,1950.0,1950s
+44902,Footsteps in the Fog,7.167,36,Released,1955-09-14,3000000,90,1082000,en,4.634,"Drama, Thriller",Frankovich Productions,United Kingdom,English,1955.0,1950.0,1950s
+46932,Seven Days to Noon,6.736,36,Released,1950-10-30,3000000,94,1082000,en,3.78,Thriller,London Films Productions,United Kingdom,English,1950.0,1950.0,1950s
+27543,The Sound of Fury,6.431,36,Released,1950-12-12,3000000,85,1082000,en,3.038,"Action, Drama, Thriller, Crime",Robert Stillman Productions,United States of America,English,1950.0,1950.0,1950s
+58926,Speaking of Murder,6.361,36,Released,1957-04-12,3000000,85,1082000,fr,3.692,"Crime, Drama, Thriller","Société Nouvelle des Établissements Gaumont (SNEG), Cité Films",France,French,1957.0,1950.0,1950s
+43226,The Mysterians,6.3,36,Released,1957-12-28,3000000,89,1082000,ja,5.243,"Science Fiction, Action, Drama, Thriller, War",TOHO,Japan,Japanese,1957.0,1950.0,1950s
+53714,Another Man's Poison,6.7,36,Released,1951-11-20,3000000,90,1082000,en,2.651,"Crime, Drama, Thriller",Angel Productions,United Kingdom,English,1951.0,1950.0,1950s
+54541,Zero Hour!,6.777,35,Released,1957-11-13,3000000,81,1082000,en,5.504,"Drama, Thriller","Carmel Productions, Bartlett-Champion Productions, Delta Enterprises Inc",United States of America,English,1957.0,1950.0,1950s
+76644,The Night Affair,6.514,35,Released,1958-05-14,3000000,93,1082000,fr,3.652,"Crime, Thriller, Romance",Orex Films,France,French,1958.0,1950.0,1950s
+104144,Murder,5.2,35,Released,1957-01-01,3000000,2,1082000,pl,1.821,"Crime, Thriller",,Poland,No Language,1957.0,1950.0,1950s
+18262,Kiss Tomorrow Goodbye,6.757,35,Released,1950-08-19,3000000,103,1082000,en,4.188,"Thriller, Crime",William Cagney Productions,United States of America,English,1950.0,1950.0,1950s
+27263,The Tall Target,6.941,34,Released,1951-08-17,620000,78,966000,en,4.439,"Mystery, Thriller, History",Metro-Goldwyn-Mayer,United States of America,English,1951.0,1950.0,1950s
+37198,Inferno,6.273,33,Released,1953-08-12,3000000,83,1055000,en,4.283,"Romance, Thriller, Crime, Drama",20th Century Fox,United States of America,English,1953.0,1950.0,1950s
+114618,The Wreck of the Mary Deare,6.212,33,Released,1959-11-17,3000000,105,2596000,en,6.955,"Action, Adventure, Crime, Mystery, Thriller","Blaustein-Baroda, Metro-Goldwyn-Mayer British Studios",United Kingdom,English,1959.0,1950.0,1950s
+41611,Jeopardy,6.545,33,Released,1953-03-30,3000000,69,1082000,en,3.488,"Crime, Drama, Thriller",Metro-Goldwyn-Mayer,United States of America,"English, Spanish",1953.0,1950.0,1950s
+86667,Grip of the Strangler,6.061,33,Released,1958-05-11,3000000,78,1082000,en,3.393,"Horror, Crime, Mystery, Thriller",Amalgamated Productions,United Kingdom,English,1958.0,1950.0,1950s
+37911,5 Against the House,6.132,33,Released,1955-06-10,3000000,84,1082000,en,6.343,"Drama, Thriller, Crime","Dayle, Columbia Pictures",United States of America,"Spanish, English",1955.0,1950.0,1950s
+47739,Illegal,6.7,32,Released,1955-10-09,3000000,88,1082000,en,4.272,"Crime, Drama, Thriller",Warner Bros. Pictures,United States of America,English,1955.0,1950.0,1950s
+22334,Chase a Crooked Shadow,6.984,32,Released,1958-01-16,3000000,87,1082000,en,4.412,"Mystery, Drama, Thriller",Associated Dragon,United Kingdom,English,1958.0,1950.0,1950s
+120303,The Vampire,6.766,32,Released,1957-10-04,3000000,95,1082000,es,1.778,"Mystery, Thriller, Horror",Cinematográfica ABSA,Mexico,Spanish,1957.0,1950.0,1950s
+77980,Witness in the City,6.4,32,Released,1959-05-06,3000000,86,1082000,fr,4.682,"Crime, Drama, Thriller","Franco London Films, Paris Union Films, Société Nouvelle des Établissements Gaumont (SNEG), Tempo Film","France, Italy",French,1959.0,1950.0,1950s
+31560,A Blueprint for Murder,6.078,32,Released,1953-07-24,3000000,77,1082000,en,5.184,"Drama, Thriller, Mystery, Crime",20th Century Fox,United States of America,English,1953.0,1950.0,1950s
+131074,Hunted,6.5,31,Released,1952-03-17,3000000,84,1082000,en,4.745,"Crime, Drama, Thriller","British Film-Makers, Independent Artists",United Kingdom,English,1952.0,1950.0,1950s
+26283,The Las Vegas Story,5.758,31,Released,1952-01-30,3000000,88,1082000,en,8.093,"Drama, Crime, Thriller",RKO Radio Pictures,United States of America,English,1952.0,1950.0,1950s
+25876,The Racket,6.2,31,Released,1951-10-25,3000000,88,1082000,en,4.797,"Crime, Drama, Thriller",RKO Radio Pictures,United States of America,English,1951.0,1950.0,1950s
+28560,Naked Alibi,5.887,31,Released,1954-10-01,3000000,86,1082000,en,4.088,"Crime, Drama, Romance, Thriller",Universal International Pictures,United States of America,English,1954.0,1950.0,1950s
+85237,The Vampire,6.25,30,Released,1957-06-01,3000000,75,1082000,en,3.368,"Horror, Science Fiction, Thriller",Gramercy Pictures,United States of America,English,1957.0,1950.0,1950s
+29835,Cause for Alarm!,6.1,30,Released,1951-03-30,3000000,74,1082000,en,3.656,"Drama, Thriller, Crime, Mystery",Metro-Goldwyn-Mayer,United States of America,English,1951.0,1950.0,1950s
+76121,Tight Spot,6.3,29,Released,1955-03-19,3000000,97,1082000,en,5.051,"Drama, Thriller, Crime",Columbia Pictures,United States of America,,1955.0,1950.0,1950s
+26242,Park Row,6.621,29,Released,1952-09-01,3000000,83,1082000,en,2.989,"Drama, Thriller, History","Samuel Fuller Productions, United Artists",United States of America,"French, English",1952.0,1950.0,1950s
+36754,The Snorkel,7.069,29,Released,1958-07-07,3000000,90,1082000,en,4.697,"Thriller, Crime, Drama","Hammer Film Productions, Columbia Pictures",United Kingdom,English,1958.0,1950.0,1950s
+61149,Woman in Hiding,6.357,28,Released,1950-01-06,3000000,92,1082000,en,3.449,"Crime, Drama, Romance, Thriller",Universal International Pictures,United States of America,English,1950.0,1950.0,1950s
+18281,Side Street,6.661,28,Released,1950-03-23,3000000,83,1082000,en,4.471,"Crime, Thriller",Metro-Goldwyn-Mayer,United States of America,English,1950.0,1950.0,1950s
+67411,So Long at the Fair,6.786,28,Released,1950-03-28,3000000,81,1082000,en,3.366,"Drama, Mystery, Thriller",Gainsborough Pictures,United Kingdom,"French, English, German",1950.0,1950.0,1950s
+126919,The Scapegoat,6.8,28,Released,1959-08-06,3000000,92,1082000,en,3.087,"Crime, Mystery, Thriller","Du Maurier-Guinness, Metro-Goldwyn-Mayer","United Kingdom, United States of America",English,1959.0,1950.0,1950s
+99898,Man on a Tightrope,6.37,28,Released,1953-05-21,3000000,105,1082000,en,4.184,"Drama, Thriller",20th Century Fox,United States of America,English,1953.0,1950.0,1950s
+56157,The Violent Years,4.6,28,Released,1956-01-01,3000000,57,1082000,en,2.041,"Drama, Thriller, Crime",Headliner Productions,United States of America,English,1956.0,1950.0,1950s
+110754,Ransom!,7.25,28,Released,1956-01-24,3000000,109,1082000,en,2.817,"Crime, Drama, Thriller",Metro-Goldwyn-Mayer,United States of America,"English, French",1956.0,1950.0,1950s
+6699,Edgar Wallace - Der Frosch mit der Maske,6.296,27,Released,1959-09-04,3000000,89,1082000,de,4.505,"Crime, Thriller",Rialto Film Preben-Philipsen,"Germany, Denmark",German,1959.0,1950.0,1950s
+47717,The Ogre of Athens,7.019,27,Released,1956-03-05,3000000,99,1082000,el,2.927,"Crime, Comedy, Thriller, Drama",Athens Film Company,Greece,Greek,1956.0,1950.0,1950s
+47312,The Good Die Young,6.519,27,Released,1954-03-02,3000000,100,1082000,en,3.203,"Crime, Thriller","Romulus Films, Remus",United Kingdom,English,1954.0,1950.0,1950s
+55380,The Night My Number Came Up,6.9,27,Released,1955-03-22,3000000,94,1082000,en,3.982,"Thriller, Drama, Mystery",Ealing Studios,United Kingdom,English,1955.0,1950.0,1950s
+103396,The Devil Strikes at Night,7.0,27,Released,1957-09-19,3000000,100,1082000,de,2.107,"Drama, History, Thriller",Divina-Film,Germany,German,1957.0,1950.0,1950s
+36330,Dangerous Crossing,6.3,27,Released,1953-07-22,3000000,75,1082000,en,2.558,"Mystery, Thriller",20th Century Fox,United States of America,English,1953.0,1950.0,1950s
+38417,The Thief,6.185,27,Released,1952-10-15,3000000,85,1082000,en,2.298,"Crime, Thriller",Harry Popkin Productions,United States of America,No Language,1952.0,1950.0,1950s
+45726,Julie,5.704,27,Released,1956-10-17,3000000,99,1082000,en,4.038,"Crime, Drama, Mystery, Thriller","Arwin Productions, Metro-Goldwyn-Mayer",United States of America,English,1956.0,1950.0,1950s
+33843,The Burglar,5.904,26,Released,1957-06-01,3000000,90,90000,en,4.056,"Crime, Drama, Thriller",Columbia Pictures,United States of America,English,1957.0,1950.0,1950s
+61095,The Turning Point,6.192,26,Released,1952-07-12,3000000,85,1082000,en,5.777,"Crime, Drama, Thriller",Paramount,United States of America,English,1952.0,1950.0,1950s
+80176,The Spies,6.5,26,Released,1957-10-10,3000000,125,1082000,fr,2.791,Thriller,"Pretoria Film, Filmsonor, Véra Films","France, Italy",French,1957.0,1950.0,1950s
+20372,Nine Lives,7.154,26,Released,1957-10-03,3000000,96,1082000,no,3.559,"Action, War, Thriller, Drama, Adventure",Nordsjøfilm,Norway,Norwegian,1957.0,1950.0,1950s
+28490,I Died a Thousand Times,6.192,26,Released,1955-11-09,3000000,109,1082000,en,4.774,"Crime, Drama, Thriller",Warner Bros. Pictures,United States of America,English,1955.0,1950.0,1950s
+39409,The Strange Door,6.2,25,Released,1951-06-21,3000000,81,1082000,en,2.266,"Horror, Thriller","Universal International Pictures, Universal Pictures",United States of America,English,1951.0,1950.0,1950s
+194158,Sensuality,6.46,25,Released,1951-07-25,3000000,96,1082000,es,1.47,"Thriller, Crime, Drama",Producciones Calderón S.A.,Mexico,Spanish,1951.0,1950.0,1950s
+37942,City of Fear,6.26,25,Released,1959-02-01,3000000,81,1082000,en,2.535,Thriller,Columbia Pictures,United States of America,English,1959.0,1950.0,1950s
+43374,Flight To Mars,5.3,25,Released,1951-11-11,3000000,72,1082000,en,7.978,"Science Fiction, Thriller",Monogram Pictures,United States of America,English,1951.0,1950.0,1950s
+47149,Highway Dragnet,5.94,25,Released,1954-01-20,3000000,70,1082000,en,2.288,"Crime, Drama, Thriller",William F. Broidy Productions,United States of America,English,1954.0,1950.0,1950s
+65014,Female on the Beach,5.7,25,Released,1955-08-19,3000000,97,1082000,en,2.806,"Drama, Crime, Thriller, Romance, Mystery",Universal International Pictures,United States of America,English,1955.0,1950.0,1950s
+74753,The Sleeping Tiger,5.6,25,Released,1954-06-21,3000000,89,1082000,en,3.42,"Drama, Thriller",Victor Hanbury Productions,United Kingdom,English,1954.0,1950.0,1950s
+34652,Drive a Crooked Road,6.32,25,Released,1954-03-10,3000000,83,1082000,en,4.351,"Crime, Thriller",Columbia Pictures,United States of America,English,1954.0,1950.0,1950s
+83659,The Saint's Return,5.6,25,Released,1953-10-12,3000000,73,1082000,en,2.667,"Mystery, Crime, Thriller",Hammer Film Productions,United Kingdom,English,1953.0,1950.0,1950s
+32205,The Killer That Stalked New York,6.02,25,Released,1950-10-06,3000000,79,1082000,en,3.901,Thriller,"Robert Cohn Productions, Columbia Pictures",United States of America,English,1950.0,1950.0,1950s
+5926,The Great St. Louis Bank Robbery,6.0,24,Released,1959-09-10,3000000,85,1082000,en,4.442,"Crime, Thriller",Charles Guggenheim & Associates,United States of America,English,1959.0,1950.0,1950s
+71144,The River's Edge,6.0,24,Released,1957-04-11,3000000,87,1082000,en,2.958,"Thriller, Drama, Crime, Adventure",20th Century Fox,United States of America,English,1957.0,1950.0,1950s
+63333,Gog,5.7,24,Released,1954-06-04,3000000,85,250000,en,5.088,"Thriller, Science Fiction",Ivan Tors Productions,United States of America,English,1954.0,1950.0,1950s
+27344,Swamp Women,3.354,24,Released,1956-04-01,3000000,67,1082000,en,4.094,"Crime, Adventure, Drama, Thriller","Bernard Woolner Productions, Woolner Brothers Pictures Inc.",United States of America,English,1956.0,1950.0,1950s
+85611,The Stranglers of Bombay,6.458,24,Released,1959-12-04,3000000,80,1082000,en,3.196,"Adventure, History, Horror, Thriller, Crime",Hammer Film Productions,United Kingdom,English,1959.0,1950.0,1950s
+38964,Stolen Face,5.5,24,Released,1952-05-01,3000000,72,1082000,en,2.474,"Thriller, Crime, Drama",Hammer Film Productions,United Kingdom,English,1952.0,1950.0,1950s
+88176,The Lost One,7.0,24,Released,1951-09-07,3000000,98,1082000,de,2.695,"Drama, Thriller",Arnold Pressburger Filmproduktion,Germany,German,1951.0,1950.0,1950s
+25386,The 39 Steps,6.1,24,Released,1959-03-13,3000000,93,1082000,en,3.185,"Thriller, Mystery",The Rank Organisation,United Kingdom,"English, French, Galician",1959.0,1950.0,1950s
+38946,Terror in the Midnight Sun,3.938,24,Released,1959-08-19,3000000,73,1082000,en,2.864,"Science Fiction, Thriller, Drama, Horror","Fortunafilm, Gustaf Unger Films","United States of America, Sweden","English, Swedish",1959.0,1950.0,1950s
+40715,Big Jim McLain,4.957,23,Released,1952-08-30,3000000,90,1082000,en,5.838,"Action, Adventure, Drama, Thriller","Wayne-Fellows Productions, Warner Bros. Pictures",United States of America,English,1952.0,1950.0,1950s
+25564,Appointment with Danger,5.609,23,Released,1950-04-07,3000000,89,1082000,en,5.316,"Crime, Drama, Thriller",Paramount,United States of America,English,1950.0,1950.0,1950s
+32929,Backfire,5.848,23,Released,1950-01-26,3000000,91,1082000,en,6.343,"Crime, Mystery, Romance, Thriller",Warner Bros. Pictures,United States of America,English,1950.0,1950.0,1950s
+50697,Nowhere to Go,6.587,23,Released,1958-12-02,3000000,89,1082000,en,3.988,"Crime, Thriller",Ealing Studios,United Kingdom,English,1958.0,1950.0,1950s
+59870,Edge of Eternity,6.674,23,Released,1959-11-02,3000000,80,1082000,en,2.681,"Mystery, Crime, Thriller","Thunderbird Productions, Columbia Pictures",United States of America,English,1959.0,1950.0,1950s
+46531,Borderline,5.478,23,Released,1950-03-01,3000000,88,1082000,en,3.789,"Crime, Drama, Thriller","Borderline Productions Corp., Universal Pictures, Milton H. Bren and William A. Seiter Productions",United States of America,"English, Spanish",1950.0,1950.0,1950s
+27212,A Bullet for Joey,5.477,22,Released,1955-04-15,3000000,85,1082000,en,6.409,"Drama, Thriller",Bischoff-Diamond Corporation,United States of America,English,1955.0,1950.0,1950s
+25506,Slightly Scarlet,6.2,22,Released,1956-02-29,3000000,99,1082000,en,4.119,"Action, Thriller, Crime","RKO Radio Pictures, Benedict Bogeaus Production",United States of America,English,1956.0,1950.0,1950s
+32941,The House Across the Lake,5.477,22,Released,1954-04-16,3000000,68,1082000,en,2.615,"Drama, Thriller","Hammer Film Productions, Lippert Films",United Kingdom,English,1954.0,1950.0,1950s
+35957,Dial 1119,5.636,22,Released,1950-11-03,3000000,75,1082000,en,3.443,"Thriller, Crime",Metro-Goldwyn-Mayer,United States of America,English,1950.0,1950.0,1950s
+35917,Crime in the Streets,6.0,21,Released,1956-06-10,3000000,91,1082000,en,2.453,"Action, Crime, Drama, Thriller","Lindbrook Productions, Allied Artists Pictures",United States of America,English,1956.0,1950.0,1950s
+48633,Man in the Dark,5.929,21,Released,1953-04-09,3000000,70,1082000,en,3.521,"Crime, Thriller",Columbia Pictures,United States of America,English,1953.0,1950.0,1950s
+43334,Dragnet,6.2,21,Released,1954-09-04,3000000,89,500000,en,3.535,"Crime, Drama, Mystery, Thriller","Mark VII Ltd., Warner Bros. Pictures",United States of America,English,1954.0,1950.0,1950s
+52364,Crisis,6.548,21,Released,1950-07-07,3000000,95,1082000,en,5.326,"Crime, Drama, Thriller","Loew's Incorporated, Metro-Goldwyn-Mayer",United States of America,"English, Spanish",1950.0,1950.0,1950s
+74788,Mannequin in Red,6.5,21,Released,1958-12-19,3000000,109,1082000,sv,2.888,"Mystery, Crime, Thriller",,Sweden,Swedish,1958.0,1950.0,1950s
+27978,The Woman on Pier 13,5.238,21,Released,1950-06-15,3000000,73,1082000,en,4.552,"Drama, Thriller",RKO Radio Pictures,United States of America,English,1950.0,1950.0,1950s
+25549,Split Second,6.19,21,Released,1953-05-02,3000000,85,1082000,en,2.805,"Drama, Thriller, Crime",RKO Radio Pictures,United States of America,English,1953.0,1950.0,1950s
+65402,Run for the Sun,6.0,21,Released,1956-07-30,3000000,99,1082000,en,5.069,"Adventure, Thriller","Russ-Field Corporation, United Artists",United States of America,English,1956.0,1950.0,1950s
+20621,Second Chance,5.95,20,Released,1953-07-18,3000000,82,1082000,en,4.234,"Drama, Thriller",RKO Radio Pictures,United States of America,English,1953.0,1950.0,1950s
+37679,Screaming Mimi,5.2,20,Released,1958-06-25,3000000,79,1082000,en,1.958,Thriller,Sage Productions,United States of America,English,1958.0,1950.0,1950s
+113158,Rocket Attack U.S.A.,2.1,20,Released,1958-01-01,3000000,64,1082000,en,2.25,Thriller,Exploit Films Inc.,United States of America,English,1958.0,1950.0,1950s
+47256,The Hoodlum,6.475,20,Released,1951-07-05,3000000,61,1082000,en,2.464,"Drama, Thriller, Crime",Jack Schwarz Productions,United States of America,English,1951.0,1950.0,1950s
+73027,Across the Bridge,6.8,20,Released,1957-08-20,3000000,103,1082000,en,1.595,"Drama, Thriller, Crime",The Rank Organisation,United Kingdom,"English, Spanish",1957.0,1950.0,1950s
+117429,Jack the Ripper,6.0,20,Released,1959-05-28,3000000,84,1082000,en,4.103,"Mystery, Crime, Horror, Thriller","Paramount, Mid Century Film Productions Ltd.",United Kingdom,"English, French, Italian",1959.0,1950.0,1950s
+50177,Foreign Intrigue,5.7,20,Released,1956-07-12,3000000,95,1082000,en,5.128,Thriller,"Mandeville, Sheldon Reynolds Productions",United States of America,"English, French, German, Swedish",1956.0,1950.0,1950s
+37084,The Big Night,6.895,19,Released,1951-12-07,3000000,75,1082000,en,3.222,"Drama, Thriller",Philip A. Waxman Productions Inc.,United States of America,English,1951.0,1950.0,1950s
+117019,Ghost Ship,5.237,19,Released,1952-10-01,3000000,75,1082000,en,2.022,"Horror, Thriller",Vernon Sewell Productions,United Kingdom,English,1952.0,1950.0,1950s
+37413,Down Three Dark Streets,5.816,19,Released,1954-09-02,3000000,85,1082000,en,2.078,"Thriller, Crime","Edward Small Productions, United Artists",United States of America,English,1954.0,1950.0,1950s
+38059,"Big House, U.S.A",6.737,19,Released,1955-03-03,3000000,83,1082000,en,3.858,"Action, Thriller, Crime",Bel-Air Productions,United States of America,English,1955.0,1950.0,1950s
+86244,Verboten!,6.342,19,Released,1959-03-25,3000000,93,1082000,en,3.192,"Thriller, War, Drama, Romance","Globe Enterprises, RKO Radio Pictures",United States of America,"English, German",1959.0,1950.0,1950s
+44938,The Long Haul,6.1,18,Released,1957-08-27,3000000,88,1082000,en,3.161,"Crime, Drama, Thriller","Marksman Productions Ltd., Warwick Film Productions, Columbia Pictures",United Kingdom,English,1957.0,1950.0,1950s
+36375,Edge of Doom,5.917,18,Released,1950-08-03,3000000,99,1082000,en,3.201,"Crime, Drama, Thriller",Samuel Goldwyn Productions,United States of America,English,1950.0,1950.0,1950s
+55601,The Big Bluff,5.139,18,Released,1955-06-05,3000000,70,1082000,en,3.202,"Crime, Drama, Thriller",Planet Filmplays,United States of America,English,1955.0,1950.0,1950s
+4926,Cry Terror!,5.917,18,Released,1958-05-02,3000000,96,1082000,en,2.095,"Crime, Thriller","Andrew L. Stone Productions, Metro-Goldwyn-Mayer",United States of America,English,1958.0,1950.0,1950s
+31559,The Steel Trap,6.5,18,Released,1952-11-12,3000000,85,1082000,en,2.276,Thriller,Thor Productions,United States of America,English,1952.0,1950.0,1950s
+261570,Days of Hate,6.8,18,Released,1954-06-03,3000000,61,1082000,es,0.905,"Drama, Thriller",SIFA,Argentina,Spanish,1954.0,1950.0,1950s
+51153,The Price of Fear,5.833,18,Released,1956-03-13,3000000,79,1082000,en,1.756,"Crime, Drama, Romance, Thriller",Universal International Pictures,United States of America,English,1956.0,1950.0,1950s
+37216,Blind Date,6.0,18,Released,1959-08-01,3000000,95,1082000,en,5.483,"Thriller, Drama, Crime, Mystery","Paramount, Independent Artists, Sydney Box Productions",United Kingdom,English,1959.0,1950.0,1950s
+83578,The Big Caper,6.206,17,Released,1957-03-28,3000000,84,1082000,en,3.406,"Drama, Thriller, Crime",Pine-Thomas Productions,United States of America,English,1957.0,1950.0,1950s
+122221,The Limping Man,5.2,17,Released,1953-12-11,3000000,76,1082000,en,2.076,Thriller,Banner Films Ltd.,United Kingdom,English,1953.0,1950.0,1950s
+61138,The Whip Hand,5.559,17,Released,1951-10-01,3000000,82,1082000,en,2.031,"Science Fiction, Thriller, Mystery",RKO Radio Pictures,United States of America,English,1951.0,1950.0,1950s
+116210,Stranger from Venus,5.147,17,Released,1954-08-23,3000000,75,1082000,en,2.599,"Thriller, Science Fiction",Rich & Rich Ltd.,"United Kingdom, United States of America",English,1954.0,1950.0,1950s
+28661,World for Ransom,4.882,17,Released,1954-01-31,3000000,82,1082000,en,2.152,"Drama, Action, Thriller","Plaza Productions, Allied Artists Pictures",United States of America,English,1954.0,1950.0,1950s
+49431,My Gun Is Quick,5.618,17,Released,1957-08-01,3000000,91,1082000,en,2.102,"Crime, Drama, Mystery, Thriller","Parklane Pictures Inc., United Artists",United States of America,English,1957.0,1950.0,1950s
+99620,The Vicious Circle,6.412,17,Released,1957-09-01,3000000,84,1082000,en,2.915,"Crime, Mystery, Thriller","Beaconsfield Productions, Romulus Films",United Kingdom,English,1957.0,1950.0,1950s
+73369,Shakedown,6.0,17,Released,1950-09-01,3000000,80,1082000,en,3.432,"Crime, Drama, Thriller",Universal International Pictures,United States of America,English,1950.0,1950.0,1950s
+38103,The Clouded Yellow,6.1,17,Released,1950-11-21,3000000,95,1082000,en,3.547,"Mystery, Thriller","Carillon Films, General Film Distributors",United Kingdom,English,1950.0,1950.0,1950s
+29212,The Weapon,5.9,17,Released,1956-09-01,3000000,78,1082000,en,2.112,Thriller,Periclean Productions,United Kingdom,English,1956.0,1950.0,1950s
+38962,Blackout,5.906,16,Released,1954-03-19,3000000,87,1082000,en,4.035,"Crime, Thriller",Hammer Film Productions,United Kingdom,English,1954.0,1950.0,1950s
+83664,The Man with a Cloak,6.906,16,Released,1951-11-27,3000000,84,1082000,en,2.546,"Crime, Drama, Mystery, Thriller",Metro-Goldwyn-Mayer,United States of America,English,1951.0,1950.0,1950s
+27261,Orders to Kill,6.9,16,Released,1958-07-25,3000000,112,1082000,en,2.881,"Drama, Thriller, War","Lynx Films Ltd., British Lion Films",United Kingdom,"English, German",1958.0,1950.0,1950s
+76399,She Gods of Shark Reef,3.4,16,Released,1958-08-01,3000000,63,1082000,en,3.46,"Thriller, Adventure","Ludwig H. Gerber Productions, American International Pictures",United States of America,English,1958.0,1950.0,1950s
+71719,I Am Waiting,6.4,16,Released,1957-10-22,3000000,91,1082000,ja,4.428,"Crime, Drama, Thriller",Nikkatsu Corporation,Japan,Japanese,1957.0,1950.0,1950s
+90027,The Gun Runners,5.875,16,Released,1958-08-01,3000000,83,1082000,en,2.699,"Drama, Action, Thriller, Crime","Seven Arts Productions, United Artists",United States of America,"English, Spanish",1958.0,1950.0,1950s
+45740,Bait,5.375,16,Released,1954-02-24,3000000,79,1082000,en,2.079,Thriller,Hugo Haas Productions,United States of America,English,1954.0,1950.0,1950s
+122252,The Naked Street,6.0,16,Released,1955-08-01,3000000,84,1082000,en,2.083,"Thriller, Drama, Crime",Edward Small Productions,United States of America,English,1955.0,1950.0,1950s
+47303,Never Let Me Go,5.531,16,Released,1953-03-18,3000000,94,1082000,en,3.719,"Adventure, Drama, Romance, Thriller",Metro-Goldwyn-Mayer British Studios,United Kingdom,"English, Russian",1953.0,1950.0,1950s
+335486,Beyond Oblivion,7.667,15,Released,1956-01-02,3000000,92,1082000,es,1.712,"Drama, Romance, Thriller",Argentina Sono Film,Argentina,Spanish,1956.0,1950.0,1950s
+185250,The Bitter Stems,7.3,15,Released,1956-11-04,3000000,92,1082000,es,1.933,"Drama, Thriller",Artistas Argentinos Asociados,Argentina,Spanish,1956.0,1950.0,1950s
+176923,Untouched,6.8,15,Released,1954-12-23,3000000,85,1082000,es,1.998,"Adventure, Drama, Romance, Thriller",Producciones Calderón S.A.,Mexico,Spanish,1954.0,1950.0,1950s
+172908,Time Bomb,5.633,15,Released,1953-02-05,3000000,73,1082000,en,2.258,"Crime, Thriller",Metro-Goldwyn-Mayer British Studios,United Kingdom,English,1953.0,1950.0,1950s
+25494,Without Warning!,5.9,15,Released,1952-05-08,3000000,75,1082000,en,2.875,"Crime, Thriller",Allart Productions,United States of America,English,1952.0,1950.0,1950s
+87294,Assignment: Paris,5.4,15,Released,1952-09-04,3000000,85,1082000,en,5.701,"Thriller, Drama",Columbia Pictures,United States of America,"French, English, Hungarian",1952.0,1950.0,1950s
+43608,The Night Holds Terror,5.167,15,Released,1955-07-13,3000000,86,1082000,en,2.311,"Crime, Drama, Thriller",Columbia Pictures,United States of America,English,1955.0,1950.0,1950s
+29688,Six Bridges to Cross,6.2,15,Released,1955-01-21,3000000,96,1082000,en,2.709,"Crime, Drama, Thriller",Universal International Pictures,United States of America,English,1955.0,1950.0,1950s
+45941,This Can't Happen Here,5.1,15,Released,1950-10-23,3000000,84,1082000,sv,1.894,"Mystery, Thriller",SF Studios,Sweden,Swedish,1950.0,1950.0,1950s
+74422,The Scarlet Hour,5.2,15,Released,1956-04-01,3000000,95,1082000,en,2.286,"Crime, Drama, Thriller","Paramount, Michael Curtiz Productions",United States of America,English,1956.0,1950.0,1950s
+194176,Night Falls,6.6,15,Released,1952-04-24,3000000,88,1082000,es,2.265,"Drama, Crime, Thriller",Mier y Brooks,Mexico,Spanish,1952.0,1950.0,1950s
+62658,Cop Hater,5.7,15,Released,1958-10-01,3000000,75,1082000,en,2.015,"Action, Crime, Drama, Thriller",,,English,1958.0,1950.0,1950s
+66967,The Night Heaven Fell,5.2,15,Released,1958-04-05,3000000,91,1082000,fr,1.898,"Thriller, Drama, Crime","Compagnia Edizioni Internazionali Artistiche Distribuzione (CEIAD), Iéna Productions, Union Cinématographique Lyonnaise (UCIL)","France, Italy",French,1958.0,1950.0,1950s
+30195,A Lady Without Passport,4.833,15,Released,1950-08-03,3000000,74,1082000,en,2.039,"Thriller, Crime",Metro-Goldwyn-Mayer,United States of America,English,1950.0,1950.0,1950s
+43391,The Flying Saucer,3.571,14,Released,1950-01-04,3000000,69,1082000,en,1.766,"Thriller, Science Fiction",Colonial Productions,United States of America,English,1950.0,1950.0,1950s
+61960,The Raging Tide,5.2,14,Released,1951-11-01,3000000,93,1082000,en,2.006,"Crime, Drama, Thriller",Universal International Pictures,United States of America,English,1951.0,1950.0,1950s
+74569,The Lady in Black,5.8,14,Released,1958-02-01,3000000,110,1082000,sv,1.648,"Thriller, Mystery",Sandrews,Sweden,Swedish,1958.0,1950.0,1950s
+46434,The Man in the Net,5.071,14,Released,1959-06-10,3000000,98,1082000,en,3.373,"Drama, Thriller, Mystery",United Artists,United States of America,English,1959.0,1950.0,1950s
+25548,Shadow on the Wall,6.643,14,Released,1950-05-19,3000000,84,1082000,en,3.295,"Crime, Drama, Thriller",Metro-Goldwyn-Mayer,United States of America,English,1950.0,1950.0,1950s
+240585,In the Palm of Your Hand,5.821,14,Released,1951-06-21,3000000,112,1082000,es,1.258,"Crime, Drama, Thriller, Horror",Producciones Mier y Brooks,Mexico,Spanish,1951.0,1950.0,1950s
+25722,The Unholy Wife,4.5,14,Released,1957-06-24,3000000,94,1082000,en,1.89,Thriller,,,English,1957.0,1950.0,1950s

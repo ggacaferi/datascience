@@ -1,0 +1,973 @@
+id,title,vote_average,vote_count,status,release_date,revenue,runtime,budget,original_language,popularity,genres,production_companies,production_countries,spoken_languages,year,decade,decade_label
+389,12 Angry Men,8.54,7658,Released,1957-04-10,1000000,97,350000,en,51.201,Drama,"United Artists, Orion-Nova Productions",United States of America,English,1957.0,1950.0,1950s
+346,Seven Samurai,8.452,3230,Released,1954-04-26,346300,207,2000000,ja,36.579,"Action, Drama",TOHO,Japan,Japanese,1954.0,1950.0,1950s
+490,The Seventh Seal,8.2,2691,Released,1957-02-16,0,96,0,sv,21.938,"Fantasy, Drama",SF Studios,Sweden,Swedish,1957.0,1950.0,1950s
+975,Paths of Glory,8.281,2569,Released,1957-10-25,0,88,935000,en,21.789,"Drama, War","United Artists, Bryna Productions",United States of America,"English, Latin, German",1957.0,1950.0,1950s
+665,Ben-Hur,7.87,2465,Released,1959-11-18,164000000,222,15000000,en,33.33,"Action, Drama, History, Adventure",Metro-Goldwyn-Mayer,United States of America,English,1959.0,1950.0,1950s
+599,Sunset Boulevard,8.34,2322,Released,1950-08-10,5000000,110,1752000,en,22.229,Drama,Paramount,United States of America,English,1950.0,1950.0,1950s
+548,Rashomon,8.124,1956,Released,1950-08-26,96568,88,250000,ja,22.65,"Crime, Drama, Mystery",Daiei Film,Japan,Japanese,1950.0,1950.0,1950s
+147,The 400 Blows,8.061,1931,Released,1959-06-03,0,99,0,fr,14.392,Drama,"Les Films du Carrosse, Sédif Productions",France,"English, French",1959.0,1950.0,1950s
+826,The Bridge on the River Kwai,7.83,1858,Released,1957-10-11,44908000,161,3000000,en,18.514,"Drama, History, War","Horizon Pictures, Columbia Pictures","United Kingdom, United States of America","Japanese, Thai, English",1957.0,1950.0,1950s
+804,Roman Holiday,7.885,1827,Released,1953-08-26,12000000,119,1500000,en,22.102,"Romance, Comedy, Drama",Paramount,United States of America,"English, Italian",1953.0,1950.0,1950s
+614,Wild Strawberries,8.134,1480,Released,1957-12-26,0,91,0,sv,16.662,Drama,SF Studios,Sweden,"Latin, Swedish",1957.0,1950.0,1950s
+221,Rebel Without a Cause,7.531,1473,Released,1955-10-27,4500000,111,1500000,en,17.801,Drama,Warner Bros. Pictures,United States of America,English,1955.0,1950.0,1950s
+654,On the Waterfront,7.943,1405,Released,1954-06-22,9600000,108,910000,en,21.215,"Crime, Drama","Columbia Pictures, Horizon Pictures",United States of America,English,1954.0,1950.0,1950s
+6844,The Ten Commandments,7.754,1400,Released,1956-10-05,122700000,220,13000000,en,38.304,"Drama, History","Paramount, Motion Picture Associates",United States of America,English,1956.0,1950.0,1950s
+3112,The Night of the Hunter,7.889,1390,Released,1955-08-26,0,93,795000,en,16.379,"Crime, Drama, Thriller","Paul Gregory Productions, United Artists",United States of America,English,1955.0,1950.0,1950s
+705,All About Eve,8.1,1388,Released,1950-10-06,8400000,139,1400000,en,20.409,Drama,20th Century Fox,United States of America,"English, French",1950.0,1950.0,1950s
+288,High Noon,7.7,1278,Released,1952-06-09,8000000,85,730000,en,17.538,"Western, Drama","Stanley Kramer Productions, United Artists",United States of America,"English, French, Italian",1952.0,1950.0,1950s
+702,A Streetcar Named Desire,7.649,1242,Released,1951-09-19,8000000,125,1800000,en,19.501,Drama,"Charles K. Feldman Group, Warner Bros. Pictures",United States of America,English,1951.0,1950.0,1950s
+37257,Witness for the Prosecution,8.218,1214,Released,1957-12-17,9000000,116,3000000,en,18.843,"Drama, Mystery, Crime","Edward Small Productions, United Artists",United States of America,"German, English",1957.0,1950.0,1950s
+828,The Day the Earth Stood Still,7.472,989,Released,1951-09-28,1850000,92,995000,en,46.696,"Drama, Science Fiction, Thriller",20th Century Fox,United States of America,"English, French",1951.0,1950.0,1950s
+3782,Ikiru,8.337,982,Released,1952-10-09,55240,143,0,ja,17.417,Drama,TOHO,Japan,Japanese,1952.0,1950.0,1950s
+405,La Strada,7.933,946,Released,1954-09-23,0,115,0,it,10.987,Drama,Ponti-De Laurentiis Cinematografica,Italy,Italian,1954.0,1950.0,1950s
+18148,Tokyo Story,8.196,919,Released,1953-11-03,0,137,0,ja,19.826,Drama,Shochiku,Japan,"English, Japanese",1953.0,1950.0,1950s
+93,Anatomy of a Murder,7.837,857,Released,1959-07-01,8000000,161,2000000,en,15.147,"Crime, Drama, Mystery",Columbia Pictures,United States of America,English,1959.0,1950.0,1950s
+827,Diabolique,7.884,846,Released,1955-01-29,0,117,0,fr,15.292,"Drama, Horror, Thriller","Véra Films, Filmsonor",France,"English, French",1955.0,1950.0,1950s
+204,The Wages of Fear,8.022,798,Released,1953-04-22,0,148,0,fr,17.571,"Drama, Thriller, Adventure","Compagnie Industrielle et Commerciale Cinématographique (CICC), Véra Films, Fono Roma, Filmsonor","France, Italy","French, English, Spanish, Italian, German",1953.0,1950.0,1950s
+173,"20,000 Leagues Under the Sea",7.053,776,Released,1954-12-23,28200000,127,5000000,en,20.578,"Adventure, Drama, Family, Science Fiction",Walt Disney Productions,United States of America,English,1954.0,1950.0,1950s
+3777,Throne of Blood,7.934,726,Released,1957-01-15,13422,108,0,ja,16.267,"Drama, History",TOHO,Japan,Japanese,1957.0,1950.0,1950s
+5544,Hiroshima Mon Amour,7.777,712,Released,1959-06-10,3193,92,0,fr,16.04,"Drama, History, Romance","Argos Films, Como Films, Daiei Film, Pathé Overseas, Pathé Entertainment","France, Japan","English, French, Japanese",1959.0,1950.0,1950s
+19426,Nights of Cabiria,8.01,681,Released,1957-10-03,752045,110,0,it,12.128,Drama,"Dino de Laurentiis Cinematografica, Les Films Marceau","Italy, France",Italian,1957.0,1950.0,1950s
+261,Cat on a Hot Tin Roof,7.644,679,Released,1958-08-29,17570324,108,3000000,en,12.005,Drama,"Avon Productions, Metro-Goldwyn-Mayer",United States of America,English,1958.0,1950.0,1950s
+220,East of Eden,7.567,669,Released,1955-04-10,0,115,0,en,12.267,Drama,Warner Bros. Pictures,United States of America,English,1955.0,1950.0,1950s
+1712,Giant,7.6,623,Released,1956-11-08,32855818,201,5400000,en,17.285,"Drama, Western","Warner Bros. Pictures, George Stevens Productions",United States of America,"English, Spanish",1956.0,1950.0,1950s
+12548,I Vitelloni,7.654,611,Released,1953-09-17,0,103,0,it,13.608,"Comedy, Drama","Peg-Films, Cité Films, ENIC","Italy, France",Italian,1953.0,1950.0,1950s
+833,Umberto D.,7.877,593,Released,1952-01-20,0,91,0,it,11.837,Drama,"Amato Film, Rizzoli Film, Produzioni De Sica",Italy,Italian,1952.0,1950.0,1950s
+25364,Ace in the Hole,7.862,589,Released,1951-06-29,1300000,111,1821052,en,15.312,Drama,Paramount,United States of America,"Latin, Spanish, English",1951.0,1950.0,1950s
+11426,From Here to Eternity,7.303,564,Released,1953-08-28,30500000,118,1650000,en,19.5,"War, Romance, Drama",Columbia Pictures,United States of America,"English, Italian",1953.0,1950.0,1950s
+3110,Shane,7.44,532,Released,1953-04-23,20000000,118,3100000,en,14.246,"Drama, Western",Paramount,United States of America,English,1953.0,1950.0,1950s
+632,Stalag 17,7.707,532,Released,1953-05-29,0,120,1661530,en,16.389,"Comedy, War, Mystery, Drama",Paramount,United States of America,"English, German, Russian",1953.0,1950.0,1950s
+1059,The Hidden Fortress,7.96,531,Released,1958-12-28,0,139,0,ja,20.464,"Adventure, Drama, Action, Comedy",TOHO,Japan,Japanese,1958.0,1950.0,1950s
+1093,Elevator to the Gallows,7.637,529,Released,1958-01-29,263404,91,0,fr,14.072,"Crime, Drama, Thriller",Nouvelles Éditions de Films (NEF),France,"German, French",1958.0,1950.0,1950s
+10785,The Thing from Another World,6.758,512,Released,1951-04-05,0,87,0,en,16.196,"Drama, Horror, Science Fiction","Winchester Pictures Corporation, RKO Radio Pictures",United States of America,English,1951.0,1950.0,1950s
+17057,In a Lonely Place,7.545,497,Released,1950-05-17,0,94,0,en,11.188,"Drama, Romance, Mystery, Crime, Thriller","Santana Pictures Corporation, Columbia Pictures",United States of America,English,1950.0,1950.0,1950s
+14696,Ugetsu,8.0,496,Released,1953-03-26,0,96,0,ja,14.894,"Fantasy, Drama, Mystery",Daiei Film,Japan,Japanese,1953.0,1950.0,1950s
+934,Rififi,7.836,492,Released,1955-04-13,460000,118,200000,fr,11.423,"Crime, Thriller, Drama","Indusfilms, Société Nationale Pathé Cinéma, Prima Films",France,"English, French, Italian",1955.0,1950.0,1950s
+16563,Seven Brides for Seven Brothers,7.211,487,Released,1954-07-22,5000000,103,0,en,19.158,"Comedy, Drama, Western","Metro-Goldwyn-Mayer, Loew's Incorporated",United States of America,English,1954.0,1950.0,1950s
+10056,Killer's Kiss,6.333,482,Released,1955-10-01,0,68,75000,en,9.437,"Crime, Drama, Thriller","Minotaur Productions, United Artists",United States of America,"English, Italian",1955.0,1950.0,1950s
+11815,The Fly,7.002,481,Released,1958-07-16,3000000,94,700000,en,11.936,"Science Fiction, Horror, Drama",20th Century Fox,United States of America,"French, English",1958.0,1950.0,1950s
+22527,The Wrong Man,7.149,476,Released,1956-12-22,2000000,105,1200000,en,11.961,"Crime, Drama",Warner Bros. Pictures,United States of America,"English, Spanish, Italian",1956.0,1950.0,1950s
+28971,Limelight,7.939,468,Released,1952-10-23,1000000,137,900000,en,11.942,"Drama, Music, Romance","Celebrated Productions, United Artists",United States of America,English,1952.0,1950.0,1950s
+3109,The Quiet Man,7.309,461,Released,1952-07-21,3800000,129,1750000,en,18.309,"Romance, Comedy, Drama",Republic Pictures,United States of America,"English, Irish",1952.0,1950.0,1950s
+15244,A Man Escaped,7.9,456,Released,1956-11-11,0,101,0,fr,12.884,"Thriller, Drama","Nouvelles Éditions de Films (NEF), Gaumont",France,"German, French",1956.0,1950.0,1950s
+690,Pickpocket,7.3,450,Released,1959-12-16,0,75,0,fr,9.643,"Crime, Drama",Lux Compagnie Cinématographique de France,France,French,1959.0,1950.0,1950s
+10165,Fear and Desire,5.448,444,Released,1953-03-31,0,62,53000,en,10.864,"Drama, War",Stanley Kubrick Productions,United States of America,English,1953.0,1950.0,1950s
+457,Sissi,7.364,435,Released,1955-12-22,0,102,0,de,13.139,"Comedy, Drama, Romance",Herzog,Austria,French,1955.0,1950.0,1950s
+31682,The Incredible Shrinking Man,7.456,431,Released,1957-02-22,0,81,750000,en,11.639,"Drama, Science Fiction, Horror",Universal Pictures,United States of America,English,1957.0,1950.0,1950s
+800,The Young and the Damned,8.068,429,Released,1950-12-09,0,77,0,es,12.825,"Crime, Drama",Ultramar Films,Mexico,Spanish,1950.0,1950.0,1950s
+11848,Animal Farm,6.9,424,Released,1954-12-28,0,72,0,en,13.984,"Animation, Drama",Halas and Batchelor Cartoon Films,United Kingdom,English,1954.0,1950.0,1950s
+16958,The Asphalt Jungle,7.514,421,Released,1950-05-12,0,112,1232000,en,14.688,"Crime, Drama",Metro-Goldwyn-Mayer,United States of America,English,1950.0,1950.0,1950s
+976,Sweet Smell of Success,7.668,417,Released,1957-07-04,2500000,97,3400000,en,12.523,Drama,"Hecht-Hill-Lancaster Productions, United Artists, Norma Productions, Curtleigh Productions",United States of America,English,1957.0,1950.0,1950s
+8356,An Affair to Remember,7.361,414,Released,1957-07-11,3800000,111,2100000,en,11.982,"Drama, Romance","Jerry Wald Productions, 20th Century Fox",United States of America,"English, French, Italian",1957.0,1950.0,1950s
+30159,I Confess,7.092,376,Released,1953-02-18,0,95,0,en,15.61,"Drama, Thriller, Crime",Warner Bros. Pictures,United States of America,"English, French, Italian",1953.0,1950.0,1950s
+26596,Johnny Guitar,7.403,367,Released,1954-05-26,0,110,0,en,13.158,"Drama, Western, Romance",Republic Pictures,United States of America,English,1954.0,1950.0,1950s
+11620,Quo Vadis,7.078,359,Released,1951-11-08,21037000,171,7623000,en,14.062,"Drama, History, Romance",Metro-Goldwyn-Mayer,United States of America,"English, Italian",1951.0,1950.0,1950s
+5801,Pather Panchali,8.033,349,Released,1955-08-26,536364,125,0,bn,13.069,Drama,Government of West Bengal,India,Bengali,1955.0,1950.0,1950s
+10339,Moby Dick,6.966,349,Released,1956-06-27,10400000,116,4500000,en,17.804,"Adventure, Drama","Moulin Productions Inc., Warner Bros. Pictures",United States of America,English,1956.0,1950.0,1950s
+16520,The King and I,7.097,344,Released,1956-06-29,21300000,133,4550000,en,19.579,"Drama, Romance, Adventure, Music",20th Century Fox,United States of America,"English, Italian, Thai",1956.0,1950.0,1950s
+15265,The Red Balloon,7.717,344,Released,1956-08-24,48980,34,0,fr,11.855,"Comedy, Drama, Family, Fantasy",Films Montsouris,France,French,1956.0,1950.0,1950s
+25673,A Place in the Sun,7.339,335,Released,1951-06-12,7000000,122,2300000,en,11.841,"Drama, Romance, Crime","Paramount, George Stevens Productions",United States of America,English,1951.0,1950.0,1950s
+15919,Marty,7.462,333,Released,1955-04-11,3000000,90,343000,en,11.95,"Drama, Romance","United Artists, Hecht-Lancaster Productions",United States of America,English,1955.0,1950.0,1950s
+20532,Sansho the Bailiff,8.138,329,Released,1954-03-31,0,124,0,ja,18.526,Drama,Daiei Film,Japan,Japanese,1954.0,1950.0,1950s
+14554,Bad Day at Black Rock,7.288,326,Released,1955-01-13,3788000,81,1271000,en,12.957,"Thriller, Drama, Mystery, Western","Loew's Incorporated, Metro-Goldwyn-Mayer",United States of America,English,1955.0,1950.0,1950s
+48035,Ordet,7.891,317,Released,1955-01-09,0,125,0,da,14.66,Drama,Palladium,Denmark,Danish,1955.0,1950.0,1950s
+2576,The Diary of Anne Frank,7.203,317,Released,1959-03-18,0,180,3000000,en,15.887,"Drama, History","George Stevens Productions, 20th Century Fox",United States of America,"English, German",1959.0,1950.0,1950s
+38360,The Cranes Are Flying,8.0,315,Released,1957-10-12,0,97,0,ru,17.085,"Drama, Romance, War",Mosfilm,Soviet Union,Russian,1957.0,1950.0,1950s
+14168,3:10 to Yuma,7.172,314,Released,1957-08-07,0,92,0,en,15.198,"Western, Drama, Thriller",Columbia Pictures,United States of America,English,1957.0,1950.0,1950s
+55823,The Great War,8.142,313,Released,1959-10-28,0,130,0,it,9.234,"Drama, Comedy, War","Gray Film, Dino de Laurentiis Cinematografica","France, Italy","German, Italian",1959.0,1950.0,1950s
+47735,Summer with Monika,7.301,309,Released,1953-02-09,0,98,0,sv,9.758,"Drama, Romance",SF Studios,Sweden,Swedish,1953.0,1950.0,1950s
+458,Sissi: The Young Empress,7.155,307,Released,1956-12-01,0,107,0,de,15.191,"Drama, Comedy, Romance",Erma-Film,"Austria, Germany",French,1956.0,1950.0,1950s
+459,Sissi: The Fateful Years of an Empress,7.207,304,Released,1957-12-18,0,109,0,de,16.047,"Romance, Drama, History","Ernst Marischka & Co, Erma-Filmproduktionsgesellschaft","Germany, Austria",French,1957.0,1950.0,1950s
+12501,The Big Country,7.6,298,Released,1958-09-30,3500000,166,0,en,18.208,"Drama, Western, Romance","United Artists, Anthony Productions, Worldwide Productions",United States of America,"English, Spanish",1958.0,1950.0,1950s
+10178,The Caine Mutiny,7.167,290,Released,1954-06-23,21750000,124,2000000,en,12.754,"Drama, War","Stanley Kramer Productions, Columbia Pictures",United States of America,English,1954.0,1950.0,1950s
+5000,Forbidden Games,7.81,274,Released,1952-05-09,10188,87,0,fr,12.756,Drama,Silver Films,France,French,1952.0,1950.0,1950s
+43316,All That Heaven Allows,7.337,273,Released,1955-12-25,0,89,0,en,13.444,"Drama, Romance",Universal International Pictures,United States of America,English,1955.0,1950.0,1950s
+3111,A Star Is Born,7.105,266,Released,1954-10-01,4335968,176,5019770,en,17.493,"Drama, Music, Romance","Transcona Enterprises, Warner Bros. Pictures",United States of America,English,1954.0,1950.0,1950s
+13188,Scrooge,7.366,262,Released,1951-11-28,0,86,0,en,15.879,"Fantasy, Drama",George Minter Productions,United Kingdom,English,1951.0,1950.0,1950s
+28696,The Wild One,6.6,260,Released,1953-12-30,0,79,0,en,13.381,Drama,Stanley Kramer Productions,United States of America,English,1953.0,1950.0,1950s
+2748,Journey to Italy,7.329,252,Released,1954-09-07,0,85,0,it,8.961,"Drama, Romance","Sveva Film, Junior Film, Italia Produzione Film, Société Générale de Cinématographie (S.G.C.)","Italy, France","English, Italian",1954.0,1950.0,1950s
+34148,Imitation of Life,7.441,247,Released,1959-10-02,0,125,0,en,12.919,"Drama, Romance",Universal International Pictures,United States of America,English,1959.0,1950.0,1950s
+22660,Old Yeller,6.911,242,Released,1957-12-25,0,84,21909000,en,17.212,"Adventure, Drama, Family, Western",Walt Disney Productions,United States of America,English,1957.0,1950.0,1950s
+14698,"Suddenly, Last Summer",7.316,242,Released,1959-12-22,9000000,114,3000000,en,9.841,"Thriller, Drama, Mystery","Horizon Pictures, Academy Pictures Corporation, Camp Films, Columbia Pictures","United Kingdom, United States of America",English,1959.0,1950.0,1950s
+19178,The Trip Across Paris,7.3,237,Released,1956-10-26,0,80,0,fr,6.232,"Comedy, Drama","Continental Produzione, Franco London Films","France, Italy","German, French",1956.0,1950.0,1950s
+62395,The Miracle of Marcelino,7.179,234,Released,1955-02-24,0,91,0,es,16.316,"Drama, Comedy","Koch Media, Chamartín, Falco Film","Italy, Spain","Spanish, Italian",1955.0,1950.0,1950s
+19119,Night and the City,7.507,224,Released,1950-06-15,0,95,0,en,7.898,"Drama, Crime",20th Century Fox,United Kingdom,English,1950.0,1950.0,1950s
+4558,Orpheus,7.6,223,Released,1950-09-29,0,95,0,fr,12.535,"Drama, Fantasy, Romance","Films du Palais Royal, Andre Paulve Film",France,French,1950.0,1950.0,1950s
+43376,Diary of a Country Priest,7.6,221,Released,1951-02-07,0,115,0,fr,7.688,Drama,Union Générale Cinématographique (UGC),France,French,1951.0,1950.0,1950s
+26030,Bob le Flambeur,7.376,221,Released,1956-08-24,41010,103,0,fr,8.72,"Drama, Action, Crime","Productions Cyme, Mondial, Play Art",France,"English, French",1956.0,1950.0,1950s
+10971,A Night to Remember,7.561,220,Released,1958-07-03,0,123,1680000,en,21.49,"Drama, Action, History",The Rank Organisation,United Kingdom,"German, English, Italian, Polish, Russian",1958.0,1950.0,1950s
+11414,The Defiant Ones,7.133,218,Released,1958-08-14,0,96,0,en,9.527,"Crime, Drama","Curtleigh Productions, Stanley Kramer Productions, United Artists",United States of America,English,1958.0,1950.0,1950s
+28276,Good Morning,7.688,218,Released,1959-05-12,0,94,0,ja,8.402,"Comedy, Family, Drama",Shochiku,Japan,Japanese,1959.0,1950.0,1950s
+15484,Shadows,6.998,214,Released,1959-11-11,0,87,0,en,17.851,"Drama, Romance",Lion International,United States of America,English,1959.0,1950.0,1950s
+32499,The Bad and the Beautiful,7.381,214,Released,1952-12-25,3373000,118,1558000,en,9.742,"Drama, Romance",Metro-Goldwyn-Mayer,United States of America,English,1952.0,1950.0,1950s
+42196,The Bad Seed,7.069,211,Released,1956-09-12,0,129,1000000,en,11.594,"Thriller, Mystery, Horror, Drama",Warner Bros. Pictures,United States of America,English,1956.0,1950.0,1950s
+27191,The Greatest Show on Earth,6.261,211,Released,1952-02-16,36000000,152,4000000,en,12.123,"Drama, Family, Romance",Paramount,United States of America,"English, Russian",1952.0,1950.0,1950s
+11706,War and Peace,6.7,210,Released,1956-08-21,12500000,208,6000000,en,14.335,"Drama, War, Romance, History","Paramount, Ponti-De Laurentiis Cinematografica","Italy, United States of America","English, Italian, Russian",1956.0,1950.0,1950s
+31217,The Human Condition I: No Greater Love,8.0,209,Released,1959-01-15,0,206,0,ja,13.524,"War, Drama, History","Ninjin Club, Shochiku, TOHO",Japan,"Mandarin, Japanese",1959.0,1950.0,1950s
+897,Aparajito,7.957,209,Released,1956-10-11,170215,110,0,bn,7.557,Drama,Epic Productions,India,"English, Bengali",1956.0,1950.0,1950s
+21849,A Face in the Crowd,7.6,208,Released,1957-05-29,0,125,0,en,9.572,Drama,"Newtown Productions, Warner Bros. Pictures",United States of America,English,1957.0,1950.0,1950s
+18264,The Man from Laramie,7.13,207,Released,1955-08-19,0,103,0,en,7.543,"Drama, Western","William Goetz Productions, Columbia Pictures",United States of America,English,1955.0,1950.0,1950s
+29912,The Robe,6.799,206,Released,1953-09-16,36000000,135,4100000,en,13.783,"Drama, History",20th Century Fox,United States of America,English,1953.0,1950.0,1950s
+5055,Ashes and Diamonds,7.5,204,Released,1958-10-03,0,103,0,pl,12.368,"Drama, Romance, War","Zespół Filmowy ""Kadr"", WFF Lodz, WFF Wroclaw",Poland,Polish,1958.0,1950.0,1950s
+43379,Miracle in Milan,7.265,204,Released,1951-02-08,0,97,0,it,7.711,"Comedy, Drama, Fantasy","Produzioni De Sica, ENIC",Italy,Italian,1951.0,1950.0,1950s
+27430,Touchez Pas au Grisbi,7.13,200,Released,1954-03-17,0,95,0,fr,9.95,"Crime, Drama, Thriller","Del Duca Films, Antares Produzione Cinematografica","France, Italy",French,1954.0,1950.0,1950s
+896,Apur Sansar,8.193,200,Released,1959-05-01,134241,105,0,bn,8.472,Drama,Satyajit Ray Productions,India,"English, Bengali",1959.0,1950.0,1950s
+24010,Bus Stop,6.1,198,Released,1956-08-31,7270000,96,220000,en,12.918,"Comedy, Drama, Romance","Marilyn Monroe Productions, 20th Century Fox",United States of America,English,1956.0,1950.0,1950s
+541,The Man with the Golden Arm,7.159,198,Released,1955-12-26,4350000,119,1000000,en,9.608,"Drama, Crime",Otto Preminger Films,United States of America,English,1955.0,1950.0,1950s
+8420,...And God Created Woman,6.129,197,Released,1956-11-28,33000000,92,300000,fr,12.581,"Drama, Romance",Iéna Productions,France,"English, French",1956.0,1950.0,1950s
+43195,Senso,7.3,196,Released,1954-09-02,0,123,0,it,8.864,"Romance, Drama, War",Lux Film,Italy,"Italian, German",1954.0,1950.0,1950s
+69605,Written on the Wind,6.925,194,Released,1956-10-04,4300000,99,1300000,en,19.157,"Drama, Romance",Universal International Pictures,United States of America,English,1956.0,1950.0,1950s
+29453,The Magician,7.354,193,Released,1958-12-26,0,101,0,sv,8.52,Drama,SF Studios,Sweden,Swedish,1958.0,1950.0,1950s
+27030,The Earrings of Madame de...,7.645,193,Released,1953-09-16,0,105,0,fr,7.183,"Drama, Romance, History","Franco London Films, Indusfilms, Rizzoli Film","France, Italy","Turkish, French",1953.0,1950.0,1950s
+43231,Le Notti Bianche,7.5,189,Released,1957-11-14,0,101,0,it,9.312,"Drama, Romance","Rank Film, Vides Cinematografica, Cinematografica Associati (CI.AS.)","Italy, France",Italian,1957.0,1950.0,1950s
+34689,The Barefoot Contessa,6.84,188,Released,1954-09-29,0,128,0,en,11.424,Drama,"Figaro Incorporated Production, Transoceanic Film, United Artists","United States of America, Italy","Italian, Spanish, English",1954.0,1950.0,1950s
+20442,The Naked Spur,6.871,186,Released,1953-01-30,0,91,1261000,en,11.826,"Western, Drama, Thriller","Metro-Goldwyn-Mayer, Loew's Incorporated",United States of America,English,1953.0,1950.0,1950s
+40423,Black Orpheus,7.0,186,Released,1959-06-12,0,100,0,pt,8.201,"Drama, Fantasy, Music, Romance","Dispat Films, Gemma, Tupan Filmes","Brazil, France, Italy",Portuguese,1959.0,1950.0,1950s
+43372,Bellissima,7.826,184,Released,1951-12-28,0,115,0,it,9.22,"Comedy, Drama","Film Bellissima, CEI Incom",Italy,Italian,1951.0,1950.0,1950s
+35412,On the Beach,6.566,183,Released,1959-12-16,0,134,0,en,11.374,"Science Fiction, Drama, Romance","Stanley Kramer Productions, United Artists",United States of America,English,1959.0,1950.0,1950s
+18019,Julius Caesar,7.069,182,Released,1953-06-04,0,120,0,en,12.031,"Drama, History",Metro-Goldwyn-Mayer,United States of America,English,1953.0,1950.0,1950s
+20758,Father of the Bride,6.983,179,Released,1950-05-18,0,92,0,en,10.212,"Comedy, Drama, Family, Romance",Metro-Goldwyn-Mayer,United States of America,English,1950.0,1950.0,1950s
+47697,Othello,7.34,178,Released,1951-11-27,0,93,0,en,10.144,"Drama, Romance","Les Films Marceau, Mercury Productions","France, Italy, Morocco, United States of America",English,1951.0,1950.0,1950s
+40085,"The Long, Hot Summer",7.062,177,Released,1958-05-17,0,115,0,en,12.312,Drama,"Jerry Wald Productions, 20th Century Fox",United States of America,"English, Spanish",1958.0,1950.0,1950s
+29592,Lust for Life,7.1,173,Released,1956-09-15,0,122,0,en,14.338,"Drama, History",Metro-Goldwyn-Mayer,United States of America,English,1956.0,1950.0,1950s
+36102,The Swindle,7.322,169,Released,1955-10-07,0,113,0,it,7.788,"Drama, Crime","Titanus, Société Générale de Cinématographie (S.G.C.)","Italy, France",Italian,1955.0,1950.0,1950s
+4173,Stromboli,7.051,167,Released,1950-02-15,0,107,900000,it,9.174,Drama,"RKO Radio Pictures, Berit Films","United States of America, Italy","English, French, German, Italian, Spanish",1950.0,1950.0,1950s
+34528,The Human Condition II: Road to Eternity,8.2,165,Released,1959-11-20,0,178,0,ja,11.675,"War, Drama, History","Shochiku, TOHO, Bungei Production Ninjin Club",Japan,"Mandarin, Japanese, Russian",1959.0,1950.0,1950s
+35073,"The Beast from 20,000 Fathoms",6.6,163,Released,1953-06-13,5000000,80,210000,en,13.159,"Drama, Horror, Science Fiction",Jack Dietz Productions,United States of America,English,1953.0,1950.0,1950s
+46592,Ballad of a Soldier,8.074,162,Released,1959-12-01,0,89,0,ru,9.647,"Drama, Romance, War",Mosfilm,Soviet Union,Russian,1959.0,1950.0,1950s
+43364,The Life of Oharu,7.9,159,Released,1952-04-17,0,136,0,ja,9.482,Drama,"Koi Productions, Shintoho Company, TOHO",Japan,Japanese,1952.0,1950.0,1950s
+68822,Casque d'Or,7.4,158,Released,1952-03-13,0,96,0,fr,7.183,"Crime, Drama, Romance","Robert et Raymond Hakim, Spéva Films, Paris Film Productions",France,French,1952.0,1950.0,1950s
+27029,The Nun's Story,7.153,157,Released,1959-06-18,12800000,149,3500000,en,13.511,Drama,Warner Bros. Pictures,United States of America,"English, Latin, Swahili",1959.0,1950.0,1950s
+1377,Houseboat,6.388,156,Released,1958-11-19,0,110,0,en,12.772,"Comedy, Drama, Family, Romance",Paramount,United States of America,"English, French, Italian",1958.0,1950.0,1950s
+38171,Anastasia,6.8,155,Released,1956-12-13,4300000,105,3520000,en,13.578,"Drama, History, Romance",20th Century Fox,United States of America,"English, French",1956.0,1950.0,1950s
+46918,Floating Weeds,7.503,154,Released,1959-11-17,0,115,0,ja,10.975,Drama,Daiei Film,Japan,Japanese,1959.0,1950.0,1950s
+133792,The Joker Is Wild,8.089,152,Released,1957-09-26,0,126,0,en,6.371,Drama,"AMBL Productions, Paramount",United States of America,English,1957.0,1950.0,1950s
+15697,Jailhouse Rock,6.1,151,Released,1957-11-08,4000000,96,1000000,en,10.202,"Drama, Music","Avon Productions, Metro-Goldwyn-Mayer",United States of America,English,1957.0,1950.0,1950s
+50247,Early Summer,7.836,149,Released,1951-10-03,0,125,0,ja,13.387,Drama,Shochiku,Japan,"English, Japanese",1951.0,1950.0,1950s
+1566,The Bridge,7.412,148,Released,1959-10-21,0,103,0,de,10.305,"Drama, History, War",Fono Film,Germany,German,1959.0,1950.0,1950s
+17221,Where the Sidewalk Ends,7.169,148,Released,1950-07-07,0,95,0,en,8.37,"Crime, Drama, Thriller",20th Century Fox,United States of America,English,1950.0,1950.0,1950s
+56402,"Bread, Love and Dreams",7.0,145,Released,1953-12-22,0,87,0,it,8.169,"Romance, Drama, Comedy",Titanus,Italy,Italian,1953.0,1950.0,1950s
+26036,Bigger Than Life,7.2,144,Released,1956-08-02,0,95,0,en,9.031,Drama,20th Century Fox,United States of America,English,1956.0,1950.0,1950s
+1938,Angel Face,7.1,143,Released,1953-01-02,0,91,0,en,8.27,"Crime, Drama",RKO Radio Pictures,United States of America,"English, Japanese",1953.0,1950.0,1950s
+24481,Born Yesterday,7.2,142,Released,1950-12-25,0,103,0,en,9.748,"Comedy, Drama, Romance",Columbia Pictures,United States of America,English,1950.0,1950.0,1950s
+28000,Somebody Up There Likes Me,7.2,140,Released,1956-07-04,3360000,113,1920000,en,10.972,Drama,Metro-Goldwyn-Mayer,United States of America,English,1956.0,1950.0,1950s
+47473,Summer Interlude,7.425,140,Released,1951-10-01,0,96,0,sv,7.819,"Drama, Romance",SF Studios,Sweden,Swedish,1951.0,1950.0,1950s
+31372,Samurai I: Musashi Miyamoto,7.194,139,Released,1954-09-25,0,93,0,ja,8.578,"Drama, Action, Adventure",TOHO,Japan,Japanese,1954.0,1950.0,1950s
+25009,Mogambo,6.529,137,Released,1953-09-23,0,115,0,en,11.281,"Adventure, Drama, Romance",Metro-Goldwyn-Mayer,United States of America,English,1953.0,1950.0,1950s
+37853,Mister Roberts,7.059,136,Released,1955-07-10,0,123,0,en,7.76,"Comedy, Drama, War","Warner Bros. Pictures, Orange Productions",United States of America,English,1955.0,1950.0,1950s
+17729,The Glenn Miller Story,6.941,136,Released,1954-01-04,0,116,0,en,14.591,"Drama, Music, Romance",Universal Pictures,United States of America,English,1954.0,1950.0,1950s
+24005,Don't Bother to Knock,6.688,133,Released,1952-07-18,0,76,0,en,10.112,"Drama, Thriller",20th Century Fox,United States of America,English,1952.0,1950.0,1950s
+26516,Blackboard Jungle,6.936,133,Released,1955-03-25,0,101,0,en,13.607,"Crime, Drama",Metro-Goldwyn-Mayer,United States of America,"English, Italian",1955.0,1950.0,1950s
+11331,The Old Man and the Sea,6.4,133,Released,1958-10-07,0,86,0,en,12.927,"Adventure, Drama","Leland Hayward Productions, Warner Bros. Pictures",United States of America,English,1958.0,1950.0,1950s
+37628,The Criminal Life of Archibaldo de la Cruz,7.352,132,Released,1955-05-19,0,89,0,es,7.073,"Comedy, Crime, Drama",Alianza Cinematográfica Española,Mexico,Spanish,1955.0,1950.0,1950s
+18784,"Run Silent, Run Deep",6.943,132,Released,1958-03-27,0,93,0,en,9.243,"Drama, War","Jeffrey Pictures Corp., Hill-Hecht-Lancaster Productions, United Artists",United States of America,"English, Japanese",1958.0,1950.0,1950s
+22342,The Big Combo,7.034,132,Released,1955-02-13,0,88,0,en,11.623,"Crime, Drama","Security Pictures, Theodora Productions, Allied Artists Pictures",United States of America,English,1955.0,1950.0,1950s
+33319,The Burmese Harp,7.889,131,Released,1956-01-21,0,117,0,ja,10.401,"Drama, Music, War",Nikkatsu Corporation,Japan,"Burmese, English, Japanese",1956.0,1950.0,1950s
+822,The Music Room,7.5,128,Released,1958-10-10,0,100,0,bn,8.789,"Drama, Music",Arora,India,Bengali,1958.0,1950.0,1950s
+50363,Summertime,6.827,127,Released,1955-06-21,2000000,100,1100000,en,12.118,"Drama, Romance","London Films Productions, Lopert Pictures Corporation","United Kingdom, United States of America","English, Italian",1955.0,1950.0,1950s
+18724,Attack of the 50 Foot Woman,4.831,127,Released,1958-05-18,480000,65,88000,en,9.607,"Horror, Science Fiction, Drama",Woolner Brothers Pictures Inc.,United States of America,English,1958.0,1950.0,1950s
+31713,The Narrow Margin,7.258,126,Released,1952-05-03,0,71,10000000,en,7.263,"Crime, Drama, Thriller, Mystery",RKO Radio Pictures,United States of America,English,1952.0,1950.0,1950s
+20853,Detective Story,6.9,126,Released,1951-11-01,0,103,0,en,8.123,"Crime, Drama",Paramount,United States of America,English,1951.0,1950.0,1950s
+47721,Sawdust and Tinsel,7.296,125,Released,1953-09-14,0,93,0,sv,4.549,"Drama, Romance",Sandrews,Sweden,"Danish, Swedish",1953.0,1950.0,1950s
+35124,Nazarin,7.72,123,Released,1959-06-04,0,95,0,es,6.602,Drama,Producciones Barbachano Ponce,Mexico,Spanish,1959.0,1950.0,1950s
+13210,The Dam Busters,6.9,123,Released,1955-05-16,0,124,0,en,11.221,"Drama, Action, History, Thriller, War",Associated British Picture Corporation,United Kingdom,English,1955.0,1950.0,1950s
+18712,Sands of Iwo Jima,6.426,122,Released,1950-01-01,7800000,100,1000000,en,11.236,"War, Action, Drama, History",Republic Pictures,United States of America,English,1950.0,1950.0,1950s
+43118,"Ivan the Terrible, Part II: The Boyars' Plot",7.5,122,Released,1958-10-10,0,86,0,ru,6.947,"History, Drama","Mosfilm, Alma-Ata Studio, Tsentralnuyu Obedinyonnuyu Kinostudiyu",Soviet Union,Russian,1958.0,1950.0,1950s
+41054,Il Grido,7.55,121,Released,1957-09-26,0,115,0,it,7.71,Drama,"SPA Cinematografica, Robert Alexander Productions","United States of America, Italy",Italian,1957.0,1950.0,1950s
+35861,The Crucified Lovers,7.694,121,Released,1954-11-23,0,102,0,ja,11.385,"Drama, Romance",Daiei Film,Japan,Japanese,1954.0,1950.0,1950s
+16535,Titanic,6.6,120,Released,1953-04-11,4905000,98,1805000,en,17.586,"Drama, Romance",20th Century Fox,United States of America,"English, French, Spanish, Basque",1953.0,1950.0,1950s
+43344,Él,7.643,119,Released,1953-07-09,0,92,0,es,7.617,"Drama, Thriller, Romance",Producciones Tepeyac,Mexico,Spanish,1953.0,1950.0,1950s
+28528,The Harder They Fall,7.034,118,Released,1956-05-09,1350000,109,0,en,10.125,Drama,Columbia Pictures,United States of America,"Spanish, English",1956.0,1950.0,1950s
+35921,Compulsion,6.999,118,Released,1959-04-01,0,103,0,en,8.222,"Crime, Drama","Darryl F. Zanuck Productions, 20th Century Fox",United States of America,English,1959.0,1950.0,1950s
+18776,The Spirit of St. Louis,6.7,117,Released,1957-04-01,0,135,0,en,8.975,"Adventure, Drama, History",Warner Bros. Pictures,United States of America,English,1957.0,1950.0,1950s
+31152,On Dangerous Ground,6.478,116,Released,1951-12-13,0,82,0,en,8.393,"Crime, Drama, Thriller",RKO Radio Pictures,United States of America,English,1951.0,1950.0,1950s
+36786,While the City Sleeps,6.996,116,Released,1956-04-19,0,100,0,en,10.186,"Drama, Thriller","Bert E. Friedlob Productions, RKO Radio Pictures",United States of America,English,1956.0,1950.0,1950s
+71041,The Tiger of Eschnapur,6.259,116,Released,1959-01-21,4673,101,0,de,7.549,"Adventure, Drama, Romance","Regina Films, Rizzoli Film, Gloria Film, CCC Filmkunst","France, Germany, Italy",German,1959.0,1950.0,1950s
+43255,Street of Shame,7.659,116,Released,1956-03-18,0,87,0,ja,9.738,Drama,Daiei Film,Japan,Japanese,1956.0,1950.0,1950s
+28285,The Three Faces of Eve,7.14,114,Released,1957-12-23,0,91,965000,en,11.929,Drama,20th Century Fox,United States of America,English,1957.0,1950.0,1950s
+1937,Bonjour Tristesse,6.689,114,Released,1958-01-15,0,94,0,en,12.895,"Drama, Romance","Wheel Productions, Columbia Pictures","United Kingdom, United States of America",English,1958.0,1950.0,1950s
+40739,The Young Lions,6.8,114,Released,1958-04-02,0,167,0,en,9.165,"Action, Drama, War",20th Century Fox,United States of America,"English, French, German",1958.0,1950.0,1950s
+43100,General Della Rovere,7.478,113,Released,1959-10-07,0,132,0,it,11.252,"War, Drama","Société Nouvelle des Établissements Gaumont (SNEG), Zebra Film","France, Italy","Italian, German",1959.0,1950.0,1950s
+40885,Sayonara,6.6,113,Released,1957-12-25,0,147,0,en,11.487,"Drama, Romance","Pennebaker Productions, William Goetz Productions, Warner Bros. Pictures",United States of America,"English, Japanese",1957.0,1950.0,1950s
+41464,Europe '51,7.366,112,Released,1952-12-04,0,118,0,it,8.336,Drama,"Ponti-De Laurentiis Cinematografica, Lux Film",Italy,"English, Italian",1952.0,1950.0,1950s
+32087,Attack,6.761,111,Released,1956-09-19,0,107,0,en,9.441,"Drama, War","The Associates & Aldrich Company, United Artists",United States of America,"German, English",1956.0,1950.0,1950s
+29933,Kanal,7.698,111,Released,1957-04-20,0,96,0,pl,9.508,"War, Drama","Zespół Filmowy ""Kadr"", WFF Lodz",Poland,"German, Polish",1957.0,1950.0,1950s
+37103,"Heaven Knows, Mr. Allison",6.901,111,Released,1957-03-13,0,108,0,en,10.572,"Adventure, War, Drama",20th Century Fox,United States of America,"English, Japanese",1957.0,1950.0,1950s
+40478,Baby Doll,7.1,110,Released,1956-12-29,0,114,0,en,8.451,Drama,"Newtown Productions, Warner Bros. Pictures",United States of America,English,1956.0,1950.0,1950s
+24018,Glen or Glenda,4.409,110,Released,1953-04-01,10158,71,20000,en,8.379,Drama,Screen Classics (II),United States of America,English,1953.0,1950.0,1950s
+38724,Some Came Running,6.945,110,Released,1958-12-25,0,137,0,en,8.496,"Drama, Romance",Metro-Goldwyn-Mayer,United States of America,English,1958.0,1950.0,1950s
+26893,The Lower Depths,7.114,110,Released,1957-10-01,0,125,0,ja,7.094,Drama,TOHO,Japan,Japanese,1957.0,1950.0,1950s
+56122,The Gold of Naples,7.38,108,Released,1954-12-03,0,131,0,it,5.829,"Drama, Comedy",Ponti-De Laurentiis Cinematografica,Italy,Italian,1954.0,1950.0,1950s
+16410,Hobson's Choice,7.36,107,Released,1954-04-19,0,107,0,en,7.927,"Comedy, Drama","London Films Productions, British Lion Films",United Kingdom,English,1954.0,1950.0,1950s
+47324,Cairo Station,7.439,107,Released,1958-07-31,0,77,0,ar,7.286,"Crime, Drama",Al-Ahramm Studios,Egypt,Arabic,1958.0,1950.0,1950s
+2574,The Lovers,6.645,107,Released,1958-11-05,0,90,0,fr,8.528,"Romance, Drama",Nouvelles Éditions de Film,France,French,1958.0,1950.0,1950s
+28272,Equinox Flower,7.614,105,Released,1958-09-07,0,118,0,ja,7.084,"Comedy, Drama",Shochiku,Japan,Japanese,1958.0,1950.0,1950s
+43103,Room at the Top,6.876,105,Released,1959-01-22,0,115,0,en,11.939,"Drama, Romance","Romulus Films, Remus",United Kingdom,English,1959.0,1950.0,1950s
+50030,La Ronde,7.519,104,Released,1950-09-27,0,95,0,fr,7.647,"Drama, Romance, Comedy",Films Sacha Gordine,France,French,1950.0,1950.0,1950s
+35987,Lola Montès,6.8,103,Released,1955-12-23,0,116,0,fr,10.05,"Drama, Romance, History","Florida Films, Gamma Film","France, Germany","German, English, French",1955.0,1950.0,1950s
+43258,Friendly Persuasion,6.529,103,Released,1956-11-25,8000000,137,3000000,en,11.734,"Drama, History, War, Family, Comedy","Allied Artists, B-M Productions",United States of America,English,1956.0,1950.0,1950s
+21564,Human Desire,6.721,102,Released,1954-08-05,0,91,0,en,10.969,"Drama, Romance, Crime",Columbia Pictures,United States of America,English,1954.0,1950.0,1950s
+13457,Magnificent Obsession,6.814,102,Released,1954-08-07,0,108,0,en,8.733,"Drama, Romance",Universal International Pictures,United States of America,"German, English",1954.0,1950.0,1950s
+55192,Tokyo Twilight,7.6,102,Released,1957-04-30,0,141,0,ja,7.884,Drama,Shochiku,Japan,Japanese,1957.0,1950.0,1950s
+1984,1984,6.554,101,Released,1956-03-06,0,90,0,en,9.456,"Science Fiction, Drama","Holiday Film Productions Ltd., Columbia Pictures","United Kingdom, United States of America",English,1956.0,1950.0,1950s
+43360,Le Plaisir,7.732,99,Released,1952-02-29,0,97,0,fr,20.833,"Drama, Comedy, Romance","Stera Films, Compagnie Commerciale Française Cinématographique (CCFC), C.C.F.C",France,French,1952.0,1950.0,1950s
+24003,Clash by Night,6.596,99,Released,1952-05-30,0,105,0,en,8.712,"Drama, Romance","RKO Radio Pictures, Wald/Krasna Productions",United States of America,"English, Italian",1952.0,1950.0,1950s
+31427,Fires on the Plain,7.613,97,Released,1959-11-03,0,105,0,ja,9.489,"Drama, War",Daiei Film,Japan,"Japanese, Tagalog",1959.0,1950.0,1950s
+24774,The Idiot,7.01,97,Released,1951-05-23,0,166,0,ja,8.783,"Drama, Romance",Shochiku,Japan,Japanese,1951.0,1950.0,1950s
+120301,Dos tipos de cuidado,8.188,96,Released,1953-11-05,0,111,0,es,5.284,"Comedy, Drama, Romance, Music","Cinematográfica Atlántida, Estudios Churubusco Azteca",Mexico,Spanish,1953.0,1950.0,1950s
+21490,I Live in Fear,7.274,95,Released,1955-11-22,0,103,0,ja,9.107,Drama,TOHO,Japan,Japanese,1955.0,1950.0,1950s
+43136,Separate Tables,6.832,95,Released,1958-12-18,0,98,0,en,9.663,"Drama, Romance","Norlan Productions, Hecht-Hill-Lancaster Productions, Clifton Productions",United States of America,English,1958.0,1950.0,1950s
+20330,Beyond a Reasonable Doubt,6.923,94,Released,1956-09-13,0,80,0,en,8.104,"Crime, Drama","Bert E. Friedlob Productions, RKO Radio Pictures",United States of America,English,1956.0,1950.0,1950s
+11594,The Hunchback of Notre Dame,6.586,93,Released,1956-12-19,0,115,1000000,fr,12.513,"Drama, History","Panitalia, Paris Film Productions","France, Italy",French,1956.0,1950.0,1950s
+26205,The Desert Fox: The Story of Rommel,6.737,93,Released,1951-10-16,0,88,0,en,10.765,"Action, Drama, History, War",20th Century Fox,United States of America,"German, English",1951.0,1950.0,1950s
+29967,Moonfleet,6.419,93,Released,1955-06-24,0,87,1955000,en,7.734,"Adventure, Drama, History",Metro-Goldwyn-Mayer,United States of America,English,1955.0,1950.0,1950s
+16347,Auntie Mame,7.016,92,Released,1958-12-04,0,143,0,en,11.11,"Comedy, Drama",Warner Bros. Pictures,United States of America,"French, English",1958.0,1950.0,1950s
+38688,Pandora and the Flying Dutchman,6.592,92,Released,1951-04-13,0,122,1500000,en,10.87,"Romance, Drama, Fantasy, Mystery","Romulus Films, Dorkay Productions",United Kingdom,"Catalan, English, Spanish",1951.0,1950.0,1950s
+70555,The Indian Tomb,6.027,91,Released,1959-03-05,0,97,0,de,9.094,"Adventure, Drama, Romance","Critérion Film, Regina Productions, Rizzoli Film, Gloria Film, CCC Filmkunst","France, Germany, Italy",German,1959.0,1950.0,1950s
+45218,The River,7.275,91,Released,1951-09-10,0,99,0,en,4.687,"Drama, Romance",Oriental International Films,"France, India, United States of America","English, Bengali",1951.0,1950.0,1950s
+18644,King Creole,6.462,91,Released,1958-07-02,0,116,0,en,12.759,"Drama, Music, Crime","Paramount, Hal Wallis Productions",United States of America,English,1958.0,1950.0,1950s
+31374,Samurai II: Duel at Ichijoji Temple,7.154,91,Released,1955-07-12,0,103,0,ja,9.02,"Drama, Action, Adventure",TOHO,Japan,Japanese,1955.0,1950.0,1950s
+28577,I Want to Live!,6.956,90,Released,1958-11-18,0,120,0,en,9.377,"Crime, Drama","United Artists, Figaro Incorporated Production",United States of America,English,1958.0,1950.0,1950s
+72083,Death of a Cyclist,7.144,90,Released,1955-09-07,0,88,0,es,6.067,"Crime, Drama, Thriller","Guión PC, Trionfalcine, Cesáreo González","Spain, Italy","English, Spanish",1955.0,1950.0,1950s
+54436,La Pointe Courte,6.85,90,Released,1956-01-04,0,80,0,fr,10.03,"Drama, Romance",Ciné-Tamaris,France,French,1956.0,1950.0,1950s
+4412,Les Misérables,7.011,88,Released,1958-03-12,0,210,0,fr,8.451,"Drama, History","Société Nouvelle Pathé Cinéma, Serena, DEFA, Künstlerische Arbeitsgruppe ''Babelsberg'', P.A.C.","East Germany, France, Italy",French,1958.0,1950.0,1950s
+61988,The Naked Jungle,6.409,88,Released,1954-03-03,0,95,0,en,13.239,"Action, Adventure, Drama, Romance",Paramount,United States of America,English,1954.0,1950.0,1950s
+87561,Song of Love,7.034,88,Released,1950-12-31,0,26,0,fr,11.125,"Drama, Fantasy, Romance",Argos Films,France,No Language,1950.0,1950.0,1950s
+18174,An Inspector Calls,7.267,88,Released,1954-03-16,0,80,0,en,7.685,"Crime, Drama, Mystery, Romance",Watergate,United Kingdom,English,1954.0,1950.0,1950s
+77285,Floating Clouds,7.8,87,Released,1955-01-15,0,123,0,ja,10.935,"Drama, Romance",TOHO,Japan,Japanese,1955.0,1950.0,1950s
+31378,Samurai III: Duel at Ganryu Island,7.259,87,Released,1956-01-03,0,105,0,ja,10.124,"Action, Adventure, Drama, Romance, History",TOHO,Japan,Japanese,1956.0,1950.0,1950s
+15390,Les enfants terribles,6.767,86,Released,1950-03-29,0,105,0,fr,6.077,Drama,Melville Productions,France,"English, French",1950.0,1950.0,1950s
+28894,Rancho Notorious,6.5,86,Released,1952-03-06,0,86,0,en,7.462,"Drama, Western",Fidelity Pictures Corporation,United States of America,English,1952.0,1950.0,1950s
+39940,Picnic,6.4,85,Released,1955-11-18,0,109,0,en,13.701,"Drama, Romance",Columbia Pictures,United States of America,English,1955.0,1950.0,1950s
+917,Mother India,7.2,85,Released,1957-02-13,0,172,0,hi,6.067,Drama,Mehboob Productions,India,Hindi,1957.0,1950.0,1950s
+28433,No Way Out,6.94,83,Released,1950-08-16,0,106,0,en,10.949,"Crime, Drama, Thriller",20th Century Fox,United States of America,English,1950.0,1950.0,1950s
+4460,The Snows of Kilimanjaro,5.898,83,Released,1952-10-08,0,117,0,en,10.962,"Adventure, Romance, Drama",20th Century Fox,United States of America,"English, French, Swahili, Spanish",1952.0,1950.0,1950s
+33218,Daddy Long Legs,6.348,82,Released,1955-05-05,0,126,0,en,7.583,"Drama, Music, Romance",20th Century Fox,United States of America,"English, French",1955.0,1950.0,1950s
+10910,Moulin Rouge,6.738,82,Released,1952-12-23,0,119,1500000,en,11.348,"Drama, Music","United Artists, Romulus Films",United Kingdom,English,1952.0,1950.0,1950s
+39946,The Browning Version,7.652,82,Released,1951-04-06,0,90,0,en,5.598,Drama,Javelin Films,United Kingdom,"English, French, Greek, Latin",1951.0,1950.0,1950s
+40494,Trapeze,6.3,80,Released,1956-05-30,14400000,105,4000000,en,9.731,"Drama, Romance",Joanna Productions,United States of America,"English, Italian",1956.0,1950.0,1950s
+37454,Maigret Sets a Trap,7.038,80,Released,1958-01-29,0,119,0,fr,12.984,"Crime, Drama, Mystery","Jolly Film, Intermondia Films","France, Italy",French,1958.0,1950.0,1950s
+26712,The Enforcer,7.088,80,Released,1951-02-24,2873000,87,1109000,en,6.667,"Drama, Thriller",United States Pictures,United States of America,English,1951.0,1950.0,1950s
+48775,The Killers,6.2,79,Released,1956-01-01,0,19,0,ru,5.213,"Crime, Drama",VGIK,Soviet Union,Russian,1956.0,1950.0,1950s
+36554,The Desert Rats,6.3,79,Released,1953-05-20,0,88,0,en,9.116,"Action, Adventure, Drama, War",20th Century Fox,United States of America,"English, German",1953.0,1950.0,1950s
+43323,Richard III,7.177,79,Released,1955-12-13,0,155,0,en,5.425,"Drama, History","London Films Productions, L.O.P.",United Kingdom,"English, Latin",1955.0,1950.0,1950s
+49781,Story of a Love Affair,6.8,79,Released,1950-11-03,0,98,0,it,6.027,"Crime, Drama, Romance","Fincine, Villani Film",Italy,Italian,1950.0,1950.0,1950s
+42668,Alexander the Great,5.9,78,Released,1956-03-28,0,136,0,en,10.523,"Action, Adventure, Drama, History, War","Rossen Films, C.B. Films S.A., United Artists","Spain, United States of America",English,1956.0,1950.0,1950s
+45213,French Cancan,7.244,78,Released,1955-04-27,0,102,0,fr,9.136,"Romance, Comedy, Drama, Music","Jolly Film, Franco London Films","France, Italy",French,1955.0,1950.0,1950s
+38432,The Tarnished Angels,6.662,77,Released,1957-11-21,0,91,0,en,8.948,Drama,Universal International Pictures,United States of America,English,1957.0,1950.0,1950s
+34667,Nightfall,6.789,76,Released,1956-11-09,0,78,0,en,6.692,"Crime, Drama, Romance, Thriller","Copa Productions, Columbia Pictures",United States of America,English,1956.0,1950.0,1950s
+24508,The Lineup,7.059,76,Released,1958-06-11,0,87,0,en,6.815,"Action, Crime, Drama, Thriller","Pajemer Productions, Columbia Pictures",United States of America,English,1958.0,1950.0,1950s
+54979,Robinson Crusoe,6.112,76,Released,1954-08-05,0,90,350000,en,6.556,"Adventure, Drama","Producciones Tepeyac, Oscar Dancigers Production","Mexico, United States of America","English, Spanish",1954.0,1950.0,1950s
+2363,The Cousins,6.8,76,Released,1959-03-11,0,112,0,fr,6.245,Drama,AJYM-Films,France,"French, German",1959.0,1950.0,1950s
+84079,A Time to Love and a Time to Die,7.283,76,Released,1958-07-09,0,132,0,en,7.739,"Drama, War, Romance",Universal International Pictures,United States of America,English,1958.0,1950.0,1950s
+53879,Love Is a Many-Splendored Thing,6.073,75,Released,1955-08-18,0,102,0,en,7.19,"Drama, Romance",20th Century Fox,United States of America,"Mandarin, English",1955.0,1950.0,1950s
+43370,The Lusty Men,6.54,75,Released,1952-10-24,0,113,0,en,4.716,"Drama, Western","Wald/Krasna Productions, RKO Radio Pictures",United States of America,English,1952.0,1950.0,1950s
+36916,The Men Who Tread on the Tiger's Tail,6.82,75,Released,1952-04-24,0,59,0,ja,8.386,"Drama, Comedy, History, Thriller",TOHO,Japan,Japanese,1952.0,1950.0,1950s
+56435,The Sign of Venus,6.933,75,Released,1955-03-12,0,101,0,it,5.483,"Romance, Comedy, Drama",Titanus,Italy,Italian,1955.0,1950.0,1950s
+5562,Le Beau Serge,7.027,75,Released,1958-06-06,0,98,0,fr,6.056,Drama,"Ajym Films, Coopérative Générale du Cinéma Français",France,French,1958.0,1950.0,1950s
+23620,Salt of the Earth,7.0,74,Released,1954-03-14,0,94,0,en,8.765,"Drama, History","Intl Union of Mine, Mill & Smelter Workers, Independent Production Company (IPC)",United States of America,"English, Spanish",1954.0,1950.0,1950s
+60899,Brink of Life,7.4,74,Released,1958-03-31,0,84,0,sv,6.262,Drama,"Nordisk Tonefilm, Inter-American Productions, Jerome Balsam Films",Sweden,Swedish,1958.0,1950.0,1950s
+38898,Night Train,7.547,74,Released,1959-09-06,0,97,0,pl,4.416,"Mystery, Thriller, Drama","Zespół Filmowy ""Kadr"", WFF Lodz",Poland,Polish,1959.0,1950.0,1950s
+56518,The Flowers of St. Francis,7.169,74,Released,1950-12-15,0,87,0,it,5.783,"Drama, Comedy, History","Rizzoli Film, Cineriz",Italy,"Italian, Latin",1950.0,1950.0,1950s
+43389,Variety Lights,7.2,74,Released,1950-12-06,0,93,0,it,5.378,"Drama, Comedy, Romance",Capitolium,Italy,"English, Italian",1950.0,1950.0,1950s
+39833,Love Me Tender,6.169,74,Released,1956-11-15,9000000,89,1000000,en,7.654,"Drama, Western, Music, Romance",20th Century Fox,United States of America,English,1956.0,1950.0,1950s
+25392,Destination Moon,5.831,74,Released,1950-06-27,5000000,91,592000,en,7.381,"Science Fiction, Drama, Adventure",George Pal Productions,United States of America,English,1950.0,1950.0,1950s
+74122,The Bigamist,6.426,74,Released,1953-12-03,0,80,0,en,7.974,Drama,The Filmakers,United States of America,English,1953.0,1950.0,1950s
+48155,The Big Knife,5.884,73,Released,1955-10-25,0,111,0,en,4.179,"Crime, Drama","The Associates & Aldrich Company, United Artists",United States of America,English,1955.0,1950.0,1950s
+33839,Cheaper by the Dozen,6.308,73,Released,1950-03-31,0,85,0,en,9.124,"Comedy, Drama, Family",20th Century Fox,United States of America,English,1950.0,1950.0,1950s
+43791,The Man Who Never Was,7.11,73,Released,1956-04-03,0,103,0,en,6.606,"Thriller, War, Drama, History",Sumar Productions,United Kingdom,"English, Latin, Spanish, German",1956.0,1950.0,1950s
+32563,The Flame and the Arrow,6.194,72,Released,1950-07-07,0,88,0,en,8.56,"Adventure, Drama, History, Romance","Norma-F.R. Productions, Warner Bros. Pictures",United States of America,English,1950.0,1950.0,1950s
+51044,Carmen Jones,5.931,72,Released,1954-10-28,0,105,750000,en,9.698,"Drama, Romance",Carlyle Productions,United States of America,English,1954.0,1950.0,1950s
+2438,The Country Girl,6.896,72,Released,1954-12-15,0,104,0,en,7.65,"Music, Drama","Paramount, Perlberg-Seaton Productions",United States of America,"Spanish, English",1954.0,1950.0,1950s
+23152,People Will Talk,7.097,72,Released,1951-08-29,0,110,0,en,7.397,"Comedy, Drama, Romance",20th Century Fox,United States of America,"English, Italian",1951.0,1950.0,1950s
+24973,The Egyptian,6.2,71,Released,1954-08-25,15000000,139,5000000,en,9.846,"History, Drama",20th Century Fox,United States of America,"Greek, English",1954.0,1950.0,1950s
+43349,Gate of Hell,7.183,71,Released,1953-10-30,0,86,0,ja,8.844,"Drama, History, Romance",Daiei Film,Japan,Japanese,1953.0,1950.0,1950s
+32690,Scandal,6.986,71,Released,1950-04-30,0,104,0,ja,9.168,Drama,Shochiku,Japan,Japanese,1950.0,1950.0,1950s
+59087,5 Fingers,7.597,71,Released,1952-02-22,0,108,0,en,7.404,"Drama, Thriller",20th Century Fox,United States of America,English,1952.0,1950.0,1950s
+26983,Odds Against Tomorrow,6.627,71,Released,1959-10-15,0,96,0,en,4.347,"Crime, Drama, Thriller","HarBel Productions, United Artists",United States of America,English,1959.0,1950.0,1950s
+46872,The Steel Helmet,6.965,71,Released,1951-01-24,0,85,0,en,5.577,"Action, Drama, War",Deputy Corporation,United States of America,"Korean, English",1951.0,1950.0,1950s
+116690,The Ballad of Narayama,7.458,71,Released,1958-06-01,0,98,0,ja,9.294,Drama,Shochiku,Japan,Japanese,1958.0,1950.0,1950s
+16284,Ice Cold in Alex,7.307,70,Released,1958-06-24,0,125,0,en,9.488,"War, Adventure, Drama",Associated British Picture Corporation,United Kingdom,"English, German",1958.0,1950.0,1950s
+43339,Twenty-Four Eyes,7.783,69,Released,1954-09-15,0,156,0,ja,8.505,Drama,Shochiku,Japan,Japanese,1954.0,1950.0,1950s
+22985,The Prowler,6.906,69,Released,1951-05-25,0,93,0,en,5.323,"Drama, Thriller",Horizon Pictures,United Kingdom,English,1951.0,1950.0,1950s
+42564,Land of the Pharaohs,6.154,68,Released,1955-07-24,0,105,2900000,en,8.582,"Drama, History","Continental Film, Warner Bros. Pictures",United States of America,English,1955.0,1950.0,1950s
+30014,House by the River,6.7,68,Released,1950-03-25,0,88,0,en,5.907,"Crime, Thriller, Drama","Republic Pictures, Fidelity Pictures Corporation",United States of America,English,1950.0,1950.0,1950s
+29106,Whirlpool,6.41,67,Released,1950-01-13,0,98,0,en,7.634,"Drama, Thriller, Crime, Mystery",20th Century Fox,United States of America,English,1950.0,1950.0,1950s
+50011,Look Back in Anger,6.627,67,Released,1959-09-15,0,98,0,en,6.765,Drama,Woodfall Film Productions,United Kingdom,English,1959.0,1950.0,1950s
+44256,Razzia,6.836,67,Released,1955-04-07,0,101,0,fr,7.033,"Crime, Drama","Jad Films, Société Nouvelle des Établissements Gaumont (SNEG), Wager-Film",France,French,1955.0,1950.0,1950s
+19957,Knights of the Round Table,6.0,67,Released,1953-12-22,0,115,0,en,8.986,"Romance, Action, Adventure, Fantasy, Drama","Metro-Goldwyn-Mayer British Studios, Metro-Goldwyn-Mayer",United Kingdom,English,1953.0,1950.0,1950s
+37451,The Inn of the Sixth Happiness,6.856,66,Released,1958-12-11,0,158,0,en,9.062,"War, Drama",20th Century Fox,"United Kingdom, United States of America","Mandarin, English, Italian",1958.0,1950.0,1950s
+43260,Jubal,6.788,66,Released,1956-04-06,0,100,0,en,8.522,"Action, Western, Drama",Columbia Pictures,United States of America,English,1956.0,1950.0,1950s
+37954,The Breaking Point,7.144,66,Released,1950-10-06,0,97,0,en,6.508,"Crime, Drama",Warner Bros. Pictures,United States of America,English,1950.0,1950.0,1950s
+43192,Houdini,6.505,65,Released,1953-07-02,0,106,0,en,6.954,"Drama, Romance, History",Paramount,United States of America,English,1953.0,1950.0,1950s
+76777,Marie-Octobre,7.285,65,Released,1959-04-24,0,95,0,fr,4.441,"Drama, Mystery",Abbey Films,France,French,1959.0,1950.0,1950s
+65550,The Rose Tattoo,7.054,65,Released,1955-12-12,0,117,0,en,6.931,"Drama, Romance",Paramount,United States of America,"English, Italian",1955.0,1950.0,1950s
+46979,Le Amiche,6.808,65,Released,1955-11-18,0,104,0,it,6.865,"Drama, Romance",Trionfalcine,Italy,Italian,1955.0,1950.0,1950s
+17820,Show Boat,6.038,65,Released,1951-07-19,11000000,107,2300000,en,7.04,"Romance, Drama, Family, Music",Metro-Goldwyn-Mayer,United States of America,English,1951.0,1950.0,1950s
+43236,Peyton Place,6.727,64,Released,1957-12-13,0,157,0,en,10.982,"Drama, Romance","Jerry Wald Productions, 20th Century Fox",United States of America,English,1957.0,1950.0,1950s
+1882,The Men,6.961,64,Released,1950-08-25,0,85,0,en,6.705,Drama,Stanley Kramer Productions,United States of America,"English, Spanish",1950.0,1950.0,1950s
+101557,Westward the Women,7.109,64,Released,1951-12-16,0,118,0,en,6.255,"Adventure, Drama, Western",Metro-Goldwyn-Mayer,United States of America,"English, French, Japanese, Italian",1951.0,1950.0,1950s
+33734,Pal Joey,6.32,64,Released,1957-10-25,7000000,111,3000000,en,8.083,"Drama, Music, Romance","Essex Productions, George Sidney Productions, Columbia Pictures",United States of America,English,1957.0,1950.0,1950s
+97211,Dreams,7.2,62,Released,1955-08-22,0,87,0,sv,4.159,"Drama, Romance",Sandrews,Sweden,Swedish,1955.0,1950.0,1950s
+35206,Death in the Garden,6.589,62,Released,1956-09-21,0,105,0,fr,5.196,"Drama, Adventure","Producciones Tepeyac, Dismage","Mexico, France",French,1956.0,1950.0,1950s
+36334,Deadline - U.S.A.,6.774,62,Released,1952-03-14,0,87,0,en,6.829,"Crime, Drama",20th Century Fox,United States of America,"English, Spanish",1952.0,1950.0,1950s
+25633,Party Girl,6.823,62,Released,1958-10-28,2380000,99,1758000,en,5.279,"Crime, Drama, Romance","Euterpe Productions, Metro-Goldwyn-Mayer",United States of America,English,1958.0,1950.0,1950s
+4928,"The World, the Flesh and the Devil",6.282,62,Released,1959-05-01,0,95,0,en,7.472,"Drama, Science Fiction, Romance","HarBel Productions, Sol C. Siegel Productions, Metro-Goldwyn-Mayer",United States of America,"French, English",1959.0,1950.0,1950s
+37635,Witness to Murder,6.153,62,Released,1954-04-15,0,83,0,en,4.966,"Crime, Drama, Thriller","Chester Erskine Productions, United Artists",United States of America,"German, English",1954.0,1950.0,1950s
+56167,The Golden Coach,7.246,61,Released,1952-12-05,0,105,0,en,5.118,"History, Comedy, Drama, Romance","Panaria Film, Delphinus, Hoche Productions","France, Italy",English,1952.0,1950.0,1950s
+35580,The Bridges at Toko-Ri,5.861,61,Released,1954-12-01,0,102,0,en,7.207,"Action, Drama, War, Romance",Perlberg-Seaton Productions,United States of America,English,1954.0,1950.0,1950s
+88395,Violent Summer,7.221,61,Released,1959-11-13,0,94,0,it,5.692,"Drama, Romance, War","Société Générale de Cinématographie (S.G.C.), Titanus","Italy, France",Italian,1959.0,1950.0,1950s
+17761,The High and the Mighty,5.992,59,Released,1954-07-03,0,147,0,en,9.653,"Action, Adventure, Drama, Thriller",Wayne-Fellows Productions,United States of America,English,1954.0,1950.0,1950s
+29381,Caged,7.119,59,Released,1950-05-19,0,96,0,en,10.682,"Crime, Drama",Warner Bros. Pictures,United States of America,English,1950.0,1950.0,1950s
+41053,Pyaasa,7.267,58,Released,1957-02-19,0,146,0,hi,5.914,"Drama, Romance",Guru Dutt Films Pvt. Ltd.,India,Hindi,1957.0,1950.0,1950s
+20531,Early Spring,7.588,58,Released,1956-01-29,0,144,0,ja,6.495,"Drama, Romance",Shochiku,Japan,Japanese,1956.0,1950.0,1950s
+36439,The Unknown Soldier,7.414,58,Released,1955-12-23,0,181,0,fi,3.599,"Drama, War",Suomen Filmiteollisuus,Finland,Finnish,1955.0,1950.0,1950s
+28304,The Furies,7.095,58,Released,1950-08-16,0,109,0,en,4.917,"Drama, Western, Romance","Hal Wallis Productions, Paramount",United States of America,"English, Spanish",1950.0,1950.0,1950s
+88564,Fate of a Man,7.8,58,Released,1959-08-01,0,103,0,ru,6.383,"Drama, War",Mosfilm,Soviet Union,Russian,1959.0,1950.0,1950s
+31555,Pushover,6.319,58,Released,1954-07-21,0,88,0,en,5.874,"Drama, Thriller, Crime",Columbia Pictures,United States of America,English,1954.0,1950.0,1950s
+46189,The Wings of Eagles,6.138,58,Released,1957-01-31,0,110,0,en,6.051,"Drama, War",Metro-Goldwyn-Mayer,United States of America,English,1957.0,1950.0,1950s
+324146,The Poulterer Hawk,7.991,57,Released,1951-01-26,0,103,0,es,3.422,"Drama, Adventure, Comedy",,Mexico,Spanish,1951.0,1950.0,1950s
+39039,Awaara,7.2,57,Released,1951-12-14,0,168,0,hi,7.73,"Drama, Music, Romance","All India Film Corporation, R.K. Films Ltd.",India,Hindi,1951.0,1950.0,1950s
+37305,Pork Chop Hill,6.363,57,Released,1959-05-29,0,98,0,en,6.577,"Drama, History, War",Melville Productions,United States of America,English,1959.0,1950.0,1950s
+28023,Riot in Cell Block 11,6.93,57,Released,1954-02-18,0,80,0,en,4.561,"Crime, Drama",Allied Artists Pictures,United States of America,English,1954.0,1950.0,1950s
+55197,The Flavor of Green Tea Over Rice,7.535,57,Released,1952-10-01,0,115,0,ja,10.494,Drama,Shochiku,Japan,"French, Japanese, Latin",1952.0,1950.0,1950s
+16914,The Cruel Sea,6.982,57,Released,1953-02-24,0,126,0,en,8.263,"Drama, History, War","Ealing Studios, Michael Balcon Productions",United Kingdom,English,1953.0,1950.0,1950s
+43386,Cyrano de Bergerac,6.902,57,Released,1950-11-16,0,113,0,en,8.45,"Adventure, Drama, Romance",Stanley Kramer Productions,United States of America,English,1950.0,1950.0,1950s
+52620,Little Fugitive,6.833,57,Released,1953-10-01,0,80,30000,en,5.577,"Drama, Family",Little Fugitive Production Company,United States of America,English,1953.0,1950.0,1950s
+53712,A Kiss Before Dying,6.304,56,Released,1956-04-20,0,94,0,en,7.98,"Crime, Mystery, Thriller, Drama","United Artists, Crown Productions",United States of America,English,1956.0,1950.0,1950s
+57969,The Railroad Man,7.8,56,Released,1956-11-21,0,115,0,it,4.727,Drama,"ENIC, Ponti-De Laurentiis Cinematografica",Italy,Italian,1956.0,1950.0,1950s
+39284,To Joy,7.0,56,Released,1950-02-20,0,98,0,sv,5.675,"Drama, Romance, Music",SF Studios,Sweden,Swedish,1950.0,1950.0,1950s
+20942,House of Bamboo,6.188,56,Released,1955-07-01,1700000,102,1380000,en,6.923,"Crime, Drama",20th Century Fox,United States of America,"English, Japanese",1955.0,1950.0,1950s
+16514,To Hell and Back,6.564,55,Released,1955-09-22,0,106,0,en,9.98,"Action, Romance, Drama, History, War",Universal International Pictures,United States of America,English,1955.0,1950.0,1950s
+39834,Violent Saturday,6.8,55,Released,1955-04-01,0,90,0,en,6.523,"Drama, Crime",20th Century Fox,United States of America,"English, German",1955.0,1950.0,1950s
+27061,Two Men in Manhattan,6.4,55,Released,1959-10-16,0,84,0,fr,2.474,"Crime, Drama, Thriller","Belfort Films, Alter Films",France,"French, English",1959.0,1950.0,1950s
+69544,Waiting Women,6.556,54,Released,1952-11-03,0,107,0,sv,5.133,"Drama, Comedy",SF Studios,Sweden,"French, Swedish",1952.0,1950.0,1950s
+434966,Maigret and the St. Fiacre Case,7.009,54,Released,1959-09-02,0,98,0,fr,3.709,"Drama, Mystery, Thriller","Pretoria Film, Filmsonor, Intermondia Films, Titanus, Cinétel","Italy, France",French,1959.0,1950.0,1950s
+42502,The Brute,6.898,54,Released,1953-02-05,0,81,0,es,4.514,"Drama, Romance",Internacional Cinematográfica,Mexico,Spanish,1953.0,1950.0,1950s
+40577,Island in the Sky,6.1,54,Released,1953-09-05,0,109,0,en,6.923,"Adventure, Drama",Wayne-Fellows Productions,United States of America,English,1953.0,1950.0,1950s
+46492,Sound of the Mountain,7.3,53,Released,1954-01-15,0,96,0,ja,6.689,Drama,TOHO,Japan,Japanese,1954.0,1950.0,1950s
+42567,David and Bathsheba,5.84,53,Released,1951-08-10,0,123,2170000,en,8.615,"Drama, Romance, History",20th Century Fox,United States of America,English,1951.0,1950.0,1950s
+17720,Dunkirk,6.7,53,Released,1958-03-20,0,134,0,en,13.045,"Drama, War","Ealing Studios, Metro-Goldwyn-Mayer",United Kingdom,English,1958.0,1950.0,1950s
+58513,The Beauty of the Devil,7.4,52,Released,1950-03-17,0,96,0,fr,6.24,"Comedy, Drama, Fantasy","Franco London Films, Universalia Film, ENIC, Cohen Media Group",France,French,1950.0,1950.0,1950s
+76772,Deadlier Than the Male,7.221,52,Released,1956-04-13,0,113,0,fr,5.087,"Drama, Thriller","Société Nouvelle Pathé Cinéma, Les Films Agiman",France,French,1956.0,1950.0,1950s
+61370,Men in War,6.731,52,Released,1957-06-07,0,102,0,en,5.845,"Action, Drama, War",Security Pictures,United States of America,English,1957.0,1950.0,1950s
+43350,Lili,6.692,52,Released,1953-03-10,0,82,0,en,10.242,"Drama, Family, Music, Romance","Loew's Incorporated, Metro-Goldwyn-Mayer",United States of America,English,1953.0,1950.0,1950s
+47555,Flying Leathernecks,6.069,51,Released,1951-08-28,0,102,0,en,6.885,"Action, Drama, War",RKO Radio Pictures,United States of America,English,1951.0,1950.0,1950s
+28434,The House on Telegraph Hill,6.373,51,Released,1951-05-12,0,93,0,en,3.952,"Drama, Mystery, Thriller",20th Century Fox,United States of America,English,1951.0,1950.0,1950s
+46043,Miss Oyu,7.167,51,Released,1951-06-22,0,94,0,ja,4.72,"Drama, Romance",Daiei Film,Japan,Japanese,1951.0,1950.0,1950s
+64782,A Lesson in Love,6.87,50,Released,1954-10-04,0,96,0,sv,4.882,"Drama, Comedy, Romance",SF Studios,Sweden,"Danish, Swedish",1954.0,1950.0,1950s
+43882,No Highway,6.9,50,Released,1951-06-28,0,98,0,en,3.553,Drama,20th Century Fox,"United Kingdom, United States of America",English,1951.0,1950.0,1950s
+36656,The Damned Don't Cry,7.163,49,Released,1950-05-13,0,103,0,en,4.549,"Drama, Romance, Crime",Warner Bros. Pictures,United States of America,English,1950.0,1950.0,1950s
+49340,Two Men and a Wardrobe,6.4,48,Released,1958-04-22,0,15,0,pl,2.356,Drama,,Poland,Polish,1958.0,1950.0,1950s
+43051,Al Capone,6.573,48,Released,1959-03-25,2500000,104,1000000,en,7.069,"Action, Adventure, Crime, Drama",Allied Artists Pictures,United States of America,"English, German",1959.0,1950.0,1950s
+51619,The Sound Barrier,6.521,48,Released,1952-10-10,0,118,0,en,5.432,"Drama, Romance, War",London Films Productions,United Kingdom,English,1952.0,1950.0,1950s
+93863,The Lady Without Camelias,6.673,48,Released,1953-02-27,0,97,0,it,4.045,Drama,"Produzioni D. Forges Davanzati, ENIC",Italy,Italian,1953.0,1950.0,1950s
+37637,There's Always Tomorrow,7.104,48,Released,1956-01-08,0,84,0,en,3.977,"Drama, Romance",Universal International Pictures,United States of America,"Spanish, English",1956.0,1950.0,1950s
+1920,Crime of Passion,6.298,47,Released,1956-12-28,0,83,0,en,6.004,"Crime, Drama, Thriller","Robert Goldstein Productions, United Artists",United States of America,English,1956.0,1950.0,1950s
+27999,The Killer is Loose,6.6,47,Released,1956-02-03,0,73,0,en,4.048,"Drama, Thriller, Crime","Crown Productions, United Artists",United States of America,English,1956.0,1950.0,1950s
+4956,Christine,6.255,47,Released,1958-12-19,0,100,0,fr,5.375,"Drama, Romance","Play Art, Spéva Films, Rizzoli Film","France, Italy",French,1958.0,1950.0,1950s
+4955,Girls in Uniform,5.936,47,Released,1958-07-07,0,95,0,de,5.251,Drama,"Productions Emile Natan, Les Films Modernes, CCC Filmkunst","France, Germany",German,1958.0,1950.0,1950s
+36373,M,6.149,47,Released,1951-03-01,0,88,0,en,3.932,"Crime, Drama, Thriller","Superior Pictures, Columbia Pictures",United States of America,English,1951.0,1950.0,1950s
+56156,The Last Hurrah,7.128,47,Released,1958-12-31,0,117,0,en,8.648,Drama,Columbia Pictures,United States of America,English,1958.0,1950.0,1950s
+43322,A Generation,6.787,47,Released,1955-01-26,0,87,0,pl,5.281,"War, Drama",WFF Wroclaw,Poland,Polish,1955.0,1950.0,1950s
+15382,White Mane,6.6,46,Released,1953-03-31,0,41,0,fr,5.25,"Drama, Family",Films Montsouris,France,French,1953.0,1950.0,1950s
+23097,Hell and High Water,6.109,46,Released,1954-02-06,0,103,1870000,en,5.529,"Action, War, Adventure, Drama",20th Century Fox,United States of America,English,1954.0,1950.0,1950s
+28290,The Man in the Gray Flannel Suit,6.8,46,Released,1956-04-12,0,153,0,en,10.084,Drama,20th Century Fox,United States of America,"German, English, Italian",1956.0,1950.0,1950s
+44940,Hell Drivers,6.717,46,Released,1957-07-23,0,108,0,en,8.406,"Crime, Drama, Thriller",The Rank Organisation,United Kingdom,English,1957.0,1950.0,1950s
+43256,Autumn Leaves,7.076,46,Released,1956-08-01,0,107,0,en,4.48,"Drama, Mystery, Romance",Columbia Pictures,United States of America,English,1956.0,1950.0,1950s
+73907,The Purple Plain,6.404,46,Released,1954-09-14,0,98,2000000,en,6.653,"Drama, Adventure, War",Two Cities Films,United Kingdom,"Burmese, English",1954.0,1950.0,1950s
+37329,The Baron of Arizona,6.9,46,Released,1950-03-04,0,97,0,en,3.269,"Crime, Drama, Western, Romance",Deputy Corporation,United States of America,English,1950.0,1950.0,1950s
+27045,The Crimson Kimono,6.767,45,Released,1959-10-21,0,82,0,en,5.227,"Crime, Drama, Mystery, Romance","Globe Enterprises, Columbia Pictures",United States of America,"Japanese, English",1959.0,1950.0,1950s
+17591,The Battle of the River Plate,6.1,45,Released,1956-10-30,0,119,0,en,9.994,"Drama, History, War",The Archers,United Kingdom,"English, Spanish, German",1956.0,1950.0,1950s
+35129,Edge of the City,7.233,45,Released,1957-01-04,0,85,0,en,5.869,Drama,"David Susskind Productions, Jonathan Productions, Metro-Goldwyn-Mayer",United States of America,English,1957.0,1950.0,1950s
+66035,The Kentuckian,5.744,45,Released,1955-07-22,0,104,0,en,8.571,"Drama, Western","Hecht-Lancaster Productions, United Artists",United States of America,English,1955.0,1950.0,1950s
+65488,Raintree County,6.222,45,Released,1957-12-20,9080000,188,5474000,en,5.732,"Drama, Romance, History",Metro-Goldwyn-Mayer,United States of America,English,1957.0,1950.0,1950s
+25914,The Fastest Gun Alive,6.789,45,Released,1956-07-12,0,89,0,en,11.262,"Drama, Western",Metro-Goldwyn-Mayer,United States of America,English,1956.0,1950.0,1950s
+43336,Executive Suite,6.989,44,Released,1954-04-30,0,104,0,en,5.678,Drama,Metro-Goldwyn-Mayer,United States of America,English,1954.0,1950.0,1950s
+91426,Princess Yang Kwei Fei,7.0,44,Released,1955-05-03,0,98,0,ja,6.154,"Romance, Drama, History","Shaw and Sons, Daiei Film","Hong Kong, Japan",Japanese,1955.0,1950.0,1950s
+57575,The Last Time I Saw Paris,6.1,44,Released,1954-11-18,4940000,116,1960000,en,9.084,"Drama, Romance",Metro-Goldwyn-Mayer,"United States of America, France","English, Hungarian",1954.0,1950.0,1950s
+46363,The Story of Vickie,6.932,44,Released,1954-12-15,0,103,0,de,5.811,"Drama, History, Comedy, Romance",Erma-Filmproduktionsgesellschaft,Austria,German,1954.0,1950.0,1950s
+80255,A Farewell to Arms,5.648,44,Released,1957-12-14,20000000,152,4100000,en,8.845,"Drama, Romance, War",Selznick International Pictures,United States of America,"German, English",1957.0,1950.0,1950s
+68850,Bitter Victory,6.216,44,Released,1957-08-28,0,102,0,en,5.518,"Drama, War","Robert Laffont Productions, Transcontinental Films, Columbia Pictures","United States of America, France","Arabic, German, English",1957.0,1950.0,1950s
+25726,Cry Danger,6.773,44,Released,1951-02-23,0,79,0,en,4.483,"Crime, Drama, Thriller",RKO Radio Pictures,United States of America,English,1951.0,1950.0,1950s
+25738,He Ran All the Way,7.216,44,Released,1951-06-20,0,77,0,en,4.538,"Crime, Drama, Thriller",Roberts Pictures Inc.,United States of America,English,1951.0,1950.0,1950s
+66966,Love Is My Profession,6.602,44,Released,1958-09-17,0,105,750000,fr,4.987,"Romance, Drama, Crime","CEI Incom, Union Cinématographique Lyonnaise (UCIL), Iéna Productions","France, Italy",French,1958.0,1950.0,1950s
+45991,A Geisha,7.545,44,Released,1953-08-12,0,85,0,ja,6.269,Drama,Daiei Film,Japan,Japanese,1953.0,1950.0,1950s
+28955,First Man into Space,5.0,43,Released,1959-02-27,0,77,0,en,4.546,"Drama, Horror, Science Fiction",Amalgamated Productions,United Kingdom,English,1959.0,1950.0,1950s
+34623,Young Man with a Horn,6.2,43,Released,1950-03-01,0,113,0,en,5.227,"Drama, Music, Romance",Warner Bros. Pictures,United States of America,English,1950.0,1950.0,1950s
+31293,Love in the City,6.442,43,Released,1953-11-27,0,115,0,it,5.513,"Drama, Romance",Faro Film,Italy,Italian,1953.0,1950.0,1950s
+18904,A Summer Place,6.512,43,Released,1959-11-18,0,130,0,en,5.962,"Drama, Romance",Warner Bros. Pictures,United States of America,English,1959.0,1950.0,1950s
+18650,Miss Julie,6.593,43,Released,1951-06-28,0,90,0,sv,3.535,"Drama, Romance",Sandrews,Sweden,Swedish,1951.0,1950.0,1950s
+18535,Loving You,6.2,43,Released,1957-07-09,0,101,0,en,5.003,"Drama, Music, Romance",Paramount,United States of America,English,1957.0,1950.0,1950s
+19368,Thunder Road,6.321,43,Released,1958-05-10,0,92,0,en,6.934,"Drama, Action, Thriller",D.R.M. Productions,United States of America,English,1958.0,1950.0,1950s
+43228,I Was a Teenage Werewolf,4.698,43,Released,1957-06-19,2000000,76,82000,en,7.802,"Drama, Fantasy, Horror, Science Fiction","Sunset Productions, American International Pictures",United States of America,English,1957.0,1950.0,1950s
+74585,Indiscretion of an American Wife,5.779,43,Released,1953-02-14,0,63,0,it,5.414,"Drama, Romance","Selznick Releasing Organization, Produzioni De Sica, Columbia Pictures","Italy, United States of America","English, Italian, French, German",1953.0,1950.0,1950s
+67736,Thérèse Raquin,6.5,42,Released,1953-11-06,0,106,0,fr,8.355,"Thriller, Drama, Crime, Romance","Paris Films Productions, Lux Film","France, Italy","French, Italian",1953.0,1950.0,1950s
+63096,Tea and Sympathy,7.2,42,Released,1956-09-27,0,123,0,en,10.41,Drama,Metro-Goldwyn-Mayer,United States of America,English,1956.0,1950.0,1950s
+84508,The Ghost of Yotsuya,6.8,42,Released,1959-07-01,0,76,0,ja,4.086,"Horror, Drama",Shintoho Company,Japan,Japanese,1959.0,1950.0,1950s
+167520,La vida no vale nada,8.3,42,Released,1955-05-04,0,100,0,es,3.384,Drama,Tepeyac S.A.,Mexico,Spanish,1955.0,1950.0,1950s
+40683,Operation Pacific,6.119,42,Released,1951-01-27,0,111,0,en,6.008,"Drama, Action, War",Warner Bros. Pictures,United States of America,English,1951.0,1950.0,1950s
+36459,Man in the Shadow,6.821,42,Released,1957-12-12,0,80,0,en,3.826,"Drama, Thriller, Western",Universal International Pictures,United States of America,English,1957.0,1950.0,1950s
+16912,The Colditz Story,6.7,42,Released,1955-01-25,0,94,0,en,6.776,"War, Drama",Ivan Foxwell Productions,United Kingdom,"German, English, French, Polish",1955.0,1950.0,1950s
+10626,The Captain from Kopenick,7.122,41,Released,1956-08-15,0,93,0,de,5.182,"Comedy, Drama",Real-Film GmbH,Germany,German,1956.0,1950.0,1950s
+57993,The Mountain,6.854,41,Released,1956-05-31,0,105,0,en,6.088,"Adventure, Drama",Paramount,United States of America,English,1956.0,1950.0,1950s
+43112,Tiger Bay,7.207,41,Released,1959-03-01,0,105,0,en,6.764,"Thriller, Crime, Drama",Independent Artists,United Kingdom,"English, Polish, Spanish",1959.0,1950.0,1950s
+82046,The Count of Monte Cristo,7.0,41,Released,1954-01-14,0,183,0,fr,5.811,"Adventure, Drama, Romance","Fono Roma, La Société des Films Sirius, Les Productions Jacques Roitfeld","Italy, France",French,1954.0,1950.0,1950s
+16939,Last Holiday,7.3,40,Released,1950-05-15,0,88,0,en,8.862,"Comedy, Drama","Watergate, Associated British Picture Corporation",United Kingdom,English,1950.0,1950.0,1950s
+61934,The Long Gray Line,6.875,40,Released,1955-02-09,0,138,0,en,7.637,"Comedy, Drama","Rota Productions, Columbia Pictures",United States of America,English,1955.0,1950.0,1950s
+40633,Love Me or Leave Me,6.7,40,Released,1955-05-26,0,122,0,en,4.369,"Drama, Music, Romance",Metro-Goldwyn-Mayer,United States of America,English,1955.0,1950.0,1950s
+86782,Patterns,7.238,40,Released,1956-03-27,0,83,0,en,5.111,Drama,"Jed Harris, Michael Myerberg",United States of America,English,1956.0,1950.0,1950s
+43111,The Young Philadelphians,7.5,40,Released,1959-05-21,0,136,0,en,7.246,Drama,Warner Bros. Pictures,United States of America,English,1959.0,1950.0,1950s
+46681,Terror in a Texas Town,6.775,40,Released,1958-09-01,0,81,0,en,4.537,"Action, Western, Drama","Seltzer Films, United Artists",United States of America,"English, Spanish",1958.0,1950.0,1950s
+25728,The Mob,6.613,40,Released,1951-09-07,0,87,0,en,8.728,"Crime, Drama, Thriller",Columbia Pictures,United States of America,English,1951.0,1950.0,1950s
+30323,No desearás la mujer de tu hijo,7.744,39,Released,1950-05-18,0,113,0,es,2.621,Drama,Producciones Rodríguez Hermanos,Mexico,Spanish,1950.0,1950.0,1950s
+30637,Corridors of Blood,6.087,39,Released,1958-12-01,0,86,146000,en,3.342,"Drama, Horror, Crime","Producers Associates, Amalgamated Productions",United Kingdom,English,1958.0,1950.0,1950s
+52726,Gervaise,6.859,39,Released,1956-09-05,0,112,0,fr,5.352,"Romance, Drama","Cino del Duca, Agnès Delahaie Productions, Silver Films, Compagnie Industrielle et Commerciale Cinématographique (CICC)",France,French,1956.0,1950.0,1950s
+111390,Stars in My Crown,6.91,39,Released,1950-05-11,0,89,0,en,6.332,"Drama, Family, Western",Metro-Goldwyn-Mayer,United States of America,English,1950.0,1950.0,1950s
+29377,Blood Alley,5.91,39,Released,1955-10-01,0,110,0,en,6.463,"Adventure, Action, Thriller, Drama","Batjac Productions, Warner Bros. Pictures",United States of America,English,1955.0,1950.0,1950s
+36521,Plunder Road,6.934,38,Released,1957-12-05,0,72,0,en,3.683,"Crime, Drama",Regal Films,United States of America,English,1957.0,1950.0,1950s
+38751,The Man Who Cheated Himself,6.118,38,Released,1950-12-26,0,81,0,en,4.355,"Crime, Drama, Mystery, Thriller",Jack M. Warner Productions,United States of America,English,1950.0,1950.0,1950s
+41018,Man in the Attic,5.697,38,Released,1953-12-23,0,82,0,en,4.837,"Crime, Drama, Mystery, Thriller","Panoramic Productions, Leonard Goldstein",United States of America,English,1953.0,1950.0,1950s
+41503,Three Coins in the Fountain,5.961,38,Released,1954-05-01,0,102,0,en,6.645,"Drama, Romance",20th Century Fox,United States of America,"English, Italian",1954.0,1950.0,1950s
+73492,Outrage,6.605,38,Released,1950-09-27,0,75,0,en,7.152,"Crime, Drama",The Filmakers,United States of America,English,1950.0,1950.0,1950s
+43338,Illusion Travels by Streetcar,6.368,38,Released,1954-03-10,0,90,0,es,3.765,"Adventure, Comedy, Drama",Clasa Films Mundiales,Mexico,Spanish,1954.0,1950.0,1950s
+104607,Main Street,7.408,38,Released,1956-10-26,0,98,0,es,3.333,Drama,"Play Art, Ibéria Films, Guión PC, Suevia Films","Spain, France",Spanish,1956.0,1950.0,1950s
+40578,The Sea Chase,6.1,38,Released,1955-06-04,6000000,117,0,en,5.068,"War, Drama",Warner Bros. Pictures,United States of America,English,1955.0,1950.0,1950s
+118910,The Court-Martial of Billy Mitchell,6.7,37,Released,1955-12-31,0,100,0,en,4.514,"Drama, War",Warner Bros. Pictures,United States of America,English,1955.0,1950.0,1950s
+64735,The One That Got Away,7.0,37,Released,1957-11-22,0,111,0,en,7.542,"Drama, War","Julian Wintle Productions, The Rank Organisation",United Kingdom,"German, English",1957.0,1950.0,1950s
+64866,Tonka,6.292,37,Released,1958-12-25,0,98,0,en,4.733,"Adventure, Drama, Family, Western",,United States of America,English,1958.0,1950.0,1950s
+4933,The Buccaneer,6.3,37,Released,1958-12-11,0,119,0,en,6.213,"Adventure, Drama, War, History",Paramount,United States of America,English,1958.0,1950.0,1950s
+65590,The Barbarian and the Geisha,6.0,37,Released,1958-09-30,0,105,0,en,4.556,"Drama, Romance",20th Century Fox,United States of America,"English, Japanese",1958.0,1950.0,1950s
+126124,Desistfilm,5.459,37,Released,1954-01-01,0,7,120,en,2.251,Drama,,United States of America,No Language,1954.0,1950.0,1950s
+109539,The Sun Shines Bright,6.459,37,Released,1953-05-02,0,102,0,en,5.444,"Comedy, Drama","Argosy Pictures, Republic Pictures",United States of America,"German, English",1953.0,1950.0,1950s
+36331,Dark City,6.527,37,Released,1950-10-17,0,98,0,en,6.028,"Romance, Crime, Drama, Mystery","Paramount, Hal Wallis Productions",United States of America,English,1950.0,1950.0,1950s
+80470,The Lovers of Montparnasse,7.1,37,Released,1958-04-04,0,108,0,fr,6.108,"Romance, Drama, History","Produzione Pallavicini, Franco London Films, Astra Cinematografica","France, Italy",French,1958.0,1950.0,1950s
+82113,A Day in Court,6.581,37,Released,1954-01-28,0,97,0,it,3.043,"Comedy, Drama","Excelsa Film, Documento Film, Minerva Film",Italy,Italian,1954.0,1950.0,1950s
+104141,The Lamp,5.919,37,Released,1959-01-01,0,8,0,pl,2.102,Drama,PWSFTviT,Poland,No Language,1959.0,1950.0,1950s
+54970,Spring on Zarechnaya Street,7.4,37,Released,1956-11-26,0,96,0,ru,3.522,"Drama, Romance",Odessa Film Studio,Soviet Union,Russian,1956.0,1950.0,1950s
+54139,Fourteen Hours,7.095,37,Released,1951-04-01,0,92,0,en,5.318,"Drama, Thriller",20th Century Fox,United States of America,English,1951.0,1950.0,1950s
+43138,The Brothers Karamazov,6.595,37,Released,1958-02-20,0,145,0,en,7.202,"Drama, Romance","Metro-Goldwyn-Mayer, Avon Productions",United States of America,"Russian, English, Polish",1958.0,1950.0,1950s
+40767,No Man of Her Own,6.946,37,Released,1950-02-21,0,98,0,en,4.324,Drama,Paramount,United States of America,English,1950.0,1950.0,1950s
+43102,Dangerous Liaisons,6.608,37,Released,1959-09-09,0,106,0,fr,3.779,"Drama, Romance",Les Films Marceau-Cocinor,"France, Italy",French,1959.0,1950.0,1950s
+43396,Union Station,6.306,36,Released,1950-10-04,0,81,0,en,5.193,"Drama, Thriller, Crime",Paramount,United States of America,English,1950.0,1950.0,1950s
+60938,Time Without Pity,6.681,36,Released,1957-03-21,0,88,0,en,3.61,"Crime, Drama, Mystery, Thriller",Harlequin Productions Ltd,United Kingdom,English,1957.0,1950.0,1950s
+44902,Footsteps in the Fog,7.167,36,Released,1955-09-14,0,90,0,en,4.634,"Drama, Thriller",Frankovich Productions,United Kingdom,English,1955.0,1950.0,1950s
+27543,The Sound of Fury,6.431,36,Released,1950-12-12,0,85,0,en,3.038,"Action, Drama, Thriller, Crime",Robert Stillman Productions,United States of America,English,1950.0,1950.0,1950s
+37311,Band of Angels,6.114,36,Released,1957-08-03,2500000,125,0,en,6.835,"Romance, Drama",Warner Bros. Pictures,United States of America,English,1957.0,1950.0,1950s
+43333,Désirée,6.639,36,Released,1954-11-16,0,110,0,en,6.578,"Drama, Romance",20th Century Fox,United States of America,"English, Swedish",1954.0,1950.0,1950s
+58926,Speaking of Murder,6.361,36,Released,1957-04-12,0,85,0,fr,3.692,"Crime, Drama, Thriller","Société Nouvelle des Établissements Gaumont (SNEG), Cité Films",France,French,1957.0,1950.0,1950s
+43226,The Mysterians,6.3,36,Released,1957-12-28,0,89,0,ja,5.243,"Science Fiction, Action, Drama, Thriller, War",TOHO,Japan,Japanese,1957.0,1950.0,1950s
+53714,Another Man's Poison,6.7,36,Released,1951-11-20,0,90,0,en,2.651,"Crime, Drama, Thriller",Angel Productions,United Kingdom,English,1951.0,1950.0,1950s
+54541,Zero Hour!,6.777,35,Released,1957-11-13,0,81,0,en,5.504,"Drama, Thriller","Carmel Productions, Bartlett-Champion Productions, Delta Enterprises Inc",United States of America,English,1957.0,1950.0,1950s
+158693,Rome 11:00,7.7,35,Released,1952-02-27,0,105,0,it,3.487,Drama,"Transcontinental Films, Titanus","France, Italy",Italian,1952.0,1950.0,1950s
+90770,The Vanquished,6.357,35,Released,1953-10-22,0,113,0,it,5.911,Drama,"Film Costellazione, Société Générale de Cinématographie (S.G.C.)","France, Italy","French, English, Italian",1953.0,1950.0,1950s
+46741,The Forty-First,6.9,35,Released,1956-10-15,0,88,0,ru,3.263,"Drama, Romance, War",Mosfilm,Soviet Union,Russian,1956.0,1950.0,1950s
+314097,Los hijos de María Morales,6.9,35,Released,1952-08-13,0,114,0,es,2.053,"Drama, Comedy",Producciones Dyana,Mexico,Spanish,1952.0,1950.0,1950s
+43234,Man of a Thousand Faces,6.914,35,Released,1957-08-15,0,122,0,en,5.793,Drama,Universal International Pictures,United States of America,"English, Mandarin",1957.0,1950.0,1950s
+44655,Susana,6.6,35,Released,1951-04-11,0,86,0,es,2.44,Drama,Internacional Cinematográfica,Mexico,Spanish,1951.0,1950.0,1950s
+85783,The Star,7.3,35,Released,1952-12-11,0,89,0,en,2.687,"Drama, Romance",Bert E. Friedlob Productions,United States of America,English,1952.0,1950.0,1950s
+69784,Anne of the Indies,6.414,35,Released,1951-10-18,0,81,0,en,5.096,"Adventure, Action, Drama",20th Century Fox,United States of America,English,1951.0,1950.0,1950s
+107592,The Catered Affair,7.029,34,Released,1956-06-14,0,92,0,en,6.246,"Comedy, Drama, Romance",Metro-Goldwyn-Mayer,United States of America,English,1956.0,1950.0,1950s
+53156,Elena and Her Men,5.897,34,Released,1956-09-12,0,95,0,fr,2.632,"Drama, Comedy, Romance","Electra Compagnia Cinematografica, Franco London Films, Les Films Gibé","France, Italy",French,1956.0,1950.0,1950s
+40165,Salome,5.7,34,Released,1953-03-24,0,103,0,en,8.882,"Drama, Romance","Columbia Pictures, The Beckworth Corporation",United States of America,"Italian, English",1953.0,1950.0,1950s
+57628,The Path of Hope,7.6,34,Released,1950-11-22,0,100,0,it,2.495,Drama,Lux Film,Italy,Italian,1950.0,1950.0,1950s
+85747,Sunday in August,6.6,34,Released,1950-03-07,0,75,0,it,2.422,"Comedy, Drama","Fincine, Colonna Film",Italy,Italian,1950.0,1950.0,1950s
+4300,The Witches of Salem,7.206,34,Released,1957-04-26,0,145,0,fr,5.37,"Drama, History","Les Films Borderie, Compagnie Industrielle et Commerciale Cinématographique (CICC), Pathé Consortium Cinéma, DEFA","East Germany, France",French,1957.0,1950.0,1950s
+281661,Casino Royale,5.25,34,Released,1954-10-21,0,50,0,en,3.118,Drama,CBS Studios,United States of America,English,1954.0,1950.0,1950s
+37198,Inferno,6.273,33,Released,1953-08-12,0,83,1055000,en,4.283,"Romance, Thriller, Crime, Drama",20th Century Fox,United States of America,English,1953.0,1950.0,1950s
+50231,The FBI Story,6.1,33,Released,1959-10-01,0,149,0,en,4.871,"Drama, Crime",Warner Bros. Pictures,United States of America,English,1959.0,1950.0,1950s
+45590,There Will Be No Leave Today,5.682,33,Released,1958-12-14,0,46,0,ru,1.916,Drama,VGIK,Soviet Union,Russian,1958.0,1950.0,1950s
+94135,Yesterday's Enemy,7.121,33,Released,1959-09-10,0,95,0,en,2.883,"Drama, War",Hammer Film Productions,United Kingdom,English,1959.0,1950.0,1950s
+78852,Nineteen Eighty-Four,7.6,33,Released,1954-12-12,0,107,0,en,6.226,"Drama, Science Fiction, TV Movie",BBC,United Kingdom,English,1954.0,1950.0,1950s
+56597,Only the Valiant,6.3,33,Released,1951-04-13,0,105,0,en,4.197,"Action, Adventure, Drama, Western",William Cagney Productions,United States of America,English,1951.0,1950.0,1950s
+41611,Jeopardy,6.545,33,Released,1953-03-30,0,69,0,en,3.488,"Crime, Drama, Thriller",Metro-Goldwyn-Mayer,United States of America,"English, Spanish",1953.0,1950.0,1950s
+48481,Five,6.485,33,Released,1951-04-25,0,93,0,en,3.358,"Science Fiction, Drama",Arch Oboler Productions,United States of America,English,1951.0,1950.0,1950s
+43340,Young at Heart,6.091,33,Released,1954-12-01,0,117,0,en,5.143,"Romance, Drama, Music",Arwin Productions,United States of America,English,1954.0,1950.0,1950s
+23102,The Pride and the Passion,6.1,33,Released,1957-07-10,0,132,0,en,9.342,"Adventure, Action, Drama, History",Stanley Kramer Productions,United States of America,"Spanish, English",1957.0,1950.0,1950s
+86608,Track of the Cat,5.6,33,Released,1954-11-19,0,102,0,en,5.282,"Drama, Western","Wayne-Fellows Productions, Warner Bros. Pictures",United States of America,English,1954.0,1950.0,1950s
+47184,Repast,7.409,33,Released,1951-11-23,0,97,0,ja,3.776,Drama,TOHO,Japan,Japanese,1951.0,1950.0,1950s
+86664,Crazed Fruit,7.3,33,Released,1956-07-12,0,86,0,ja,6.358,"Romance, Drama",Nikkatsu Corporation,Japan,Japanese,1956.0,1950.0,1950s
+43342,Donovan's Brain,6.197,33,Released,1953-09-30,0,83,0,en,4.741,"Drama, Horror, Science Fiction",Dowling Productions,United States of America,English,1953.0,1950.0,1950s
+63858,All I Desire,7.121,33,Released,1953-07-03,0,80,0,en,4.89,"Drama, Romance",Universal International Pictures,United States of America,English,1953.0,1950.0,1950s
+37911,5 Against the House,6.132,33,Released,1955-06-10,0,84,0,en,6.343,"Drama, Thriller, Crime","Dayle, Columbia Pictures",United States of America,"Spanish, English",1955.0,1950.0,1950s
+41293,Tailored gentleman,6.8,32,Released,1954-09-01,0,100,0,es,3.976,"Comedy, Drama",POSA Films,Mexico,Spanish,1954.0,1950.0,1950s
+788985,DS-70 nevyjíždí,6.016,32,Released,1951-11-09,0,0,0,cs,2.671,Drama,Československý státní film,Czechoslovakia,Czech,1951.0,1950.0,1950s
+75012,Three Violent People,6.297,32,Released,1956-12-01,0,100,0,en,6.616,"Drama, Western",Paramount,United States of America,English,1956.0,1950.0,1950s
+47739,Illegal,6.7,32,Released,1955-10-09,0,88,0,en,4.272,"Crime, Drama, Thriller",Warner Bros. Pictures,United States of America,English,1955.0,1950.0,1950s
+22334,Chase a Crooked Shadow,6.984,32,Released,1958-01-16,0,87,0,en,4.412,"Mystery, Drama, Thriller",Associated Dragon,United Kingdom,English,1958.0,1950.0,1950s
+63618,The Left Hand of God,6.2,32,Released,1955-09-02,4000000,87,1785000,en,5.16,"Adventure, Drama, Western",20th Century Fox,United States of America,English,1955.0,1950.0,1950s
+150630,When Angels Fall,6.406,32,Released,1959-12-31,0,21,0,pl,3.578,Drama,Państwowa Wyższa Szkoła Filmowa Telewizyjna i Teatralna (Łódź),Poland,Polish,1959.0,1950.0,1950s
+77980,Witness in the City,6.4,32,Released,1959-05-06,0,86,0,fr,4.682,"Crime, Drama, Thriller","Franco London Films, Paris Union Films, Société Nouvelle des Établissements Gaumont (SNEG), Tempo Film","France, Italy",French,1959.0,1950.0,1950s
+31560,A Blueprint for Murder,6.078,32,Released,1953-07-24,0,77,0,en,5.184,"Drama, Thriller, Mystery, Crime",20th Century Fox,United States of America,English,1953.0,1950.0,1950s
+104776,Anatahan,6.694,32,Released,1953-06-28,0,91,0,ja,3.599,"Drama, War",Daiwa Building,Japan,"English, Japanese",1953.0,1950.0,1950s
+26282,Macao,6.063,32,Released,1952-04-11,0,81,0,en,4.27,"Adventure, Drama, Romance, Crime",RKO Radio Pictures,United States of America,"English, Cantonese, Japanese",1952.0,1950.0,1950s
+122763,A Place Close to Heaven,8.2,32,Released,1952-08-22,0,120,0,es,3.329,Drama,Filmex,Mexico,Spanish,1952.0,1950.0,1950s
+77356,Head Against the Wall,6.891,32,Released,1959-03-20,0,95,0,fr,2.47,Drama,,France,French,1959.0,1950.0,1950s
+36522,Private Hell 36,6.097,31,Released,1954-09-03,0,81,0,en,2.699,"Crime, Drama",The Filmakers,United States of America,English,1954.0,1950.0,1950s
+131074,Hunted,6.5,31,Released,1952-03-17,0,84,0,en,4.745,"Crime, Drama, Thriller","British Film-Makers, Independent Artists",United Kingdom,English,1952.0,1950.0,1950s
+81699,Bhowani Junction,5.887,31,Released,1956-05-01,0,110,0,en,4.616,"Adventure, Drama, History, Romance","Metro-Goldwyn-Mayer British Studios, Metro-Goldwyn-Mayer",United Kingdom,English,1956.0,1950.0,1950s
+26283,The Las Vegas Story,5.758,31,Released,1952-01-30,0,88,0,en,8.093,"Drama, Crime, Thriller",RKO Radio Pictures,United States of America,English,1952.0,1950.0,1950s
+25876,The Racket,6.2,31,Released,1951-10-25,0,88,0,en,4.797,"Crime, Drama, Thriller",RKO Radio Pictures,United States of America,English,1951.0,1950.0,1950s
+36871,Late Chrysanthemums,7.3,31,Released,1954-06-15,0,101,0,ja,4.265,Drama,TOHO,Japan,Japanese,1954.0,1950.0,1950s
+60187,The Possessors,7.129,31,Released,1958-11-19,0,94,0,fr,4.672,Drama,"Filmsonor, Intermondia Films",France,"English, French",1958.0,1950.0,1950s
+43358,Carrie,6.4,31,Released,1952-07-17,0,118,0,en,4.798,"Drama, Romance",Paramount,United States of America,English,1952.0,1950.0,1950s
+46875,Fixed Bayonets!,6.387,31,Released,1951-11-21,0,92,0,en,4.353,"Action, Drama, War",20th Century Fox,United States of America,English,1951.0,1950.0,1950s
+54797,Ill Met by Moonlight,6.129,31,Released,1957-01-31,0,104,0,en,3.546,"Action, Adventure, Drama, War","The Rank Organisation, Vega Film",United Kingdom,"German, English, Greek",1957.0,1950.0,1950s
+58182,The Stooge,6.629,31,Released,1952-12-21,0,100,0,en,4.406,"Comedy, Drama, Romance","Paramount, Wallis-Hazen Inc.",United States of America,English,1952.0,1950.0,1950s
+33017,The Magnificent Tramp,7.306,31,Released,1959-04-08,0,79,0,fr,2.768,"Comedy, Drama","Filmsonor, Intermondia Films, Pretoria Film","France, Italy",French,1959.0,1950.0,1950s
+22350,Reach for the Sky,6.9,31,Released,1956-07-05,0,135,0,en,5.693,"War, Drama","The Rank Organisation, Angel Productions",United Kingdom,English,1956.0,1950.0,1950s
+76117,Not as a Stranger,6.5,31,Released,1955-07-01,0,135,0,en,3.925,"Drama, Romance","Stanley Kramer Productions, United Artists",United States of America,English,1955.0,1950.0,1950s
+30025,Sirocco,5.694,31,Released,1951-06-13,0,98,0,en,5.362,"Action, Adventure, Drama","Santana Pictures Corporation, Columbia Pictures",United States of America,"Arabic, English",1951.0,1950.0,1950s
+37380,Thunder Bay,6.1,31,Released,1953-05-21,0,103,0,en,5.815,"Adventure, Drama",Universal International Pictures,United States of America,English,1953.0,1950.0,1950s
+28560,Naked Alibi,5.887,31,Released,1954-10-01,0,86,0,en,4.088,"Crime, Drama, Romance, Thriller",Universal International Pictures,United States of America,English,1954.0,1950.0,1950s
+23342,Quicksand,6.1,30,Released,1950-03-24,0,79,0,en,3.015,"Crime, Drama",Samuel H. Stiefel Productions,United States of America,English,1950.0,1950.0,1950s
+76372,Night People,5.9,30,Released,1954-03-11,0,93,0,en,4.835,"Drama, Crime, Mystery",20th Century Fox,United States of America,"German, English",1954.0,1950.0,1950s
+38766,Halls of Montezuma,5.862,30,Released,1951-01-04,0,113,0,en,6.379,"Adventure, Drama, Action, War",20th Century Fox,United States of America,"English, Japanese",1951.0,1950.0,1950s
+343288,El mil amores,6.9,30,Released,1954-11-19,0,104,0,es,4.113,"Comedy, Drama, Music",Filmex,Mexico,Spanish,1954.0,1950.0,1950s
+45993,Woman of Rumor,7.617,30,Released,1954-06-20,0,83,0,ja,2.86,"Romance, Drama",Daiei Film,Japan,Japanese,1954.0,1950.0,1950s
+43385,Born to Be Bad,5.917,30,Released,1950-09-28,0,94,0,en,7.953,Drama,RKO Radio Pictures,United States of America,English,1950.0,1950.0,1950s
+43191,"Beware, My Lovely",5.633,30,Released,1952-08-29,0,77,0,en,3.5,"Drama, Crime",RKO Radio Pictures,United States of America,English,1952.0,1950.0,1950s
+269981,Twelve Angry Men,7.967,30,Released,1954-09-20,0,51,0,en,3.209,"Drama, TV Movie",CBS,United States of America,English,1954.0,1950.0,1950s
+20806,Yield to the Night,7.25,30,Released,1956-06-19,0,99,0,en,4.09,Drama,Kenwood Productions,United Kingdom,English,1956.0,1950.0,1950s
+29835,Cause for Alarm!,6.1,30,Released,1951-03-30,0,74,0,en,3.656,"Drama, Thriller, Crime, Mystery",Metro-Goldwyn-Mayer,United States of America,English,1951.0,1950.0,1950s
+5839,The Swindlers,6.3,30,Released,1959-09-23,0,111,0,it,3.593,Drama,"Titanus, Vides Cinematografica, Société Générale de Cinématographie (S.G.C.)","France, Italy","Italian, German",1959.0,1950.0,1950s
+43121,The Rickshaw Man,7.052,29,Released,1958-04-21,0,103,0,ja,4.042,"Drama, Comedy, Action",TOHO,Japan,Japanese,1958.0,1950.0,1950s
+43142,The Naked and the Dead,6.1,29,Released,1958-08-06,0,131,3000000,en,2.608,"Drama, War",Paul Gregory Productions,United States of America,English,1958.0,1950.0,1950s
+33924,City That Never Sleeps,6.155,29,Released,1953-06-12,0,90,0,en,3.221,"Crime, Drama",Republic Pictures,United States of America,English,1953.0,1950.0,1950s
+88558,A Town Like Alice,6.2,29,Released,1956-03-01,0,117,0,en,3.221,"War, Drama, Romance","The Rank Organisation, Vic Films Productions",United Kingdom,English,1956.0,1950.0,1950s
+61880,Strategic Air Command,6.069,29,Released,1955-07-12,0,112,0,en,6.234,"Action, Drama",Paramount,United States of America,English,1955.0,1950.0,1950s
+75965,Las Islas Marias,7.6,29,Released,1951-08-10,0,84,0,es,1.699,Drama,Producciones Rodríguez Hermanos,Mexico,Spanish,1951.0,1950.0,1950s
+76121,Tight Spot,6.3,29,Released,1955-03-19,0,97,0,en,5.051,"Drama, Thriller, Crime",Columbia Pictures,United States of America,,1955.0,1950.0,1950s
+57103,The Best of Everything,6.5,29,Released,1959-10-09,0,121,0,en,5.421,"Drama, Romance",20th Century Fox,United States of America,English,1959.0,1950.0,1950s
+47713,The Counterfeit Coin,7.845,29,Released,1955-12-28,0,118,0,el,3.587,"Comedy, Romance, Drama",Anzervos,Greece,Greek,1955.0,1950.0,1950s
+26242,Park Row,6.621,29,Released,1952-09-01,0,83,0,en,2.989,"Drama, Thriller, History","Samuel Fuller Productions, United Artists",United States of America,"French, English",1952.0,1950.0,1950s
+199456,The Blazing Sun,7.0,29,Released,1954-03-01,0,116,0,ar,6.642,"Drama, Romance",Nile Cinema Company,Egypt,Arabic,1954.0,1950.0,1950s
+53767,Kaagaz Ke Phool,6.8,29,Released,1959-02-01,0,148,0,hi,4.619,"Drama, Romance","Guru Dutt Films Pvt. Ltd., Ajanta Pictures",India,"English, Hindi",1959.0,1950.0,1950s
+45348,À double tour,6.069,29,Released,1959-12-04,0,110,0,fr,2.561,Drama,"Panitalia, Paris Film, Titanus",France,French,1959.0,1950.0,1950s
+77057,Children of Hiroshima,7.086,29,Released,1952-08-06,0,97,0,ja,5.536,"Drama, War","The Mingei Theatre Company, Kindai Eiga Kyokai",Japan,Japanese,1952.0,1950.0,1950s
+85514,The Quiet American,5.776,29,Released,1958-02-08,0,120,0,en,3.377,"Drama, Romance, War",Figaro Incorporated Production,United States of America,"English, French, Vietnamese",1958.0,1950.0,1950s
+46995,Madeleine,6.776,29,Released,1950-02-16,0,114,0,en,3.438,"Crime, Drama, Mystery","Cineguild, J. Arthur Rank Organisation",United Kingdom,English,1950.0,1950.0,1950s
+93424,Bloody Spear at Mount Fuji,7.362,29,Released,1955-02-27,0,94,0,ja,5.519,"Drama, Adventure",Toei Company,Japan,Japanese,1955.0,1950.0,1950s
+36754,The Snorkel,7.069,29,Released,1958-07-07,0,90,0,en,4.697,"Thriller, Crime, Drama","Hammer Film Productions, Columbia Pictures",United Kingdom,English,1958.0,1950.0,1950s
+43335,Elephant Walk,5.9,29,Released,1954-04-21,0,103,0,en,8.626,"Drama, Romance",Paramount,United States of America,English,1954.0,1950.0,1950s
+94529,My Cousin Rachel,6.621,29,Released,1952-12-25,0,98,0,en,4.021,"Mystery, Romance, Drama",20th Century Fox,United States of America,"English, Italian",1952.0,1950.0,1950s
+46493,Flowing,7.1,29,Released,1956-11-20,0,117,0,ja,3.534,Drama,TOHO,Japan,Japanese,1956.0,1950.0,1950s
+61149,Woman in Hiding,6.357,28,Released,1950-01-06,0,92,0,en,3.449,"Crime, Drama, Romance, Thriller",Universal International Pictures,United States of America,English,1950.0,1950.0,1950s
+84214,"Come Back, Little Sheba",7.554,28,Released,1952-12-24,0,96,0,en,3.054,"Romance, Drama",Paramount,United States of America,English,1952.0,1950.0,1950s
+44888,Soldier of Fortune,5.9,28,Released,1955-05-24,0,96,2515000,en,4.385,"Adventure, Drama, Action, Romance",20th Century Fox,United States of America,English,1955.0,1950.0,1950s
+103199,Tizoc,7.1,28,Released,1956-06-15,0,109,0,es,6.194,"Drama, Romance",Producciones Matouk,Mexico,Spanish,1956.0,1950.0,1950s
+18146,Up Periscope,6.25,28,Released,1959-03-04,0,112,0,en,4.702,"Action, Adventure, Drama, Romance, War","Lakeside Productions, Warner Bros. Pictures, Aubrey Schenck Productions",United States of America,English,1959.0,1950.0,1950s
+62661,The Second Woman,5.696,28,Released,1950-07-07,0,91,0,en,4.237,Drama,"Cardinal Pictures (II), Harry Popkin Productions",United States of America,English,1950.0,1950.0,1950s
+113936,The Roof,7.536,28,Released,1956-09-29,0,97,0,it,2.227,Drama,"Titanus, Produzioni De Sica",Italy,Italian,1956.0,1950.0,1950s
+35009,Storm Warning,6.518,28,Released,1951-02-10,0,93,0,en,6.011,"Crime, Drama",Warner Bros. Pictures,United States of America,English,1951.0,1950.0,1950s
+67411,So Long at the Fair,6.786,28,Released,1950-03-28,0,81,0,en,3.366,"Drama, Mystery, Thriller",Gainsborough Pictures,United Kingdom,"French, English, German",1950.0,1950.0,1950s
+43328,Wuthering Heights,6.0,28,Released,1954-06-30,0,91,0,es,3.651,"Drama, Romance",Producciones Tepeyac,Mexico,Spanish,1954.0,1950.0,1950s
+43331,Beau Brummell,6.6,28,Released,1954-11-16,0,113,0,en,5.78,"Drama, History, Romance",Metro-Goldwyn-Mayer British Studios,United Kingdom,English,1954.0,1950.0,1950s
+43199,The Eddy Duchin Story,6.268,28,Released,1956-05-02,0,123,0,en,5.562,"Drama, Music, Romance",Columbia Pictures,United States of America,English,1956.0,1950.0,1950s
+132141,The Noose,7.339,28,Released,1958-01-19,0,96,0,pl,2.008,Drama,"Zespol Filmowy ""Iluzjon""",Poland,Polish,1958.0,1950.0,1950s
+28296,Queen Bee,6.5,28,Released,1955-11-07,0,95,0,en,4.08,Drama,Columbia Pictures,United States of America,English,1955.0,1950.0,1950s
+99898,Man on a Tightrope,6.37,28,Released,1953-05-21,0,105,0,en,4.184,"Drama, Thriller",20th Century Fox,United States of America,English,1953.0,1950.0,1950s
+56157,The Violent Years,4.6,28,Released,1956-01-01,0,57,0,en,2.041,"Drama, Thriller, Crime",Headliner Productions,United States of America,English,1956.0,1950.0,1950s
+41312,Angels One Five,5.9,28,Released,1952-03-19,0,98,0,en,5.636,"Drama, War","Templar Film Studios, Associated British Picture Corporation",United Kingdom,English,1952.0,1950.0,1950s
+110754,Ransom!,7.25,28,Released,1956-01-24,0,109,0,en,2.817,"Crime, Drama, Thriller",Metro-Goldwyn-Mayer,United States of America,"English, French",1956.0,1950.0,1950s
+146075,"Rio, 100 Degrees F.",7.111,27,Released,1955-08-24,0,100,0,pt,1.871,Drama,Equipe Moacyr Fenelon,Brazil,Portuguese,1955.0,1950.0,1950s
+116932,Return to Paradise,5.9,27,Released,1953-07-19,0,100,0,en,3.7,Drama,Aspen Productions,United States of America,English,1953.0,1950.0,1950s
+22734,Beneath the 12-Mile Reef,5.8,27,Released,1953-12-02,0,102,0,en,6.187,"Adventure, Drama",20th Century Fox,United States of America,English,1953.0,1950.0,1950s
+101929,Black River,7.0,27,Released,1957-10-23,0,114,0,ja,3.306,"Crime, Drama",Shochiku,Japan,Japanese,1957.0,1950.0,1950s
+25190,The Sun Also Rises,6.2,27,Released,1957-08-23,0,130,0,en,5.992,"Drama, Romance",20th Century Fox,United States of America,"English, French, Italian, Spanish",1957.0,1950.0,1950s
+30034,Shield for Murder,6.685,27,Released,1954-08-27,0,82,0,en,4.393,"Crime, Drama",Camden Productions Inc.,United States of America,English,1954.0,1950.0,1950s
+47717,The Ogre of Athens,7.019,27,Released,1956-03-05,0,99,0,el,2.927,"Crime, Comedy, Thriller, Drama",Athens Film Company,Greece,Greek,1956.0,1950.0,1950s
+78078,The Devil's Disciple,6.5,27,Released,1959-08-20,0,82,0,en,4.282,"Drama, War, Comedy, History","Brynaprod S.A., Hecht-Hill-Lancaster Productions","United Kingdom, United States of America",English,1959.0,1950.0,1950s
+55380,The Night My Number Came Up,6.9,27,Released,1955-03-22,0,94,0,en,3.982,"Thriller, Drama, Mystery",Ealing Studios,United Kingdom,English,1955.0,1950.0,1950s
+103396,The Devil Strikes at Night,7.0,27,Released,1957-09-19,0,100,0,de,2.107,"Drama, History, Thriller",Divina-Film,Germany,German,1957.0,1950.0,1950s
+80571,The Green Mare,5.9,27,Released,1959-10-29,0,90,0,fr,2.737,"Comedy, Drama",,"France, Italy",French,1959.0,1950.0,1950s
+44804,Mexican Bus Ride,6.6,27,Released,1952-06-25,0,80,0,es,1.611,"Comedy, Drama",Producciones Isla S.A.,Mexico,Spanish,1952.0,1950.0,1950s
+45726,Julie,5.704,27,Released,1956-10-17,0,99,0,en,4.038,"Crime, Drama, Mystery, Thriller","Arwin Productions, Metro-Goldwyn-Mayer",United States of America,English,1956.0,1950.0,1950s
+47778,Stella,6.7,27,Released,1955-04-04,0,100,0,el,4.614,"Romance, Drama",Millas Film,Greece,Greek,1955.0,1950.0,1950s
+163774,H-8...,7.5,27,Released,1958-07-14,0,105,0,sh,1.966,Drama,Jadran Film,Yugoslavia,"German, Serbo-Croatian",1958.0,1950.0,1950s
+33843,The Burglar,5.904,26,Released,1957-06-01,0,90,90000,en,4.056,"Crime, Drama, Thriller",Columbia Pictures,United States of America,English,1957.0,1950.0,1950s
+65212,The Silver Chalice,4.7,26,Released,1954-12-20,3200000,142,4500000,en,4.259,"Drama, Romance, History","Victor Saville Productions, Warner Bros. Pictures",United States of America,"English, Italian",1954.0,1950.0,1950s
+61095,The Turning Point,6.192,26,Released,1952-07-12,0,85,0,en,5.777,"Crime, Drama, Thriller",Paramount,United States of America,English,1952.0,1950.0,1950s
+116459,Break Up the Dance,5.2,26,Released,1957-01-01,0,8,0,pl,2.558,Drama,,Poland,Polish,1957.0,1950.0,1950s
+146904,"Rio, Zona Norte",8.135,26,Released,1957-08-26,0,83,0,pt,1.254,"Drama, Music",Nelson Pereira dos Santos,Brazil,Portuguese,1957.0,1950.0,1950s
+44071,Gideon's Day,6.2,26,Released,1958-03-25,0,91,0,en,3.631,"Crime, Drama, Comedy",Columbia British Productions,United Kingdom,English,1958.0,1950.0,1950s
+20372,Nine Lives,7.154,26,Released,1957-10-03,0,96,0,no,3.559,"Action, War, Thriller, Drama, Adventure",Nordsjøfilm,Norway,Norwegian,1957.0,1950.0,1950s
+28490,I Died a Thousand Times,6.192,26,Released,1955-11-09,0,109,0,en,4.774,"Crime, Drama, Thriller",Warner Bros. Pictures,United States of America,English,1955.0,1950.0,1950s
+67555,The Gates of Paris,6.712,26,Released,1957-09-27,0,106,0,fr,3.921,"Comedy, Drama",,"France, Italy",French,1957.0,1950.0,1950s
+77066,Thunder on the Hill,6.6,26,Released,1951-10-17,0,84,0,en,3.667,"Drama, Mystery",Universal International Pictures,United States of America,English,1951.0,1950.0,1950s
+290350,Little Red Riding Hood,7.4,25,Released,1959-05-05,0,87,0,es,2.894,"Family, Adventure, Fantasy, Drama","Películas Rodríguez, Azteca Films",Mexico,Spanish,1959.0,1950.0,1950s
+194158,Sensuality,6.46,25,Released,1951-07-25,0,96,0,es,1.47,"Thriller, Crime, Drama",Producciones Calderón S.A.,Mexico,Spanish,1951.0,1950.0,1950s
+43229,Johnny Tremain,5.8,25,Released,1957-06-19,0,80,0,en,4.384,"Drama, Family",Walt Disney Productions,United States of America,English,1957.0,1950.0,1950s
+24006,O. Henry's Full House,6.24,25,Released,1952-08-07,0,117,0,en,5.278,Drama,20th Century Fox,United States of America,English,1952.0,1950.0,1950s
+74656,Attention! Bandits!,6.18,25,Released,1951-11-10,0,97,0,it,2.865,"Drama, War",Cooperativa Spettatori Produttori Cinematografici,Italy,Italian,1951.0,1950.0,1950s
+11295,The Devil's General,7.0,25,Released,1955-02-23,0,117,0,de,3.133,"Drama, War",Real-Film GmbH,Germany,German,1955.0,1950.0,1950s
+47149,Highway Dragnet,5.94,25,Released,1954-01-20,0,70,0,en,2.288,"Crime, Drama, Thriller",William F. Broidy Productions,United States of America,English,1954.0,1950.0,1950s
+65014,Female on the Beach,5.7,25,Released,1955-08-19,0,97,0,en,2.806,"Drama, Crime, Thriller, Romance, Mystery",Universal International Pictures,United States of America,English,1955.0,1950.0,1950s
+193388,The Nightingale's Prayer,7.8,25,Released,1959-10-07,200000,123,150000,ar,2.822,"Drama, Romance",Barakat Film,Egypt,Arabic,1959.0,1950.0,1950s
+30324,Pepe El Toro,6.3,25,Released,1953-08-21,0,120,0,es,2.94,Drama,Producciones Rodriguez Hermanos,Mexico,Spanish,1953.0,1950.0,1950s
+74753,The Sleeping Tiger,5.6,25,Released,1954-06-21,0,89,0,en,3.42,"Drama, Thriller",Victor Hanbury Productions,United Kingdom,English,1954.0,1950.0,1950s
+98969,Le Rouge et le Noir,6.12,25,Released,1954-10-29,0,113,0,fr,5.415,Drama,"Franco London Films, Documento Film","France, Italy",French,1954.0,1950.0,1950s
+65703,Manon of the Spring,7.02,25,Released,1952-12-16,0,235,0,fr,3.662,Drama,Les Films Marcel Pagnol,France,"French, Occitan",1952.0,1950.0,1950s
+102081,The Key,6.1,25,Released,1958-05-28,0,134,0,en,5.851,"Drama, Romance, War",High Road,United Kingdom,English,1958.0,1950.0,1950s
+125217,A Sun-Tribe Myth from the Bakumatsu Era,7.42,25,Released,1957-07-14,0,110,0,ja,4.43,"Comedy, Drama",Nikkatsu Corporation,Japan,Japanese,1957.0,1950.0,1950s
+50085,Ruby Gentry,6.56,25,Released,1952-12-25,0,82,525000,en,4.792,"Drama, Romance",Bernhard-Vidor Productions Inc.,United States of America,English,1952.0,1950.0,1950s
+119643,The Violet Seller,6.8,25,Released,1958-04-06,0,108,0,es,3.269,"Drama, Music, Romance",,"Italy, Spain","French, Spanish",1958.0,1950.0,1950s
+84567,Between Heaven and Hell,6.0,25,Released,1956-10-11,1520000,94,0,en,4.053,"Action, Drama, War",20th Century Fox,United States of America,English,1956.0,1950.0,1950s
+71144,The River's Edge,6.0,24,Released,1957-04-11,0,87,0,en,2.958,"Thriller, Drama, Crime, Adventure",20th Century Fox,United States of America,English,1957.0,1950.0,1950s
+76140,Blowing Wild,5.7,24,Released,1953-10-07,0,90,0,en,3.783,"Action, Adventure, Western, Drama",United States Pictures,United States of America,English,1953.0,1950.0,1950s
+35926,Baby Face Nelson,5.729,24,Released,1957-12-11,1250000,85,250000,en,3.289,"Crime, Drama","Fryman Enterprises, United Artists",United States of America,English,1957.0,1950.0,1950s
+63224,The Truth About Bebe Donge,7.3,24,Released,1952-02-13,0,110,0,fr,4.071,Drama,Union Générale Cinématographique (UGC),France,French,1952.0,1950.0,1950s
+88075,"Walk Softly, Stranger",5.021,24,Released,1950-10-14,0,81,0,en,3.303,"Crime, Drama, Romance","Dore Schary Productions, Vanguard Films, RKO Radio Pictures",United States of America,English,1950.0,1950.0,1950s
+108275,El enamorado,6.8,24,Released,1952-09-05,0,95,0,es,3.179,"Comedy, Drama, Romance, Western",Producciones Zacarías S.A,Mexico,Spanish,1952.0,1950.0,1950s
+27344,Swamp Women,3.354,24,Released,1956-04-01,0,67,0,en,4.094,"Crime, Adventure, Drama, Thriller","Bernard Woolner Productions, Woolner Brothers Pictures Inc.",United States of America,English,1956.0,1950.0,1950s
+43095,Odd Obsession,6.3,24,Released,1959-06-23,0,107,0,ja,5.249,Drama,Daiei Film,Japan,Japanese,1959.0,1950.0,1950s
+38964,Stolen Face,5.5,24,Released,1952-05-01,0,72,0,en,2.474,"Thriller, Crime, Drama",Hammer Film Productions,United Kingdom,English,1952.0,1950.0,1950s
+32070,Ten Seconds to Hell,6.3,24,Released,1959-06-16,0,93,1100000,en,2.741,"Drama, War, Action","Hammer Film Productions, Seven Arts Productions, United Artists","United Kingdom, United States of America",English,1959.0,1950.0,1950s
+88176,The Lost One,7.0,24,Released,1951-09-07,0,98,0,de,2.695,"Drama, Thriller",Arnold Pressburger Filmproduktion,Germany,German,1951.0,1950.0,1950s
+68309,The Wooden Horse,6.771,24,Released,1950-10-16,0,101,0,en,3.452,"War, Drama","Wessex Film Productions, London Films Productions, British Lion Films",United Kingdom,English,1950.0,1950.0,1950s
+46421,Please Murder Me,6.0,24,Released,1956-03-01,0,78,0,en,2.616,"Crime, Drama",Gross-Krasne Productions,United States of America,English,1956.0,1950.0,1950s
+62033,The Girl in Black Stockings,6.25,24,Released,1957-09-24,0,75,0,en,2.853,"Crime, Drama, Mystery",Bel-Air Productions,United States of America,English,1957.0,1950.0,1950s
+38946,Terror in the Midnight Sun,3.938,24,Released,1959-08-19,0,73,0,en,2.864,"Science Fiction, Thriller, Drama, Horror","Fortunafilm, Gustaf Unger Films","United States of America, Sweden","English, Swedish",1959.0,1950.0,1950s
+27917,Pool of London,6.5,24,Released,1951-02-20,0,85,0,en,3.266,"Crime, Drama","J. Arthur Rank Organisation, Ealing Studios",United Kingdom,English,1951.0,1950.0,1950s
+37079,God's Little Acre,6.022,23,Released,1958-09-23,0,118,0,en,7.615,"Romance, Drama, Comedy",Security Pictures,United States of America,English,1958.0,1950.0,1950s
+169818,Hannibal,5.717,23,Released,1959-12-21,0,90,0,it,4.882,"History, Adventure, Drama",Liber Film,Italy,Italian,1959.0,1950.0,1950s
+48849,Daughter of Deceit,5.9,23,Released,1951-08-28,0,78,0,es,2.621,"Comedy, Drama",Ultramar Films,Mexico,Spanish,1951.0,1950.0,1950s
+120522,Middle of the Night,7.348,23,Released,1959-05-20,0,118,0,en,5.32,"Drama, Romance","Columbia Pictures, Sudan Productions",United States of America,English,1959.0,1950.0,1950s
+40715,Big Jim McLain,4.957,23,Released,1952-08-30,0,90,0,en,5.838,"Action, Adventure, Drama, Thriller","Wayne-Fellows Productions, Warner Bros. Pictures",United States of America,English,1952.0,1950.0,1950s
+110465,Kim,6.2,23,Released,1950-12-07,0,113,0,en,4.009,"Adventure, Drama, Family",Metro-Goldwyn-Mayer,United States of America,English,1950.0,1950.0,1950s
+97149,Conflagration,7.043,23,Released,1958-09-22,0,99,0,ja,3.171,Drama,Daiei Film,Japan,Japanese,1958.0,1950.0,1950s
+80555,Wind Across the Everglades,6.304,23,Released,1958-09-11,0,93,0,en,2.638,"Action, Adventure, Drama","Schulberg Productions, Warner Bros. Pictures",United States of America,English,1958.0,1950.0,1950s
+48863,Fever Mounts at El Pao,5.826,23,Released,1959-12-05,0,97,0,fr,2.909,Drama,"Le Groupe des Quatre, Compagnie Industrielle et Commerciale Cinématographique (CICC), Filmex","France, Mexico","Spanish, French",1959.0,1950.0,1950s
+37596,Boy on a Dolphin,5.761,23,Released,1957-04-19,0,111,0,en,5.052,"Adventure, Romance, Drama",20th Century Fox,United States of America,"Greek, English",1957.0,1950.0,1950s
+94123,The Cobweb,5.913,23,Released,1955-06-07,0,124,1976000,en,5.898,Drama,Metro-Goldwyn-Mayer,United States of America,English,1955.0,1950.0,1950s
+17677,The Five Pennies,6.7,23,Released,1959-06-18,0,117,0,en,4.547,"Drama, Music",Dena Productions,United States of America,English,1959.0,1950.0,1950s
+256107,Bérénice,5.6,23,Released,1954-01-01,0,22,0,fr,1.17,"Drama, Mystery",,France,French,1954.0,1950.0,1950s
+61048,The Swan,7.13,23,Released,1956-04-26,0,112,0,en,6.054,"Comedy, Drama, Romance",Metro-Goldwyn-Mayer,United States of America,English,1956.0,1950.0,1950s
+87349,Outcast of the Islands,6.13,23,Released,1951-11-15,0,102,0,en,2.951,"Drama, Adventure",London Films Productions,United Kingdom,English,1951.0,1950.0,1950s
+20174,The Fast and the Furious,4.8,23,Released,1954-11-01,250000,73,66000,en,4.529,"Action, Crime, Drama","American Releasing Corporation (ARC), Palo Alto Productions, American International Pictures",United States of America,English,1954.0,1950.0,1950s
+25564,Appointment with Danger,5.609,23,Released,1950-04-07,0,89,0,en,5.316,"Crime, Drama, Thriller",Paramount,United States of America,English,1950.0,1950.0,1950s
+47026,Mandy,6.913,23,Released,1952-07-29,0,93,0,en,5.431,Drama,Ealing Studios,United Kingdom,English,1952.0,1950.0,1950s
+43327,The Virgin Queen,7.13,23,Released,1955-07-22,0,92,0,en,5.472,"Drama, History, Romance",20th Century Fox,United States of America,English,1955.0,1950.0,1950s
+44559,Carve Her Name with Pride,5.739,23,Released,1958-02-18,0,119,0,en,5.866,"Drama, War",Angel Productions,United Kingdom,"English, French, German",1958.0,1950.0,1950s
+46531,Borderline,5.478,23,Released,1950-03-01,0,88,0,en,3.789,"Crime, Drama, Thriller","Borderline Productions Corp., Universal Pictures, Milton H. Bren and William A. Seiter Productions",United States of America,"English, Spanish",1950.0,1950.0,1950s
+257862,Olivia,6.348,23,Released,1951-04-27,0,92,0,fr,3.688,"Drama, Romance","Memnon Films, Les Films de la Pléiade, Filmsonor",France,"English, French, Italian",1951.0,1950.0,1950s
+128873,India: Matri Bhumi,7.022,23,Released,1959-05-09,0,90,0,it,1.64,"Documentary, Drama","Union Générale Cinématographique (UGC), Aniene Film","France, India, Italy",Italian,1959.0,1950.0,1950s
+82203,The Girl in the Red Velvet Swing,6.4,23,Released,1955-10-01,0,109,0,en,6.907,"Drama, Romance",20th Century Fox,United States of America,English,1955.0,1950.0,1950s
+84655,The Black Orchid,6.457,23,Released,1958-09-03,0,94,0,en,8.458,"Romance, Drama",Paramount,United States of America,English,1958.0,1950.0,1950s
+79401,Gone to Earth,5.841,22,Released,1950-11-06,0,111,0,en,2.522,"Drama, Romance","Vanguard Films, London Films Productions, The Archers",United Kingdom,English,1950.0,1950.0,1950s
+37485,Guilty Bystander,5.6,22,Released,1950-04-20,0,91,0,en,3.176,"Drama, Crime","Edmund L. Dorfmann Productions Inc., Laurel Films, New York Film Associates Ltd.",United States of America,English,1950.0,1950.0,1950s
+109898,Rhapsody,6.8,22,Released,1954-04-16,0,115,0,en,2.813,"Drama, Music, Romance",Metro-Goldwyn-Mayer,United States of America,English,1954.0,1950.0,1950s
+136627,Devdas,5.7,22,Released,1955-12-30,0,159,0,hi,4.203,"Music, Drama, Romance","Mohan Films, Bimal Roy Productions",India,Hindi,1955.0,1950.0,1950s
+27212,A Bullet for Joey,5.477,22,Released,1955-04-15,0,85,0,en,6.409,"Drama, Thriller",Bischoff-Diamond Corporation,United States of America,English,1955.0,1950.0,1950s
+56188,Fire Down Below,5.9,22,Released,1957-05-30,0,116,0,en,3.674,"Action, Adventure, Drama, Romance","Warwick Film Productions, Columbia Pictures",United Kingdom,English,1957.0,1950.0,1950s
+125222,Suzaki Paradise: Red Light District,7.0,22,Released,1956-07-31,0,81,0,ja,4.228,Drama,Nikkatsu Corporation,Japan,Japanese,1956.0,1950.0,1950s
+86777,China Gate,6.1,22,Released,1957-05-22,0,97,150000,en,4.329,"Action, Drama, War",Globe Enterprises,United States of America,English,1957.0,1950.0,1950s
+32941,The House Across the Lake,5.477,22,Released,1954-04-16,0,68,0,en,2.615,"Drama, Thriller","Hammer Film Productions, Lippert Films",United Kingdom,English,1954.0,1950.0,1950s
+85293,Harriet Craig,7.6,22,Released,1950-11-02,0,90,0,en,2.86,Drama,Columbia Pictures,United States of America,English,1950.0,1950.0,1950s
+88051,On the Bowery,6.659,22,Released,1957-03-18,0,65,0,en,1.299,"Documentary, Drama",Rogosin Films,United States of America,English,1957.0,1950.0,1950s
+18696,The Giant of Marathon,5.4,22,Released,1959-12-03,0,90,0,it,3.903,"History, Adventure, Drama, War","Titanus, Galatea Film, Lux Compagnie Cinématographique de France, Societé Cinématographique Lyre","France, Italy","French, Italian",1959.0,1950.0,1950s
+78183,The Case of Dr. Laurent,7.3,22,Released,1957-04-03,0,110,0,fr,3.384,Drama,"Cocinex, Cocinor, Sédif Productions",France,French,1957.0,1950.0,1950s
+63681,The Cheaters,6.8,22,Released,1958-10-10,0,120,0,fr,3.04,Drama,"Les Films Corona, Silver Films, Cinétel, Zebra Film","France, Italy",French,1958.0,1950.0,1950s
+63891,"Manina, the Lighthouse-Keeper's Daughter",5.136,22,Released,1952-12-26,0,86,0,fr,4.531,"Drama, Romance",Sport-Films,France,French,1952.0,1950.0,1950s
+36634,The People Against O'Hara,5.6,22,Released,1951-09-01,0,102,0,en,3.2,"Crime, Drama",Metro-Goldwyn-Mayer,United States of America,English,1951.0,1950.0,1950s
+84903,The Marrying Kind,6.932,22,Released,1952-02-01,0,92,0,en,2.362,"Comedy, Drama",Columbia Pictures,United States of America,English,1952.0,1950.0,1950s
+37214,Go for Broke!,5.659,22,Released,1951-05-04,0,92,0,en,3.553,"Action, Drama, War, History",Metro-Goldwyn-Mayer,United States of America,"English, Italian, Japanese, German",1951.0,1950.0,1950s
+72242,A Life at Stake,5.068,22,Released,1955-03-01,0,78,0,en,4.757,Drama,Hank McCune Productions,United States of America,English,1955.0,1950.0,1950s
+36922,The Kaiser's Lackey,6.455,22,Released,1951-08-31,0,109,0,de,2.085,"History, Drama, Comedy",DEFA,East Germany,German,1951.0,1950.0,1950s
+89993,The Blonde Pick-Up,2.636,22,Released,1951-03-05,0,70,0,en,1.695,Drama,"Screen Classics (II), Arena Productions",United States of America,English,1951.0,1950.0,1950s
+93775,The Member of the Wedding,6.136,22,Released,1952-12-25,0,93,0,en,2.207,Drama,Stanley Kramer Productions,United States of America,English,1952.0,1950.0,1950s
+46045,Portrait of Madame Yuki,6.932,22,Released,1950-10-21,0,88,0,ja,3.463,Drama,"Takimura Productions, Shintoho Company",Japan,Japanese,1950.0,1950.0,1950s
+114358,That Is the Dawn,6.591,22,Released,1956-05-09,0,102,0,fr,3.213,"Drama, Romance","Laetitia Film, Les Films Marceau","Italy, France",French,1956.0,1950.0,1950s
+64129,D-Day the Sixth of June,5.136,22,Released,1956-05-29,0,106,0,en,3.667,"Drama, Romance, War",20th Century Fox,United States of America,English,1956.0,1950.0,1950s
+45987,Taira Clan Saga,7.205,22,Released,1955-09-21,0,107,0,ja,1.727,Drama,Daiei Film,Japan,Japanese,1955.0,1950.0,1950s
+24468,The Garment Jungle,6.523,22,Released,1957-05-01,0,88,0,en,4.209,"Crime, Drama",Columbia Pictures,United States of America,English,1957.0,1950.0,1950s
+108232,The Mating Season,6.364,22,Released,1951-01-12,0,101,0,en,3.311,"Comedy, Drama, Romance",Paramount,United States of America,English,1951.0,1950.0,1950s
+46196,Hollywood Story,6.548,21,Released,1951-06-01,0,76,0,en,2.55,"Crime, Drama, Mystery",Universal International Pictures,United States of America,English,1951.0,1950.0,1950s
+35917,Crime in the Streets,6.0,21,Released,1956-06-10,0,91,0,en,2.453,"Action, Crime, Drama, Thriller","Lindbrook Productions, Allied Artists Pictures",United States of America,English,1956.0,1950.0,1950s
+114354,The River and Death,6.19,21,Released,1954-08-22,0,91,0,es,2.657,Drama,Clasa Films Mundiales,Mexico,Spanish,1954.0,1950.0,1950s
+49616,The Miracle of Our Lady of Fatima,5.8,21,Released,1952-08-20,0,102,0,en,3.643,Drama,Warner Bros. Pictures,Portugal,"English, Portuguese",1952.0,1950.0,1950s
+43189,Million Dollar Mermaid,6.429,21,Released,1952-12-04,0,115,0,en,2.438,"Drama, Music",Metro-Goldwyn-Mayer,United States of America,English,1952.0,1950.0,1950s
+74708,Rue de Paris,7.238,21,Released,1959-10-21,0,90,0,fr,2.957,Drama,"Intermondia Films, Filmsonor, Vides Film, Les Films Ariane","France, Italy",French,1959.0,1950.0,1950s
+43334,Dragnet,6.2,21,Released,1954-09-04,0,89,500000,en,3.535,"Crime, Drama, Mystery, Thriller","Mark VII Ltd., Warner Bros. Pictures",United States of America,English,1954.0,1950.0,1950s
+95456,The Mask of the Gorilla,6.119,21,Released,1958-08-14,0,90,0,fr,4.166,"Action, Drama, Crime","Les Films Raoul Ploquin, Société Nouvelle Pathé Cinéma",France,French,1958.0,1950.0,1950s
+74213,Beautiful but Dangerous,6.2,21,Released,1955-10-21,0,107,0,it,5.487,"Comedy, Drama, Romance, Music","Sédif Productions, GE.S.I. Cinematografica","France, Italy",Italian,1955.0,1950.0,1950s
+45520,The Hunters,5.61,21,Released,1958-09-01,0,108,0,en,4.481,"War, Action, Drama",20th Century Fox,United States of America,English,1958.0,1950.0,1950s
+69977,Torpedo Run,6.143,21,Released,1958-10-24,0,98,0,en,6.164,"War, Drama",Metro-Goldwyn-Mayer,United States of America,English,1958.0,1950.0,1950s
+52364,Crisis,6.548,21,Released,1950-07-07,0,95,0,en,5.326,"Crime, Drama, Thriller","Loew's Incorporated, Metro-Goldwyn-Mayer",United States of America,"English, Spanish",1950.0,1950.0,1950s
+37468,The Big Lift,6.6,21,Released,1950-04-26,0,120,0,en,4.651,"War, Action, Adventure, Drama",20th Century Fox,"Germany, United States of America","English, German",1950.0,1950.0,1950s
+44890,The Frogmen,5.9,21,Released,1951-01-25,0,96,0,en,4.389,"Action, Adventure, Drama, War",20th Century Fox,United States of America,English,1951.0,1950.0,1950s
+98079,Untamed Youth,3.952,21,Released,1957-03-15,0,80,0,en,1.834,"Crime, Drama, Music",Aubrey Schenck Productions,United States of America,English,1957.0,1950.0,1950s
+27978,The Woman on Pier 13,5.238,21,Released,1950-06-15,0,73,0,en,4.552,"Drama, Thriller",RKO Radio Pictures,United States of America,English,1950.0,1950.0,1950s
+64867,Third Man on the Mountain,6.714,21,Released,1959-11-10,0,105,0,en,6.41,"Adventure, Drama, Family",Walt Disney Productions,United States of America,English,1959.0,1950.0,1950s
+62006,The Captive City,6.19,21,Released,1952-03-26,0,91,0,en,3.527,"Drama, Crime","Aspen Productions (I), United Artists",United States of America,English,1952.0,1950.0,1950s
+61855,The Painted Hills,4.0,21,Released,1951-05-04,0,68,0,en,5.312,"Action, Adventure, Drama, Family",Metro-Goldwyn-Mayer,United States of America,English,1951.0,1950.0,1950s
+108564,Saint Joan,6.5,21,Released,1957-05-08,0,110,0,en,4.852,"History, Drama","Wheel Productions, United Artists","United Kingdom, United States of America",English,1957.0,1950.0,1950s
+98289,Abandon Ship,7.548,21,Released,1957-03-12,0,100,0,en,4.727,"Drama, Adventure","Copa Productions, Columbia Pictures","United Kingdom, United States of America",English,1957.0,1950.0,1950s
+25549,Split Second,6.19,21,Released,1953-05-02,0,85,0,en,2.805,"Drama, Thriller, Crime",RKO Radio Pictures,United States of America,English,1953.0,1950.0,1950s
+67431,Hi-Jack Highway,7.214,21,Released,1955-10-18,0,93,0,fr,2.639,"Drama, Crime",Intermondia Films,France,French,1955.0,1950.0,1950s
+109502,Here Comes Martin Corona,7.0,21,Released,1952-05-23,0,87,0,es,2.044,"Comedy, Drama, Western",Producciones Zacarías S.A,Mexico,Spanish,1952.0,1950.0,1950s
+56719,One Summer of Happiness,6.6,21,Released,1951-12-17,0,103,0,sv,2.426,"Drama, Romance",Nordisk Tonefilm,Sweden,Swedish,1951.0,1950.0,1950s
+109991,Quiet Flows the Don,6.548,21,Released,1957-10-26,0,340,0,ru,1.749,"Drama, History",Gorky Film Studios,Soviet Union,Russian,1957.0,1950.0,1950s
+76229,Phone Call from a Stranger,6.667,21,Released,1952-02-01,0,105,0,en,5.918,Drama,20th Century Fox,United States of America,English,1952.0,1950.0,1950s
+107035,Chronicle of Poor Lovers,6.5,21,Released,1954-02-19,0,103,0,it,2.841,"Drama, Romance","Cooperativa Spettatori Produttori Cinematografici, Minerva Film",Italy,Italian,1954.0,1950.0,1950s
+363224,Sandwiches Here!,8.0,21,Released,1951-10-12,0,111,0,es,1.774,Drama,Cinematográfica Grovas,Mexico,Spanish,1951.0,1950.0,1950s
+123755,The Camp on Blood Island,6.6,20,Released,1958-04-15,0,81,0,en,4.721,"War, Action, Drama","Hammer Film Productions, Columbia Pictures",United Kingdom,"English, Japanese, Latin",1958.0,1950.0,1950s
+65283,The Proud and the Beautiful,6.6,20,Released,1953-11-25,0,103,0,fr,2.769,Drama,"Reforma Films, Compagnie Industrielle et Commerciale Cinématographique (CICC)","France, Mexico","French, Spanish",1953.0,1950.0,1950s
+46145,"Invasion, U.S.A.",2.9,20,Released,1952-12-10,0,73,0,en,4.303,"Drama, Science Fiction","Mutual Productions of the West, American Pictures",United States of America,English,1952.0,1950.0,1950s
+139466,Anna,7.325,20,Released,1951-12-20,0,100,0,it,3.723,"Drama, Romance","Lux Film, Lux Compagnie Cinématographique de France","France, Italy",Italian,1951.0,1950.0,1950s
+121197,Never Fear,6.2,20,Released,1950-01-04,0,82,0,en,4.157,"Drama, Romance","Filmmakers, Eagle-Lion Films","United Kingdom, United States of America",English,1950.0,1950.0,1950s
+24258,We Have Only One Life,7.8,20,Released,1958-05-08,0,111,0,el,1.45,"Comedy, Drama",Finos Film,Greece,Greek,1958.0,1950.0,1950s
+41552,Black Hand,6.25,20,Released,1950-03-12,0,92,0,en,2.415,"Drama, Crime",Metro-Goldwyn-Mayer,United States of America,"English, Italian",1950.0,1950.0,1950s
+210648,Ship of the Dead,6.5,20,Released,1959-10-01,0,98,0,de,1.705,"Adventure, Drama","UFA, Producciones José Kohn","Germany, Mexico",German,1959.0,1950.0,1950s
+20621,Second Chance,5.95,20,Released,1953-07-18,0,82,0,en,4.234,"Drama, Thriller",RKO Radio Pictures,United States of America,English,1953.0,1950.0,1950s
+43321,Pete Kelly's Blues,6.2,20,Released,1955-07-31,0,95,0,en,2.107,"Crime, Drama, Music","Warner Bros. Pictures, Mark VII Ltd.",United States of America,English,1955.0,1950.0,1950s
+183841,Return to Glennascaul: A Story That Is Told in Dublin,6.25,20,Released,1953-02-01,0,23,0,en,1.298,"Horror, Drama","Dublin Gate Theatre, T. R. Royle",Ireland,English,1953.0,1950.0,1950s
+80521,All Mine to Give,6.2,20,Released,1957-11-13,0,103,0,en,3.143,"Drama, Romance, Family",Sam Wiesenthal Productions,United States of America,English,1957.0,1950.0,1950s
+80677,The Law,6.225,20,Released,1959-01-25,0,110,0,fr,2.835,"Drama, Crime","Le Groupe des Quatre, Titanus, GE.S.I. Cinematografica, Oscilloscope","Italy, France","French, Italian",1959.0,1950.0,1950s
+1940,Porgy and Bess,6.4,20,Released,1959-06-24,0,138,7000000,en,4.434,"Music, Drama, Romance","Samuel Goldwyn Productions, Columbia Pictures",United States of America,English,1959.0,1950.0,1950s
+77794,I Was Monty's Double,6.8,20,Released,1958-10-21,0,101,0,en,3.954,"War, Drama",Associated British Picture Corporation,United Kingdom,"French, English",1958.0,1950.0,1950s
+66869,Green Mansions,5.9,20,Released,1959-03-19,0,100,3000000,en,3.378,"Adventure, Drama, Romance",Metro-Goldwyn-Mayer,United States of America,English,1959.0,1950.0,1950s
+77418,Michael Strogoff,6.6,20,Released,1956-12-14,0,109,0,fr,5.589,"Drama, Adventure","Illiria Film, Produzione Gallone, UFUS, Les Films Modernes","France, Italy, Yugoslavia",French,1956.0,1950.0,1950s
+82838,The Rack,6.575,20,Released,1956-11-02,0,100,0,en,6.111,"Drama, War",Metro-Goldwyn-Mayer,United States of America,English,1956.0,1950.0,1950s
+47256,The Hoodlum,6.475,20,Released,1951-07-05,0,61,0,en,2.464,"Drama, Thriller, Crime",Jack Schwarz Productions,United States of America,English,1951.0,1950.0,1950s
+28575,I'll Cry Tomorrow,6.475,20,Released,1955-12-25,0,117,0,en,3.879,Drama,Metro-Goldwyn-Mayer,United States of America,English,1955.0,1950.0,1950s
+79817,The Holly and the Ivy,6.95,20,Released,1952-12-03,0,83,0,en,5.205,Drama,"London Films Productions, De Grunwald Productions",United Kingdom,English,1952.0,1950.0,1950s
+174773,Sealed Cargo,6.425,20,Released,1951-05-19,0,90,0,en,2.43,"War, Drama",RKO Radio Pictures,United States of America,English,1951.0,1950.0,1950s
+550293,To Kill a Child,7.0,20,Released,1953-08-27,0,9,0,sv,1.369,Drama,Minerva Film,Sweden,Swedish,1953.0,1950.0,1950s
+96255,Three Came Home,6.75,20,Released,1950-02-20,0,106,0,en,2.091,"War, Drama",20th Century Fox,United States of America,"English, Japanese",1950.0,1950.0,1950s
+61501,Between Midnight and Dawn,6.0,20,Released,1950-10-01,0,89,0,en,2.467,"Crime, Drama",Columbia Pictures,United States of America,English,1950.0,1950.0,1950s
+73027,Across the Bridge,6.8,20,Released,1957-08-20,0,103,0,en,1.595,"Drama, Thriller, Crime",The Rank Organisation,United Kingdom,"English, Spanish",1957.0,1950.0,1950s
+55198,The Munekata Sisters,6.8,20,Released,1950-08-08,0,112,0,ja,5.682,Drama,Shintoho Company,Japan,Japanese,1950.0,1950.0,1950s
+125358,Lightning,7.1,20,Released,1952-10-09,0,87,0,ja,2.719,Drama,Daiei Film,Japan,Japanese,1952.0,1950.0,1950s
+105670,Back to the Wall,6.5,20,Released,1958-03-07,0,93,0,fr,4.344,"Crime, Drama",Société Nouvelle des Établissements Gaumont (SNEG),France,French,1958.0,1950.0,1950s
+50356,Susan Slept Here,6.214,20,Released,1954-07-28,0,98,0,en,4.192,"Comedy, Drama","RKO Radio Pictures, Harriet Parsons Productions",United States of America,English,1954.0,1950.0,1950s
+117169,Uncle Hyacynth,6.7,20,Released,1956-03-31,0,87,0,es,1.881,Drama,"Chamartín, Falco Film, ENIC","Italy, Spain",Spanish,1956.0,1950.0,1950s
+133119,Torch Song,6.1,19,Released,1953-10-01,0,90,0,en,3.615,"Drama, Romance, Music",Metro-Goldwyn-Mayer,United States of America,English,1953.0,1950.0,1950s
+4382,Rosemary,6.4,19,Released,1958-06-28,0,101,0,de,1.703,"Drama, Comedy, Crime, Music",Roxy Film,Germany,"French, English, German",1958.0,1950.0,1950s
+37084,The Big Night,6.895,19,Released,1951-12-07,0,75,0,en,3.222,"Drama, Thriller",Philip A. Waxman Productions Inc.,United States of America,English,1951.0,1950.0,1950s
+37086,A Hatful of Rain,6.947,19,Released,1957-07-17,0,109,0,en,3.284,Drama,20th Century Fox,United States of America,"English, French, Italian",1957.0,1950.0,1950s
+37112,The Great Locomotive Chase,5.8,19,Released,1956-06-08,0,85,0,en,6.011,"Action, Adventure, Drama, Family, War, Western",Walt Disney Productions,United States of America,English,1956.0,1950.0,1950s
+71636,Beware of Love,6.6,19,Released,1954-12-08,0,93,0,es,1.323,"Comedy, Drama, Western",Producciones Zacarías S.A,Mexico,Spanish,1954.0,1950.0,1950s
+59496,People of No Importance,6.289,19,Released,1956-02-15,0,101,0,fr,3.583,Drama,"Ardennes Films, Cocinor, Chaillot Films",France,French,1956.0,1950.0,1950s
+103937,Surcos,7.0,19,Released,1951-10-26,0,99,0,es,4.169,Drama,Atenea Films,Spain,Spanish,1951.0,1950.0,1950s
+81981,Girl with Hyacinths,7.3,19,Released,1950-03-06,0,89,0,sv,4.955,"Drama, Mystery",Terrafilm,Sweden,Swedish,1950.0,1950.0,1950s
+117767,Eroica,7.0,19,Released,1958-01-04,0,80,0,pl,1.358,"Comedy, Drama","ZRF ""Kadr""",Poland,Polish,1958.0,1950.0,1950s
+46525,Back from Eternity,6.816,19,Released,1956-09-07,0,100,0,en,2.374,"Adventure, Drama",John Farrow Productions,United States of America,English,1956.0,1950.0,1950s
+40858,The Underworld Story,6.026,19,Released,1950-07-26,0,91,0,en,2.179,"Drama, Crime",United Artists,United States of America,English,1950.0,1950.0,1950s
+54352,Two Acres of Land,8.0,19,Released,1953-01-02,0,125,0,hi,2.729,Drama,Bimal Roy Productions,India,Hindi,1953.0,1950.0,1950s
+80264,The Strange One,6.316,19,Released,1957-04-12,0,100,0,en,2.362,Drama,"Columbia Pictures, Horizon Pictures",United States of America,English,1957.0,1950.0,1950s
+56691,The Wayward Girl,6.316,19,Released,1959-10-08,0,91,0,no,1.397,Drama,Carlmar Film,Norway,Norwegian,1959.0,1950.0,1950s
+82486,Hell in the City,7.158,19,Released,1959-01-29,0,91,0,it,2.801,Drama,"Francinex, Riama Film","France, Italy",Italian,1959.0,1950.0,1950s
+52857,The Prisoner,7.222,19,Released,1955-04-19,0,95,0,en,2.683,Drama,"Facet Productions, London Independent Producers",United Kingdom,English,1955.0,1950.0,1950s
+75799,The Roots of Heaven,6.184,19,Released,1958-10-15,0,121,0,en,3.478,"Adventure, Drama","Darryl F. Zanuck Productions, 20th Century Fox",United States of America,English,1958.0,1950.0,1950s
+98636,Kisses,6.474,19,Released,1957-07-23,0,74,0,ja,2.163,Drama,Daiei Film,Japan,Japanese,1957.0,1950.0,1950s
+86244,Verboten!,6.342,19,Released,1959-03-25,0,93,0,en,3.192,"Thriller, War, Drama, Romance","Globe Enterprises, RKO Radio Pictures",United States of America,"English, German",1959.0,1950.0,1950s
+67540,Royal Affairs in Versailles,7.395,19,Released,1954-02-10,0,165,0,fr,3.75,"Drama, History, Comedy",Cocinex,"France, Italy",French,1954.0,1950.0,1950s
+145990,The End,5.9,19,Released,1953-10-23,0,35,0,en,0.683,Drama,,United States of America,English,1953.0,1950.0,1950s
+48407,The Last Page,5.921,19,Released,1952-01-25,0,84,0,en,4.386,"Drama, Crime","Lippert Films, Hammer Film Productions",United Kingdom,English,1952.0,1950.0,1950s
+76714,The Journey,6.526,19,Released,1959-02-11,0,126,0,en,6.019,"Drama, Romance, War","Alby Pictures, Metro-Goldwyn-Mayer",United States of America,"Russian, English, Hungarian",1959.0,1950.0,1950s
+158023,Mayabazar,7.605,19,Released,1957-03-27,0,181,0,te,4.857,"Fantasy, Drama, Comedy",Vijaya Vahini Studios,India,Telugu,1957.0,1950.0,1950s
+46874,"Stalingrad: Dogs, Do You Want to Live Forever?",7.026,19,Released,1959-04-07,0,97,0,de,2.272,"War, Drama",Deutsche Film Hansa GmbH,Germany,German,1959.0,1950.0,1950s
+64851,The Sword and the Rose,6.421,19,Released,1953-07-23,0,92,0,en,4.198,"Adventure, Drama, History",Walt Disney Productions,United States of America,English,1953.0,1950.0,1950s
+48883,A Woman Without Love,5.579,19,Released,1952-07-30,0,85,0,es,2.956,"Drama, Romance",Internacional Cinematográfica,Mexico,Spanish,1952.0,1950.0,1950s
+44140,Miss Sadie Thompson,5.211,19,Released,1953-12-23,0,91,0,en,5.261,"Drama, Music, Romance","Columbia Pictures, The Beckworth Corporation",United States of America,English,1953.0,1950.0,1950s
+84782,Don Quixote,7.2,18,Released,1957-05-23,0,102,0,ru,4.36,Drama,Lenfilm,Soviet Union,Russian,1957.0,1950.0,1950s
+256663,The Moon Has Risen,6.8,18,Released,1955-01-08,0,102,0,ja,1.997,"Drama, Romance, Comedy",Nikkatsu Corporation,Japan,Japanese,1955.0,1950.0,1950s
+84850,Hill 24 Doesn't Answer,5.611,18,Released,1955-11-01,0,101,0,he,4.536,"War, Drama, Romance",Israel Motion Picture Studios,Israel,"English, Hebrew",1955.0,1950.0,1950s
+75046,Battle Hymn,6.417,18,Released,1957-02-14,0,109,0,en,5.456,"Drama, War",Universal International Pictures,United States of America,"English, Spanish, Korean",1957.0,1950.0,1950s
+87621,Chain Lightning,6.167,18,Released,1950-02-18,0,94,0,en,3.181,"Drama, Action, War",Warner Bros. Pictures,United States of America,"German, English",1950.0,1950.0,1950s
+80596,The Magic Box,6.4,18,Released,1952-01-01,110372,118,0,en,6.513,Drama,Festival Film Productions,United Kingdom,English,1952.0,1950.0,1950s
+43325,Tennessee's Partner,6.361,18,Released,1955-09-21,0,87,0,en,2.594,"Western, Action, Drama","RKO Radio Pictures, Benedict Bogeaus Production",United States of America,English,1955.0,1950.0,1950s
+78256,The End of the Affair,5.9,18,Released,1955-02-24,0,105,0,en,5.553,"Drama, Romance","Coronado Productions, Columbia Pictures",United Kingdom,English,1955.0,1950.0,1950s
+80481,Black Sky,6.111,18,Released,1951-07-09,0,93,0,es,1.597,Drama,Intercontinental Films,Spain,Spanish,1951.0,1950.0,1950s
+44938,The Long Haul,6.1,18,Released,1957-08-27,0,88,0,en,3.161,"Crime, Drama, Thriller","Marksman Productions Ltd., Warwick Film Productions, Columbia Pictures",United Kingdom,English,1957.0,1950.0,1950s
+44931,The Shadow on the Window,5.639,18,Released,1957-03-06,0,76,0,en,2.502,"Crime, Drama",Columbia Pictures,United States of America,English,1957.0,1950.0,1950s
+83667,Payment on Demand,6.7,18,Released,1951-02-03,0,90,0,en,4.423,Drama,Gwenaud Productions,United States of America,English,1951.0,1950.0,1950s
+80241,Green Fire,6.8,18,Released,1954-12-29,1829000,100,1768000,en,3.453,"Adventure, Drama",Metro-Goldwyn-Mayer,United States of America,English,1954.0,1950.0,1950s
+51947,Shake Hands with the Devil,6.7,18,Released,1959-06-24,0,111,0,en,3.233,"Action, Drama","Troy Films, Pennebaker Productions","Ireland, United States of America",English,1959.0,1950.0,1950s
+40686,Trouble Along the Way,6.0,18,Released,1953-04-04,0,110,0,en,3.562,"Comedy, Drama",Warner Bros. Pictures,United States of America,English,1953.0,1950.0,1950s
+36375,Edge of Doom,5.917,18,Released,1950-08-03,0,99,0,en,3.201,"Crime, Drama, Thriller",Samuel Goldwyn Productions,United States of America,English,1950.0,1950.0,1950s
+199514,The Devil Is a Woman,7.2,18,Released,1950-01-28,0,95,0,es,2.134,Drama,Filmex,Mexico,Spanish,1950.0,1950.0,1950s
+208408,The Idiot,7.167,18,Released,1958-05-12,0,116,0,ru,2.206,Drama,Mosfilm,Soviet Union,Russian,1958.0,1950.0,1950s
+62804,Death of a Scoundrel,6.2,18,Released,1956-10-31,0,119,0,en,3.337,"Drama, Crime",Charles Martin Productions,United States of America,English,1956.0,1950.0,1950s
+34752,The Glass Wall,5.333,18,Released,1953-03-19,0,82,0,en,2.307,Drama,Columbia Pictures,United States of America,English,1953.0,1950.0,1950s
+55601,The Big Bluff,5.139,18,Released,1955-06-05,0,70,0,en,3.202,"Crime, Drama, Thriller",Planet Filmplays,United States of America,English,1955.0,1950.0,1950s
+51426,Battle Cry,5.8,18,Released,1955-02-02,0,149,0,en,4.195,"Drama, Romance, War",Warner Bros. Pictures,United States of America,"Navajo, Spanish, English, Japanese",1955.0,1950.0,1950s
+37340,The Man Who Watched Trains Go By,6.3,18,Released,1952-12-01,0,82,0,en,2.322,"Crime, Drama","Josef Shaftel Productions, Raymond Stross Productions","United States of America, United Kingdom",English,1952.0,1950.0,1950s
+60963,Serenade,5.5,18,Released,1956-03-23,0,121,0,en,2.728,"Drama, Music, Romance",Warner Bros. Pictures,United States of America,German,1956.0,1950.0,1950s
+270055,Love Letter,6.694,18,Released,1953-12-13,0,98,0,ja,2.571,"Romance, Drama",Shintoho Company,Japan,Japanese,1953.0,1950.0,1950s
+94405,The Far Horizons,6.2,18,Released,1955-07-04,0,108,0,en,4.782,"Drama, History, Western","Pine-Thomas Productions, Paramount",United States of America,English,1955.0,1950.0,1950s
+67615,The Bandit,6.6,18,Released,1953-01-20,0,105,0,pt,1.766,"Drama, Adventure, Western",Companhia Cinematográfica Vera Cruz,Brazil,Portuguese,1953.0,1950.0,1950s
+46580,Time Limit,6.9,18,Released,1957-10-23,0,97,0,en,2.016,"Drama, Mystery, War",Heath Productions,United States of America,"English, Korean",1957.0,1950.0,1950s
+72613,What Price Glory,5.444,18,Released,1952-08-22,0,110,0,en,3.889,"Drama, Comedy, Romance, War",20th Century Fox,United States of America,English,1952.0,1950.0,1950s
+151431,A Kid for Two Farthings,6.6,18,Released,1956-01-20,0,96,0,en,2.891,"Family, Comedy, Drama",London Films Productions,United Kingdom,English,1956.0,1950.0,1950s
+261570,Days of Hate,6.8,18,Released,1954-06-03,0,61,0,es,0.905,"Drama, Thriller",SIFA,Argentina,Spanish,1954.0,1950.0,1950s
+51153,The Price of Fear,5.833,18,Released,1956-03-13,0,79,0,en,1.756,"Crime, Drama, Romance, Thriller",Universal International Pictures,United States of America,English,1956.0,1950.0,1950s
+43252,The Story of Mankind,4.611,18,Released,1957-11-08,0,100,0,en,3.749,"Drama, Fantasy, Science Fiction","Cambridge Productions, Warner Bros. Pictures",United States of America,English,1957.0,1950.0,1950s
+37216,Blind Date,6.0,18,Released,1959-08-01,0,95,0,en,5.483,"Thriller, Drama, Crime, Mystery","Paramount, Independent Artists, Sydney Box Productions",United Kingdom,English,1959.0,1950.0,1950s
+121250,Home Before Dark,7.4,17,Released,1958-11-16,0,136,1390000,en,3.415,Drama,Warner Bros. Pictures,United States of America,English,1958.0,1950.0,1950s
+326545,A Short Vision,6.2,17,Released,1956-05-27,0,6,0,en,0.711,"Drama, Animation, War",BFI Experimental Film Fund,United Kingdom,English,1956.0,1950.0,1950s
+169780,End of Desire,5.5,17,Released,1958-09-24,0,86,0,fr,2.177,Drama,"Agnès Delahaie Productions, Cino del Duca","Italy, France",French,1958.0,1950.0,1950s
+56290,Attila,5.4,17,Released,1954-12-27,0,79,0,it,2.919,"Drama, War","Lux Film, Ponti-De Laurentiis Cinematografica, Lux Compagnie Cinématographique de France","France, Italy",Italian,1954.0,1950.0,1950s
+83578,The Big Caper,6.206,17,Released,1957-03-28,0,84,0,en,3.406,"Drama, Thriller, Crime",Pine-Thomas Productions,United States of America,English,1957.0,1950.0,1950s
+110671,No Down Payment,6.529,17,Released,1957-10-30,0,105,0,en,2.956,Drama,"Jerry Wald Productions, 20th Century Fox",United States of America,English,1957.0,1950.0,1950s
+60620,Air of Paris,6.088,17,Released,1954-09-24,0,106,0,fr,4.872,Drama,"Les Films Corona, Del Duca Films","France, Italy",French,1954.0,1950.0,1950s
+77960,Desire Under the Elms,6.9,17,Released,1958-03-12,0,111,0,en,4.075,"Drama, Romance","Don Hartman Productions, Paramount",United States of America,English,1958.0,1950.0,1950s
+109949,Beloved Infidel,6.9,17,Released,1959-11-17,0,123,234,en,6.032,"Drama, Romance",The Company of Artists,United States of America,English,1959.0,1950.0,1950s
+78265,This Woman Is Dangerous,5.8,17,Released,1952-02-09,0,100,0,en,2.322,"Drama, Crime",Warner Bros. Pictures,United States of America,English,1952.0,1950.0,1950s
+108812,Until They Sail,7.059,17,Released,1957-10-08,0,94,0,en,3.8,"Drama, Romance, War",Metro-Goldwyn-Mayer,United States of America,English,1957.0,1950.0,1950s
+78179,The Little Rebels,6.7,17,Released,1955-10-21,0,98,0,fr,3.496,Drama,"Franco London Films, Les Films Gibé, Continental Produzione","France, Italy",French,1955.0,1950.0,1950s
+80636,Odette,6.361,17,Released,1950-10-02,0,124,0,en,4.481,"War, Drama, History",Wilcox-Neagle Productions,United Kingdom,English,1950.0,1950.0,1950s
+95402,Lonelyhearts,6.0,17,Released,1959-03-04,0,100,0,en,4.234,Drama,"United Artists, Dore Schary Productions",United States of America,English,1959.0,1950.0,1950s
+90968,Plymouth Adventure,5.412,17,Released,1952-11-28,0,105,0,en,4.812,"Drama, Adventure, History",Metro-Goldwyn-Mayer,United States of America,English,1952.0,1950.0,1950s
+68821,The Big Night,6.5,17,Released,1959-11-12,0,95,0,it,3.707,Drama,"Franco London Films, Ajace Produzioni Cinematografiche","France, Italy",Italian,1959.0,1950.0,1950s
+114896,The Adventuress,8.1,17,Released,1950-10-18,0,101,0,es,1.569,Drama,Cinematográfica Calderón S.A.,Mexico,Spanish,1950.0,1950.0,1950s
+90746,September Affair,6.1,17,Released,1950-10-18,0,104,0,en,3.557,"Drama, Romance",Hal Wallis Productions,United States of America,English,1950.0,1950.0,1950s
+93181,Violent Playground,7.118,17,Released,1958-01-14,0,108,0,en,3.674,"Crime, Drama",The Rank Organisation,United Kingdom,English,1958.0,1950.0,1950s
+337880,También de dolor se canta,7.1,17,Released,1950-08-31,0,97,0,es,1.162,"Comedy, Drama, Music",Producciones Mier y Brooks,Mexico,Spanish,1950.0,1950.0,1950s
+125413,Fear Strikes Out,7.1,17,Released,1957-03-20,0,100,0,en,4.411,Drama,Paramount,United States of America,English,1957.0,1950.0,1950s
+93834,The Overcoat,6.941,17,Released,1952-10-03,0,103,0,it,2.722,"Fantasy, Comedy, Drama","Faro Film, Titanus",Italy,Italian,1952.0,1950.0,1950s
+28661,World for Ransom,4.882,17,Released,1954-01-31,0,82,0,en,2.152,"Drama, Action, Thriller","Plaza Productions, Allied Artists Pictures",United States of America,English,1954.0,1950.0,1950s
+273433,Hiroshima,7.5,17,Released,1953-10-07,0,105,240000,ja,3.636,"Drama, History",Japan Teachers' Union,Japan,Japanese,1953.0,1950.0,1950s
+43198,Carrington V.C.,5.971,17,Released,1954-12-09,0,105,0,en,3.383,"Drama, War",,United Kingdom,English,1954.0,1950.0,1950s
+132133,Man on the Tracks,6.6,17,Released,1957-01-17,0,81,0,pl,1.515,Drama,"Zespół Filmowy ""Kadr"", WFF Lodz",Poland,Polish,1957.0,1950.0,1950s
+119555,The Great Adventure,6.9,17,Released,1953-09-28,0,77,0,en,1.184,"Adventure, Family, Drama, Documentary",Arne Sucksdorff Filmproduktion,Sweden,Swedish,1953.0,1950.0,1950s
+49431,My Gun Is Quick,5.618,17,Released,1957-08-01,0,91,0,en,2.102,"Crime, Drama, Mystery, Thriller","Parklane Pictures Inc., United Artists",United States of America,English,1957.0,1950.0,1950s
+72903,The Midnight Story,6.0,17,Released,1957-06-04,0,89,0,en,4.092,"Drama, Crime",Universal International Pictures,United States of America,English,1957.0,1950.0,1950s
+37195,The Long Wait,5.6,17,Released,1954-05-26,0,94,0,en,5.08,"Crime, Drama",Parklane Pictures Inc.,United States of America,English,1954.0,1950.0,1950s
+73369,Shakedown,6.0,17,Released,1950-09-01,0,80,0,en,3.432,"Crime, Drama, Thriller",Universal International Pictures,United States of America,English,1950.0,1950.0,1950s
+80320,These Thousand Hills,6.324,17,Released,1959-05-07,0,96,0,en,3.273,"Drama, Western",20th Century Fox,United States of America,English,1959.0,1950.0,1950s
+210370,Abandoned,6.9,17,Released,1955-09-07,0,102,0,it,1.845,"Drama, War, Romance",CVC,Italy,"German, Italian",1955.0,1950.0,1950s
+75637,Storm Fear,6.059,17,Released,1955-12-16,0,88,0,en,3.402,"Drama, Crime","Theodora Productions, United Artists",United States of America,English,1955.0,1950.0,1950s
+227245,The Last Day of Summer,7.0,16,Released,1958-08-04,0,59,0,pl,1.171,"Drama, Romance","Zespół Filmowy ""Kadr"", WFF Lodz",Poland,Polish,1958.0,1950.0,1950s
+78708,When You Read This Letter,6.156,16,Released,1953-07-26,0,107,0,fr,2.272,Drama,"Titanus, S.G.C., Daunia, Jad Films, Lux Compagnie Cinématographique de France","France, Italy",French,1953.0,1950.0,1950s
+35895,A Cry in the Night,5.094,16,Released,1956-08-17,0,75,0,en,2.957,Drama,"Ladd Enterprises, Jaguar Productions",United States of America,English,1956.0,1950.0,1950s
+79755,Katia,6.781,16,Released,1959-12-22,0,93,0,fr,5.222,"Drama, Romance, History",Spéva Films,France,"German, French",1959.0,1950.0,1950s
+83664,The Man with a Cloak,6.906,16,Released,1951-11-27,0,84,0,en,2.546,"Crime, Drama, Mystery, Thriller",Metro-Goldwyn-Mayer,United States of America,English,1951.0,1950.0,1950s
+56437,Three Girls from Rome,6.344,16,Released,1952-02-01,0,99,0,it,1.21,"Comedy, Drama, Romance",Cine Produzione Astoria,Italy,Italian,1952.0,1950.0,1950s
+36664,The Sleeping City,5.844,16,Released,1950-09-20,0,86,0,en,2.177,"Crime, Drama, Mystery",Universal International Pictures,United States of America,English,1950.0,1950.0,1950s
+27261,Orders to Kill,6.9,16,Released,1958-07-25,0,112,0,en,2.881,"Drama, Thriller, War","Lynx Films Ltd., British Lion Films",United Kingdom,"English, German",1958.0,1950.0,1950s
+41173,Mother,6.8,16,Released,1952-06-12,0,98,0,ja,4.919,Drama,Shintoho Company,Japan,Japanese,1952.0,1950.0,1950s
+40744,Wicked Woman,4.688,16,Released,1953-12-09,0,77,0,en,1.906,Drama,Edward Small Productions,United States of America,English,1953.0,1950.0,1950s
+48929,Shree 420,7.6,16,Released,1955-09-06,0,168,0,hi,4.595,"Romance, Drama, Comedy",R.K. Films Ltd.,India,Hindi,1955.0,1950.0,1950s
+86260,The Mirror Has Two Faces,7.0,16,Released,1958-10-15,0,96,0,fr,3.948,Drama,Paris Union Films,France,French,1958.0,1950.0,1950s
+98184,A Girl in Black,6.313,16,Released,1956-06-08,0,100,0,el,1.299,"Romance, Drama",Hermes Film,Greece,Greek,1956.0,1950.0,1950s
+199449,The Martyr of Calvary,8.5,16,Released,1952-04-02,0,113,0,es,2.89,"History, Drama","Oro Films, Estudios Cinematográficos del Tepeyac",Mexico,Spanish,1952.0,1950.0,1950s
+67731,Justice Is Done,7.188,16,Released,1950-09-20,0,105,0,fr,3.936,"Drama, Mystery",Silver Films,France,French,1950.0,1950.0,1950s
+159412,The Thick-Walled Room,7.1,16,Released,1956-10-31,0,110,0,ja,2.361,"Drama, War","Shochiku, Shinei Productions",Japan,"English, Japanese",1956.0,1950.0,1950s
+162186,Reflections on Black,4.813,16,Released,1955-01-25,0,12,0,en,1.583,Drama,,United States of America,English,1955.0,1950.0,1950s
+128063,Are You Ready for Marriage?,3.688,16,Released,1950-04-11,0,14,0,en,0.6,Drama,Coronet Instructional Media,United States of America,,1950.0,1950.0,1950s
+71719,I Am Waiting,6.4,16,Released,1957-10-22,0,91,0,ja,4.428,"Crime, Drama, Thriller",Nikkatsu Corporation,Japan,Japanese,1957.0,1950.0,1950s
+43097,Girls Town,3.6,16,Released,1959-10-05,0,90,0,en,2.33,Drama,Albert Zugsmith Productions,United States of America,English,1959.0,1950.0,1950s
+301491,The Hurdy-Gurdy,7.5,16,Released,1955-12-12,0,91,0,el,2.57,"Drama, Comedy",Finos Film,Greece,Greek,1955.0,1950.0,1950s
+72529,Loan Shark,5.781,16,Released,1952-05-23,0,79,0,en,1.918,"Crime, Drama",Encore Productions Inc.,United States of America,English,1952.0,1950.0,1950s
+90027,The Gun Runners,5.875,16,Released,1958-08-01,0,83,0,en,2.699,"Drama, Action, Thriller, Crime","Seven Arts Productions, United Artists",United States of America,"English, Spanish",1958.0,1950.0,1950s
+39558,Face of a Fugitive,5.219,16,Released,1959-05-01,0,81,0,en,3.365,"Drama, Western",Morningside Productions,United States of America,English,1959.0,1950.0,1950s
+273607,Days of Love,6.8,16,Released,1954-11-19,0,98,0,it,1.462,"Romance, Comedy, Drama","Excelsa Film, Minerva Film",Italy,Italian,1954.0,1950.0,1950s
+94108,Nobody's Children,7.4,16,Released,1951-11-22,0,98,0,it,3.986,Drama,"Labor Film, Titanus",Italy,Italian,1951.0,1950.0,1950s
+43392,The Jackie Robinson Story,6.4,16,Released,1950-05-16,0,76,0,en,2.336,"Drama, Family","Eagle-Lion Films, Jewel Pictures",United States of America,English,1950.0,1950.0,1950s
+122252,The Naked Street,6.0,16,Released,1955-08-01,0,84,0,en,2.083,"Thriller, Drama, Crime",Edward Small Productions,United States of America,English,1955.0,1950.0,1950s
+47303,Never Let Me Go,5.531,16,Released,1953-03-18,0,94,0,en,3.719,"Adventure, Drama, Romance, Thriller",Metro-Goldwyn-Mayer British Studios,United Kingdom,"English, Russian",1953.0,1950.0,1950s
+256105,The Kreutzer Sonata,5.9,16,Released,1956-01-01,0,44,0,fr,2.459,Drama,,France,French,1956.0,1950.0,1950s
+131216,Roses for the Prosecutor,7.0,16,Released,1959-09-24,0,97,0,de,2.335,"Drama, Comedy",Kurt Ulrich Filmproduktion,Germany,German,1959.0,1950.0,1950s
+122769,Roots,6.8,16,Released,1954-09-01,0,103,0,es,1.289,Drama,Teleproducciones,Mexico,Spanish,1954.0,1950.0,1950s
+203901,The Bespoke Overcoat,6.469,16,Released,1955-11-01,0,37,0,en,1.871,"Drama, Fantasy",Remus,United Kingdom,English,1955.0,1950.0,1950s
+4462,Diplomatic Courier,6.0,16,Released,1952-06-13,0,97,0,en,1.519,"Crime, Drama, Mystery, Romance",20th Century Fox,United States of America,English,1952.0,1950.0,1950s
+151569,Far from Heaven,7.6,16,Released,1952-02-27,0,110,0,es,2.702,Drama,Filmex,Mexico,Spanish,1952.0,1950.0,1950s
+106016,My Forbidden Past,5.75,16,Released,1951-04-25,0,70,0,en,2.566,Drama,RKO Radio Pictures,United States of America,"English, Spanish, Italian",1951.0,1950.0,1950s
+76775,Lovers of Paris,5.9,16,Released,1957-10-18,0,115,0,fr,2.533,Drama,"Panitalia, Paris Film Productions","France, Italy",French,1957.0,1950.0,1950s
+102293,The Revolt of Mamie Stover,6.5,16,Released,1956-05-11,0,92,0,en,3.199,Drama,20th Century Fox,United States of America,English,1956.0,1950.0,1950s
+63400,Venom and Eternity,6.9,16,Released,1951-04-20,0,123,0,fr,1.588,Drama,Films M.-G. Guillemin,France,French,1951.0,1950.0,1950s
+335486,Beyond Oblivion,7.667,15,Released,1956-01-02,0,92,0,es,1.712,"Drama, Romance, Thriller",Argentina Sono Film,Argentina,Spanish,1956.0,1950.0,1950s
+128489,Rosaura at 10 O'Clock,6.9,15,Released,1958-03-06,0,98,0,es,2.215,"Drama, Mystery",Argentina Sono Film,Argentina,Spanish,1958.0,1950.0,1950s
+43354,The Captain's Paradise,5.5,15,Released,1953-09-28,0,94,0,en,8.126,"Romance, Comedy, Drama","London Films Productions, British Lion Films",United Kingdom,English,1953.0,1950.0,1950s
+185250,The Bitter Stems,7.3,15,Released,1956-11-04,0,92,0,es,1.933,"Drama, Thriller",Artistas Argentinos Asociados,Argentina,Spanish,1956.0,1950.0,1950s
+100463,Black Cat Mansion,6.9,15,Released,1958-07-13,0,69,0,ja,4.65,"Drama, Horror",Shintoho Company,Japan,Japanese,1958.0,1950.0,1950s
+176923,Untouched,6.8,15,Released,1954-12-23,0,85,0,es,1.998,"Adventure, Drama, Romance, Thriller",Producciones Calderón S.A.,Mexico,Spanish,1954.0,1950.0,1950s
+25953,Radar Secret Service,3.1,15,Released,1950-01-28,0,59,0,en,3.744,"Romance, Action, Adventure, Crime, Drama",Lippert Pictures,United States of America,English,1950.0,1950.0,1950s
+89079,The Burning Hills,6.067,15,Released,1956-09-01,0,92,0,en,5.559,"Drama, Romance, Western",Warner Bros. Pictures,United States of America,English,1956.0,1950.0,1950s
+83119,I Am a Camera,6.0,15,Released,1955-07-21,0,98,0,en,2.827,Drama,Romulus Films,United Kingdom,English,1955.0,1950.0,1950s
+43261,The Benny Goodman Story,6.367,15,Released,1956-02-02,0,102,0,en,3.489,"Drama, Music",Universal International Pictures,United States of America,English,1956.0,1950.0,1950s
+107443,The Brave One,5.857,15,Released,1956-10-26,0,100,0,en,3.063,"Drama, Family",King Brothers Productions,United States of America,"English, Spanish",1956.0,1950.0,1950s
+85044,Woman of Rome,6.667,15,Released,1954-10-27,0,89,0,it,3.008,Drama,"Excelsa Film, Ponti-De Laurentiis Cinematografica","France, Italy",Italian,1954.0,1950.0,1950s
+98364,The Actress,6.167,15,Released,1953-09-25,0,90,0,en,1.516,"Comedy, Drama",Metro-Goldwyn-Mayer,United States of America,English,1953.0,1950.0,1950s
+113843,Woman's World,7.2,15,Released,1954-09-30,0,94,0,en,3.976,Drama,20th Century Fox,United States of America,English,1954.0,1950.0,1950s
+98328,The Great Caruso,5.6,15,Released,1951-04-16,0,109,0,en,3.227,"Drama, Music",Metro-Goldwyn-Mayer,United States of America,English,1951.0,1950.0,1950s
+13101,Heart of Stone,5.633,15,Released,1950-12-08,0,101,0,de,2.948,"Family, Drama, Fantasy",DEFA,Germany,German,1950.0,1950.0,1950s
+83665,Betrayed,5.9,15,Released,1954-09-07,0,108,0,en,3.473,"Drama, Romance, War",Metro-Goldwyn-Mayer,United States of America,English,1954.0,1950.0,1950s
+12551,Hochzeit auf Immenhof,6.9,15,Released,1956-09-11,0,94,0,de,0.839,"Comedy, Drama, Family",Arca Filmproduktion,Germany,German,1956.0,1950.0,1950s
+87381,Walk East on Beacon!,5.0,15,Released,1952-06-01,0,98,0,en,2.461,Drama,"RD-DR Productions, Columbia Pictures",United States of America,"English, Russian",1952.0,1950.0,1950s
+87294,Assignment: Paris,5.4,15,Released,1952-09-04,0,85,0,en,5.701,"Thriller, Drama",Columbia Pictures,United States of America,"French, English, Hungarian",1952.0,1950.0,1950s
+43608,The Night Holds Terror,5.167,15,Released,1955-07-13,0,86,0,en,2.311,"Crime, Drama, Thriller",Columbia Pictures,United States of America,English,1955.0,1950.0,1950s
+43961,Carbine Williams,6.3,15,Released,1952-05-01,0,92,1111,en,4.193,"Crime, Drama",Metro-Goldwyn-Mayer,United States of America,"English, Italian",1952.0,1950.0,1950s
+25787,One Girl's Confession,6.267,15,Released,1953-04-06,0,74,0,en,2.033,"Drama, Crime",Hugo Haas Productions,United States of America,English,1953.0,1950.0,1950s
+12781,The Flying Classroom,7.7,15,Released,1954-09-02,0,92,0,de,1.7,"Family, Comedy, Drama",Carlton Film GmbH (München),Germany,German,1954.0,1950.0,1950s
+150456,The Ride Back,6.667,15,Released,1957-04-28,0,79,0,en,2.355,"Drama, Western","United Artists, The Associates & Aldrich Company",United States of America,English,1957.0,1950.0,1950s
+29688,Six Bridges to Cross,6.2,15,Released,1955-01-21,0,96,0,en,2.709,"Crime, Drama, Thriller",Universal International Pictures,United States of America,English,1955.0,1950.0,1950s
+45998,The Lady of Musashino,6.4,15,Released,1951-09-14,0,88,0,ja,2.398,Drama,TOHO,Japan,Japanese,1951.0,1950.0,1950s
+148217,Empty Eyes,7.1,15,Released,1953-09-18,0,98,0,it,2.32,Drama,"Titanus, Film Costellazione",Italy,Italian,1953.0,1950.0,1950s
+131586,Merry-Go-Round,7.8,15,Released,1956-02-02,0,92,0,hu,1.185,"Romance, Drama","Mokép, Mafilm",Hungary,Hungarian,1956.0,1950.0,1950s
+52618,Ferien auf Immenhof,6.6,15,Released,1957-09-03,0,94,0,de,2.112,"Comedy, Family, Drama",Arca Filmproduktion,Germany,German,1957.0,1950.0,1950s
+64865,The Light in the Forest,6.8,15,Released,1958-07-08,0,89,0,en,4.352,"Adventure, Drama, Romance, Western",Walt Disney Productions,United States of America,English,1958.0,1950.0,1950s
+8419,Die Mädels vom Immenhof,6.6,15,Released,1955-08-11,0,91,0,de,1.446,"Drama, Comedy, Family",Arca Filmproduktion,Germany,German,1955.0,1950.0,1950s
+65489,Malta Story,5.8,15,Released,1953-06-01,0,97,0,en,3.888,"Drama, War, History","J. Arthur Rank Organisation, British Film-Makers",United Kingdom,English,1953.0,1950.0,1950s
+44711,Young Bess,6.0,15,Released,1953-05-29,0,112,0,en,5.458,"Drama, History, Romance",Metro-Goldwyn-Mayer,United States of America,English,1953.0,1950.0,1950s
+31984,Satellite in the Sky,5.333,15,Released,1956-07-21,0,85,0,en,2.138,"Drama, Science Fiction",Danziger Productions Ltd.,United Kingdom,English,1956.0,1950.0,1950s
+74422,The Scarlet Hour,5.2,15,Released,1956-04-01,0,95,0,en,2.286,"Crime, Drama, Thriller","Paramount, Michael Curtiz Productions",United States of America,English,1956.0,1950.0,1950s
+202695,The Fugitives,7.567,15,Released,1955-06-17,0,110,0,fr,1.503,"War, Drama","Cocinor, Les Films Saint-James",France,French,1955.0,1950.0,1950s
+45136,A Man Called Peter,6.4,15,Released,1955-03-31,0,119,0,en,3.28,"Drama, Family","Cinescope Productions, 20th Century Fox",United States of America,English,1955.0,1950.0,1950s
+4701,A Tale of Two Cities,6.8,15,Released,1958-02-07,0,115,0,en,2.625,"Drama, History, Romance",The Rank Organisation,United Kingdom,English,1958.0,1950.0,1950s
+194176,Night Falls,6.6,15,Released,1952-04-24,0,88,0,es,2.265,"Drama, Crime, Thriller",Mier y Brooks,Mexico,Spanish,1952.0,1950.0,1950s
+33731,Marjorie Morningstar,6.2,15,Released,1958-04-24,3000000,123,2000000,en,3.034,"Drama, Romance","Beachwold Productions, Warner Bros. Pictures",United States of America,English,1958.0,1950.0,1950s
+45239,Storm Center,6.4,15,Released,1956-07-31,0,85,0,en,4.584,Drama,"Julian Blaustein Productions Ltd., Columbia Pictures",United States of America,English,1956.0,1950.0,1950s
+71985,Gift Horse,6.333,15,Released,1952-06-01,0,95,0,en,3.095,"Adventure, War, Drama",Molton,United Kingdom,English,1952.0,1950.0,1950s
+62658,Cop Hater,5.7,15,Released,1958-10-01,0,75,0,en,2.015,"Action, Crime, Drama, Thriller",,,English,1958.0,1950.0,1950s
+80775,Away All Boats,5.4,15,Released,1956-08-16,0,114,0,en,6.022,"War, Drama",Universal Pictures,United States of America,English,1956.0,1950.0,1950s
+81306,Monpti,6.967,15,Released,1957-09-12,0,96,0,de,1.834,"Romance, Drama, Comedy",Neue Deutsche Filmgesellschaft (NDF),Germany,German,1957.0,1950.0,1950s
+199199,Where To?,7.267,15,Released,1957-05-01,0,78,0,ar,1.77,Drama,"Lebanon Pictures, Société Libanaise de Commerce et d'Exploitation Cinématographique (SLCEC)",Lebanon,Arabic,1957.0,1950.0,1950s
+80806,Above and Beyond,6.3,15,Released,1953-01-02,0,122,0,en,3.499,"Action, Drama, War",Metro-Goldwyn-Mayer,United States of America,"Spanish, English",1953.0,1950.0,1950s
+66967,The Night Heaven Fell,5.2,15,Released,1958-04-05,0,91,0,fr,1.898,"Thriller, Drama, Crime","Compagnia Edizioni Internazionali Artistiche Distribuzione (CEIAD), Iéna Productions, Union Cinématographique Lyonnaise (UCIL)","France, Italy",French,1958.0,1950.0,1950s
+44459,Cinderella,6.3,15,Released,1957-03-31,0,77,0,en,8.976,"Drama, Romance, TV Movie",CBS Studios,United States of America,English,1957.0,1950.0,1950s
+199503,We Are All Murderers,7.1,15,Released,1952-05-21,0,117,0,fr,3.167,"Crime, Drama","Jolly Film, Union Générale Cinématographique (UGC), Labor Film","France, Italy","French, Italian",1952.0,1950.0,1950s
+67521,Something of Value,5.5,15,Released,1957-05-08,0,113,0,en,5.865,"Drama, War",Metro-Goldwyn-Mayer,United States of America,"English, Spanish",1957.0,1950.0,1950s
+30104,Sea of Sand,6.8,15,Released,1958-11-04,0,97,0,en,3.243,"Drama, War","Tempean Films, The Rank Organisation",United Kingdom,English,1958.0,1950.0,1950s
+37293,Stakeout,6.9,15,Released,1958-01-15,0,116,0,ja,3.67,"Crime, Drama",Shochiku,Japan,Japanese,1958.0,1950.0,1950s
+86413,"Come Back, Africa",6.7,14,Released,1959-09-01,0,95,70000,en,1.258,"Documentary, Drama",Lionel Rogosin Films,"South Africa, United States of America","Afrikaans, Zulu, English",1959.0,1950.0,1950s
+117239,"Juliette, or Key of Dreams",7.1,14,Released,1951-05-18,0,100,0,fr,2.558,"Drama, Fantasy, Romance",Films Sacha Gordine,France,French,1951.0,1950.0,1950s
+75532,Where Is Freedom?,6.429,14,Released,1954-03-05,0,93,0,it,2.473,"Drama, Comedy","Ponti-De Laurentiis Cinematografica, Golden Film",Italy,Italian,1954.0,1950.0,1950s
+62712,King on Horseback,6.5,14,Released,1958-02-28,0,82,0,fr,2.747,"Adventure, Drama, Romance","UFUS, Société Générale de Gestion Cinématographique (SGGC), Véga Films","France, Italy, Yugoslavia",French,1958.0,1950.0,1950s
+109258,Bright Victory,7.0,14,Released,1951-08-01,0,97,0,en,1.705,"Drama, Romance, War",Universal International Pictures,United States of America,English,1951.0,1950.0,1950s
+282750,Blue Jeans,5.607,14,Released,1958-11-01,0,22,0,fr,1.908,Drama,Films du Colisée,France,French,1958.0,1950.0,1950s
+62722,The Green Glove,6.2,14,Released,1952-02-28,0,89,0,en,2.944,"Crime, Drama, Mystery, Romance","United Artists, Union Générale Cinématographique (UGC), Benagoss Productions","France, United States of America","French, English",1952.0,1950.0,1950s
+47167,Hit and Run,5.25,14,Released,1957-03-15,0,87,0,en,1.668,"Drama, Crime","Hugo Haas Productions, United Artists",United States of America,English,1957.0,1950.0,1950s
+203263,A Simple Story,7.5,14,Released,1959-04-01,0,68,0,fr,0.848,Drama,,France,French,1959.0,1950.0,1950s
+63194,The Diary of an Unknown Soldier,6.2,14,Released,1959-01-02,0,17,0,en,1.172,"Documentary, Drama, War",Playcraft Film Unit,United Kingdom,English,1959.0,1950.0,1950s
+186624,Samurai Saga,6.8,14,Released,1959-04-28,0,111,0,ja,2.169,"Action, Drama",TOHO,Japan,Japanese,1959.0,1950.0,1950s
+199177,Stars,7.4,14,Released,1959-03-27,0,92,0,de,1.126,"Drama, War","DEFA, Boyana Film","Bulgaria, East Germany","Greek, German, Bulgarian",1959.0,1950.0,1950s
+68443,The Glass Menagerie,5.769,14,Released,1950-09-28,0,107,0,en,2.003,Drama,Charles K. Feldman Group,United States of America,English,1950.0,1950.0,1950s
+73052,The Last Bridge,6.1,14,Released,1954-02-11,0,102,0,de,1.418,"War, Drama","Cosmopol-Film GmbH, UFUS","Austria, Yugoslavia","Serbo-Croatian, German",1954.0,1950.0,1950s
+106833,April Love,6.357,14,Released,1957-11-27,3700000,97,1425000,en,2.509,"Comedy, Drama",20th Century Fox,United States of America,English,1957.0,1950.0,1950s
+59165,The Tattooed Stranger,4.893,14,Released,1950-02-09,0,64,0,en,2.314,"Crime, Drama",RKO Radio Pictures,United States of America,English,1950.0,1950.0,1950s
+156135,The Challenge,6.6,14,Released,1958-09-11,0,87,0,it,3.068,Drama,"Cinecittà, Lux Film, Vides Cinematografica, Suevia Films","Italy, Spain",Italian,1958.0,1950.0,1950s
+259183,Home at Seven,6.1,14,Released,1952-03-16,0,85,0,en,2.15,"Crime, Drama, Mystery","Maurice Cowan Productions, British Lion Films",United Kingdom,English,1952.0,1950.0,1950s
+60853,Jim Thorpe – All-American,6.1,14,Released,1951-08-24,0,107,0,en,3.445,Drama,Warner Bros. Pictures,United States of America,English,1951.0,1950.0,1950s
+62084,The Capture,5.8,14,Released,1950-04-08,0,91,0,en,4.73,"Drama, Action, Western",Showtime Properties,United States of America,English,1950.0,1950.0,1950s
+61960,The Raging Tide,5.2,14,Released,1951-11-01,0,93,0,en,2.006,"Crime, Drama, Thriller",Universal International Pictures,United States of America,English,1951.0,1950.0,1950s
+26373,Over-Exposed,5.071,14,Released,1956-04-01,0,80,0,en,1.649,"Drama, Crime",Columbia Pictures,United States of America,English,1956.0,1950.0,1950s
+46434,The Man in the Net,5.071,14,Released,1959-06-10,0,98,0,en,3.373,"Drama, Thriller, Mystery",United Artists,United States of America,English,1959.0,1950.0,1950s
+39288,Morning Departure,6.6,14,Released,1950-02-21,0,102,0,en,2.744,Drama,Jay Lewis Productions,United Kingdom,English,1950.0,1950.0,1950s
+6693,Die Deutschmeister,7.0,14,Released,1955-08-11,0,106,0,de,2.395,"Drama, Music, Comedy, Romance",Erma-Film,Austria,German,1955.0,1950.0,1950s
+137504,Brother and Sister,6.929,14,Released,1953-08-19,0,86,0,ja,5.561,Drama,Daiei Film,Japan,Japanese,1953.0,1950.0,1950s
+25893,The Seven Little Foys,6.0,14,Released,1955-09-30,0,93,0,en,2.656,"Comedy, Drama, Family","Paramount, Hope Enterprises",United States of America,"English, German",1955.0,1950.0,1950s
+25548,Shadow on the Wall,6.643,14,Released,1950-05-19,0,84,0,en,3.295,"Crime, Drama, Thriller",Metro-Goldwyn-Mayer,United States of America,English,1950.0,1950.0,1950s
+130424,The Story of Three Loves,5.357,14,Released,1953-03-26,0,122,0,en,2.557,"Romance, Drama, Music, Fantasy",Metro-Goldwyn-Mayer,United States of America,English,1953.0,1950.0,1950s
+240585,In the Palm of Your Hand,5.821,14,Released,1951-06-21,0,112,0,es,1.258,"Crime, Drama, Thriller, Horror",Producciones Mier y Brooks,Mexico,Spanish,1951.0,1950.0,1950s
+84088,My General's Wives,6.7,14,Released,1951-07-13,0,105,0,es,1.475,"Drama, Romance, War",Producciones Rodríguez Hermanos,Mexico,Spanish,1951.0,1950.0,1950s
+16089,Love Nest,5.8,14,Released,1951-10-10,0,84,0,en,6.913,"Drama, Comedy, Romance",20th Century Fox,United States of America,English,1951.0,1950.0,1950s
+79180,Libel,7.4,14,Released,1959-10-23,0,100,0,en,1.886,"Drama, Mystery","De Grunwald Productions, Metro-Goldwyn-Mayer British Studios",United Kingdom,English,1959.0,1950.0,1950s
+99949,The Little Nightingale,5.2,14,Released,1957-02-11,0,98,0,es,2.604,"Music, Drama, Family",Argos S.L. P.C.,Spain,Spanish,1957.0,1950.0,1950s
+46150,Nishi Ginza Station,5.6,14,Released,1958-07-29,0,52,0,ja,2.881,"Comedy, Drama",Nikkatsu Corporation,Japan,Japanese,1958.0,1950.0,1950s
+25788,Women's Prison,5.5,14,Released,1955-02-01,0,79,0,en,2.756,"Drama, Crime",Columbia Pictures,United States of America,English,1955.0,1950.0,1950s
+188981,The Blue Sky Maiden,6.5,14,Released,1957-10-07,0,89,0,ja,3.011,"Drama, Comedy",Daiei Film,Japan,Japanese,1957.0,1950.0,1950s
+79222,The Tiger Attacks,6.321,14,Released,1959-01-21,0,98,0,fr,2.267,"Crime, Drama","Film Cinéphonic, Les Productions Elan",France,French,1959.0,1950.0,1950s
